@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00110.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Every principal holds a key to the exit; the contract sets the toll.**\n\nTwo words carry the rule:\n\n- **Power:** either party can always end an agency, so Morgan's authority ended.\n- **Right:** depends on the contract. Ending a 2-year agency early without cause, when only cause was allowed, breaches it.\n\nThe trap is collapsing the two. One wrong choice says the term kept the agency alive (treating a right as a limit on power). Another says Bear owes nothing because it may always revoke (treating power as if it were a right). The answer keeps both: the agency ended, and Bear pays for ending it.",
-      "followups": [
-        "What other ways can the parties end an agency?",
-        "What if Morgan's term had already expired?",
-        "Does the principal's bankruptcy end an agency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

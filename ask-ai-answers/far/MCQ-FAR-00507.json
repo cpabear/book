@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00507.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of Step 1 as asking \"Is this deal real, and will I get paid?\", not \"Is it signed and paid up?\"\n\n| Not required | Required |\n|---|---|\n| Written approval | Approval and commitment by both parties |\n| Payment already received | Identifiable payment terms |\n| A fixed price | Probable collection of substantially all of the price |\n\nFor the full list, remember **A Real Paying Sound Customer**: Approved, Rights identifiable, Payment terms identifiable, Substance (commercial), Collection probable.\n\nThe trap is that the three wrong choices all sound like weak spots in the deal: no cash yet, nothing in writing, an uncertain price. Each is about form, payment timing, or amount, which the criteria do not require. Only doubtful collection fails a criterion.",
-      "followups": [
-        "What does Panda record if it receives cash anyway?",
-        "Which step handles the bonus for early delivery?",
-        "Does a later customer default undo the contract?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

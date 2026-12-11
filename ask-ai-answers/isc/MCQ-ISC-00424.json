@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00424.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the analysts are missing: **the rule, the room, the report, the will, or the know-how?**\n\n- The rule (policy): present.\n- The room (committee): present.\n- The report (information in hand): present.\n- The will (culture): nothing suggests it is lacking.\n- The know-how (skills): **missing**.\n\nContrast it with a culture weakness, the component it is most often confused with. Culture is \"can, but won't.\" Skills is \"would, but can't.\" Grizzly's analysts would apply the policy if they could read the reports.",
-      "followups": [
-        "Is training always the fix for a skills gap?",
-        "What is the culture component?",
-        "Which COBIT component is often underestimated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

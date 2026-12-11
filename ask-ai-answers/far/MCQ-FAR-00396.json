@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00396.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **no keys, no lease on the books.** The lease reaches the balance sheet when Bear gets the keys, meaning the date the landlord makes the space available, not the date Bear signs.\n\n| Date | Recognize? | Disclose? |\n|---|---|---|\n| Signed, space not ready | No | Yes, if significant |\n| Commencement, space available | Yes, asset and liability together | Usual lease disclosures |\n\nThe trap is that \"noncancelable\" plus fixed payments makes the lease feel like a debt already. Until commencement it is a commitment, like a signed construction contract. The other trap is dropping disclosure altogether: a significant lease not yet commenced is still disclosed.\n\nAt commencement, measure with the facts and rates of that date.",
-      "followups": [
-        "Which interest rate measures the lease at commencement?",
-        "Are the asset and liability ever recognized on different dates?",
-        "What other commitments are disclosed but not recorded?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

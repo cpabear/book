@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00741.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort each message with one question: **is the entry wrong, or does it only look wrong?**\n\n| Looks wrong and is wrong | Looks wrong but is right |\n|---|---|\n| Book basis in place of tax basis | Gross price above cash because the buyer assumed a mortgage |\n| A building with no §291 amount | |\n| A trade-in left off the schedule | |\n| Fix: change the input | Fix: leave it and write a note |\n\nThe assumed mortgage is the one that is right, because the amount realized includes cash, property, and any liability the buyer assumes. A gross price above the cash is what a correct closing looks like.\n\nThe trap is assuming every message means a change. A message is a question, and sometimes the answer is \"this is correct, and here is the closing statement.\" What a reviewer never does is override the computed amount.",
-      "followups": [
-        "Would a mortgage paid off at closing also stay in the price?",
-        "Does §291 apply to an S corporation's building?",
-        "Which diagnostic flags an asset bought and sold the same year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

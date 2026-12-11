@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00689.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The PCAOB never lets silence speak alone.\n\n- **Nonissuer:** a nonresponse to a negative request can carry the assertion by itself, if all four conditions hold.\n- **Issuer:** a nonresponse is only ever a supporting voice, next to other substantive procedures.\n\nRead the entity before the facts. The stem stacks up every AICPA condition (low risk, effective controls, small similar balances, few exceptions, attentive customers) to make \"only procedure\" look right. One word, \"issuer,\" overrides all of them. And \"not alone\" does not mean \"not at all\": the PCAOB still accepts negative requests as part of the evidence.",
-      "followups": [
-        "Is a blank request a positive or a negative request?",
-        "Would the answer change if Polar were a nonissuer?",
-        "Why is a nonresponse weak evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

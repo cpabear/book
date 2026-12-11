@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01067.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Review: less. Compilation: none.\n\n- **Reviewed prior year:** the paragraph says a review is substantially **less** in scope than an audit.\n- **Compiled prior year:** the paragraph says the accountant provided **no** assurance.\n\nAssurance ladder, top to bottom: an audit gives reasonable assurance, a review gives limited assurance, a compilation gives none.\n\nThe \"no assurance\" choice is the one that catches people, because it is real report wording. It just belongs to the rung below.",
-      "followups": [
-        "What else does the paragraph say about the review?",
-        "What if Year 1 had been audited by another firm?",
-        "Does the audit opinion ever cover the reviewed year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

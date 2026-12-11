@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00283.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the match can see. It reads three documents and asks one question: do ordered, received, and billed agree?\n\n- Errors that make the documents disagree get caught: goods billed but never received, more billed than received, a price above the order.\n- Errors that sit outside the documents pass: whether the order was needed (purchase order approval), where the money goes (the vendor master), and when the invoice is booked (cutoff).\n\nThe trap is the bank account change. It is a serious fraud risk in purchase to pay, so it feels like something the main purchasing control should stop. But the match never reads the vendor master, and a redirected payment can sail through a perfect match.",
-      "followups": [
-        "Who should be allowed to change the vendor master?",
-        "Does a two-way match catch goods never received?",
-        "Is purchase order approval business value-adding too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

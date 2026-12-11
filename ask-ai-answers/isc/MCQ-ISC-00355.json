@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00355.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask Sun Bear, \"Why do you have to do this?\" and match the answer to the basis:\n\n- \"Because we **promised** in the contract.\" Performance of a contract.\n- \"Because the **law** says so.\" Legal obligation.\n- \"Because they **agreed**.\" Consent.\n- \"Because a **life** depends on it.\" Vital interests.\n- \"Because it is our **public** job.\" Public interest.\n- \"Because it serves **us**, and it does not override them.\" Legitimate interests.\n\nFor salaries, the answer is \"we promised.\" For the tax report, it is \"the law says so.\"\n\nThe trap is consent. It is the basis everyone thinks of first, but it is rarely the right one for an employer, and never needed when a contract or a law already explains the processing.",
-      "followups": [
-        "Why isn't paying salaries a legal obligation?",
-        "How easy must it be to withdraw consent?",
-        "Is a payroll vendor a processor for Sun Bear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

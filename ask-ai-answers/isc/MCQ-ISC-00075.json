@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00075.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Draw a line on the calendar at the day the problem began, then take the **closest backup on the clean side** of the line.\n\n- Newer than the line: it holds the problem, however recent it is.\n- Older than the line: it is clean, and the closer to the line, the less work to redo.\n\nPanda's line is 45 days ago, and the closest backup behind it is the 50-day monthly.\n\nThe trap pulls two ways. \"Newest\" sounds safest, but every backup newer than 45 days carries the corruption. \"Oldest\" sounds cleanest, but the 173-day backup throws away about four extra months of work.",
-      "followups": [
-        "What if no backup were older than 45 days?",
-        "Why keep monthly backups for months?",
-        "How long should daily backups be kept?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

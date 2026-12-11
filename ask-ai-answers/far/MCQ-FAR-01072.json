@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01072.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **Note 1 says how; the other notes say how much.**\n\n| Note 1 (how) | Account notes (how much) |\n|---|---|\n| FIFO, LIFO, or weighted average | Raw materials, work in process, finished goods |\n| Straight-line, useful lives of 5 to 40 years | Cost and accumulated depreciation by class |\n| Definition of cash equivalents | Debt maturities for the next five years |\n\nThe trap is a passage that sits near a policy but is really a balance. Bear's table of cost and accumulated depreciation by class is a \"how much\", so it moves to the property, plant, and equipment note. The cash equivalents definition, the lower of cost and net realizable value rule, and the depreciation method are all \"how\", so they stay.",
-      "followups": [
-        "Is the effective tax rate a Note 1 item?",
-        "Which note shows depreciation expense for the year?",
-        "Does Note 1 come before or after the account notes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

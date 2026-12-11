@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00309.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a walkthrough as a tour of a building with three entrances: walk through each door once.\n\n| Selection | What it is for |\n|---|---|\n| One real transaction down each path | Walkthrough: how each path works and whether its controls exist |\n| A sample from across the year | Test of operating effectiveness: how often the controls worked |\n\nThe trap is the random sample of 25. It sounds thorough, but it answers a later question, and chance can skip the rarest path, here the emailed service approvals, which is the one most worth seeing.",
-      "followups": [
-        "Why is an approval by email hard to test later?",
-        "What counts as a significant variation of a process?",
-        "What should the walkthrough inspect for the service invoice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

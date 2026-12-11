@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00382.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**PCI DSS calls the money, not the cardholders.**\n\nWhen card data leaks, follow the money chain upward: Kodiak tells its **acquirer** (the bank that processes its card payments) and the **card brands**, as its incident response plan requires. PCI DSS sets no deadline for telling the cardholders themselves.\n\nEach wrong choice borrows a clock from another source:\n\n- 60 days for individuals is HIPAA's.\n- 72 hours for a regulator is the GDPR's.\n\nThe trap is assuming every source has a breach notice deadline. PCI DSS does not; it has an incident response plan with a notification step.",
-      "followups": [
-        "Is the PCI Security Standards Council a regulator?",
-        "Who enforces PCI DSS if Kodiak ignores its plan?",
-        "Must Kodiak's plan exist before an incident occurs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

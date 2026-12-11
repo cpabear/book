@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01003.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count down five, two, one:\n\n- **Five columns:** original, final, actual (budgetary basis), and two variances.\n- **Two variances:** original to final, and final to actual.\n- **One home:** RSI, with significant variances explained in the notes to RSI.\n\nAdd a bridge to GAAP whenever the budgetary basis differs.\n\nThe contrast to keep straight is the old rule against the new one:\n\n| | GASB 34 (superseded) | GASB 103 (current) |\n|---|---|---|\n| Where | Basic statement or RSI | RSI only |\n| Variance columns | One, encouraged | Two, required |\n\nThe trap here is the superseded rule, which older study materials still teach. Two of the wrong choices lean on the old basic statement option.",
-      "followups": [
-        "Where are significant variances explained?",
-        "Which special revenue funds need a comparison?",
-        "What goes in the original budget column?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

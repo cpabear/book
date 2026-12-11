@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00551.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Entered late, dated early.** That is the signature of a post-closing entry, and each half needs its own date:\n\n- **Entered late:** posting date after the close (after January 10, Year 3).\n- **Dated early:** effective date in the year under audit (Year 2).\n\nThink of the posting date as the postmark and the effective date as the date written on the letter. A letter postmarked in mid-January but dated December is the one worth opening.\n\nThe trap is filtering on one date. Effective date alone pulls in next year's entries; posting date alone buries the few post-closing Year 2 entries among a pile of ordinary Year 3 activity.",
-      "followups": [
-        "Do posting dates show the time of day too?",
-        "Are all post-closing entries improper?",
-        "What if Grizzly had closed its books on January 25?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00113.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "In continuous deployment, **the merge is the release button**. Everything after the merge is automatic, so the merge is where a second person must say yes.\n\n| Process | Where independent approval happens |\n|---|---|\n| Traditional release | Before someone promotes the change to production |\n| Continuous deployment | Before the change is merged into the main branch |\n\nThe trap is the automated tests. They sound like approval because a change \"passes,\" but a test can only say the code works. Authorization is a person other than the author agreeing the change should be made.",
-      "followups": [
-        "What did the auditor find at Illini Security?",
-        "Do automated tests replace the need for code review?",
-        "Where is the trail of approvals kept in a pipeline?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

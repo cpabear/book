@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00042.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow a payroll file through Kingfisher, and the criteria line up in the same order: **rules, in, through, out, kept.**\n\n1. PI1.1, rules: say what the data should look like.\n2. PI1.2, in: check what arrives.\n3. PI1.3, through: process it correctly.\n4. PI1.4, out: deliver it complete and on time.\n5. PI1.5, kept: store it accurately.\n\nPI1.1 is the only one that checks nothing. It writes the rulebook the other four play by.\n\nThe trap is the words in the document. Because it mentions client files and returned registers, it seems to belong to inputs or outputs. Ask whether the control defines something or tests something: Kingfisher's document defines.",
-      "followups": [
-        "What if Kingfisher's document fell out of date?",
-        "Would reconciling registers to input support PI1.4?",
-        "Is processing integrity one of the Trust Services categories?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

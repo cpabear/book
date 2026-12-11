@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00188.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pair the two rate risks by direction and by plan:\n\n| Risk | Rates | Hurts the investor who |\n|---|---|---|\n| Interest rate risk | Rise | Might sell before maturity (the price drops) |\n| Reinvestment risk | Fall | Must invest cash again (the new yield drops) |\n\nA quick cue: \"reinvestment\" is \"re-invest,\" so look for money coming back that has to go out again, such as maturing principal or interest payments.\n\nThe trap is that the question is all about interest rates, which pulls toward \"interest rate risk.\" But Jordan holds to maturity and fears falling rates, while interest rate risk is about rising rates and a lower price.",
-      "followups": [
-        "Does interest rate risk grow with longer maturities?",
-        "Which risk concerns returns that lag inflation?",
-        "What risk does a hard-to-sell investment carry?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

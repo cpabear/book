@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00023.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Don't volunteer, but don't stonewall.\"\n\n- **Don't volunteer:** when the CPA finds a client's error on her own, she tells the client, not the IRS.\n- **Don't stonewall:** when the IRS lawfully asks for records, she provides them promptly.\n\nThe one exit from the second rule is a good-faith belief that the records are privileged. A client's preference, even a firm one, is not on the list, and neither is waiting for a summons.\n\nThe trap here is the 30-day written consent, which sounds procedural and protective but belongs to the conflict-of-interest rule. Furnishing records needs no consent from Bear.",
-      "followups": [
-        "Does the furnishing duty apply outside an examination?",
-        "What happens if the CPA misleads the agent instead?",
-        "Where else does a 30-day rule appear in Circular 230?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

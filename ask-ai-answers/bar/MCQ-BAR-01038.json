@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01038.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Work it in two moves: **in or out**, then **alone or together**.\n\n1. **In or out?** For a foundation, ask GASB 39's money questions: for the city, reachable by the city, significant to the city. All yes means in, as a discretely presented component unit.\n2. **Alone or together?** A major unit stands alone in its own column; nonmajor units share one. Major means a significant relationship (here, the grants), not a large size.\n\nThe trap is stopping after the first move. \"Discretely presented\" does not finish the question, because the nonmajor column is also a place for discretely presented units. The grants the library system depends on are what give the foundation a column of its own.",
-      "followups": [
-        "Can a foundation that benefits the city be blended?",
-        "What other relationships make a component unit major?",
-        "What if the city could not reach the foundation's resources?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

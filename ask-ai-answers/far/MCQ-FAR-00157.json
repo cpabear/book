@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00157.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a related party transaction, the note answers four questions: **who, what, how much, and how much is still owed.**\n\n| Question | Grizzly's answer |\n|---|---|\n| Who | The CEO's spouse (immediate family of management) |\n| What | A lease of the headquarters building |\n| How much | $90,000 of rent in Year 2 |\n| Still owed | $15,000 at December 31, Year 2 |\n\nThe question sets two traps. First, the CEO is not the landlord, but the spouse is immediate family of management, so the lease counts. Second, an \"arm's-length\" statement is allowed only when it can be supported, and half-market rent rules it out.",
-      "followups": [
-        "Is a principal owner always a related party?",
-        "Must the $15,000 owed be shown separately?",
-        "When can a note say terms were arm's length?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

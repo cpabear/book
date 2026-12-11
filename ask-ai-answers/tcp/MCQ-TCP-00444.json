@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00444.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the simple-trust test as a promise written into the instrument: all income goes out, every year. Only the promise counts. A trustee who happens to pay everything out has kept no promise if the instrument let him keep the income.\n\n| Fact | Effect |\n|---|---|\n| Trustee may accumulate | Complex, even in a year all income is paid out |\n| Gain kept in corpus, or fees charged to corpus | Still simple |\n| Corpus actually distributed | Complex for that year |\n| Grantor can revoke | Grantor trust, neither label |\n\nThe trap is that Polar Trust looks like the most generous trust, since it paid out everything, while Kodiak Trust, which kept $20,000, looks like the one accumulating. But the gain was never accounting income, and Polar's instrument left the door open to accumulate.",
-      "followups": [
-        "Can a simple trust ever make charitable contributions?",
-        "Why is a capital gain kept in corpus not accounting income?",
-        "Can a complex trust use the 65-day election?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

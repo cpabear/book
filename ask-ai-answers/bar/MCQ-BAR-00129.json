@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00129.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fixed overhead has two variances, and each asks one question:\n\n| Variance | Compares | Question |\n|---|---|---|\n| Spending | Actual with budget | Did we pay what we planned? |\n| Production volume | Budget with applied | Did we make what the rate assumed? |\n\nA memory aid: spending is about the checkbook, volume is about the factory floor. Grizzly's checkbook matched the plan exactly, so the $12,000 is all factory floor: 1,000 fewer units at $12 each.\n\nThe trap is the word \"volume.\" The sales volume variance also says volume, but it lives in the flexible budget, which never moves fixed costs. Only applying fixed overhead per unit creates the production volume variance.",
-      "followups": [
-        "Does the production volume variance reflect a cost overrun?",
-        "What does a favorable production volume variance signal?",
-        "How does three-way analysis treat the volume variance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

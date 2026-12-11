@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00623.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Materiality is measured against whatever the report is about.\n\n| Engagement | The report is about | Materiality relates to |\n|---|---|---|\n| Financial statement audit | Financial statements | The financial statements |\n| SOC engagement | The system description and the controls | The description and the controls |\n\nThe trap is the $90 million. A large, precise dollar figure in the stem invites a percentage calculation, a habit carried over from financial statement audits. In a SOC engagement no set of financial statements is the subject: not the largest user entity's, not all 640 combined, and not Bear Co.'s own. The dollar figure shows how much the service matters; it is not a base.",
-      "followups": [
-        "What quantitative factors apply in a SOC 1® engagement?",
-        "Does a user entity's size matter at all?",
-        "When is an omission from the description material?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

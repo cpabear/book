@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00557.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Only **two inputs hurt** an option holder:\n\n- **The price the holder pays:** a higher exercise price.\n- **The cash the holder misses:** higher dividends, which go to shareholders and pull the share price down.\n\nEvery other input (share price, term, volatility, risk-free rate) moves the value the same way it moves: up means up, down means down.\n\nBear's two changes are a shorter term, which is down on a \"same way\" input, so value decreases, and higher dividends, one of the two that hurt, so value decreases again.\n\nThe trap is the dividend. Dividends sound like good news, but an option holder is not a shareholder and receives none of them.",
-      "followups": [
-        "Does a lower share price lower the option's value?",
-        "Why doesn't the holder receive dividends?",
-        "Is the risk-free rate one of the inputs that hurt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

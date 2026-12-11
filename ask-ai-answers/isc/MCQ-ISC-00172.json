@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00172.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every default: is it a rule or a guess?\n\n- **A rule** is true of every new row: a new invoice is Open. A default like that is safe.\n- **A guess** stands in for a fact only a person knows: the day the goods shipped. A default like that is dangerous, because the guess looks exactly like a real entry.\n\n`CURRENT_DATE` for a shipping date is a guess. The trap is believing `NOT NULL` protects the field. It would refuse a missing date, but the default fills the gap first, so `NOT NULL` never sees one. Missing data becomes wrong data, and here it moves a Year 1 sale into Year 2.",
-      "followups": [
-        "Is a default of 'Open' for Status safe?",
-        "What would the database do without the default?",
-        "How does this affect a revenue cutoff test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

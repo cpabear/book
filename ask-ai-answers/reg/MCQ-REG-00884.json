@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00884.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"The GP drives, the LPs ride, and the agreement decides the split.\"\n\nEach part of that line is one of the sponsors' goals. The general partner drives: it manages the fund. The limited partners ride: they are passive passengers who risk only their fare. The partnership agreement, not share ownership, decides how profits are divided. And a partnership pays no income tax, so the whole ride is taxed once.\n\nThe trap is the S corporation. It is also taxed once, and 40 individual U.S. citizens are eligible shareholders, so it survives the first test. It fails the last one: an S corporation's income follows the shares pro rata, so the managers cannot get more profit than their stock earns.",
-      "followups": [
-        "How is a general partnership different from a limited partnership?",
-        "Can a limited partner lose more than its investment?",
-        "Why isn't a C corporation used for the fund?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00810.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Carving out draws the border of the map; a scope limitation is fog inside the border.\n\nKingfisher's controls are beyond the border, outside what Bear Co.'s report claims to cover, and the report says so. Nothing inside the border is foggy: every Bear Co. control, including its monitoring of Kingfisher, was tested and met the criteria. No fog, no modification.\n\nThe trap is the word \"untested.\" It sounds like missing evidence, which points toward a qualified opinion or a disclaimer. But untested by design is not the same as untestable.",
-      "followups": [
-        "How do users get assurance about Kingfisher?",
-        "What does the scope section say about Kingfisher?",
-        "Does the description still mention Kingfisher?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

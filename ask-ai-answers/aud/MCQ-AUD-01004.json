@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01004.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the \"name the cycle\" test. If you can name the one cycle a control lives in, it is process-level. If it touches every account at once, it is entity-level.\n\n- Three-way match: expenditure cycle. Process-level.\n- Credit approval: revenue cycle. Process-level.\n- Count versus perpetual records: inventory. Process-level.\n- Period-end financial reporting: every account passes through it. Entity-level.\n\nThe trap is that the process-level controls are the ones candidates know best, so they feel important. Importance is not the test; reach is. The period-end close is where all the cycles come together into the financial statements.",
-      "followups": [
-        "Are controls over management override entity-level too?",
-        "Which comes first, entity-level controls or significant accounts?",
-        "Can an entity-level control be precise enough on its own?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

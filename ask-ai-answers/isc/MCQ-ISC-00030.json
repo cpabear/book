@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00030.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Draw the line at the loading dock.\n\n1. **Up to and including the arrival of the goods:** purchasing. Requisition, purchase order, receiving report.\n2. **After the goods are in:** disbursements. The invoice arrives, it is matched, and the payment goes out.\n\nA quick test: once the vendor's invoice is in the clerk's hands, the activity is in disbursements.\n\nThe trap is that the three-way match reads two purchasing documents, so it seems to belong to purchasing. Classify the activity by what it decides, not by the documents it reads. The match decides whether Kodiak pays, and paying is disbursements.",
-      "followups": [
-        "Which process covers paying employees?",
-        "Where does applying customer payments belong?",
-        "Which process prepares the trial balance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

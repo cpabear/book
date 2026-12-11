@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00634.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the control to where it starts. The clerk's match begins with a shipping document, so the sample begins there too.\n\nA rule of thumb for direction:\n\n- **Start from the shipment** to see whether it was billed.\n- **Start from the invoice** to see whether a shipment backs it up.\n\nThe trap is the sales journal. Invoices look like the natural home for a billing control, but every invoice there was already billed. The shipment that was never billed is the item the auditor needs a chance to select, and only the shipping documents hold it.",
-      "followups": [
-        "What if the control started from invoices instead?",
-        "What sampling unit fits a monthly review control?",
-        "How much reliance would justify a low tolerable rate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00206.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask: does it change a number, or a disclosure, in the statements being audited? Business risks are about the company's future; risks of material misstatement are about this balance sheet and this income statement.\n\n- **Already happened, touches an account now:** a customer's bankruptcy in Year 2, the receivable at December 31, Year 2. A risk of material misstatement.\n- **Might happen, touches nothing yet:** a competitor in Year 4, a retirement in five years, a slow change in tastes. Business risks only.\n\nThe trap is how serious the other three sound. Losing the founder or the brand's appeal could hurt Kodiak badly. Seriousness to the business is not the test, though; effect on the Year 2 statements is.",
-      "followups": [
-        "Could the brand problem ever reach the statements?",
-        "What is the allowance for credit losses meant to reflect?",
-        "Which business risks have a longer-term effect?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

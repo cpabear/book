@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00007.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"What Bear brought, Bear gets back. What the CPA made can wait for payment.\"\n\nOne exception changes the size of the first half:\n\n| State law during a fee dispute | What the CPA must return |\n|---|---|\n| Gives no right to keep client records | All of the client's records, promptly |\n| Lets the practitioner keep client records | Only the records the client must attach to its return, plus reasonable access to the rest |\n\nThe trap is the attachments-only choice. It states a real Circular 230 rule, which makes it tempting, but it applies only in a state that lets practitioners keep records. The stem says this state does not, so the narrow version is off the table.",
-      "followups": [
-        "Which documents count as Bear's own records?",
-        "What does the attachments-only rule still let Bear do?",
-        "What fees does Circular 230 prohibit outright?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

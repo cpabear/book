@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00205.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a conveyor belt with twelve slots. Each time a month comes off the front, a new month goes on the back, so the belt always holds twelve months.\n\nThree months have come off (January, February, and March of Year 2), so three have gone on (January, February, and March of Year 3). The belt now runs from April, Year 2, through March, Year 3.\n\nThe trap is letting the horizon change length. Dropping months without adding any shrinks it to nine months, as an annual budget does over its year, and adding a whole year at once stretches it to 21 months. A rolling budget keeps the length fixed: one month off, one month on.",
-      "followups": [
-        "What would the budget cover after December's update?",
-        "Is a continuous budget the same as a rolling budget?",
-        "Which budget approach starts every expense from zero?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

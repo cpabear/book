@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01487.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **the source document breaks the tie.** When two records disagree, ask which one matches what actually happened, and correct only the other.\n\n| Item | Who is behind? | Grizzly's entry |\n|---|---|---|\n| Debit memo the vendor has not credited | Vendor | None |\n| Payment mailed, not yet received | Vendor | None |\n| Invoice for goods Grizzly owned, recorded nowhere | Grizzly | Record it |\n\nHere, the cartons went back to Sun Bear, so Grizzly's debit memo is right. Reversing it to agree with the vendor puts the cartons back into inventory and the debt back into payables: overstated; overstated. Never make two records agree by making both wrong.",
-      "followups": [
-        "What if Grizzly had recorded the return twice?",
-        "Is a check in the mail handled the same way?",
-        "What does a misposted vendor invoice need?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

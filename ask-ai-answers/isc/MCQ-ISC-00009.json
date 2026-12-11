@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00009.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Find the lowest layer the company must control, then pick the model that still leaves it that layer:\n\n| Lowest layer the customer must control | Model |\n|---|---|\n| Operating system or middleware | IaaS |\n| Its own application code | PaaS |\n| Only settings, users, and data | SaaS |\n\nGrizzly must harden the operating system and install its own database, so its lowest layer is the operating system: IaaS.\n\nThe trap is the on-premises choice, which rests on the myth that hardening cannot be done in the cloud. Under IaaS the operating system is the customer's to configure, hardening included.",
-      "followups": [
-        "Who secures the data center under IaaS?",
-        "Which model fits moving an application without rewriting it?",
-        "Which layers does the provider run under IaaS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

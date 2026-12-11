@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00473.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **principle goes back, estimate goes forward.**\n\n| Change | Direction | Beginning retained earnings |\n|---|---|---|\n| Principle (inventory method) | Back: retrospective | Adjusted, net of tax |\n| Estimate (useful life, warranty rate) | Forward: prospective | Never adjusted |\n\nThe trap is depreciation method. Double-declining-balance to straight-line looks like a change in principle, but it is a change in estimate effected by a change in principle, so it goes forward like an estimate. A quick test: a change in how or how long an asset is depreciated goes forward, whether it is the life or the method.",
-      "followups": [
-        "Where does the cumulative effect of a principle change go?",
-        "Do errors go back or forward?",
-        "Is a change to FIFO handled the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

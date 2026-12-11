@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00704.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A Type 2 description is a year's diary, not its last page.** If something changed in August, the diary has entries from before and after, and a note on the day it changed.\n\nFor a mid-period control change, that means two disclosures:\n\n- **DC5:** describe both controls, the board for January to July and the pipeline from August.\n- **DC9:** say when the switch happened and how approval worked before and after.\n\nThe trap is the \"end of the period\" view. The pipeline is what is in place on December 31, so describing only it feels current and accurate. But 210 of the year's 500 changes never touched the pipeline.",
-      "followups": [
-        "Does the service auditor test the pipeline for the whole year?",
-        "Is a control replacement ever a system incident?",
-        "What does the \"before and after\" detail look like?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

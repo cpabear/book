@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00950.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The auditor may say \"none of the worst,\" never \"none of the rest.\"\n\n- **\"No material weaknesses were identified\":** allowed, with the explanation of the limited purpose of the auditor's work.\n- **\"No significant deficiencies were identified,\" \"no deficiencies,\" or \"controls are effective\":** not allowed.\n\nThe trap is the \"no significant deficiencies\" choice. Polar's audit found none, so the statement would be true, and it feels harmless. But the standard bars it anyway, because a reader could take it as assurance that the audit's limited look at controls cannot give.",
-      "followups": [
-        "Who can ask for the no-material-weakness letter?",
-        "What is the difference between the two deficiency categories?",
-        "Must the auditor still write if only significant deficiencies exist?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00514.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words: multiply, then map.\n\n1. Multiply likelihood by impact: 3 × 4 = 12.\n2. Map the product to the organization's own bands: 10 to 16 is high.\n\nTwo traps sit around those steps. The arithmetic trap is adding (7, medium) or averaging (3.5, low) instead of multiplying. The wording trap is \"critical\": a year with no patches sounds like a key control wholly missing, and a typical scheme's description of critical seems to fit. When the question gives a scale, the scale decides, not the description that sounds worst.",
-      "followups": [
-        "What likelihood score would push this finding to critical?",
-        "How does a typical scheme describe a high rating?",
-        "Should the recommendation fit the high rating?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00205.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sections 406 and 407 are \"say whether, and if not, why not\" rules. Of the sections in the chapter's SOX table, these last two only ask the company to speak up:\n\n- **406:** do you have a code of ethics for senior financial officers? If not, why not?\n- **407:** does your audit committee have a financial expert? If not, why not?\n\nNeither one forces the company to have the thing. Both force it to say whether it does.\n\nThe trap is appointing an expert before the next filing. It sounds like the responsible fix, but it is not what the Act requires. Section 301 is the one that sets a firm rule for the committee, and its rule is independence, which Bear already meets.",
-      "followups": [
-        "Which SOX duties fall on management rather than the committee?",
-        "What do the CEO and CFO disclose to the audit committee?",
-        "Does Section 404(b) apply to every issuer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00708.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Opening inventory needs evidence that reaches back to the start of the year. Three ways back:\n\n- **Read** the predecessor's working papers on the prior count.\n- **Recheck** the prior-year count sheets and costing.\n- **Roll back** a current count through the year's purchases and sales.\n\nThe trap is the year-end test count. It is the procedure most tied to inventory, and it sits right in this year's audit, but on its own it supports only the closing balance. Vouching purchases has the same problem: it tests the middle of the cost of sales formula, not the start.",
-      "followups": [
-        "What happens if none of the three ways works?",
-        "Does AU-C 510 cover other opening balances too?",
-        "Why does an opening inventory error change net income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

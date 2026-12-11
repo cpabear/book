@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00341.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a relay race with the records as the baton. Each runner signs a pledge with the runner who handed it the baton, not with the one who started the race.\n\n- Grizzly Health hands the records to Ursa: Grizzly Health and Ursa sign.\n- Ursa hands copies to Den: Ursa and Den sign.\n\nEvery runner who carries the baton is a business associate, however far down the line.\n\nThe question sets two traps. One says Den escapes HIPAA because it never contracted with the hospital, but the duty comes from carrying PHI, not from a contract with the covered entity. The other sends the hospital to sign with Den, which skips a runner: the agreement always runs to the link directly above.",
-      "followups": [
-        "Which HIPAA rules apply to Den directly?",
-        "What makes Den different from a mere conduit?",
-        "What would Den be called under the GDPR?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

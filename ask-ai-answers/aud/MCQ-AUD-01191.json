@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01191.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Only two engagements go without independence, and both are SSARS services that give no assurance: preparation and compilation. Of those two, only the compilation report has to say so.\n\nEvery other engagement in the chapter requires independence: a review, an audit, an examination, and even agreed-upon procedures, which give no assurance but are attestation engagements.\n\nThe trap is the review-with-disclosure choice. Disclosure is the compilation's fix, so it sounds like a general cure, but no sentence in a review report can make up for the independence the review requires.",
-      "followups": [
-        "Would a compilation satisfy Polar's bank?",
-        "What is the difference between preparation and compilation?",
-        "Could another firm perform the review Polar needs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

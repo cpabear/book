@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01148.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A review report says two things an examination report never does: **less work, no opinion.**\n\n- **Less work:** a review is substantially less in scope than an examination.\n- **No opinion:** instead, \"we are not aware of any material modifications...\"\n\nEverything else is borrowed from the examination report, including the word \"independent\" in the title and the statement that the practitioner is independent.\n\nThe trap is the independence choice. Limited assurance does not mean limited independence: every review, examination, and agreed-upon procedures engagement requires it.",
-      "followups": [
-        "What does \"limited assurance\" mean in practice?",
-        "Can a review report ever restrict its use?",
-        "Why would lenders accept limited assurance at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

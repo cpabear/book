@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00443.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "With inelastic demand, revenue follows price. With elastic demand, revenue follows quantity.\n\n| Demand | Revenue moves with |\n|---|---|\n| Inelastic | Price |\n| Elastic | Quantity |\n\nWork the question in two moves. First, which curve shifts and which way: a costlier input cuts supply, so price rises and quantity falls. Second, which one revenue follows: demand is inelastic, so revenue follows price up.\n\nThe trap is \"Rises; falls,\" the assumption that selling fewer notebooks must mean less revenue. That holds only when buyers are price-sensitive. Here they are not, so the higher price more than covers the lost units.",
-      "followups": [
-        "What happens to revenue if price falls with elastic demand?",
-        "What does unit elastic demand mean for revenue?",
-        "Why can inelastic-demand makers pass on cost increases?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

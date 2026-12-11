@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00358.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Decide the why and the how, and you are the controller.**\n\nThe paperwork does not set the label; the decision does. A processor with a perfect Article 28 contract becomes a controller the moment it starts choosing its own purposes for the data.\n\nA quick test for any vendor: **whose idea was this processing?**\n\n- The client's idea, done on the client's instructions: processor.\n- The vendor's own idea, for its own product: controller.\n\nThe trap is the compliant contract. It makes Ursa look safely in the processor box, but the contract only covers processing done on Sun Bear's instructions. The market research was Ursa's idea, so the contract does not reach it.",
-      "followups": [
-        "What does a controller owe data subjects?",
-        "Must Ursa have a lawful basis for the market research?",
-        "What would HIPAA call a vendor like Ursa?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

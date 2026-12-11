@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00505.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, two answers:\n\n1. **Who decides access?** The file's creator. Owners decide: DAC.\n2. **What went wrong?** People can see information their jobs do not need: need to know.\n\nFor the first question, remember the summary line: owners decide (DAC), roles decide (RBAC), labels decide (MAC). For the second, ask whether the problem is how much a person can do (least privilege) or which information they can see (need to know). Here it is which information.\n\nThe trap is allowlisting in the principle slot. It is about approving programs, addresses, and senders, not about who sees which file.",
-      "followups": [
-        "Why is DAC called the least controlled model?",
-        "Can DAC and need to know ever work together?",
-        "Which model uses clearances and labels?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

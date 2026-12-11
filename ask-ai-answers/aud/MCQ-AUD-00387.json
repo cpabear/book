@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00387.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One control, two things to check: the person and the paper.\n\n- **The person:** did the credit manager review the report and follow up on each customer listed?\n- **The paper:** does the report list every customer over its limit, correctly?\n\nTest only the person and only half the control has been tested.\n\nThe trap is the word \"manual.\" It suggests IT does not matter. But the review starts from a system-generated report, so the report's completeness and accuracy are part of the control, and a careful review of an incomplete report controls nothing about the customers left off.",
-      "followups": [
-        "What are other examples of IT-dependent manual controls?",
-        "How do general IT controls protect the report?",
-        "What happens if the report proves incomplete?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

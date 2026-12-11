@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01031.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Whose money is on the invoice?\"** Compare the invoice currency with the holder's own functional currency, and ignore everyone's address.\n\n| Holder | Functional currency | Balance in | Gain or loss? |\n|---|---|---|---|\n| Bear | U.S. dollar | U.S. dollars | No |\n| Bear Canada | Canadian dollar | Canadian dollars | No |\n| Bear Canada | Canadian dollar | U.S. dollars | Yes |\n\nThe common confusion is the parent's point of view. The U.S. dollar feels like home for the group, but for Bear Canada it is a foreign currency. That is why only its U.S.-dollar payable produces a gain or loss.",
-      "followups": [
-        "What if Bear Canada's functional currency were the U.S. dollar?",
-        "Does a foreign supplier billing in dollars create risk for Bear?",
-        "How is the gain or loss measured at year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

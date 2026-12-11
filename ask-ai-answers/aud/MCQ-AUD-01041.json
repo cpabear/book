@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01041.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two wrongs don't make a right, and they don't make the statements fair either.\n\nA material error on one line stays material even if an unrelated error on another line cancels it out at the bottom. Netting is the move the question invites: $620,000 - $580,000 leaves only $40,000 of pretax income, which looks harmless against $500,000. But the auditor evaluates each misstatement on its own and in relation to the accounts it affects, not only in the aggregate.\n\nA quick test for this kind of question: before adding or netting anything, ask whether any single misstatement already exceeds materiality. If one does, the statements are materially misstated, and no offsetting error rescues them.",
-      "followups": [
-        "Why can't overstated expenses count as a cushion?",
-        "How is a misclassification between two lines evaluated?",
-        "What opinion follows if Bear refuses to correct?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

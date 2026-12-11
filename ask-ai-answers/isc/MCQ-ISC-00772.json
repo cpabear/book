@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00772.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line up two clocks: the commitment's deadline and the control's timing.\n\n- Commitment: orders posted by 7:00 a.m. tomorrow.\n- CUEC: reconciliation every quarter.\n\nIf the control's clock runs slower than the commitment's, it cannot keep the promise, whoever performs it. That is a design question, and it applies to CUECs the same way it applies to Panda's own controls.\n\nTwo facts about CUECs to keep straight: the design evaluation assumes they are performed, and the service auditor does not test them.\n\nThe trap is the choice about accuracy and completeness. It sounds technical, but a reconciliation to the customer's own order records does catch missing orders. Its problem is only that it is months too late.",
-      "followups": [
-        "Is a monthly reconciliation any better for this commitment?",
-        "Why didn't Polar's monthly reconciliation rescue its design either?",
-        "What did Polar add to close its missing-file gap?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

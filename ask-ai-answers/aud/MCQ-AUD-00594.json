@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00594.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Skill can be coached; independence cannot. A firm that lacks industry experience can be given more instructions and more review. A firm with a financial interest in the client is compromised however closely it is watched.\n\nSo a lack of independence closes both doors: no using the firm's work, and no making reference to its audit.\n\nThe trap is the firm's long industry experience. It is real, and it would matter if competence were the question, but it is in the stem to make the firm look too good to give up.",
-      "followups": [
-        "Does a lack of independence also block making reference?",
-        "How does the group team replace the firm's work?",
-        "What is the response to a serious competence concern?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

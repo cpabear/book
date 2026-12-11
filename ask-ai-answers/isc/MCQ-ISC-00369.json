@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00369.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A locked safe stolen without the combination is just a heavy box.**\n\nUnder HIPAA, the notice rules apply only to unsecured PHI. Encrypt it to HHS's guidance and keep the key elsewhere, and a stolen laptop is a lost device, not a reportable breach.\n\nCheck two things, in order:\n\n1. Was the PHI encrypted to HHS's guidance?\n2. Is the key safe, not on the device and not compromised?\n\nTwo yeses mean no notice. A no to either sends the analysis back to the usual counts: 60 days, 500, more than 500 in one state.\n\nThe trap is the 2,000 members. A big number invites a big notice, but the count only matters once the PHI is unsecured.",
-      "followups": [
-        "What notices would 2,000 unsecured records require?",
-        "Does encryption help under the GDPR too?",
-        "Who issues the guidance on securing PHI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

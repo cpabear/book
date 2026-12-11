@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00762.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Design starts with a risk; operation starts with a sample.**\n\n| Question | Starts with | Evidence |\n|---|---|---|\n| Design: would it work if done perfectly? | The risks to the commitment | Inquiry, inspection of policies and settings, a walkthrough |\n| Operation: did it work all period? | A sample of instances | Tests of instances against a tolerable rate |\n\nIf a choice mentions days sampled or deviation rates, it belongs to operation.\n\nThe trap is the backup log inspection. Logs are about backups, which is the topic, so it feels relevant, but 25 days across the period is the shape of an operating test, not a design evaluation.",
-      "followups": [
-        "Can a walkthrough alone support operating effectiveness?",
-        "Why is last year's management response not design evidence?",
-        "What is the tolerable rate used for?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

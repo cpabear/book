@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01154.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **why was the CPA hired?**\n\n- To **prepare statements**: AR-C 70 applies, whatever the engagement is called.\n- To do **something else**, such as build a cash flow model, with statements falling out along the way: the consulting standards govern, statements included.\n\nIn short, the goal decides, not the by-product.\n\nThe trap is the managers' use of the statements. It makes them feel like a deliverable, but SSARS 27 looks at the engagement's primary objective, not at who ends up reading the by-product.",
-      "followups": [
-        "Does the engagement's name ever decide which standard applies?",
-        "What would a preparation engagement add to these statements?",
-        "Is SSARS 27 tested on the 2027 exam?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

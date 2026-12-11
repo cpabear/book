@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00318.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two dials to set: what the report is about, and how long it watched.\n\n- **SOC 1® is for the ledger.** Anything that lands in the financial statements, like payroll expense, points to SOC 1®. Security and availability point to SOC 2®.\n- **Type 2 is two-dimensional: design and operation over time.** Type 1 shows design as of one date.\n\nThe trap is the SOC 2® Type 2 report. It has the right depth, a period of testing, so it looks thorough, but it answers questions about security and availability, not whether Bear's payroll was calculated and recorded correctly.",
-      "followups": [
-        "When would a SOC 2® report be the right one?",
-        "What does Bear still do after getting the report?",
-        "Why is a SOC 3® report not enough here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00409.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words carry commercial paper: **unsecured, short, strong.**\n\n- **Unsecured:** no collateral; investors rely on the issuer's credit alone.\n- **Short:** usually 270 days or less.\n- **Strong:** only large companies with strong credit ratings can sell it, and for them it is often cheaper than a bank loan.\n\nThe trap is the backup bank line. Issuers usually have one, so it is tempting to think a line is the ticket in. It is not: the rating is. A mid-size company with no rating, like Sun Bear, is shut out however good its bank relationship.",
-      "followups": [
-        "How does secured short-term financing differ?",
-        "Does Panda qualify to issue commercial paper?",
-        "What does a backup line cost an issuer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

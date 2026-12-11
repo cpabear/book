@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00053.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short rules, one for the start and one for the length:\n\n- **Start:** \"No head start for early birds.\" A return filed early is treated as filed on its due date, so the clock starts on April 15 at the earliest.\n- **Length:** \"A quarter missing doubles the time.\" Leave out more than 25% of the gross income stated on the return, and 3 years becomes 6.\n\nThen do the math against the income the return reported: $240,000 ÷ $800,000 = 30%. Over a quarter, so 6 years from April 15, 2027.\n\nThe trap is starting the clock on March 10, the day Polar actually filed. That date matters only for a return filed after its due date.",
-      "followups": [
-        "What if the omission had been exactly 25%?",
-        "Does a late return start the clock on its filing date?",
-        "When is there no limit on assessment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

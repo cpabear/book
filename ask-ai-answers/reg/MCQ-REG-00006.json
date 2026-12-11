@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00006.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of advice on a position as three steps, in order:\n\n1. **Floor:** Is there at least a reasonable basis? If not, stop.\n2. **Warning:** Which penalties are reasonably likely, and would disclosure avoid them? Tell the client.\n3. **No lottery:** The odds of an audit never enter the advice.\n\nThe trap is stopping after step 1. \"It has a reasonable basis\" makes the position one the CPA may advise, not one the client can take without risk. The second trap is the audit history: eight quiet years is exactly the kind of fact Circular 230 tells the practitioner to ignore.",
-      "followups": [
-        "Is a reasonable basis enough for an undisclosed position?",
-        "Who decides whether to disclose the position?",
-        "Does the floor apply when the CPA signs the return?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

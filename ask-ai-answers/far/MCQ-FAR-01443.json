@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01443.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort ratios by what they measure:\n\n| Measures | Examples | Good direction |\n|---|---|---|\n| Coverage and profit | TIE, current ratio, margins, ROE | Higher |\n| Speed | Turnover ratios | Higher |\n| Time tied up | DSO, days in inventory, CCC | Lower |\n| Leverage | Debt-to-equity, equity multiplier | Lower |\n\nA memory aid: **turnover up, days down.** A turnover and its days version always move in opposite directions, since days = 365 ÷ turnover. DPO is the one days figure where more is better, because it measures how long the company keeps its own cash before paying suppliers.\n\nHere, TIE is a coverage ratio, so an increase is the improvement; the other three choices move in the weak direction.",
-      "followups": [
-        "Which direction is good for the cash conversion cycle?",
-        "Is a lower debt-to-assets ratio always safer?",
-        "What direction is good for return on assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

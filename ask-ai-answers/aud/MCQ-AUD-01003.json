@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01003.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the two opinions as a video and a photo. The financial statement opinion is the video: it covers the whole year. The ICFR opinion is the photo: it captures the controls at one moment, the close of the fiscal year, December 31, Year 2.\n\nAnd the photo is of the controls, not of management's opinion of the controls. The auditor opines on ICFR directly.\n\nThe trap is the extra dates and facts in the stem. The year (a period) belongs to the financial statement opinion, February 25, Year 3, is just the report date, and management's \"effective\" conclusion is something the auditor evaluates, not what it opines on.",
-      "followups": [
-        "Does the photo idea explain how fixed controls are treated?",
-        "What if management's report leaves out a material weakness?",
-        "Why do the two opinions share one report date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

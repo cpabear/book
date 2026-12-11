@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00749.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"the split and the totals on the face, the details anywhere.\"**\n\n| On the face, always | Face or notes, the NFP's choice |\n|---|---|\n| Total assets, total liabilities, total net assets | Nature and amounts of donor restrictions |\n| Each class of net assets: with and without donor restrictions | Board designations, and how liquidity is shown |\n\nThe trap is that all four choices sound like requirements, and they are. The question asks where. Only the two classes and the total have no alternative location; the restriction detail, the designations, and the liquidity information can each go in the notes.",
-      "followups": [
-        "Do board designations ever move net assets between classes?",
-        "What kinds of donor restrictions does the note describe?",
-        "Must every NFP disclose available financial assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00326.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Screen every entry with four questions, and expect a fraudulent one to answer them oddly:\n\n- **Who?** Someone who rarely posts entries.\n- **When?** At the end of the period or after closing, with little or no explanation.\n- **Where?** An unusual or seldom-used account, or no account number at all.\n- **How much?** A round number, or the same ending digits again and again.\n\nThe CFO's entry fails three of the four.\n\nThe trap is timing alone. A month-end accrual and a first-day reversal both sit at a period boundary, but routine entries posted by the usual people through the normal process are expected there. What raises a flag is timing combined with an unusual preparer and a round amount.",
-      "followups": [
-        "Why vary journal entry criteria from year to year?",
-        "What does \"other adjustments\" add to the population?",
-        "How does the auditor know the entry listing is complete?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

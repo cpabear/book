@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00008.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name each model by what the customer brings:\n\n- **IaaS:** the customer brings the operating system, middleware, application, and data. The provider brings the infrastructure.\n- **PaaS:** the customer brings the application and the data. The provider brings the platform to build on.\n- **SaaS:** the customer brings only its data, users, and settings. The provider brings the whole application.\n\nKodiak brings code and data, nothing else, so it is PaaS.\n\nThe trap here is the operating system. Patching it sounds like a chore every cloud customer must handle, but it belongs to the customer only under IaaS. Under PaaS the platform includes it.",
-      "followups": [
-        "What does a PaaS provider supply beyond IaaS?",
-        "Does a SaaS customer configure anything at all?",
-        "Who secures the data centers under each model?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

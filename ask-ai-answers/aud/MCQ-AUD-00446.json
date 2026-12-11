@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00446.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort prior-year evidence like groceries: some items spoil, some keep.\n\n- **Perishable:** balances and quantities. A confirmation or a test count is about one date, and by next year it has spoiled.\n- **Shelf-stable:** matters that have not changed, such as a legal opinion on a structure whose terms are the same. Check the label (read the current agreement) before you use it.\n\nProcess understanding sits in between: it keeps only until something changes, and a new accounting system is exactly that kind of change.\n\nThe trap in this question is the confirmation. It is strong external evidence, so it feels durable, but its strength was about a Year 1 balance that no longer exists.",
-      "followups": [
-        "What changes would make last year's understanding out of date?",
-        "Is a prior-year confirmation useful for anything this year?",
-        "How does inquiry help find changes since last year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00731.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "\"Defaults follow the head count; elections ignore it.\"\n\n| Classification | Member count changes | Result |\n|---|---|---|\n| Default (no election) | Yes | Classification changes by itself |\n| Elected corporation | Yes | Nothing changes |\n\nBefore you count members, check the history for an election. Kodiak Holdings filed Form 8832 effective January 1, 2024, so it is a corporation by choice, and losing two members does not undo that choice.\n\nThe trap is the question's own backstory: it mentions that Kodiak Holdings was a partnership by default, which invites you to apply the default rule and call it disregarded after June 1. The election ended the default years before the sale.",
-      "followups": [
-        "How does a single-member LLC become a partnership?",
-        "What does the 60-month rule prevent here?",
-        "Does an S election survive admitting an ineligible member?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

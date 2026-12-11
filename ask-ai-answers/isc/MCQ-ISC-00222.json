@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00222.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A key is a rule in disguise: **whatever the key names can appear only once.**\n\nRead each key aloud as a rule:\n\n- (PONumber, ItemCode): each item once per PO. Refuses a second BOXES line. Fits.\n- (PONumber): one line per PO. Too strict.\n- (PONumber, LineNumber): each line number once per PO. Lets any item repeat, which is how the -300 got in.\n- (LineNumber, ItemCode): each item once per line number, across all POs. A rule nobody wants.\n\nThe trap is picking a key only because it refuses line 2. PONumber alone does that too, but it fails the second condition: several items per PO.",
-      "followups": [
-        "What rule does Bear's InvoiceLines key build in?",
-        "How does the chapter stop negative lines without changing the key?",
-        "When would one item legitimately appear twice on a PO?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

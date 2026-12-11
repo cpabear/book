@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00729.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the cumulative translation adjustment as a waiting room with one exit: the sale or liquidation of the foreign operation.\n\n- The translation adjustments on Sun Bear wait there.\n- The hedge gains that offset them wait there too.\n- Nothing leaves when the forwards settle. Everything leaves together when Sun Bear is sold, through earnings, as part of the gain or loss.\n\nContrast the other parking spots in the chapter: a fair value hedge adjustment is **amortized** over the hedged item's life, and a cash flow hedge's AOCI is **reclassified** when the hedged transaction affects earnings. The trap here is the settled forwards: the hedge has ended, but the waiting room has not opened.",
-      "followups": [
-        "What if Sun Bear were liquidated instead of sold?",
-        "Where does a cash flow hedge's AOCI go when it ends?",
-        "How is the gain or loss on Sun Bear's sale computed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00238.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the loss by what became worthless, then by why Casey lent:\n\n| What became worthless | Treatment |\n|---|---|\n| Stock | Capital loss on the last day of the year, by holding period; §1244 may make part ordinary |\n| Loan made to protect an investment | Short-term capital loss, whatever its age |\n| Loan made to protect a job or business | Ordinary loss |\n\nA quick hook: a nonbusiness bad debt is \"short\" twice over. It is always short-term, and it gets no deduction until the whole loan is gone.\n\nThe question sets two traps. Section 1244's $50,000 of ordinary treatment belongs to the stock row, not the loan rows. And the 3-year age of the loan does not make it long-term.",
-      "followups": [
-        "Why doesn't §1244 apply to the loan?",
-        "What makes a shareholder loan a business bad debt?",
-        "When is the worthless stock loss treated as sold?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

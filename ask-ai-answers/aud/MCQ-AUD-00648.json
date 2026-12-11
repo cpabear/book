@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00648.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the shape of the errors pick the method:\n\n- **Errors grow with the item:** ratio. A ratio scales with size, so a 3% error is $30 on a $1,000 item and $300 on a $10,000 item.\n- **Errors stay about the same in dollars:** difference. An average difference, such as $45 per item, applies to every item alike.\n- **Records can't be trusted:** mean-per-unit, which never looks at recorded values.\n- **Few errors expected:** PPS.\n\nThe trap is difference estimation, the other method that uses recorded values. It sounds right for \"many pricing errors,\" but it assumes the errors are similar in dollar amount. \"Larger items have had larger errors\" is the phrase that points to ratio.",
-      "followups": [
-        "Which method suits a constant $10 error per item?",
-        "Can PPS handle many expected misstatements well?",
-        "Why does mean-per-unit ignore recorded amounts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

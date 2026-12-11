@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00826.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who can already see the date.\n\n- **SEC filer:** its statements are issued in a public filing that carries its own date. Evaluate through the issued date; no date disclosed.\n- **Everyone else:** the statements become available to be issued, then reach readers whenever they are sent, so readers cannot tell how far the evaluation went. Evaluate through the available-to-be-issued date and disclose it.\n\nThe trap is the first choice, which flips the rule and sounds plausible because SEC filers usually face more disclosure rules, not fewer. Here it is the other way around. A second trap is the mailing date: when Kodiak sends the statements does not change how far its evaluation reached.",
-      "followups": [
-        "Must Kodiak disclose the date if nothing happened?",
-        "Who evaluates subsequent events, management or the auditor?",
-        "What else does a subsequent events note include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

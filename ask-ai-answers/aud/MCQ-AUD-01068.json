@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01068.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Borrow the evidence, not the conclusion.\n\n- The predecessor's **working papers** hold evidence: what was tested and what was found. The successor can review them and build its own conclusion on them, efficiently.\n- The predecessor's **report** holds only a conclusion. The successor may not lean on it for its own opinion.\n\nManagement's written representation is support, never the whole answer, and a reaudit works but is the expensive route. \"Most efficiently\" in the stem points away from the reaudit and toward the documentation.",
-      "followups": [
-        "Why can't the successor rely on the predecessor's report?",
-        "Do current-year procedures still matter after reviewing working papers?",
-        "Does the successor's report mention the predecessor's documentation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00076.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two documents, two jobs:\n\n- **The charity's letter says \"we got it.\"** Needed for any gift of $250 or more.\n- **The appraisal says \"it's worth this much.\"** Needed, in most cases, for a noncash gift over $5,000.\n\nA painting worth $8,000 needs both jobs done. Lee's letter does the first. Her auction catalog tries to do the second, but only a qualified appraisal counts.\n\nThe trap is the acknowledgment: it is real, required, and in hand, so it is tempting to stop there. Ask instead whether the value is over $5,000 and the gift is noncash. If both, look for the appraisal.",
-      "followups": [
-        "Does a cash gift over $5,000 need an appraisal?",
-        "What if the painting were worth $5,000 exactly?",
-        "Can the burden of proof shift to the IRS here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

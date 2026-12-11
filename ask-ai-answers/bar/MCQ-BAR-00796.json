@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00796.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A 10-Q balance sheet pairs **now** with **the last audited one**.\n\n- Now: the end of the quarter being reported, June 30, Year 3.\n- The last audited one: the end of the preceding fiscal year, December 31, Year 2.\n\nNothing else appears unless the business is seasonal, when the same quarter-end a year earlier joins them.\n\nThe traps borrow from neighbors. March 31 borrows the previous quarter, June 30, Year 2, borrows the income statement's same-period comparison, and December 31, Year 1, borrows the 10-K's second balance sheet.",
-      "followups": [
-        "Does the income statement compare with a year earlier?",
-        "Can interim statements be condensed to major captions?",
-        "Why is the preceding year-end the comparison date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

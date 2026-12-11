@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00583.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Don't plan the ambush on the enemy's phone line.\n\nThe test for a channel during an incident is simple: does it run on a system the attacker controls? If yes, every variation of it is exposed. A confidential label, a fresh mailbox, and a private chat channel all fail that test, because they live on the same compromised servers.\n\n| Channel | Runs on Kodiak's servers? | Safe now? |\n|---|---|---|\n| Company email, any mailbox or label | Yes | No |\n| Company chat, any channel | Yes | No |\n| Outside messaging service on mobile phones | No | Yes |\n\nThe trap is \"private\": it describes who else in the company can see a channel, not who controls the server underneath it.",
-      "followups": [
-        "Is an outside conference line also out-of-band?",
-        "Where should the backup contact list be kept?",
-        "Why should backup channels be tested in advance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

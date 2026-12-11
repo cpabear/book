@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00351.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two quick sorts:\n\n**E, S, or G?** Ask what the risk is about. Nature and resources (water, carbon, waste, floods) are environmental. People (workers, data privacy, communities) are social. How the company is run (the board, executive pay, corruption) is governance.\n\n**Which response?** Ask what happened to the activity. Gone: avoid. Still there, but less likely or less severe: reduce. Still there, but someone else bears the loss: share.\n\nThe trap is the competitors' recycling equipment, which describes a reduce response so clearly that it pulls the eye toward reduce. Panda did not do that; it left.",
-      "followups": [
-        "Is data privacy a social or governance risk?",
-        "Is executive pay an ESG risk?",
-        "How does avoid differ from pursue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

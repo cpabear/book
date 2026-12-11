@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00278.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a line from each law to the general ledger. The shorter the line, the likelier the auditor is to see a violation.\n\n| Distance from the accounts | Examples | Likely to detect? |\n|---|---|---|\n| Short: the law sets an amount | Payroll taxes, grant costs, the income tax rate | Yes, through normal tests of those amounts |\n| Long: the law governs operations | Injury logs and other safety recordkeeping | Least likely |\n\nThe trap is the word **least**. Three choices describe violations that sound serious, and it is easy to hunt for the worst one. The question asks which leaves the faintest trail in the records, and a log that was never kept leaves none.",
-      "followups": [
-        "What must the auditor do for workplace safety rules?",
-        "Are grant terms always direct-effect laws?",
-        "Can management override hide direct-effect noncompliance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

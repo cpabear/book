@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00081.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of negligence as a bill the CPA pays to the client. No loss means there is nothing to bill.\n\nKeep the last two elements apart, because the question plays on mixing them up:\n\n| Element | The question it asks |\n|---|---|\n| Causation | Did the CPA's mistake cause the loss? |\n| Damages | Is there a loss at all? |\n\nCausation can only fail when a loss exists and something else caused it. Here nothing was lost: the refund came back with interest and Panda spent nothing more. So the missing element is damages, not causation.\n\nThe trap is assuming that a clear mistake guarantees a claim. Duty and breach prove the CPA was careless; only damages prove the client was hurt.",
-      "followups": [
-        "What would a failure of causation look like?",
-        "Does reasonable competence mean the CPA must be perfect?",
-        "What if the controller had caught the error too late?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00749.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the question to the witness:\n\n- \"Was it approved?\" The board minutes.\n- \"How much cash changed hands?\" The bank statement.\n- \"How many shares are out there?\" The transfer agent.\n\nThe transfer agent is the outsider who keeps the count, so its direct reply beats anything in Kodiak's own files.\n\nThe trap is the board minutes. They are the primary evidence in equity audits, so they feel like the safe answer. But they prove that the issuance and repurchase were authorized, not how many shares were actually outstanding when the year ended.",
-      "followups": [
-        "What if the transfer agent's count disagreed with Kodiak's?",
-        "What if Kodiak kept its own stock records?",
-        "Which source shows the par value of the shares?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

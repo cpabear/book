@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00096.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Own it, don't show it.**\n\nThe CPA holds the title to the working papers; the client holds the key to who sees them. Ownership and consent are separate:\n\n- **Ownership** answers \"where do the papers live?\" With the CPA.\n- **Consent** answers \"who may read them?\" Only those the client approves, unless the law requires disclosure.\n\nThe trap is letting ownership carry the day. Two choices say the CPA \"may give the buyer copies,\" one because the CPA owns the papers and one because the buyer will keep them secret. Neither gets past the missing piece: Bear said no, and only Bear's consent opens the papers to the buyer.",
-      "followups": [
-        "Must the CPA give Bear the working papers on request?",
-        "What penalty applies to disclosing return information?",
-        "Does a subpoena override Bear's refusal?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

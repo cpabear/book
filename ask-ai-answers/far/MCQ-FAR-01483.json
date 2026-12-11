@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01483.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Longer or more: capitalize. Same as before: expense.\"**\n\n| Cost | Treatment |\n|---|---|\n| Extends life or adds capacity, such as an overhaul | Capitalize |\n| Gets a new asset ready for use: freight, installation, testing | Capitalize |\n| Keeps an asset working: cleaning, scheduled parts, paint | Expense |\n\nOnly the oven overhaul makes an asset last longer, so it is the one charge to move out of repairs and maintenance expense and into the oven's cost.",
-      "followups": [
-        "How does a reviewer find repairs recorded as additions?",
-        "When does depreciation on a corrected cost begin?",
-        "What does vouching additions to work orders find?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

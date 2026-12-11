@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01005.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember \"cash and care\": users assess the entity's future **cash** inflows and management's **care** of its resources, which the framework calls stewardship.\n\n| Who | Primary user? | Why |\n|---|---|---|\n| Investors, lenders, other creditors | Yes | They decide whether to provide resources |\n| Managers | No | They have internal information |\n| Regulators, taxing authorities, the public | No | The reports are not directed to them |\n\nPolar and the bank are capital providers, so what they need from Bear's reports is a basis for judging Bear's prospects for future net cash inflows.",
-      "followups": [
-        "How do the reports help users estimate an entity's value?",
-        "Do lenders and investors need different information?",
-        "What other information do users need besides the reports?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

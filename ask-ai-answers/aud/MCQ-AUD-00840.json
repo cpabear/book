@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00840.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A promise is only as good as the promiser's wallet.\n\nSupport needs two things, and the auditor needs evidence of each:\n\n- **Willing:** a signed letter. Bear has one.\n- **Able:** the cash or liquid resources to pay, free of other demands. Bear does not.\n\nWilling without able fails; so does able without willing.\n\nThe trap is the board's signature. A formal, signed commitment feels conclusive, and the question puts it up front. But Bear's own statements, with a default and $300,000 against a $2,000,000 need, show the signature cannot be honored.",
-      "followups": [
-        "How does the auditor check the supporter's ability?",
-        "Is a guarantee from a third party treated the same?",
-        "Can management's representations ever fill the gap?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

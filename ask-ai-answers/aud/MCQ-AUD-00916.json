@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00916.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**AICPA qualifies the statements; PCAOB qualifies the statements and the scope paragraph.**\n\nPicture two stamps:\n\n- The nonissuer report stamps \"except for the possible effects\" on the opinion only. The GAAS sentence stays clean.\n- The issuer report stamps the opinion and adds a second stamp, \"Except as discussed above,\" to its PCAOB scope sentence.\n\nThe trap is the choice that borrows the issuer's \"Except as discussed above.\" It feels logical that an audit missing evidence should hedge its GAAS statement, and under PCAOB standards it does. Read the stem's setting first: \"nonissuer\" means the GAAS statement stays unqualified.",
-      "followups": [
-        "Do the responsibility sections change in a qualified report?",
-        "What does \"possible effects\" signal in the opinion?",
-        "Is the issuer scope paragraph changed for a GAAP departure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

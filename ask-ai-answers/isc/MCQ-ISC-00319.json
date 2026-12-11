@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00319.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the bot as a tireless intern with a script: perfect at the same task every day, lost the moment the furniture moves, and unable to make a judgment call.\n\nSo a good RPA task is:\n\n1. **Boring:** repetitive and rule-based, not judgment.\n2. **Stable:** the screens it reads do not change.\n3. **Stranded:** between systems that cannot be connected directly, and not something the ERP can already do.\n\nThe trap is the invoice match. It is boring and stable, so it looks perfect for a bot, but it fails the third test: the ERP can do it itself, and that keeps the control in the system of record.",
-      "followups": [
-        "How does RPA compare with configuring the ERP on controls?",
-        "What is a least-privilege bot account?",
-        "Why was RPA the weaker option in Polar's comparison?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

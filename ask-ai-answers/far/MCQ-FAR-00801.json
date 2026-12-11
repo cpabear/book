@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00801.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of any modification: \"Is this what GAAP would do with this item?\" If yes, it has substantial support. If no, it does not, however reasonable it sounds.\n\n| Modification | GAAP treatment? |\n|---|---|\n| Record inventory, expense it as cost of goods sold | Yes |\n| Capitalize and depreciate equipment | Yes |\n| Capitalize office salaries | No |\n| Recognize revenue when the order is placed | No |\n| Carry equipment at appraised value | No |\n\nThe trap is a modification that seems to make the statements more current or more informative, such as appraised values. A modification can only borrow a GAAP treatment, never improve on it.",
-      "followups": [
-        "Can a modified cash basis entity accrue interest?",
-        "Must an entity apply its modifications consistently?",
-        "Does the modified cash basis require a statement of cash flows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

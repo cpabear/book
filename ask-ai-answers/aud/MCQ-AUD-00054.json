@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00054.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The four principles spell MAMA:\n\n- **M**utual or conflicting interest\n- **A**uditing its own work\n- **M**anagement or employee functions\n- **A**dvocacy\n\nThen match the service to the letter. Anything where the auditor argues the client's side, such as testifying for it in a lawsuit, is the second **A**: advocacy.\n\nThe trap is self-review, because the word \"expert\" suggests the auditor produced something. But self-review needs a product the audit later evaluates, like records or a valuation. Testimony in a lawsuit is not that.",
-      "followups": [
-        "Which principle does bookkeeping for an issuer violate?",
-        "Are legal services prohibited for issuer audit clients?",
-        "Why are valuation services prohibited for issuers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

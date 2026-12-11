@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00659.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Measure each account with its own ruler.** Three amounts sit in the stem, longest to shortest:\n\n1. Overall materiality, $250,000: the statements as a whole.\n2. Performance materiality, $180,000: the lower amount for the audit.\n3. Tolerable misstatement for payables, $120,000: this account, this test.\n\nA sample from one account is measured with the shortest ruler, the one set for it. And measure the right thing: the projection, $140,000, not the $14,000 found.\n\nThe trap is that each \"supported\" choice finds a way to fit. One measures the $14,000 found instead of the projection; the other two lay the $140,000 against a longer ruler. Only tolerable misstatement belongs to this test, and $140,000 is too long for it.",
-      "followups": [
-        "How do misstatements across accounts add up to materiality?",
-        "What if large balances had been tested in full?",
-        "What if tolerable misstatement had been $150,000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

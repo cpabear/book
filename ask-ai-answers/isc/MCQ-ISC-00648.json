@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00648.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each threat to what the firm would be lending the client:\n\n- **Self-review:** its own work, to examine again.\n- **Management participation:** its hands, to run the controls.\n- **Advocacy:** its voice, to speak for the client.\n- **Familiarity:** its friendship, built up over years.\n\nVouching for Polar Ledger on sales calls lends the partner's voice, so the threat is advocacy.\n\nThe trap is the fee. Paying for the partner's time makes the request sound like an ordinary side engagement, but the threat comes from what the partner would say, not from how it is billed.",
-      "followups": [
-        "Who must the service auditor be independent of?",
-        "What conditions let a firm do readiness work and the examination?",
-        "Does the inclusive method change the independence rules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00333.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Don't pave the cow path: before automating a step, ask whether anyone should still walk it.\n\nThe quick check is two questions, in order:\n\n1. **Does anyone use it?** No manager reads the report.\n2. **Is it a control?** No one relies on it for an approval or review.\n\nTwo noes mean eliminate. Only when a step survives both does it make sense to ask how to do it faster.\n\nThe trap is the bot. It is a genuine improvement in speed, which makes it attractive, but it improves the wrong thing and leaves Kodiak with a bot to control on top of a report to ignore.",
-      "followups": [
-        "What other steps in Polar's case were never used?",
-        "Does eliminating a step require updating the narrative?",
-        "What would make this report a control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

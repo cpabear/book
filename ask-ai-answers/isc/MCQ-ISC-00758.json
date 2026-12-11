@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00758.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Objective, not independent.** Internal auditors are never independent of their employer, so independence cannot be what separates usable work from unusable work. Objectivity can.\n\nTo check objectivity, follow the reporting line: if it leads to the person whose controls were tested, the work is compromised for those controls. If it leads to the audit committee, objectivity is supported.\n\nThe trap is the AICPA Code choice. \"Not independent\" sounds like the most serious flaw on the list, but it describes every internal audit function, so it cannot be what limits this one.",
-      "followups": [
-        "Can objective internal audit work cover high-judgment tests?",
-        "Does reporting to the audit committee guarantee objectivity?",
-        "Must the auditor still test objective internal audit work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

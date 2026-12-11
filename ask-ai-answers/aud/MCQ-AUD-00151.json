@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00151.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Every audit writes its own letter.** Last year's letter closed with last year's audit. If the deficiency is still there, this year's audit found it, and this year's letter reports it.\n\nA quick check for any significant deficiency or material weakness: was it identified during this audit? If yes, it goes in writing to those charged with governance. Whether it was discussed, already reported, or already fixed does not matter.\n\nThe trap is the CFO's \"the board already knows.\" Knowledge is not the test; the auditor's finding in the current audit is.",
-      "followups": [
-        "Does the same rule apply to material weaknesses?",
-        "Can the CFO ask the auditor to leave it out?",
-        "When is Bear's Year 2 letter due?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

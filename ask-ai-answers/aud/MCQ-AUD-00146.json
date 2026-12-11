@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00146.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One number, two deadlines.** For a nonissuer, counting 60 days from the report release date gives both the documentation completion date and the latest date for the deficiency letter.\n\nFor an issuer, both clocks are tighter, and they work differently: the file is due 14 days after release, and the deficiency letter must go out before the report is issued.\n\nThe trap is the starting date. The stem gives the report date (March 6) and the release date (March 13); counting from the first gives May 5, a week early. Always start at the day the client is allowed to use the report.",
-      "followups": [
-        "Is the release date the best time to send the letter?",
-        "Can the letter go out before the report is released?",
-        "Does the 60-day rule apply to oral findings too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

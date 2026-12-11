@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01463.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"In transit means in motion.\"** A real deposit in transit moves: it shows up among the first deposits on the next statement. One that sits on list after list is not moving, and a deposit that never arrives may never have existed.\n\n| Item | Normal life | Warning sign |\n|---|---|---|\n| Deposit in transit | Clears in a day or two | Carried month to month |\n| Outstanding check | Clears in days or weeks | Still listed after months |\n\nBear's deposit on both the October and November lists is the one that has stopped moving.",
-      "followups": [
-        "What happens to a stale outstanding check?",
-        "How does a fictitious deposit cover a shortage?",
-        "Should Bear record an entry for the suspect deposit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00829.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two tracks, one switch.\n\n- **Track 1, omitted procedure:** assess, then perform the missing work.\n- **Track 2, subsequently discovered fact:** talk to management, revise or prevent reliance.\n\nWhen the work on Track 1 turns up a real problem that existed at the report date, switch to Track 2 and start at its first stop: management.\n\nThe trap is jumping ahead on either track. Reassessing the omission goes back to a step already done. Warning the bank skips the conversation with management. Dual dating belongs to reports not yet released, which Ursa's is not.",
-      "followups": [
-        "How does the firm judge Ursa's notice to the bank?",
-        "Does the bank's reliance still matter now?",
-        "Can the firm go straight to the bank if management stalls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00701.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The rule goes in DC2; the story goes in DC9.**\n\n- **DC2, the rule:** what the system must do now. Keep records ten years.\n- **DC9, the story:** what happened during the period. On June 1, Year 2, retention went from seven years to ten.\n\nA Type 2 description needs both, because it covers a whole year, and for part of that year the old rule applied.\n\nThe trap is thinking a law sits outside the system. Laws are not components, but they create system requirements, and a change in a law that affects those requirements is one of DC9's own examples. Also, no DC4: a change made on purpose, with nothing failing, is not an incident.",
-      "followups": [
-        "Is a law ever a system component?",
-        "What if the law took effect before Year 2?",
-        "Would a missed retention deadline be an incident?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

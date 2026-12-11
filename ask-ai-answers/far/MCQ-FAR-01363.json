@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01363.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of any expense label:\n\n- **\"What is it?\"** The answer is a nature: salaries, rent, depreciation, supplies.\n- **\"What was it for?\"** The answer is a function: program services, management and general, fundraising.\n\nPicture the analysis as a grid: natures run down the side as rows, and functions run across the top as columns, with each row split among the columns. Rent fits as a row, because Grizzly's space serves more than one function. Program services, management and general, and fundraising are the column headings, so they are functions, not natural classes.",
-      "followups": [
-        "Where does depreciation go in the grid?",
-        "Must the grid's column totals match the statement of activities?",
-        "Does every NFP have to present this analysis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

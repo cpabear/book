@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00184.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four words: disagree, don't date.\n\nThen add the review's own rule: no release until the engagement quality review is complete. Together they mean an open disagreement with the reviewer stops the report twice over: it cannot be dated, and it cannot be released.\n\nThe trap is the phrase \"overall responsibility.\" It sounds like the partner gets the final word, so dating the report looks like the partner's call. But overall responsibility means the partner is responsible for getting the difference resolved under the firm's policies, not for deciding it alone. Replacing the reviewer or writing the disagreement into the report are just ways around that process.",
-      "followups": [
-        "What does the partner do once the difference is resolved?",
-        "Do differences with a consulted expert also delay dating?",
-        "Could the partner consult the national office to settle it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

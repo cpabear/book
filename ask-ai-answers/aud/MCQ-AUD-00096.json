@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00096.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what is being graded:\n\n- **The books:** a financial audit (or a review).\n- **The program:** a performance audit.\n- **The rules on federal money:** compliance, as in a single audit.\n\nA performance audit grades how the program performs, and its signature is the recommendation for improvement. When a stem says \"how well,\" \"achieves its goals,\" or \"recommend improvements,\" think performance.\n\nThe trap is the government setting. A county, GAGAS, and an audit firm all suggest a financial audit or a single audit, and the stem even mentions the county's financial statements. But those are audited by someone else; this engagement is about the job-training program.",
-      "followups": [
-        "Does a single audit include the financial statements?",
-        "Which GAGAS engagement covers attestation work?",
-        "Do performance audits give an opinion on statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

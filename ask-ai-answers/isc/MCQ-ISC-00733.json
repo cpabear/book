@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00733.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Grade against the whole rulebook, not just page one.** A control with an emergency lane has two sets of rules, and a change in the emergency lane is graded by the emergency rules.\n\nHere both emergency changes met the emergency rules: approval by the on-call lead, ratification the next business day, inside the 2 days allowed. That makes them neither.\n\nCompare a change approved by a developer whom the control never authorized. That change is in no lane the control provides, so it is a deviation.\n\nThe trap is reading \"23 had the change manager's prior approval\" and treating the other 2 as the exceptions. They are different, not deficient.",
-      "followups": [
-        "What evidence shows a ratification happened on time?",
-        "Would a missing ratification make it a deviation?",
-        "Why does CC8.1 expect an emergency change process?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00491.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Strong authentication proves the account; a unique ID names the person.\n\nThink of four people sharing one front door key that also needs a code. The lock is excellent, and no stranger gets in. But when something goes missing, the door log says only \"the key was used.\"\n\n| Control | Question it answers |\n|---|---|\n| Stronger password, hardware token | Is this someone allowed in? |\n| Separate user ID per clerk | Which one of them was it? |\n\nThe trap is the authentication choices. Grizzly's problem is not keeping outsiders out; it is telling insiders apart.",
-      "followups": [
-        "Does MFA on a shared ID help accountability at all?",
-        "Why can't a shared password be withdrawn from one person?",
-        "Which link in the access chain failed here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

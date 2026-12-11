@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01157.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A compilation report is mostly a list of things the accountant did **not** do: **no audit, no review, no verification, no opinion, no conclusion, no assurance.**\n\nAny choice that claims more than that is borrowed from somewhere else:\n\n- \"Not aware of any material modifications\" is a review's conclusion.\n- A statement about independence belongs to a review report, since only a review requires independence.\n- A compilation report describes no procedures at all.\n\nThe trap is the reading choice. The CPA really does read the statements for obvious errors, but the report does not say so.",
-      "followups": [
-        "What does a compilation report say about management's responsibility?",
-        "When does a compilation report mention independence?",
-        "Is a compilation report dated when it is delivered?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00574.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each case through three questions. A yes to any one, with no further misuse, means it is not a breach:\n\n- **Honest slip by an insider?** Unintentional, good faith, within the job.\n- **Insider to insider?** Inadvertent, from one authorized person to another at the same entity.\n- **Couldn't keep it?** The recipient had no real chance to retain the information.\n\nThe billing clerk passes the first two. The receptionist fails the first because her look was deliberate and had no work reason, which is the trap: she is a workforce member, so the insider exceptions look like they might apply. Being an insider is not enough; the access must be unintentional and within the scope of authority.",
-      "followups": [
-        "Is an inadvertent disclosure to a business associate excluded?",
-        "What if the clerk had forwarded the email?",
-        "Does the letter case change if the resident returned it unopened?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

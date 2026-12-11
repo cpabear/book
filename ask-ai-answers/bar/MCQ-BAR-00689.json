@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00689.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Compound, don't add.\" Multiply the yearly factors, subtract 1, and compare with 100%:\n\n1.25 × 1.30 × 1.30 = 2.1125, so cumulative inflation is about 111%: highly inflationary.\n\nOnce the economy is highly inflationary, one pairing settles the rest:\n\n| Method | Adjustment goes to |\n|---|---|\n| Remeasure | Net income |\n| Translate | OCI |\n\nHigh inflation means remeasure, so the answer pairs remeasurement with net income.\n\nThe question sets two traps. Adding the rates gives 85%, which looks safely under 100% and pulls toward translation. And restating for inflation first is the IFRS habit, not the U.S. GAAP rule.",
-      "followups": [
-        "Does a falling inflation trend change the conclusion?",
-        "Does the override apply whatever the indicators say?",
-        "Why is remeasurement used instead of translation here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

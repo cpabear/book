@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00305.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pools are the companies at the table; lanes are the seats within one company.\n\nAsk one question about anything to be drawn: is it a separate party, or part of one?\n\n- A separate party, such as a customer or the bank, gets its own **pool** and talks to Grizzly by message flows.\n- Part of Grizzly, whether a person or a system, gets a **lane** in Grizzly's pool.\n\nThe trap is treating the ERP system as an outsider because it works on its own, with no person involved. Automation does not make it a participant. It is Grizzly's system doing Grizzly's work, so it gets a lane, and its activities, such as the credit check, sit in that lane.",
-      "followups": [
-        "Would a customer get a lane or a pool?",
-        "How is a message flow drawn between pools?",
-        "What would a lane holding too many duties reveal?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01261.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three ways to combine as **package, price, or performance obligation**, applied only to contracts with the same customer at or near the same time:\n\n| Test | Question to ask |\n|---|---|\n| Package | Were they negotiated together for one commercial objective? |\n| Price | Does the price in one depend on the other? |\n| Performance obligation | Do the promises form a single obligation? |\n\nTiming, the customer, the signer, and the payment terms only set the stage. In Polar's case, a service fee that depends on buying the machine passes the price test, so the contracts combine.",
-      "followups": [
-        "Does combining contracts ever change total revenue recognized?",
-        "What if the service contract were signed six months later?",
-        "Would a single performance obligation be treated differently?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

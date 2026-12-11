@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00924.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**CAMs ride along with a positive opinion.**\n\nIf the report says the statements present fairly, with or without \"except for,\" the issuer report has CAMs. If it says they do not present fairly, or says nothing at all, CAMs drop out.\n\n- Unqualified: CAMs.\n- Qualified: CAMs.\n- Adverse: none.\n- Disclaimer: none.\n\nThe trap is thinking any modification removes CAMs. A qualification does not: the qualified report keeps every basic element of the standard report. The other trap is the nonissuer choice. Polar's report would show key audit matters only if engaged, and never critical audit matters, which are a PCAOB term.",
-      "followups": [
-        "Is a smaller reporting company exempt from CAMs?",
-        "Does the adverse issuer report keep its Basis for Opinion?",
-        "What does a CAM section say about the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

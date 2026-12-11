@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00681.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture Level 3 as a parking lot. A public business entity reports the full count: how many cars at the start, every car in and out, and how many at the end. Other entities report only the gates: the new arrivals (purchases and issues) and the cars driving in from or out to the other levels (transfers into and out of Level 3).\n\n| Entity | Shows |\n|---|---|\n| Public business entity | Opening balance to closing balance |\n| Not a public business entity | Purchases, issues, and transfers in and out |\n\nThe trap is assuming a private entity is excused entirely. Kodiak still discloses how its Level 3 measurements changed; it just skips the full reconciliation.",
-      "followups": [
-        "Do private entities still disclose Level 3 inputs?",
-        "What makes an investment a Level 3 measurement?",
-        "Why does Level 3 get more disclosure than Level 1?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

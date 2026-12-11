@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01276.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **assurance fixes, service adds.**\n\n| Assurance-type | Service-type |\n|---|---|\n| Fixes defects so the product works as agreed | Adds a service beyond that |\n| Often required by law | Not required by law |\n| Short, customary coverage | Long coverage |\n| Cost accrued at the sale | Revenue deferred over the coverage |\n\nIf the warranty does something extra, like Polar's annual cleaning and inspection, it is a service the customer is paying for, so part of the price waits until the service is given.",
-      "followups": [
-        "What if Polar sold the cleaning plan separately?",
-        "How is an assurance warranty liability measured?",
-        "Does coverage of accidental damage make a warranty service-type?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

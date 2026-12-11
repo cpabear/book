@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01243.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a ladder that measures how much the CPA could not see:\n\n- **Nothing missing:** unmodified.\n- **Some months missing, effects material but not pervasive:** qualified.\n- **Most of the year missing, effects could be material and pervasive:** disclaimer.\n\nAn adverse opinion is not on this ladder. It belongs to a different ladder, for noncompliance the CPA actually found.\n\nThe trap is the adverse opinion: ten dark months feel like failure. But not being able to see is different from seeing a violation. And management's assertion that Polar complied cannot light up the missing months.",
-      "followups": [
-        "What does a qualified compliance opinion say?",
-        "What opinion fits found noncompliance that is pervasive?",
-        "Does management's written assertion count as evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

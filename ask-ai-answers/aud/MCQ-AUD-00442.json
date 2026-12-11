@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00442.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask the client about the FUN the service organization reported:\n\n- **F**raud\n- **U**ncorrected misstatements\n- **N**oncompliance with laws and regulations\n\nThe question goes to Kodiak's management because the service organization may have reported these matters to its customer, and the SOC report may not show them.\n\nKeep the other roles straight: the user auditor judges the service auditor's independence itself, service organization management writes the description, and Kodiak's management monitors the provider rather than testing its controls.\n\nThe trap is the independence choice. Evaluating the service auditor is a real step, but it is the user auditor's own evaluation, and the independence that matters is from the service organization, not from Kodiak.",
-      "followups": [
-        "What does the auditor do with management's answers?",
-        "Who prepares the service organization's system description?",
-        "What does Kodiak's management do to monitor the provider?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00220.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When every misstatement in a question is below materiality, stop comparing sizes. Ask instead: what does correcting it change?\n\nRun each one past the chapter's short list of things users act on: profit or loss, a debt covenant, fraud or an illegal act, management's bonus, a trend. If a correction flips one of them, the misstatement is material at any size.\n\nHere the reported current ratio sits exactly on the covenant line, 1.50. Any overstatement of a current asset, even $20,000, tips it to the wrong side.\n\nThe trap is the $110,000 overstatement of depreciation expense: the biggest number and the closest to materiality, but it touches no current account and no covenant.",
-      "followups": [
-        "What if the reported ratio had been 1.60?",
-        "Is a misclassification between expense lines ever material?",
-        "Does a bonus-triggering misstatement work the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00118.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Notice follows the relationship: a handshake needs a direct word; a headline needs only a headline.**\n\n- Grizzly knew Jo only through Polar's printed ads, a headline relationship. A printed notice in the same magazine answered it.\n- A supplier that had actually dealt with Jo, a handshake relationship, would have needed actual notice.\n\nThe trap is fairness. Grizzly's managers never read the notice, so it feels as if they were never told. But constructive notice does not depend on being read; the publication itself is the notice.",
-      "followups": [
-        "What if Polar had published the notice after the order?",
-        "What if Grizzly had never seen Polar's ads?",
-        "How does a principal give actual notice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

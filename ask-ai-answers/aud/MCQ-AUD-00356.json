@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00356.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Whoever creates the payee must not pay the payee.** Two keys, two people.\n\nWhen a stem lists users and their access, read each one for a \"but\":\n\n- \"can create purchase orders **but not** approve them\"\n- \"can view **but not** change credit limits\"\n- \"can enter hours **but cannot** change pay rates\"\n\nEach \"but\" is a control: least privilege or segregation of duties doing its job. The user whose access has no \"but,\" who can add vendors **and** release payments, is the one who can work a fraud from start to finish alone.\n\nThe trap is weighing how much access each user has. The real question is whether two pieces of access combine into something dangerous.",
-      "followups": [
-        "What is the difference between least privilege and segregation?",
-        "Which payroll duties should be kept apart?",
-        "Why are creating and approving purchase orders kept separate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

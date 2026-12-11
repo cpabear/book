@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00884.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask, \"Is this what Grizzly is in business to do?\" If yes, it is revenue, reported gross. If no, it is a gain or loss, reported net.\n\n| Grizzly sells... | It is... | Reported as |\n|---|---|---|\n| A truck from its sales lot | Inventory, its product | Revenue at the full price, with the cost in cost of goods sold |\n| Its own tow truck | Equipment, its tool | A gain: price less book value |\n\nThe trap is that both are trucks. The type of asset sold does not decide it; Grizzly's use of the asset does. Grizzly's repair and delivery charges are revenue for the same reason the lot sales are: they are part of its central operations.",
-      "followups": [
-        "How would a bank report interest income differently?",
-        "Why is revenue reported gross but a gain net?",
-        "How is the tow truck's book value found?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

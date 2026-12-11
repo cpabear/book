@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00800.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember two pairs of verbs: **describe, don't quantify**, and **distinguish, don't match**.\n\n| Item | Required? |\n|---|---|\n| Balance sheet and income statement equivalents | Yes |\n| Changes in equity, in a statement or the notes | Yes |\n| Statement of cash flows | No |\n| Note describing the basis and its differences from GAAP | Yes |\n| Dollar effect of each difference | No |\n| Titles that match GAAP titles | No, the opposite |\n\nThe trap is the quantifying note. It sounds like the more complete disclosure, but the rule stops at describing the differences. The other trap runs the opposite way: a cash flow statement sounds standard, but it is not required.",
-      "followups": [
-        "What does OCBOA stand for?",
-        "What are the income tax basis statement titles?",
-        "What titles does an insurance company's statutory basis use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

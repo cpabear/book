@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00974.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Search before you book. An invoice that is \"missing\" from one vendor's account may be sitting in another place:\n\n| Check | Because |\n|---|---|\n| The rest of the subledger | It may be posted to the wrong vendor |\n| The GRNI list | The goods were received, so they may already be accrued |\n\nA hook: one liability, one record. The vendor's statement proves Grizzly owes the money, not that Grizzly has failed to record it.\n\nThe trap is trusting the vendor's statement as the answer. Recording the invoice straight from it risks a double count and a duplicate payment.",
-      "followups": [
-        "What if the goods had not been received yet?",
-        "How is an invoice moved between vendor accounts?",
-        "What does the vendor statement prove, and what not?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00475.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Form 990-EZ is for organizations that are small **twice**: receipts under $200,000 **and** assets under $500,000. Fail either one and it is Form 990. A short way to hold it: \"EZ needs both.\"\n\nForm 990-T has its own switch: $1,000 of gross unrelated business income, the same figure as the specific deduction. Below $1,000, there is no filing, and there would be no tax anyway.\n\n| Bruin | Figure | Limit for the smaller filing | Result |\n|---|---:|---|---|\n| Gross receipts | $180,000 | Under $200,000 | Small |\n| Total assets | $620,000 | Under $500,000 | Not small: Form 990 |\n| Gross unrelated business income | $800 | Under $1,000 | No Form 990-T |\n\nThe trap is stopping at receipts. Bruin's $180,000 looks like an easy Form 990-EZ case until the balance sheet is checked.",
-      "followups": [
-        "Can a private foundation ever use Form 990-EZ?",
-        "Who may file the Form 990-N e-Postcard?",
-        "What does Form 990-T report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

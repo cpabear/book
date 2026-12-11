@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00206.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An outsider can buy the paycheck, not the steering wheel.\n\n| Right | Passes to Jack? |\n|---|---|\n| Ivy's share of distributions (the paycheck) | Yes, without anyone's consent |\n| Ivy's vote and management role (the steering wheel) | Only if Jo and Kai consent, and they refused |\n\nThe same split runs through the chapter. A general partner's transferable interest works the same way, and the comparison table marks full ownership rights \"requires consent\" for every partnership form and the LLC, while corporate shares are freely transferable.\n\nThe trap is thinking like a shareholder. Buying corporate stock brings its votes with it. Buying an LLC interest does not, unless the other members say yes.",
-      "followups": [
-        "Can a general partner sell his vote with his interest?",
-        "Are S corporation shares freely transferable?",
-        "What if Cub Cycles were a corporation instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

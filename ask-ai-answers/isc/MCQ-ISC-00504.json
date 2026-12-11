@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00504.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the lifecycle as joiner, mover, leaver, plus a periodic check:\n\n- **Joiner:** provision on an approved request.\n- **Mover:** change access, adding the new and removing the old.\n- **Leaver:** remove access promptly.\n- **Check:** review access periodically.\n\nKodiak's accountant is a mover who kept her old keys.\n\nTwo traps sit in the stem. \"Removing access when people leave\" tempts because her payroll access should have been removed, but she did not leave. And the December review tempts as the missed control, but it has not happened yet.",
-      "followups": [
-        "Which step failed if she had left the company?",
-        "What is the risk of leftover payroll access?",
-        "Does least privilege limit level or information?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

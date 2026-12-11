@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00238.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the topic to the desk that handles it. A quick cue: in-house counsel owns anything with \"law\" or \"contract\" in it.\n\n- **Law:** lawsuits (litigation), and compliance with laws and regulations, such as environmental permits\n- **Contract:** arrangements such as joint ventures, and what their terms mean\n\nThe trap is internal audit. It sounds like the auditor's natural source, and it is, but for controls: its work on internal control and whether management responded to its findings. Sales staff know customer arrangements, not a supplier joint venture, and IT staff know systems.",
-      "followups": [
-        "What would the auditor ask internal audit about?",
-        "Who can tell the auditor about IT system failures?",
-        "What do those charged with governance know best?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

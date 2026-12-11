@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00021.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pair the two definitions, because they mirror each other:\n\n- **Asset:** a present **right** to an economic benefit.\n- **Liability:** a present **obligation** to transfer an economic benefit.\n\nBoth start with \"present,\" and neither says \"probable.\"\n\nThe trap is the old SFAC No. 6 wording, \"probable future economic benefits,\" which still turns up in study materials. If a choice defines an asset with \"probable,\" it describes the superseded definition. Chapter 4 asks whether the right exists now; how likely the benefit is belongs to recognition and measurement.",
-      "followups": [
-        "What are the three recognition criteria?",
-        "What makes an obligation present at year-end?",
-        "What are the ten elements of financial statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00717.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The description is a final draft; the results are a diary.**\n\n- A final draft shows only the last version. Errors fixed before publication vanish, so corrected misstatements leave no trace.\n- A diary records what happened on each day. Tearing out March because November went better is not allowed, so deviations stay in the results.\n\nThe trap is the word \"fixed,\" which appears for both. Ask what was fixed: the words of the description, or a control that already failed during the period.",
-      "followups": [
-        "Can management's fix appear anywhere in the report package?",
-        "Would an uncorrected CUEC omission be mentioned?",
-        "Why can't the results say the issue was corrected?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

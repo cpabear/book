@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00798.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Split the pool by owner, then name the fund.**\n\n| Whose share? | Where it goes |\n|---|---|\n| Ours (internal portion) | Our own funds, as their investments |\n| Other governments' (external portion) | Investment trust fund, the \"I\" in CIPPOE |\n\nThe investment trust fund has one specific job: holding other governments' shares of a pool the government manages.\n\nThis question sets two traps. One is reporting the whole $50,000,000 pool, when only the $18,000,000 external portion is held for others. The other is reaching for the custodial or private-purpose trust fund, the two catch-all fiduciary funds, when a more specific fund type exists.",
-      "followups": [
-        "What do the other letters in CIPPOE stand for?",
-        "Which fund would hold taxes collected for the school districts?",
-        "Can an internal service fund serve other governments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

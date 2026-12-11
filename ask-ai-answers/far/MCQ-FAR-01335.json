@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01335.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember pushdown as **optional, any time, no way back**:\n\n| Feature | Rule |\n|---|---|\n| Optional | Kodiak may elect it or not |\n| Any time | In the period of the change in control, or later as a change in accounting principle |\n| No way back | Once made, the election is irrevocable |\n| Where it shows | Only Kodiak's own statements, with offsets in additional paid-in capital |\n\nThe common mix-up is with a change in estimate. A new basis for Kodiak's assets changes how Kodiak accounts, a principle, not a revised judgment like a useful life. So Kodiak's Year 3 election is a change in accounting principle.",
-      "followups": [
-        "How is a bargain purchase gain recorded under pushdown?",
-        "Does the election affect Grizzly's consolidated goodwill?",
-        "Can Kodiak reverse the election later?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00693.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Last year's description cannot see this year.** Copying it forward is like reusing last year's family holiday letter with the date changed: the old news is all there, and the new baby, the new job, and the move are missing.\n\nWhat goes missing is predictable, because it is whatever is new:\n\n- new vendors (DC7),\n- significant changes (DC9), and\n- the year's incidents (DC4).\n\nThe trap is the other three choices. They describe a reorganized layout, a log-based incident section, and control owner reviews, which can sound like reasons for worry. Each is actually a feature of a sound process. Only the copied draft builds in a blind spot.",
-      "followups": [
-        "Would a marketing-written draft also raise the risk?",
-        "How should Kodiak gather its vendor disclosures?",
-        "Does the service auditor ever draft corrections itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

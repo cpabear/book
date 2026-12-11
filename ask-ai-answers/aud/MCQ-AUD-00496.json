@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00496.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Significant risk, no reruns.\n\nPrior-audit evidence is a rerun: last year's test, shown again this year. A nonissuer's auditor may play reruns of an unchanged control, up to two audits after the test. A control that addresses a significant risk always gets a fresh test.\n\nThe trap is that all four controls look alike. Each was tested in Year 2, each is unchanged, and the three-way match is even automated. Read past those facts to the one that sorts them: which control addresses the significant risk? Here, only the controller's review of bill-and-hold sales.",
-      "followups": [
-        "Can Honeycomb test the bill-and-hold review at an interim date?",
-        "Does the automated match need testing less often?",
-        "Why test some controls in every audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

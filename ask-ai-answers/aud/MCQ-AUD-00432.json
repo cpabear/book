@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00432.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Look at who signs: the signature says what kind of evidence a document is.\n\n- Signed by the **service auditor**: an examination with an opinion (the SOC report).\n- Signed by **management**: a representation (the bridge letter).\n\nA bridge letter spans the gap between the end of the report period and year-end, but nobody tested the bridge. So the user auditor crosses it with care, treating it as inquiry evidence and adding support where the gap is long or the reliance heavy, such as tests of Bear's own controls over the processor's output.\n\nThe trap is treating the letter as part of the SOC report. It does not extend the service auditor's opinion, and it needs no auditor's signature to be used.",
-      "followups": [
-        "What exactly does a bridge letter state?",
-        "Is a bridge letter enough when reliance on controls is heavy?",
-        "What else can cover the months after September 30?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

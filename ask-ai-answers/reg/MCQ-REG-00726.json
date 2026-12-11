@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00726.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Material participation has a memory. For a limited partner, think \"500 now, or 5 of the last 10.\"\n\n| Lee's facts for 2026 | Counts for a limited partner? |\n|---|---|\n| About 120 hours this year | No: under 500, and the 100-hour test is closed to him |\n| Full time from 2016 through 2023 | Yes: 8 of the 10 years before 2026 |\n\nSwitching from general partner to limited partner does not erase the years Lee already worked. The look-back counts any 5 of the 10 preceding years, consecutive or not.\n\nThe trap is stopping at the current year. Two wrong choices judge Lee only by his 2026 hours, and another treats his limited partner label as the end of the question.",
-      "followups": [
-        "What if Lee had worked full time only 2016 through 2019?",
-        "What is the 3-year test for personal service activities?",
-        "Would 520 hours in 2026 alone have been enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00707.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Highest and best use asks, \"What could a buyer **do** with it?\" That question only makes sense for assets a buyer can put to use:\n\n| Item | Highest and best use? |\n|---|---|\n| Nonfinancial assets: land, buildings, equipment, intangibles | Yes |\n| Financial assets (bonds, shares) and liabilities | No |\n\nThe trap is the phrase \"does not plan to use.\" It suggests the trademark sits outside the concept, or is worth little. Fair value ignores Bear's plans, so the trademark is valued at market participants' highest and best use.",
-      "followups": [
-        "Does highest and best use apply to equipment?",
-        "How does zoning affect highest and best use?",
-        "What if Bear plans to use the trademark differently?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

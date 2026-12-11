@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01192.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **netting shrinks the balance sheet, not the bottom line.**\n\n| Item | Correct | Netted | Effect |\n|---|---|---|---|\n| Litigation liability | $400,000 | $100,000 | Understated $300,000 |\n| Insurance receivable | $300,000 | $0 | Understated $300,000 |\n| Net litigation loss | $100,000 | $100,000 | No effect |\n\nThe confusion is thinking that because the income statement may show the loss net of the recovery, the balance sheet may too. It may not: the plaintiff and the insurer are different parties, so the liability and the receivable stay gross. For Kodiak, liabilities are understated and net income is unaffected.",
-      "followups": [
-        "Why can the income statement show the loss net?",
-        "What if Kodiak had no insurance at all?",
-        "When would a recovery be a gain contingency instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00148.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask the classes in order, and stop at the first yes:\n\n1. Does the debtor hold it for sale or lease, or use it up in the business? **Inventory.**\n2. Is it crops, livestock, or their products in a farming operation? **Farm products.**\n3. Does the debtor use it mainly for personal, family, or household purposes? **Consumer goods.**\n4. None of these? **Equipment**, the catchall.\n\nEvery question is about the debtor, the one who gave the security interest. Ava gave it, and she uses the television at work, so it is equipment.\n\nThe trap is looking at the item (\"a TV is a household thing\") or at the seller (\"Polar stocked it for sale\"). Neither is the debtor's use.",
-      "followups": [
-        "Would a TV in Ava's living room be consumer goods?",
-        "Why does the class matter for perfection?",
-        "What class is a tractor on a dealer's lot?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

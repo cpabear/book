@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01471.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Timing items expire; stale items pile up.\"** A deposit in transit or a recent outstanding check has a natural end within days. Unapplied cash and old outstanding checks have none, so they sit until someone investigates.\n\n| Clears by itself | Needs investigation |\n|---|---|\n| Deposit in transit | Unapplied cash |\n| Recent outstanding check | Old outstanding check |\n| Transfer recorded on both sides | Difference that recurs or grows |\n\nPolar's April payment has gone eight months without being applied, so it belongs in the right-hand column.",
-      "followups": [
-        "What happens when a stale check is voided?",
-        "When does a recurring difference become a control finding?",
-        "Which timing items need no journal entry?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

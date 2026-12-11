@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01124.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "GAAP-right can be basis-wrong. In special-purpose statements, measure every item against the framework the note describes, and treat GAAP as just another set of rules that may not apply.\n\nThen grade the misstatement as in any audit: material but not pervasive is qualified; material and pervasive is adverse.\n\nThe trap is the unmodified choice. The receivables look like good accounting because GAAP requires them, but Kodiak's return uses the cash method, so its tax basis has no receivables. The words \"on the cash method\" in the stem's first sentence decide the question.",
-      "followups": [
-        "Can a scope limitation also modify a tax-basis opinion?",
-        "Is a difference from GAAP ever a misstatement here?",
-        "How would cash-basis statements treat these receivables?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

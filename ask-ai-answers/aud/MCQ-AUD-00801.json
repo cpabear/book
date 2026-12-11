@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00801.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A two-by-two grid covers every related party opinion problem:\n\n| | Material, not pervasive | Pervasive |\n|---|---|---|\n| Something is wrong (departure) | Qualified | Adverse |\n| Something is unknown (scope limitation) | Qualified | Disclaimer |\n\n\"Wrong or unknown?\" picks the row; \"how far does it reach?\" picks the column. Panda's disclosure is there, but the evidence is withheld: unknown. Not pervasive: qualified, for a scope limitation.\n\nThe trap is the other qualified opinion. It lands in the right column and the wrong row. On the exam, the reason given with an opinion counts as much as the opinion itself.",
-      "followups": [
-        "When would a related party finding lead to an adverse opinion?",
-        "Does management's refusal raise integrity questions?",
-        "When could an emphasis-of-matter paragraph apply instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

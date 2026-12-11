@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01271.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of skepticism as a neutral referee: it does not take management's side or play against it. It asks for evidence.\n\n| Response | What it does |\n|---|---|\n| Accept the explanation | Understates skepticism |\n| Get a signed statement | Same source, still inquiry |\n| Conclude fraud | Overstates skepticism |\n| Check the carrier's records | Lets the evidence decide |\n\nA quick test for any choice: does it bring in evidence that could prove the explanation wrong? Only checking the shipping date against the carrier's records does that for Bear's altered bill of lading.",
-      "followups": [
-        "What other evidence could show the real shipping date?",
-        "How does the exam word overstated skepticism?",
-        "What does a questioning mind look like in planning?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

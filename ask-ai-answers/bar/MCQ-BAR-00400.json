@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00400.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember ABC control as **\"watch the A's, stock up on the C's.\"**\n\n- **A items** are worth watching: count them often, keep exact perpetual records, and calculate the EOQ and safety stock carefully.\n- **C items** are worth overstocking: they are cheap to hold, so buy plenty and let a two-bin system signal when to reorder.\n\nThe trap is that every wrong choice sounds like good inventory practice. Daily counts, weekly reviews, and lean stock are good practice for A items. For a $0.20 tent stake, they cost more effort than they save, and running lean risks losing a tent sale over a stake.",
-      "followups": [
-        "Is Panda's best-selling tent an A item or a C item?",
-        "Does ABC analysis use unit price alone?",
-        "Why does a stockout of a cheap item matter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

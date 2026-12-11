@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01287.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two rules, two words: **apart** and **principal**.\n\n- **Apart.** Finance and operating lease balances never share a line. They may sit inside other line items, such as property and equipment, if the notes name those lines.\n- **Principal.** The current portion is the principal to be repaid in the next 12 months, for operating and finance leases alike. Next year's interest has not accrued, so it is not yet a liability.\n\nHere, finance lease ROU assets in property and equipment, named in the notes, keeps the two kinds apart, so it is permitted. Combining the two kinds breaks \"apart\"; reporting the whole of next year's payments as current, or an operating lease liability as all noncurrent, breaks \"principal\".",
-      "followups": [
-        "How does Grizzly compute the current portion of a finance lease?",
-        "Can operating lease liabilities sit inside accrued liabilities?",
-        "Do short-term leases appear on the balance sheet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

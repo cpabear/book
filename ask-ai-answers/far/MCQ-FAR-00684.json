@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00684.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the window closing for good when the statements are first issued (or available to be issued):\n\n- **Before the original issuance:** an event about a year-end condition adjusts Year 1.\n- **After it:** the event belongs to the period in which it happens, even if the statements are reissued later.\n\nReissuing does not reopen the window.\n\nThe trap pairs a plausible label with the wrong period. \"Correction of an error\" and \"opening retained earnings\" both sound right for a prior-year item, but the $60,000 was a reasonable estimate when made, so the $20,000 is a change in estimate, and a change in estimate goes through Year 2 income.",
-      "followups": [
-        "What if GAAP required adjusting the reissued statements?",
-        "Which dates do revised statements disclose?",
-        "Does the same rule apply to an SEC filer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

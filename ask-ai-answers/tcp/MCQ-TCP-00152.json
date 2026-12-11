@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00152.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat the inheritance like a parcel at the door. To refuse it cleanly, Riley must:\n\n- **Say no in writing:** a signed, irrevocable refusal.\n- **Leave it unopened:** no dividends, rent, or other benefit taken.\n- **Answer the door in time:** within 9 months of the transfer, here by October 10, 2026 (or 9 months after turning 21, if later).\n- **Not readdress it:** the account goes wherever the will sends it next, not where Riley chooses.\n\nThe trap is the son. Wanting to pick the recipient feels natural, but a refusal that steers the property is a gift by Riley, not a disclaimer.",
-      "followups": [
-        "Is the 9 months counted from the will's probate?",
-        "What gift does Riley make if the refusal fails?",
-        "Does a disclaimer work for property received as a gift?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00385.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of each error: \"Could the software know this without reading a document?\"\n\n1. Does the return agree with itself? Software can check that (validation checks).\n2. Does an input look odd on its face? Software can flag that (diagnostics).\n3. Does an input match the contract, invoice, log, or closing statement? Only a person reading the document can tell.\n\nA building on the half-year convention, a Section 179 deduction above line 5, and a line 22 that does not tie to the return each fail one of the first two questions. A customer list started at the letter of intent passes both and fails only the third.\n\nThe trap is assuming a clean run means a clean schedule.",
-      "followups": [
-        "Can software tell that a mileage log is wrong?",
-        "What does a reviewer do when a message is right?",
-        "Which Kodiak error raised no message at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00141.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whether the problem is \"It can't be done\" or \"I can't do it.\"\n\n- **\"It can't be done\"** is objective impossibility. The warehouse burned down, and no contractor anywhere could renovate it. The contract is discharged.\n- **\"I can't do it\"** (or \"I can't do it at that price\") is subjective. A lost foreman, a costlier lumber bill, and a bad bid are Cub's problems, not the world's. Cub still owes performance.\n\nThe trap is the 15% lumber increase, which sounds like commercial impracticability. That doctrine needs an unforeseen event that makes performance extremely and unreasonably costly. Rising prices are a risk a contractor takes on when it bids.",
-      "followups": [
-        "Does bankruptcy discharge a contract debt?",
-        "Can the parties simply agree to cancel the contract?",
-        "What other events discharge a contract by operation of law?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

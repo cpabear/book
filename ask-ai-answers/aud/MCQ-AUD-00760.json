@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00760.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: whose number is it at the end?\n\n- **Management's number, checked:** testing how management made the estimate.\n- **The auditor's own number:** an auditor's point estimate or range.\n- **Reality's number:** events up to the report date.\n\nSwapping in an independently developed input, even in management's model, turns the output into the auditor's number.\n\nThe trap is testing management's process. The specialist starts from management's model and projections, so it looks like a review of management's work. But one assumption is now hers, and so is the value she computes.",
-      "followups": [
-        "Who is responsible when a specialist does the work?",
-        "What if the specialist only judged the 12% reasonable?",
-        "How does a retrospective review differ from these approaches?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

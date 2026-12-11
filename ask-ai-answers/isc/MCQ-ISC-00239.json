@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00239.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two pictures, one for each place NULL shows up:\n\n- **In `WHERE`, NULLs are invisible.** A comparison with NULL is unknown, so the row is dropped.\n- **In `GROUP BY`, NULLs huddle together.** Every row with a NULL in the grouping column joins one NULL group, and that group stays in the result.\n\nThen, inside the group, keep straight what each `COUNT` counts: `COUNT(*)` counts heads, and `COUNT(ApproverID)` counts approver names. Three claims, no names: 3 and 0.\n\nThe trap is carrying the `WHERE` rule into `GROUP BY` and expecting the unapproved claims to vanish. They do not, and their row is the exception the summary exists to show.",
-      "followups": [
-        "Would HAVING COUNT(ApproverID) = 0 isolate the NULL group?",
-        "What totals do the M12 and M15 groups show?",
-        "Does SUM skip NULL amounts inside a group?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00675.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A fence needs a sign where people might wander. Most of what lies outside a system needs no mention, but where a reader could reasonably assume something is inside, the description posts a sign: \"Not covered.\"\n\nKeep three things apart:\n\n- **Inside:** describe it.\n- **Outside, but it looks covered:** say clearly it is outside.\n- **Outside, and obviously so** (an office cleaning company): leave it out.\n\nThe migration sits in the middle. The tempting wrong answer is silence, because it feels natural not to describe what is out of scope. But silence is what lets customers assume coverage. The other trap is the carve-out method, which is only for vendors; Kodiak's own team cannot be carved out.",
-      "followups": [
-        "Is invoicing customers inside or outside the boundaries?",
-        "Who decides where the system's boundaries lie?",
-        "What makes a vendor a subservice organization?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00965.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Mailed means paid; held means not paid. The books follow the mailbox, not the bank.\n\n| The check | Cash and payables at year-end |\n|---|---|\n| Mailed in December, recorded in January | Both overstated |\n| Recorded in December, held until January | Both understated |\n\nWhichever way the error runs, cash and accounts payable move together, because a payment on account always touches both.\n\nThe trap here is the bank. The check had not cleared by December 31, which makes \"no effect\" on cash look right. But the balance sheet uses cash per the books, and an uncleared check is simply an outstanding check on the bank reconciliation.",
-      "followups": [
-        "What evidence shows when a check was mailed?",
-        "Why doesn't the bank balance set reported cash?",
-        "What is the effect on the current ratio?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

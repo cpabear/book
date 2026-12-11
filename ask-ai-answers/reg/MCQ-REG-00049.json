@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00049.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Each IRS letter comes with its own clock, and each clock opens a different door:\n\n| Letter | Clock | Door it opens |\n|---|---|---|\n| 30-day letter, after an examination | 30 days | An Appeals conference |\n| Math error notice | 60 days | Abatement, then the deficiency procedures |\n| Notice of deficiency (90-day letter) | 90 days | The Tax Court |\n\nThe trap is going straight to the Tax Court, because that is where a taxpayer contests tax without paying. A math error notice is not the ticket in. The abatement request is what makes the IRS issue a notice of deficiency, and that notice opens the Tax Court.",
-      "followups": [
-        "Does a 30-day letter itself let a taxpayer go to court?",
-        "How long is the Tax Court window for a taxpayer abroad?",
-        "Is a math error assessment an audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

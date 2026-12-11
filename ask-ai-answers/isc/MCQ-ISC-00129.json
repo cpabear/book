@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00129.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a café tab. **`WHERE` checks each item** as it is rung up; **`HAVING` checks the whole tab** at closing time.\n\n\"More than $100,000 in total\" is a question about the tab, so it can be answered only after the payments are added up by vendor: `HAVING`.\n\nA quick test: if the condition contains an aggregate such as `SUM` or `COUNT`, it goes in `HAVING`. If it is about a single row's value, such as a payment date, it goes in `WHERE`.\n\nThe trap is `WHERE Amount > 100000`, which reads naturally but asks about single payments, not totals.",
-      "followups": [
-        "What does GROUP BY do on its own?",
-        "Where does ORDER BY fit in a grouped query?",
-        "Could the Year 2 date test go in HAVING?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

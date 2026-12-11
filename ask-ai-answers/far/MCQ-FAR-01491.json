@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01491.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **was the accrual right with what Polar knew then?**\n\n- Yes, a reasonable estimate that later proves off: a change in estimate, recognized when the invoice arrives, with no restatement.\n- No, it ignored available information or added wrong: an error, so restate.\n\nA short way to hold it: **new facts, new period; old facts, old period.** Polar's meter readings were old facts, on hand at year-end, and the $9,000 shortfall came from adding them wrong. That is an error in the Year 2 statements, so Polar restates them.\n\nBefore issuance, neither label is needed: the invoice simply adjusts the year-end accrual as a recognized subsequent event.",
-      "followups": [
-        "Is the invoice date or the issuance date the key?",
-        "How would a change in estimate appear in Year 3?",
-        "Would ignoring an invoice on hand also be an error?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

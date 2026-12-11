@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00664.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "In a deferred exchange, the cash has one rule: **it never touches the taxpayer.** The qualified intermediary holds it from the sale to the purchase. Once it lands in the taxpayer's account, the exchange is over, and buying the replacement afterward does not revive it.\n\nThe other three findings sound like trouble and are not:\n\n- Day 44 is a day early, not a day late.\n- Paying more is boot given, and boot given never triggers gain.\n- Another state is still the United States.\n\nThe trap is treating every unusual-sounding fact as fatal. Only the path of the money is.",
-      "followups": [
-        "What if the QI paid leftover cash to Kodiak afterward?",
-        "Would a building in Mexico have qualified?",
-        "How many properties could Kodiak have identified?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

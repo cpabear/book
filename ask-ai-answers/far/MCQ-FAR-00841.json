@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00841.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"buy a business, show its books.\" Every 8-K describes an event, and only one common event also needs numbers from someone else: buying a significant business.\n\n| 8-K for | Contains |\n|---|---|\n| Most events (auditor change, officer departure, cyber incident) | A description of the event |\n| A significant acquisition | The acquired business's financial statements and pro forma information, possibly by later amendment |\n\nThe trap in this question is that all four choices are real 8-K events. The question asks what goes in the 8-K, so the test is which event needs another entity's financial statements, and only an acquisition brings in another entity.",
-      "followups": [
-        "Does a decision to restate prior statements trigger an 8-K?",
-        "Does a drop in Kodiak's stock price require an 8-K?",
-        "Which officer changes require an 8-K?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

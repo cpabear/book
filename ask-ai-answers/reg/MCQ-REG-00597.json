@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00597.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Two boxes, two homes.\" Box 1 lives on Schedule B; box 2 lives on Schedule 1. They never share a line, and one never cancels the other.\n\nThe rule it is most often confused with is a loss limited to related income, the way gambling losses are limited to winnings. The early withdrawal penalty has no such limit, and it is not an itemized deduction either. It is an adjustment, taken in full, whether or not the taxpayer itemizes.\n\nThe trap is the draft's logic that a penalty bigger than the interest \"washes out.\" It does not: the form still has to appear on the return, and the extra $300 is a real deduction.",
-      "followups": [
-        "Why must the full box 1 amount go on Schedule B?",
-        "How are gambling losses limited by comparison?",
-        "Does the penalty lower AGI for the medical floor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

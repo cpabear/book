@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00884.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two words carry the opinion: **reasonable** and **material**. Each wrong choice breaks one of them.\n\n- Swap \"reasonable\" for \"absolute\" and you have a guarantee no audit gives.\n- Drop \"material\" and you have a promise about every error, which no audit makes.\n- Swap \"reasonable\" for \"limited\" and you have a review, not an audit.\n\nA line to hold onto: the opinion says \"fairly, in all material respects,\" never \"correct.\"\n\nThe trap is the banker's view, which sounds like what an audit ought to be. The opinion claims less: high assurance, about errors big enough to matter.",
-      "followups": [
-        "Does the PCAOB also call this an unmodified opinion?",
-        "When would Kodiak's opinion be qualified instead?",
-        "How does a review's conclusion differ from an opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

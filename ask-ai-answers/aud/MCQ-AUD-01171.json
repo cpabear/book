@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01171.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ask one question: did the fact exist on the report date?\n\n- **Yes**, it was there and the accountant learned of it late: discuss it with management, decide whether the statements need revision, and if management will not inform users, move to prevent further use of the report.\n- **No**, it happened afterward: no duty. It belongs in next year's statements.\n\nA shorthand: the accountant answers for old news found late, not for new news. The trap here is the bank. Its continued reliance on the Year 2 statements makes it feel as though the accountant must step in, but reliance matters only when the statements were already wrong at the report date. A June fire cannot make December statements wrong.",
-      "followups": [
-        "Must the accountant search for new facts after the report date?",
-        "Does a review include inquiries about subsequent events?",
-        "What is the first step when an old fact surfaces?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

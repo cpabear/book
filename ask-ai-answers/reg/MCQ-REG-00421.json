@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00421.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the start of 2026 as a dividing line:\n\n- **What began in 2026:** the permanent exclusion for student loans discharged because of death or total and permanent disability.\n- **What ended after 2025:** the broader exclusion for most other student loan discharges, and the exclusion for principal residence debt (unless discharged before 2026 or under a written arrangement entered into before 2026).\n\nA short version: after 2025, a forgiven student loan is tax free only for death or disability.\n\nThe trap is Hal. His forgiveness looks like Eve's, and under the broader exclusion that ended after 2025 it would have been excluded too. In 2026, the reason for the discharge decides it.",
-      "followups": [
-        "What if Hal's loan had been forgiven in 2025?",
-        "Would a written arrangement from 2025 have helped Gil?",
-        "Is canceled credit card debt ever excluded?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

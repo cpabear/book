@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01112.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory line: a modified cash basis may borrow and depreciate, but it may not bill, reserve, or estimate.\n\n- **Borrow and depreciate:** recording long-term debt and capitalizing and depreciating equipment are modest modifications with substantial support in practice.\n- **Bill, reserve, or estimate:** revenue when earned with receivables, an allowance for credit losses, and an accrued warranty liability are accrual accounting.\n\nThe trap is the 30-day collection period. It makes receivables look short-lived and harmless, but recording them is still accrual accounting, and a basis that records revenue when earned and receivables is the accrual basis, judged against GAAP.",
-      "followups": [
-        "Do cash-basis statements show unpaid vendor bills?",
-        "Is a cash-basis report given a restricted-use alert?",
-        "Does Note 1 have to quantify the differences from GAAP?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

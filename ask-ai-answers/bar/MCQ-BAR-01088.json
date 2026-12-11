@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01088.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the special revenue fund as a building. The **foundation** must be poured from revenue that is restricted or committed and that will keep coming. **Furniture**, such as investment earnings or general fund transfers, can be carried in later if it is restricted, committed, or assigned to the purpose, but furniture cannot hold the building up.\n\nTwo questions settle it:\n\n1. Is the main revenue source restricted or committed (not merely assigned or intended)?\n2. Will it keep providing a substantial portion of the inflows?\n\nBoth must be yes. The trap here is the restricted state grant: it passes the first question, which makes it tempting, but it fails the second because it ends this year.",
-      "followups": [
-        "Can assigned resources ever be reported in a special revenue fund?",
-        "What happens to the fund if its foundation ends?",
-        "Does the council's ordinance make the fees restricted?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

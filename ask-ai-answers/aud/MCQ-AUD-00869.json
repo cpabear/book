@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00869.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Skepticism is neither a believer nor a cynic; it is a tester. Picture three auditors hearing the same explanation: the first nods, the second scoffs, the third asks for shipping documents. Only the third is skeptical.\n\n| Response | Problem |\n|---|---|\n| Accept the explanation, or merely document it | Presumes honesty; inquiry alone is not enough |\n| Reject it and propose an adjustment | Presumes dishonesty; no evidence of misstatement |\n| Look for evidence that corroborates or contradicts it | None: this is skepticism |\n\nThe trap is the honest-history choice. A good record with management in past audits is not evidence about this year's sales.",
-      "followups": [
-        "Does skepticism mean assuming management might be dishonest?",
-        "Does skepticism apply to evidence that supports management?",
-        "Which requirement covers ethics and independence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

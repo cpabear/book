@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00565.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the three DLP steps as **what, who, do.**\n\n- **What** is in it? Inspect content.\n- **Who** is sending it, to whom, and where? Consider context.\n- **Do** something: block, quarantine, encrypt, or alert. Enforce policy.\n\nWhen two transfers carry identical content but get different treatment, the \"what\" cannot be the reason. Look at the \"who.\"\n\nThe trap is enforcement. Blocking is the visible difference between the two emails, so it is tempting to name it. But enforcement only acts on the decision; the decision came from context.",
-      "followups": [
-        "What does DLP do with a password-protected attachment?",
-        "Would endpoint DLP see the same two emails?",
-        "Which kinds of data should Bear's DLP rules cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

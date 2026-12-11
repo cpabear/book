@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00393.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of three locks that must all be shut: **can't cancel, funds the plant, over a year left.**\n\n| Feature | Fails if |\n|---|---|\n| Noncancelable | Grizzly can walk away freely |\n| Financing | It is ordinary supply, not part of financing the supplier's facilities |\n| Remaining term | One year or less is left |\n\nOne open lock and the contract is not an unconditional purchase obligation. The trap here is that every wrong choice passes two of the three tests, so a quick read makes each look right. Check all three for every contract.\n\nMeasure the term from the balance sheet date, not from signing: an 8-month tail of a long contract fails.",
-      "followups": [
-        "Does a contract failing one test need any disclosure?",
-        "What if cancellation required a very large penalty?",
-        "What amounts does the disclosure give for each year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

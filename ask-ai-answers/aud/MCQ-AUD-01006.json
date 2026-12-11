@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01006.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think Goldilocks. Interim tests need a bridge to year-end, sized to fit:\n\n- **Too little:** doing nothing, or leaning on management's word that nothing changed.\n- **Too much:** retesting every control from scratch as of December 31.\n- **Just right:** deciding what additional evidence the remaining period needs, given the control's risk, the interim results, the length of the gap, and any changes since.\n\nThe trap is that both extremes sound defensible. One sounds efficient and the other sounds careful, but AS 2201 asks for a judgment in between.",
-      "followups": [
-        "Which factors make the roll-forward larger?",
-        "Why do the interim results affect the roll-forward?",
-        "Can roll-forward evidence be less than the interim testing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

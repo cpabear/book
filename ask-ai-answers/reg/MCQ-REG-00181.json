@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00181.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a statutory employee as half employee, half self-employed:\n\n- **The employee half is FICA.** Polar withholds and matches Social Security and Medicare tax, just as for any employee.\n- **The self-employed half is income tax.** Nothing is withheld, and Cara deducts her business expenses on Schedule C as a self-employed person would.\n\nSo: \"FICA in, income tax out.\"\n\nThe trap is the stem's statement that Cara would be a contractor under the control test. It invites the \"neither\" answer, but the statute overrides the control test for commission drivers delivering food. The other trap is assuming that an employee always has income tax withheld; for a statutory employee, none is.",
-      "followups": [
-        "What if Cara hired a helper to drive some routes?",
-        "What does the W-2 for a statutory employee show?",
-        "Does the van count as a substantial investment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

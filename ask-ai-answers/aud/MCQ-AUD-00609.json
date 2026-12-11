@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00609.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Random in, risk measured out. A sample is statistical only when both ends are statistical: how the items go in (random selection) and how the conclusion comes out (a technique that measures sampling risk).\n\n| Selection | Evaluation | Kind of sample |\n|---|---|---|\n| Random | Measures sampling risk | Statistical |\n| Random | Judgment | Nonstatistical |\n| Haphazard or block | Any | Nonstatistical |\n\nThe trap is the random number generator. It is the most visible sign of rigor, so it is tempting to call the sample statistical on sight. Check the evaluation before naming the sample.",
-      "followups": [
-        "Does a statistical sample give better evidence?",
-        "What does statistical sampling cost the auditor?",
-        "Can systematic selection support a statistical sample?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

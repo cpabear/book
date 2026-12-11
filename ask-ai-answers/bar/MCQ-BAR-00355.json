@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00355.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Differences ignore equal additions; ratios drift toward 1.0.\n\n| Measure | Add the same amount to both sides |\n|---|---|\n| Working capital (CA - CL) | No change |\n| Current ratio (CA ÷ CL) | Moves toward 1.0: down if above, up if below |\n\nTry it with small numbers: 3 ÷ 2 = 1.5, and adding 2 to each gives 5 ÷ 4 = 1.25. Down, just as Grizzly's 1.50 goes to 1.33.\n\nThe trap is assuming the two measures move together. Borrowing short term to hold cash changes the ratio but not the difference, and here the ratio falls even though the cash reserve makes Grizzly safer.",
-      "followups": [
-        "What if the current ratio were 0.80 before the draw?",
-        "Does paying payables with cash change working capital?",
-        "How does working capital management relate to liquidity risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

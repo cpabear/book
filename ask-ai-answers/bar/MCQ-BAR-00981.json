@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00981.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split once on each side. In the financial summary's statement of net position:\n\n| Total | Split into |\n|---|---|\n| Assets | Capital assets and other assets |\n| Liabilities | Long-term liabilities and other liabilities |\n\nEach pair is \"long-lived, then everything else.\"\n\nThe trap is any split by fund or by type of debt. The summary is government-wide, so fund splits do not fit, and it is condensed, so the breakdown of bonds, leases, and SBITAs waits for the long-term financing section and the notes.",
-      "followups": [
-        "Where do major fund balances get discussed?",
-        "Does the summary compare more than two years?",
-        "What does the overview section of MD&A explain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

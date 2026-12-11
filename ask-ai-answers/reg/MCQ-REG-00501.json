@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00501.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Look through the LLC. For a single-member LLC with no election, ask one question: where would this go if Ursa did it in her own name?\n\n| If the owner herself... | She reports on | SE tax? |\n|---|---|---|\n| Ran a business | Schedule C | Yes |\n| Rented out a building | Schedule E, Part I | No |\n\nA landlord's rents go on Schedule E and are not self-employment income, so the LLC wrapper changes nothing.\n\nThe trap is letting the word \"LLC\" pick the form. It pulls toward Schedule C (because single-member LLCs usually show up there), Form 1065, or Form 1120. None applies: a disregarded entity files nothing, and the activity, not the entity, decides the schedule.",
-      "followups": [
-        "Which schedule takes ordinary income from a K-1?",
-        "Do rents ever count as self-employment income?",
-        "How many members make an LLC a partnership?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01106.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run a three-question checklist for AU-C 930:\n\n1. Were last year's statements audited, by anyone?\n2. Is this firm engaged to audit the current year, or did it audit last year with no successor yet in place?\n3. Does the interim information use the same framework?\n\nThree yeses mean AU-C 930, and every review gives limited assurance.\n\nThe trap is the change of auditors. Because Honeycomb & Hollow did not audit Year 1, the SSARSs look right, but question 1 asks only whether last year was audited, not by whom. A predecessor's audit counts.",
-      "followups": [
-        "When does a CPA review interim statements under the SSARSs?",
-        "What does limited assurance mean in the report's wording?",
-        "Does the lender's request matter to the standards?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

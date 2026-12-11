@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00490.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Compare readers where the lines cross, not where the vendor parked them.\n\nPicture the two error rates as lines on a slider. Slide toward strict and false acceptances fall while false rejections climb; slide toward loose and the reverse. Every reader has one point where the lines cross, and the lower that crossing, the better the reader.\n\n- **FAR:** the wrong person gets in.\n- **FRR:** the right person is kept out.\n- **CER:** where the two meet. Lowest wins.\n\nThe trap is the factory-setting columns. Reader W's 0.5% FAR and Reader Y's 0.4% FRR look like winners, but each was bought by giving up the other error.",
-      "followups": [
-        "Can Bear lower both error rates at once?",
-        "What does a high FAR mean for security?",
-        "Why does the CER ignore the factory settings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

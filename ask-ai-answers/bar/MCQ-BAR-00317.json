@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00317.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A call holder wants the stock high and the price to pay for it low. Sort the inputs by whether they take something from the holder:\n\n- **Takers (lower a call's value):** a higher exercise price, which means more cash to exercise, and higher dividends, which drain value out of a share the holder does not yet own.\n- **Givers (raise a call's value):** a higher stock price, more time, higher volatility, and a higher risk-free rate.\n\nTwo takers, four givers. Learn the two takers and the rest follow.\n\nThe trap is volatility. It sounds like risk, and risk sounds bad, but an option holder keeps the upside and loses no more than the premium, so more swing means more value.",
-      "followups": [
-        "Does volatility help a put as well?",
-        "How do dividends affect a put's value?",
-        "Which inputs change only the option's time value?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

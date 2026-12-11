@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00208.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an inner join as a handshake: a row appears only if both sides show up. An invoice with no lines has no one to shake hands with, so it never enters the room, and `HAVING` cannot flag what never arrived.\n\nTwo checks, two jobs:\n\n- **The reconciliation, an inner join:** finds invoices whose lines total the wrong amount, such as 802.\n- **The no-lines test, a left join with `WHERE l.InvoiceID IS NULL`:** finds invoices with no lines at all, such as 803.\n\nThe trap is \"Invoices 802 and 803.\" Invoice 803 really is wrong, so it feels like it belongs in the result, but this query cannot return it. Read the join type before predicting the output.",
-      "followups": [
-        "What does HAVING do here that WHERE could not?",
-        "Why does invoice 801 drop out of the result?",
-        "Should the no-lines test run whenever the reconciliation does?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

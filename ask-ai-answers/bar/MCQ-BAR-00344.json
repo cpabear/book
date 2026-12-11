@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00344.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Strengths and weaknesses are what Panda sees in the mirror. Opportunities and threats are what it sees out the window.\n\nTurnover among Panda's own warehouse staff is in the mirror. A recession, a rival's prices, and tariffs are out the window, however much they hurt.\n\nThe trap is that every choice is bad news, so they all feel like weaknesses. \"Bad\" only narrows the field to weaknesses and threats. The source, inside Panda or outside it, decides which.",
-      "followups": [
-        "Is aging equipment a weakness or a threat?",
-        "How would Panda counter a threat with a strength?",
-        "What is a WT strategy in a TOWS matrix?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

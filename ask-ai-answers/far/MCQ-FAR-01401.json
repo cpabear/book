@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01401.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"self-supporting\": an enterprise fund is required when the activity is set up to pay its own way, capital costs included. Any one of three signs is enough:\n\n- **Revenue debt:** debt secured solely by the activity's net revenues\n- **Required by law:** law or regulation requires cost recovery through fees\n- **Pricing policy:** fees set to recover all costs, capital costs included\n\nThe common mistake is treating the three as a checklist that must all be met. Bear City's center fails the first two, since its bonds are general obligations and no law applies, but its pricing policy alone requires an enterprise fund.",
-      "followups": [
-        "Does a fee covering half the costs require an enterprise fund?",
-        "Which proprietary fund serves other departments?",
-        "What does SE stand for in the mnemonic?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

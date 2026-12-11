@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00888.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The later date travels only as far as the work did.\n\n- Work on the new note only: the later date goes on that note only. That is dual dating.\n- Subsequent events procedures extended to the later date: the whole report can take the later date.\n- Release or delivery: never a report date.\n\nA picture that helps: the report date is a fence marking where the auditor's search for subsequent events stops. Dual dating opens a narrow gate for one note; redating moves the whole fence, which takes more work.\n\nThe trap is redating the whole report to March 12. It looks tidy, but it claims the auditor searched for all subsequent events through March 12, and it did not.",
-      "followups": [
-        "What if the fire were found before March 6?",
-        "How would the report read if fully redated?",
-        "What does the report date tell readers about the audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

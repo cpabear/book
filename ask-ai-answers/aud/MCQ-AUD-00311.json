@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00311.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a salesperson with a bonus target, and ask three questions, each owned by a different principle:\n\n- **Could they cheat, and how?** Principle 8, considering fraud, in risk assessment.\n- **What stops them?** Principle 10, in control activities.\n- **Is the stopper still working?** Principle 16, in monitoring.\n\nBear's management is at the first question, so the answer is considering the potential for fraud.\n\nThe trap is integrity and ethical values. Fraud sounds like an ethics topic, so Principle 1 is tempting. But Principle 1 sets the standards of conduct for everyone; Principle 8 is the specific analysis of where and how fraud could happen.",
-      "followups": [
-        "How many principles does risk assessment have?",
-        "Could Bear share this risk instead of reducing it?",
-        "Which control environment principle covers incentives and discipline?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00918.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions in order: in a trust, and what kind?\n\n- **No trust:** custodial fund, whatever the activity.\n- **Trust, for employee benefits:** pension or OPEB trust fund.\n- **Trust, the outside share of the government's own investment pool:** investment trust fund.\n- **Trust, anything else held for others:** private-purpose trust fund.\n\nThe name helps here: an investment pool's external share goes in the fund with \"investment\" in its name.\n\nThe trap is the private-purpose trust fund, which sounds like a catch-all for any trust. It catches only what the pension and investment trust funds have not already taken. The general fund choice is a reminder that only the outside participants' share is fiduciary.",
-      "followups": [
-        "Do custodial funds report net position too?",
-        "What makes the pool's trust agreement qualify?",
-        "What example fits a private-purpose trust fund?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

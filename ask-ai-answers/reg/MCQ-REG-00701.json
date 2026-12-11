@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00701.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order:\n\n1. **Is it income?** Always, for a partner. Partners are not employees, so premiums paid for their services are a guaranteed payment.\n2. **Where is it deducted?** That depends on whether a subsidized plan was available.\n\n\"Could join, can't take it above the line.\" If the partner could have joined a subsidized plan through his own employer or his spouse's, the self-employed health insurance deduction is gone for that month, whether or not he signed up. What is left is the itemized medical expense deduction, above the 7.5% of AGI floor.\n\nThe trap is the word \"declined.\" Jordan turned down Bear Co.'s plan, which makes it look as if he had no other coverage. Eligibility, not enrollment, is what blocks the deduction.",
-      "followups": [
-        "What if the spouse's plan were available only January through June?",
-        "What does the 7.5% floor mean for Jordan's deduction?",
-        "Does Kodiak deduct the $8,000 of premiums?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

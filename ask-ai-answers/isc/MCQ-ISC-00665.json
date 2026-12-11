@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00665.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who made the ruler.\n\n- **SOC 1®:** management writes its own control objectives, so the service auditor checks the ruler before measuring with it. That is the \"reasonable in the circumstances\" matter.\n- **SOC 2®:** the AICPA made the ruler (the Trust Services Criteria), so the service auditor only measures.\n\nThe other three matters (controls implemented, CUECs and CSOCs described, subservice organizations described) are about the description, not the ruler, so they show up in both frameworks, as DC5, DC6, and DC7.\n\nThe trap is that the CUEC and subservice choices are worded in SOC 1® language and sound specific to it. Match each to its DC criterion, and only the control objectives are left over.",
-      "followups": [
-        "What would make Bear Co.'s control objectives incomplete?",
-        "Which Trust Services Criteria apply in a SOC 2® examination?",
-        "Why must a SOC 2® description present only implemented controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

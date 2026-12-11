@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00698.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Concentration is about dependence, not doubt.\n\n- **Doubt** (will Cub pay?) is a valuation question, answered by Cub's January payment, and it decides the allowance.\n- **Dependence** (how much rides on Cub?) is a disclosure question, answered by the 65% share at year-end, and it decides the note.\n\nA customer can be perfectly good and still too big a share to leave unmentioned.\n\nThe trap is letting good news on one question settle the other. Cub's payment proves the balance was collectible, which makes \"no disclosure\" tempting, but it does nothing to change how concentrated the receivables were on December 31.",
-      "followups": [
-        "Does a concentration ever require an allowance?",
-        "Is a major customer ever a related party?",
-        "Would the answer change if Cub hadn't paid?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

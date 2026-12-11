@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00261.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two habits for any string test:\n\n1. **Each function does only what it says.** `REPLACE(TaxID, '-', '')` removes dashes. A space, a letter, or a slash stays and is counted.\n2. **NULL in, NULL out.** `LENGTH(REPLACE(NULL, ...))` is NULL, and NULL `<> 9` is unknown, so the row is dropped.\n\nThis question sets both traps. Fjord Tools' space survives the `REPLACE`, so its number is 10 characters long and is caught. Cub Consulting's missing TIN turns the whole test unknown, so it is never reported. A test for malformed numbers needs `OR TaxID IS NULL` to report the missing ones too.",
-      "followups": [
-        "Does NULL in, NULL out apply to UPPER and TRIM?",
-        "Which other queries in the chapter miss NULLs?",
-        "How would I find TINs containing letters?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

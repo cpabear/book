@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00130.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**NULL is a question mark.** Ask \"is ? different from East?\" and the honest answer is \"don't know\". `WHERE` keeps only rows that answer \"yes\", so every \"don't know\" is thrown out.\n\nTwo rules follow:\n\n- No comparison catches a question mark: `= NULL` and `<> NULL` are unknown too.\n- Only `IS NULL` (or `IS NOT NULL`) asks the right question.\n\nThe trap is the choice that says they are listed because NULL differs from 'East'. It feels logical, since a missing region is certainly not recorded as East, but SQL does not treat it that way.",
-      "followups": [
-        "How would the query keep the 40 customers?",
-        "Does the query raise an error when it meets NULL?",
-        "Can a primary key contain NULL?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

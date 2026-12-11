@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00097.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Design is the recipe; operation is what came out of the kitchen.\n\nReading the recipe (the policy) tells you whether the dish could be good. To know whether it was, you taste plates that were actually served (a sample of the year's emergency changes) and check them against the recipe (next-day testing and approval).\n\nTwo traps sit in the wrong choices:\n\n- **Right test, wrong population:** a sample of normal change tickets tastes a different dish.\n- **No test at all:** asking the managers is hearing the chef describe the dish.\n\nFor operation, sample from the population the policy governs, and inspect the evidence it requires.",
-      "followups": [
-        "Why isn't inquiry enough evidence on its own?",
-        "How would a walkthrough differ from this sample?",
-        "What population would test normal change approvals?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

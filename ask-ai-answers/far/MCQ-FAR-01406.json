@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01406.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **say what it is, then name the basis.** A special purpose title describes the contents in plain words and ends with the basis in parentheses, so it can never pass for a GAAP statement.\n\n| Suggests GAAP, so avoid | Fits Grizzly |\n|---|---|\n| Balance sheet, statement of financial position | Statement of assets, liabilities, and equity (income tax basis) |\n| Income statement | Statement of revenues and expenses (income tax basis) |\n\nThen match the basis: cash basis titles talk about cash transactions, regulatory titles about admitted assets and surplus, and income tax basis titles name the income tax basis. Grizzly's title passes both tests.",
-      "followups": [
-        "What titles does the cash basis use?",
-        "Where must the basis of accounting be described?",
-        "Which statements are required on the income tax basis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

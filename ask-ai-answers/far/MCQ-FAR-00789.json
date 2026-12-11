@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00789.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Permanent fund: the principal is permanent, and the benefit stays home.**\n\n| Only earnings may be spent, and they benefit... | Fund |\n|---|---|\n| The government's own programs (library, cemetery) | Permanent fund (governmental) |\n| Outsiders (scholarships for individual students) | Private-purpose trust fund (fiduciary) |\n\nThe trap in this question is the gift agreement. A resident's gift with conditions sounds like a trust held for someone else, which points to a private-purpose trust fund. But the library is Bear City's own program, so nothing is held for outsiders, and the endowment stays in the governmental funds as a permanent fund.",
-      "followups": [
-        "How is a special revenue fund different from a permanent fund?",
-        "Are permanent funds reported in governmental activities?",
-        "Which fund holds a trust for employees' retirement benefits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

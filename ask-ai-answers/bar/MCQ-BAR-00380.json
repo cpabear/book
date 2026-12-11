@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00380.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"steady sales, steady bank.\" The aggressive strategy removes two cushions at once, safety stock and long-term financing, and a company can do without them only when nothing is likely to hit them.\n\n- Steady sales protect against stockouts once safety stock is thin.\n- A steady bank protects against refusals once permanent needs ride on 90-day notes.\n\nAnything that shakes either one points back toward matching or conservative, and so does anything that makes a low current ratio or costly short-term debt a problem: volatile sales, a weak balance sheet, a tight covenant, an inverted yield curve.\n\nThe quiet trap is the inverted yield curve. It sounds technical, but it simply removes the strategy's reward.",
-      "followups": [
-        "Which strategy suits volatile sales?",
-        "What happens if the bank refuses to renew the notes?",
-        "How does a covenant relate to the current ratio?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00170.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of any transfer an insolvent debtor made: **\"Did it get fair value?\"** and **\"Was it within two years?\"** A no and a yes mean the trustee can recover it as a fraudulent transfer.\n\nKeep it apart from its neighbor:\n\n- A **preference** pays a **creditor** on an old debt, ahead of the others: 90 days back, or a year for insiders.\n- A **fraudulent transfer** gives property away for **too little**, or to cheat creditors: 2 years back.\n\nThe trap here is the supplier payment. It looks like money leaving an insolvent company, but paying a real debt is value, so it is at most a preference question, and 5 months is too long ago for an unrelated supplier.",
-      "followups": [
-        "What if the nephew had paid full price for the truck?",
-        "Does a fraudulent transfer always require intent to defraud?",
-        "What if the gift came 23 months before filing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

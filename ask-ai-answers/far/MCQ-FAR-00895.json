@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00895.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the credit. The adjustment always moves the amount from where Polar put it to where it belongs at year-end:\n\n- Credited **unearned revenue**: move what was **earned** to revenue.\n- Credited **revenue**: move what is still **unearned** back to the liability.\n\nA missed adjustment leaves the misstatement exactly where the credit went. Polar's credit went to revenue, so revenue and net income are too high, and the liability that should hold the unearned $12,000 is too low.\n\nThe trap is \"Overstated; understated,\" the answer for the usual recording. Always check how the cash was first recorded before deciding the direction.",
-      "followups": [
-        "Which accounts should the adjusting entry touch?",
-        "How does a missed accrual compare with this?",
-        "What if Polar had earned three of the six months?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

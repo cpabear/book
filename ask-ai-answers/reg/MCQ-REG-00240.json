@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00240.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"As is\" talks about quality, not ownership.\n\n| What \"as is\" says | What it does not say |\n|---|---|\n| \"The goods may have defects\" | \"The goods may not be mine\" |\n\nThen knock out the three excuses this question offers:\n\n- **\"As is\"** disclaims merchantability and fitness, not title.\n- **Good faith** does not matter: an innocent seller still breaches.\n- **Not a merchant** does not matter: only the infringement warranty needs one.\n\nThe trap is stacking those excuses until one feels like it must work. None does, because every seller promises the thing is its to sell.",
-      "followups": [
-        "Which warranties does every seller give?",
-        "How is a thief's buyer different from a buyer with voidable title?",
-        "What remedy does Kodiak have against Grizzly?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

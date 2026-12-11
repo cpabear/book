@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00845.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the disclosures as \"face, rec, and the left-outs\":\n\n| Disclosure | What it is |\n|---|---|\n| Face | Basic and diluted EPS for continuing operations and net income on the income statement |\n| Rec | A reconciliation of basic and diluted numerators and denominators |\n| Left-outs | A description of potentially dilutive securities excluded as antidilutive |\n\nThe trap in this question is the recomputed EPS. It sounds thorough, but diluted EPS never includes antidilutive securities, in the figure or in a second version of it. The disclosure describes the securities; it does not run the numbers with them.",
-      "followups": [
-        "What is the control number for antidilution?",
-        "Why are antidilutive securities excluded from diluted EPS?",
-        "Are basic and diluted EPS given equal prominence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

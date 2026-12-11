@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00520.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short formula: significant risk + substantive only = tests of details.\n\nAnalytical procedures can join the team, but they cannot play alone. And no amount of precision changes that, which is the trap in the first choice: it sounds rigorous, and for an ordinary low-risk account a precise analytical procedure can be enough. A significant risk with no control testing is not an ordinary account.\n\nThe PCAOB drops the \"substantive only\" condition: an issuer's auditor needs tests of details for every significant risk, controls or not.",
-      "followups": [
-        "Should the bill-and-hold tests be done near year-end?",
-        "Can analytics alone serve a low-risk revenue assertion?",
-        "What makes an analytical expectation precise?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

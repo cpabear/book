@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00670.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fair value is a snapshot taken on December 31. What happens to the market in February is a new picture, not a correction of the old one.\n\n- **Measure** with the conditions at the balance sheet date: $5,000,000 stays.\n- **Disclose,** if significant, a decline that arises after year-end but before the report date.\n\nThe traps sit on either side. Remeasuring at $3,500,000 treats a new condition as if it had existed at year-end, and qualifying the opinion treats a correct year-end value as unreliable. Doing nothing ignores that the auditor's subsequent events work runs to the report date.",
-      "followups": [
-        "Why does the report date matter for the decline?",
-        "What evidence supported the December 31 value here?",
-        "Is the auditor responsible for predicting market moves?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

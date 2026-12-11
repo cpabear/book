@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01076.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run every item through two gates:\n\n1. **Is it inside the annual report?** If not, stop. A press release issued on its own is out, however closely it tracks the statements.\n2. **Is it something the auditor neither audits nor reports on?** The statements and notes are audited, and supplementary schedules the auditor reports on belong to AU-C 725, so they stop here.\n\nTwo yeses make other information. The operating statistics are the only choice that clears both gates.\n\nThe trap is the press release. It discusses the same results and feels like part of the year-end package, but where it is issued, not what it says, decides the question.",
-      "followups": [
-        "Is the CEO's letter in the annual report other information?",
-        "What are the auditor's duties for the operating statistics?",
-        "How does AU-C 725 differ from AU-C 720?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

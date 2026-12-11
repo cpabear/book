@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00210.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rows can say no, but never yes.\n\nOne pair of rows that disagree is enough to kill a dependency: same carrier, C1, different drivers, D7 and D8. No number of rows that agree can prove one, because the next row might break the pattern.\n\nThe trap is the weight pattern. Both 1,200-pound shipments went by C1, and with only four rows that looks like a rule. It is a coincidence the rows cannot rule out. The question asks which dependency the rows disprove, so look for the conflict, not the pattern.",
-      "followups": [
-        "Which source rules a dependency in?",
-        "Do the name fields create a 3NF problem here?",
-        "What single row would disprove DriverID determining DriverName?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

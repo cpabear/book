@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00532.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the dog that did not bark. A change that should have happened and did not is as suspicious as one that should not have happened and did. Commissions are tied to sales; when sales jump and commissions stay put, the silence is the clue.\n\nThen the order of work, in three words: **ask, prove, test.** Ask management, prove the answer with evidence, and run other procedures if the proof is not there. Do not skip to the end by booking an adjustment.\n\nThe trap is the $30,000 threshold. The $2,000 change passes it, which feels like permission to accept. But passing a trend comparison does not settle a relationship that is plainly off.",
-      "followups": [
-        "Would an expectation built from sales be more precise?",
-        "Can the auditor accept management's explanation without evidence?",
-        "What if Bear had changed its commission plan in Year 2?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00582.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A confirmation is graded invoice by invoice, not pass or fail. Each invoice the customer confirmed is supported; each one it left blank is simply unsupported, neither right nor wrong.\n\nSo the reply splits: $60,000 confirmed and done, $35,000 still open and needing follow-up and alternative procedures.\n\nThe trap runs in two directions. \"Most of it was confirmed\" rounds the reply up to a pass, and \"it didn't confirm everything\" rounds it down to a nonresponse or an adjustment. Both mistakes treat a split reply as a single verdict.",
-      "followups": [
-        "Is an unconfirmed amount ever treated as a misstatement?",
-        "How does the auditor follow up with the customer?",
-        "Would cash received in January cover the two invoices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

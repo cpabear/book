@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00563.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the information as a sealed envelope: it has to travel from the bank to the auditor without passing through the client's hands. Confirmation and direct access both keep the seal. Anything Polar downloads, forwards, or reconciles breaks it.\n\n| | AICPA, nonissuer (current rules) | PCAOB AS 2310, issuer |\n|---|---|---|\n| Cash held by third parties | No explicit requirement | Confirm or use direct access |\n| Low-risk exception | Only in the receivables presumption | None |\n\nThe trap is the low assessed risk in the stem. It invites the AICPA's receivables exception, which does not exist for an issuer's cash.",
-      "followups": [
-        "Why don't statements forwarded by the treasurer count?",
-        "What does a bank confirmation typically ask about?",
-        "Does the same rule apply to an issuer's receivables?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

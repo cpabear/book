@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00812.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Settlement-date accounting needs two \"barelys\": prices barely moved, and the asset mix barely changed. Miss either one, and the plan records the trades on the trade date.\n\nEverything else in a question like this is noise. The usual distractors are facts that sound technical but are not conditions:\n\n- How soon the trades settle (almost all settle within days).\n- How the custodian keeps its records.\n- Which fair value level the securities are in.\n\nThe trap in this question is the custodian. Custodians often report on the settlement date, and it is tempting to think the plan may simply follow them. It may not: the plan adjusts to the trade date unless both \"barelys\" hold.",
-      "followups": [
-        "What does a purchase just before year-end add to liabilities?",
-        "Is trade-date accounting the same for both kinds of plan?",
-        "What if the trades were large but prices were stable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

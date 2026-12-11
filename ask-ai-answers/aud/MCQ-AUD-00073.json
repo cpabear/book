@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00073.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When the SEC's list runs out, picture one person: a reasonable investor who knows every fact. Would that investor believe the auditor can still be objective and impartial? If not, the auditor is not independent.\n\nKeep the two frameworks apart by their starting points:\n\n- **AICPA:** threats and safeguards, reduced to an acceptable level.\n- **SEC:** a list of prohibitions, then the reasonable investor for everything else.\n\nThe trap is \"unlisted means allowed.\" The list is not the whole rule; the general standard catches what it leaves out.",
-      "followups": [
-        "Which principle does serving as an expert witness violate?",
-        "Why doesn't the SEC rely on safeguards?",
-        "How does the SEC approach nonaudit services differently?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

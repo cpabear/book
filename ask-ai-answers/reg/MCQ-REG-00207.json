@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00207.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "\"Own work, own watch.\" Those are the two things an LLP partner answers for personally: the partner's own negligence, and the partner's own careless supervision of others. Everyone else's mistakes stop at the firm's assets.\n\n| Person | What he or she did | Personally liable? |\n|---|---|---|\n| Dee | The negligent audit (own work) | Yes |\n| Bo | Careless review of Dee's work (own watch) | Yes |\n| Ann and Cy | Nothing | No |\n\nThe contrast to keep straight is a general partnership, where every partner is jointly and severally liable for the firm's obligations, at fault or not. LLP registration removes the \"everyone pays\" part, not the \"the wrongdoer pays\" part.\n\nThe trap here is treating careless supervision as someone else's negligence. It is the supervising partner's own, so Bo is not shielded.",
-      "followups": [
-        "What if no partner had supervised Dee?",
-        "Does an LLP have to file with the state?",
-        "What if a partner commits malpractice entirely alone?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

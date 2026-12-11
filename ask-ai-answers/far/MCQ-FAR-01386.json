@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01386.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember **\"barrier plus a way back\"**: a condition needs a barrier and a way back for the donor, either a right of return or a right of release. Miss either half and the promise is unconditional.\n\n| Term in the letter | Label | Revenue recognized | Class |\n|---|---|---|---|\n| Achieve something by a date, or return the money | Condition | When it is achieved | Follows any restriction |\n| Spend it on a stated purpose | Restriction | Now | With donor restrictions |\n| Board sets it aside | Designation | Now | Without donor restrictions |\n\nFor Bruin, only \"open a reading center by June 30, Year 2, or return the advance\" has both halves, so the $40,000 waits as a refundable advance.",
-      "followups": [
-        "Is a matching-gift requirement a barrier?",
-        "When does the refundable advance become revenue?",
-        "Does meeting the condition decide the class of the revenue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

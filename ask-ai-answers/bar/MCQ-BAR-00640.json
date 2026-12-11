@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00640.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A VIE fact pattern has a recognizable shape: thin equity, plus one party that supplies both the money and the management. Find that party, and it consolidates.\n\nA quick three-question check:\n\n1. Thin equity (4% here)? Then it is a VIE.\n2. Who decides what matters most (buying and leasing equipment)? Polar.\n3. Who is exposed to significant losses (equity plus a subordinated loan)? Polar.\n\nWhen the last two answers name the same party, that party consolidates 100% of the VIE.\n\nThe trap is the 25%, which pulls toward the equity method, and the 75% investor, who looks like the natural parent. In a VIE, stake size does not decide it: a quarter owner who runs the entity and lends it money outranks a three-quarter owner with no say.",
-      "followups": [
-        "What if Cub's equity were 15% of its assets?",
-        "Can the primary beneficiary hold no equity at all?",
-        "What does the 75% investor report about Cub?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

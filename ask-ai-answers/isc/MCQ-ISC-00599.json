@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00599.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pick the firm before the fire.\n\nTwo policy terms have to be in the plan before an incident, because no one reads the policy during one:\n\n| Policy term | Where it goes in the plan |\n|---|---|\n| Use the insurer's approved firms and lawyers | Outside specialists, arranged in advance |\n| Notify the insurer promptly | Escalation, with executives and legal counsel |\n\nThe trap is reapproval. It sounds like governance, and it is good practice, but stamping the plan again does not add what the plan is missing. A plan fixes a problem only by changing what people do.",
-      "followups": [
-        "What did the Polar Inc. claim denial in the chapter involve?",
-        "Are notification vendors also often insurer-approved?",
-        "Does paying premiums on time protect coverage?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

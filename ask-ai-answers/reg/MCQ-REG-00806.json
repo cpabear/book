@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00806.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three of the choices make the message go away. Only one makes the error go away.\n\n| Response | The message | The error |\n|---|---|---|\n| Plug Schedule M-1, override line 18, or suppress | Gone | Still in the return |\n| Trace the $7,000 and fix its input | Gone | Fixed |\n\nA short way to hold it: **the message is the smoke, and the $7,000 is the trail to the fire.** Follow the amount back to the trial balance or source document, reclassify the item, and rerun the checks.\n\nThe trap is that each wrong choice sounds efficient and produces a clean-looking return. A difference that size is evidence; throwing it away throws away the clue.",
-      "followups": [
-        "Which nondeductible items most often cause an M-1 difference?",
-        "Can a clean reconciliation still hide a misclassification?",
-        "Why is plugging Schedule M-1 never acceptable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

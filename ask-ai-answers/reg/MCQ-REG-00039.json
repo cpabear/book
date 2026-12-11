@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00039.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Licensed here, answer here. Work there, answer there.\"\n\nA CPA practicing under mobility carries two boards with her:\n\n- **Home board (State A):** it issued the license, so it can act on her conduct anywhere, up to revocation.\n- **Host board (State B):** she consented to its jurisdiction by practicing there, so it can act on her privilege to practice in State B.\n\nThe trap is choosing one board. \"Only State A\" forgets the consent that comes with mobility, and \"only State B\" forgets that a home board follows its licensee across state lines. The AICPA is a distractor here, as it is whenever a license is at stake.",
-      "followups": [
-        "What does individual-based mobility mean?",
-        "Would State B discipline count against Priya in State A?",
-        "Does mobility work in the state where Priya's office is?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

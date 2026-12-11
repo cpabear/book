@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00819.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as one equation:\n\n**Basis = capital + debt.**\n\nCapital is the partner's own stake in tax dollars; basis is that stake plus her share of what the partnership owes. For Sarah, -$30,000 + $75,000 = $45,000.\n\nThe trap is that every choice sounds like something that could separate the two figures. Test each by asking whether it moves capital and basis together. Tax-exempt income, distributions, and contributed property (at adjusted basis) all do. Only the debt share sits on one side, which is also why capital can be negative while basis cannot.",
-      "followups": [
-        "What usually causes a negative tax capital account?",
-        "Do distributions reduce outside basis and capital equally?",
-        "How does a reviewer check item L against outside basis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

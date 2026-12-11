@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01165.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A review knows what is wrong, so it says so.** The review conclusion has three settings, unmodified, qualified, and adverse, and no disclaimer:\n\n| Uncorrected departure | Review conclusion |\n|---|---|\n| Material, not pervasive | Qualified |\n| Material and pervasive | Adverse |\n\nMissing evidence does not lead to a disclaimer either; it leads to no review report at all.\n\nThe trap is the separate-paragraph choice. That is how a compilation discloses a departure, because a compilation report has no conclusion to modify. A review does have one, so the departure changes it.",
-      "followups": [
-        "What if Panda's management corrected the statements?",
-        "How does a preparation engagement handle a departure?",
-        "Does a review report describe the departure's effects?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

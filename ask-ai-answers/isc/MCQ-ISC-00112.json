@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00112.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tests check what code **should** do; reviewers read what it **does**.\n\n| Control | What it can see |\n|---|---|\n| Testing (all levels) | Whether outputs match the requirements |\n| Independent code review | Every line, including ones no requirement mentions |\n\nHidden extra logic is invisible to the first and plain to the second.\n\nThe trap is the long list of passed tests and the business owner's sign-off. They make the change look thoroughly checked, which is exactly the point: everything that checks outputs passed, because the fraud was built not to disturb the outputs anyone was checking.",
-      "followups": [
-        "Can monitoring ever catch this kind of fraud?",
-        "Why must the reviewer be someone other than the programmer?",
-        "What does an acceptance criterion look like?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

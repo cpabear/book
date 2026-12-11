@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00253.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the join word as pointing at the table it protects. `LEFT` protects the table to its left, and `RIGHT` the table to its right. To rewrite a right join as a left join, move the protected table to the front and flip the word:\n\n`Invoices RIGHT JOIN Customers` returns the same rows as `Customers LEFT JOIN Invoices`. Both protect Customers.\n\nThe trap is flipping only the word. `Invoices LEFT JOIN Customers` now protects Invoices, so orphan invoice 5007 comes in and Sun Bear Sporting falls out, even though it still returns 8 rows. Swap the tables and the word together.",
-      "followups": [
-        "Which table does a full outer join protect?",
-        "How would I list customers with no invoices?",
-        "Why does the row count hide the difference here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

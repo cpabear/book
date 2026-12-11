@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00360.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the three tests as a ladder you climb only when a rung breaks: **Majority, Principal, Least**.\n\n1. **Majority interest:** is there a same-year group with more than 50%? Exactly 50% is not enough.\n2. **Principal partners:** do all the 5% partners share one year? Partners under 5% are ignored.\n3. **Least aggregate deferral:** only if both rungs break.\n\nTwo traps sit in this question. Polar and Panda's 50% looks like a majority and is not, so the right year comes from the second test, not the first. And the 46 calendar-year individuals look like the crowd that should decide, but every test weighs interests, not heads.",
-      "followups": [
-        "What if Polar owned 26% and Panda 25%?",
-        "Do partners under 5% ever affect the required year?",
-        "What if Polar and Panda had different years?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

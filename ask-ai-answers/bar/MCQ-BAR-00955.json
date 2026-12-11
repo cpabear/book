@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00955.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Policy in the notes, proof in RSI.**\n\nThe note says the county elected the modified approach. The proof that the bridges are being kept up, three condition assessments and five years of estimated versus actual preservation costs, is RSI, after the notes.\n\nA count to remember: **three** assessments, **five** years of costs, **zero** depreciation.\n\nThe trap is the capital asset note. The bridges are capital assets, so their condition data seems to belong with them. But the note gives balances; the evidence about condition is RSI, outside the basic statements.",
-      "followups": [
-        "Where is the bridge network's balance reported?",
-        "Is the election itself disclosed in RSI too?",
-        "What other schedules are RSI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

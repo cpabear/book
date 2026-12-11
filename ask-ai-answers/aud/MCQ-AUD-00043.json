@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00043.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "You cannot memo your way out of a blind spot. If a bias is unconscious, the auditor will not catch it by trying harder; someone or something outside the auditor's head has to.\n\n| Response | Changes the process? |\n|---|---|\n| Reminder or pledge | No |\n| Same people, more evidence | No |\n| A challenger, a reviewer, explicit criteria | Yes |\n\nTo name the bias, look for the giveaway phrase: \"started from the prior year's figure and adjusted too little.\" That is anchoring every time.",
-      "followups": [
-        "Can brainstorming sessions reduce anchoring bias?",
-        "Is overconfidence also countered by structure?",
-        "What is the difference between anchoring and availability bias?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

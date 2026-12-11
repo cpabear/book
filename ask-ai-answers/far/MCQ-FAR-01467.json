@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01467.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Receipt first counts twice; check first counts never.\"** If the receipt is recorded before year-end and the check after, the cash is in both accounts and total cash is overstated. If the check is recorded first and the receipt after, the cash is in neither and total cash is understated.\n\nEither way, fix the side recorded late. Grizzly recorded the deposit on the day it was made, December 31, so the payroll account is right. The check was recorded late, so the operating account, and total cash, are overstated by $30,000.",
-      "followups": [
-        "Which reconciliation lists the transfer as an outstanding check?",
-        "Which account does Grizzly correct, and when?",
-        "Does the bank's credit date decide when to record a deposit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01006.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Free from error judges the process, not the outcome.\n\n| Component | Test |\n|---|---|\n| Complete | Is everything a user needs included? |\n| Neutral | Was it chosen and presented without bias? |\n| Free from error | Was it labeled an estimate, with the process applied without error? |\n\nA gap that appears only with hindsight, like Panda's $60,000 estimate against $66,000 of actual claims, fails none of these tests. Bias would fail neutrality, and a mistake in applying the method would fail freedom from error.",
-      "followups": [
-        "What would make Panda's estimate not neutral?",
-        "What are the two fundamental qualitative characteristics?",
-        "How does materiality relate to relevance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

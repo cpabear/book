@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00098.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the fire alarm box behind glass. It is always there, but to use it someone has to break the glass, and everyone knows it was broken. That is the break-glass account: access that exists only when an emergency calls for it, and leaves a record every time.\n\nGrizzly's developers have a key to the building instead. Keys do not leave a trace and do not wait for a fire.\n\nThe trap is the choices that tighten approvals or timing. They polish the paperwork for changes recorded as emergencies, but the weakness is the standing access that lets developers skip the paperwork entirely.",
-      "followups": [
-        "Is standing developer access ever acceptable?",
-        "What is another name for a break-glass account?",
-        "What should the after-the-fact review confirm?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00581.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Inside job, HR's job.\n\nWhen the person behind an incident works for the entity, someone has to handle the employment side: records, interviews, and discipline. That is human resources, working alongside legal counsel.\n\nKeep the other add-on roles tied to their own triggers: communications when people must be told, executives when a major business decision is needed, forensic specialists when the team needs evidence work it cannot do itself.\n\nThe trap here is forensic specialists, since a leak investigation sounds like forensics. But the analysts already found the evidence in the logs. The new fact is who did it.",
-      "followups": [
-        "Which roles stay on the team once HR joins?",
-        "Which role advises on evidence preservation?",
-        "Who holds overall authority during the incident?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

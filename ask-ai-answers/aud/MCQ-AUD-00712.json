@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00712.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask the party that knows. Each fact about these goods has its own best witness:\n\n| Fact | Best witness |\n|---|---|\n| How many goods are stored | The warehouse that holds them |\n| What has been pledged, and on what terms | The bank that holds the receipts |\n\nA pledge leaves ownership alone, so it never removes goods from inventory; it adds a disclosure.\n\nThe trap is the count at the warehouse. Observing a count is the right extra step when the custodian is related or the goods are a large part of total assets, but this warehouse is independent and reputable, and a count says nothing about a pledge.",
-      "followups": [
-        "When is a warehouse confirmation not enough by itself?",
-        "Why isn't a representation from Panda enough here?",
-        "Where in the statements does the pledge show up?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

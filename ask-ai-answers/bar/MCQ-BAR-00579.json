@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00579.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each activity: **is it making something new, or keeping something going?**\n\n| New (R&D) | Keeping it going (not R&D) |\n|---|---|\n| Molds, jigs, tools, or dies built around new technology | Routine design of the same tools |\n| Pilot plant too small for commercial production | Factory for an approved product |\n| Preproduction prototype | Seasonal change to an existing product |\n| Laboratory research | Troubleshooting the production line |\n\nThe trap is the word \"design.\" Three of the four choices involve design or engineering, which sounds like R&D. The test is not whether engineers are busy but whether the work aims at new technology. Only the molds with a new casting technology do.",
-      "followups": [
-        "Is quality control testing new or keeping it going?",
-        "Would modifying a pump for one customer be R&D?",
-        "Does a pilot plant count once it reaches commercial scale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

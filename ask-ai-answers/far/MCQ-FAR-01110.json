@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01110.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line up the three arrangements from least to most change on the balance sheet:\n\n- **Pledge:** \"all my receivables back the loan.\" Nothing moves; record the loan and disclose.\n- **Assignment:** \"these specific receivables back the loan.\" They move to Accounts receivable assigned; record the loan and disclose.\n- **Sale:** \"the receivables are yours now.\" Only if control passes; they leave the books, with a gain or loss.\n\nThe words \"in general\" in the stem point to a pledge, so Panda's receivables stay in accounts receivable, and the pledge goes in the notes.",
-      "followups": [
-        "What if Panda had assigned specific accounts instead?",
-        "Can a transfer with recourse still be a sale?",
-        "Does a pledge change the allowance for credit losses?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

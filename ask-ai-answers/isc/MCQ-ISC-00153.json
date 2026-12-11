@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00153.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture each invoice line wearing two badges. One says \"who I am\": the pair (InvoiceID, ProductID), the composite primary key. The other says \"who I belong to\": InvoiceID alone, pointing to its invoice. One field, two badges, no conflict.\n\nTo tell parent from child, ask which table holds the copy. The child holds a copy of the parent's key; the parent holds the original. InvoiceLines holds a copy of InvoiceID, so InvoiceLines is the child and Invoices the parent.\n\nThe trap is assuming a field can have only one role. Being part of a key identifies the record; being a foreign key links it somewhere else.",
-      "followups": [
-        "Does ProductID also play both roles?",
-        "Why must InvoiceID repeat in InvoiceLines?",
-        "Which tables are the parents of InvoiceLines?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

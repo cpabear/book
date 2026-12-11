@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01075.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Old errors go to old equity.\n\nA mistake that belongs to Year 1 is corrected through Year 1's results: restated prior periods or, with one year presented, opening retained earnings. It never passes through this year's income statement.\n\n| Where Polar put the $300,000 | Result |\n|---|---|\n| Opening retained earnings | Correct: Year 2 income is clean |\n| Year 2 cost of goods sold | Year 2 net income understated by $300,000: a misstatement |\n\nThe comforting fact in the stem is that the year-end balances are right. They are, but the income statement is not, and the income statement is part of what the opinion covers.",
-      "followups": [
-        "What if the auditor couldn't measure the opening error?",
-        "How does a two-year presentation change the correction?",
-        "Would a proper correction avoid the qualification entirely?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

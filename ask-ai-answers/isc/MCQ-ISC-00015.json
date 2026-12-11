@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00015.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Carved out of this report means covered by another report.**\n\nA SOC report can leave two kinds of gaps, and each has its own fix:\n\n| Gap | Fix |\n|---|---|\n| Scope: controls carved out of the report | The subservice organization's own SOC report |\n| Time: months after the report period ends | A bridge letter from the provider's management |\n\nKingfisher's gap is scope: the IaaS provider's controls were never in the SaaS report. So the fix is the IaaS provider's own report.\n\nThe trap is the unmodified opinion. It sounds like full assurance, but an opinion covers only what the report covers, and carved-out controls are outside it.",
-      "followups": [
-        "Who performs the complementary user entity controls?",
-        "Is the carve-out method common for cloud providers?",
-        "How did Bear Co. handle its payroll provider's carve-out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

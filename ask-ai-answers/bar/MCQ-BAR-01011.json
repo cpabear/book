@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01011.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each schedule to where its numbers come from:\n\n| Schedule | Comes from | Dated at |\n|---|---|---|\n| Proportionate share of the net pension liability | The plan | The plan's measurement date (up to a year earlier) |\n| Employer contributions | The employer | The employer's own fiscal year-end |\n\nMemory aid: \"The liability lags; the cash is current.\" The liability waits on the plan's measurement, while the contributions are the employer's own payments for the year just ended.\n\nThe trap is assuming both schedules share one date. Only the liability lags, so the two dates differ by a year, and the order in \"respectively\" matters: liability first, contributions second.",
-      "followups": [
-        "Which date does a single employer's rollforward use?",
-        "What if the measurement date matched the fiscal year-end?",
-        "Which ratio does the contributions schedule report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

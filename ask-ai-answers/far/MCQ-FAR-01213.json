@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01213.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every document: when did the thing happen? Not when the letter arrived.\n\n| Event happened | Evidence arrives | Year 1 treatment |\n|---|---|---|\n| Before year-end | Before issuance | Recognize |\n| After year-end | Before issuance | Disclose if material |\n\nThink of the paperwork as a late messenger. A fine assessed in February for November discharges is a late message about Year 1, so Bear accrues it. The injury, the fire, and the flood are fresh news about Year 2, so they stay out of the Year 1 amounts.",
-      "followups": [
-        "What if the statements were issued before the fine?",
-        "Does the same rule apply to gain contingencies?",
-        "How is a material event after year-end disclosed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

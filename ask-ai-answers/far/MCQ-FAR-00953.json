@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00953.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Invoice in hand, it is a payable. No invoice yet, it is an accrual.\n\n| Account | Holds | Agrees with |\n|---|---|---|\n| Accounts payable | Vendor invoices received and unpaid | The payables subledger |\n| Accrued liabilities | Wages, interest, goods received not invoiced | Its supporting schedule |\n\nWhen one item puts two reconciliations out by the same amount, look for a single entry in the wrong ledger account.\n\nThe trap is \"no entry, since both are current liabilities.\" The total is right, but each line on the balance sheet must agree with its own support, and here neither does.",
-      "followups": [
-        "Where do goods received but not invoiced belong?",
-        "How do I spot a miscoded invoice in a reconciliation?",
-        "What if the invoice arrived after year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

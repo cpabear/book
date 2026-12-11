@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01206.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Oral is fine once it is written down and confirmed. The officials speak, the auditors write it down, and the officials confirm the write-up before it goes into the report.\n\nThe word \"verify\" is what to remember. An unverified summary is the auditors' version of what was said; a verified one is the officials' view.\n\nThe trap is \"Issue the report stating that no comments were received.\" The finance director would not write anything, which can feel like a refusal, but a refusal means no comments at all. Spoken comments still count.",
-      "followups": [
-        "When does the report say the entity gave no comments?",
-        "What else does the GAGAS report include?",
-        "Why does GAGAS put the entity's side in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

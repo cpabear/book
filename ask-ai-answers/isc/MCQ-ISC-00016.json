@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00016.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the Type 2 report as a road that ends on June 30, with Panda's year-end six months farther on, across a river. The bridge letter is the bridge: it carries the provider's assurance over the months the report does not reach.\n\nTwo things to remember about it:\n\n- It comes from the provider's management, not the service auditor.\n- No one examines it, so it is weaker evidence, and Panda may add procedures of its own, such as reviewing incident notices.\n\nThe trap is the Type 1 report, which sounds like fresh assurance but looks at a single date, and June 30 is already covered.",
-      "followups": [
-        "What is another name for a bridge letter?",
-        "When should Panda look for the next Type 2 report?",
-        "Does Panda still perform the user entity controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

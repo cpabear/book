@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00059.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the shift as a gate with four locks, and the taxpayer needs every key:\n\n1. **Evidence:** credible evidence on the factual issue.\n2. **Proof:** the item's substantiation requirements met.\n3. **Paperwork and cooperation:** the required records kept, and every reasonable IRS request answered.\n4. **Size:** for an entity, net worth of no more than $7 million.\n\nOne missing key and the gate stays shut. Grizzly holds three keys but turned away the IRS's request to interview its controller, so the burden stays with Grizzly.\n\nThe trap is stopping at the first key that fits. Credible evidence and a small net worth each sound decisive, but neither works alone.",
-      "followups": [
-        "What if Grizzly had agreed to the interview?",
-        "What counts as a reasonable IRS request?",
-        "What happens if the burden does shift?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

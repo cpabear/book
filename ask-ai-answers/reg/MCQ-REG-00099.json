@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00099.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Apparent authority flows from the principal's mouth, not the agent's.**\n\nAsk \"what did Polar say or do to Kodiak?\" If the answer is nothing, there is no apparent authority, however convincing the agent was.\n\nCompare the chapter's example of a company that had always let its sales manager sign vendor contracts: there, the principal's own conduct created the belief. Here, every source of Kodiak's belief (the title, the card) came from Lee himself.\n\nThe trap is sympathy for the third party. Kodiak acted reasonably and in good faith, so it feels as if someone should bind Polar. Kodiak is protected, but by a claim against Lee for breaching his implied promise of authority, not against Polar.",
-      "followups": [
-        "Would Polar be bound if it kept the supplies?",
-        "Why can't Polar be bound just by employing Lee?",
-        "What if Polar had paid Lee's earlier orders from Kodiak?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00071.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Under the DOL, partners are members everywhere; staff are members only where the audit lives.\n\nSo for a staff-level person, ask: \"Is my office doing this audit?\" Chicago, yes. Denver, no.\n\nContrast the SEC: its office rule reaches only partners, principals, and shareholders in the lead partner's office, never staff. The DOL's office rule works the other way: partners are already in everywhere, and the office test is how staff get in.\n\nThe trap is title-chasing: the Denver audit manager sounds more senior, but seniority below partner does not matter. Office does.",
-      "followups": [
-        "Is a Denver partner a member of the firm?",
-        "What if a Denver employee helped on the plan audit?",
-        "How does the SEC treat staff in the lead partner's office?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00591.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Learning is identifying what to fix, so it lives in Identify.\n\nMap the old phases by time:\n\n- **Before:** preparation spreads over Govern, Identify, and Protect.\n- **During:** detection becomes Detect; containment, eradication, and recovery split into Respond and Recover.\n- **After:** post-incident activity moves into Identify, under Improvement, and now runs all the time, not just at the end.\n\nSo Identify shows up twice: in the preparation layer and as the home of learning.\n\nThe trap is Govern. Continual improvement sounds like a governance program, but Revision 3 sends lessons learned to Identify.",
-      "followups": [
-        "Which functions map to Revision 2's preparation phase?",
-        "Where would a lessons-learned review sit under Revision 2?",
-        "Does Protect ever handle a live incident?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

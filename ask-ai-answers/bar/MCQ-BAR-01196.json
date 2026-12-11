@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01196.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, in order:\n\n1. **What does the tax land on?** A transaction between others means derived; a person or a piece of property means imposed.\n2. **What triggers the revenue?** For a derived tax, the transaction itself.\n\nMemory aid: \"Derived taxes ride on a deal.\" No stay, no tax. Once the guest stays, the revenue belongs to that night, whenever the hotel sends the check.\n\nThe first trap is the word \"imposed.\" Bear City did impose the tax, so \"imposed nonexchange revenue\" sounds right, but every tax is imposed by someone. The class means charges laid on people or property directly, like property taxes and fines. The second trap is timing by cash: the January 20 remittance date matters only for availability in the funds.",
-      "followups": [
-        "Is a motor fuel tax derived or imposed?",
-        "Which class uses the period for which levied?",
-        "When is a fine recognized as revenue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

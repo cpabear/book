@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00175.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each finding: **would it happen again on another engagement, because of something the firm provides or requires?**\n\n| Finding | Repeats because of the firm? | Deficiency? |\n|---|---|---|\n| A missing sign-off date, a rounding difference, a memo instead of a form | No, one-off lapses or departures on one engagement | No |\n| An outdated template used in four offices | Yes, every team draws on the same template library | Yes |\n\nThe trap is the urge to count every finding. Each single-engagement item is a real finding, but a finding and a deficiency are different things: the first is anything an inspection turns up, the second is a gap in the system that produced it.",
-      "followups": [
-        "What root causes might explain the outdated template?",
-        "Where do peer review findings fit in this process?",
-        "What conclusion might the annual evaluation reach here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

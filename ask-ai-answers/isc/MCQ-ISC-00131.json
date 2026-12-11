@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00131.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Let the sign of the difference point to the cause.**\n\n- **Combined total too low:** something fell out. Look for an inner join with missing matches.\n- **Combined total too high:** something got in twice, or an amount includes more than it should.\n\nBear's total is $150,000 low, so ask what was dropped. An inner join is a strict doorman: a row without a match in the mapping table doesn't get in, and nobody is told.\n\nThe trap is the double-counting choice. Customers in both channels sound like the classic integration problem, but double-counting pushes the total up, not down.",
-      "followups": [
-        "Which join keeps rows that have no match?",
-        "Would a timing problem make the total higher or lower?",
-        "How can the mapping table be checked for completeness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

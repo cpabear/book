@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01094.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"three activities plus one.\"** The statement of cash flows has three sections of real cash flows, operating, investing, and financing, plus one reconciling line for a change in cash that is not a flow: the effect of exchange rate changes.\n\nA quick test: did cash come in or go out? If not, it is not an activity. Polar's $25,000 decline is only a change in the dollar value of cash it still holds, so it sits on its own line, as on Costco's statement.\n\nDo not confuse it with translation adjustments, which go to other comprehensive income. The OCI rule explains equity; this line explains cash.",
-      "followups": [
-        "What line comes right after the exchange rate effect?",
-        "Does Bear's statement need this line?",
-        "How are translation adjustments reported in equity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

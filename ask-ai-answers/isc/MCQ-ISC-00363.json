@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00363.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Flat network, flat scope.**\n\nPicture the cardholder data environment as a yard. Every device that can wander into the yard counts as part of it. Without a fence, every device on the network can wander in, so the whole network is the yard. Segmentation is the fence: put the terminals and the point-of-sale server behind it, and the office computers and time clock fall outside.\n\nThe test is not \"does this device touch card data?\" but \"could this device reach the devices that do?\"\n\nThe trap is the stem's reassurance that the office computers and time clock never handle card data. That fact matters only once something separates them from the systems that do.",
-      "followups": [
-        "Is every system connected to the payment server in scope?",
-        "What separates devices in a segmented network?",
-        "Is the point-of-sale server in scope if it stores nothing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

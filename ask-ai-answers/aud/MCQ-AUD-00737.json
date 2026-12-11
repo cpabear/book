@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00737.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A debit balance is the vendor's IOU to the client. No one would subtract a friend's IOU from the rent owed to a landlord, and GAAP will not let Kodiak net its vendors that way either.\n\n| Balance | Who owes whom | Reported as |\n|---|---|---|\n| Credit, $620,000 | Kodiak owes the vendors | Accounts payable |\n| Debit, $35,000 | The vendors owe Kodiak, or Kodiak prepaid | Current asset |\n\nThe trap is the tidy $585,000. It agrees with the general ledger, and the confirmations agreed, so nothing looks wrong. But a net figure that ties out can still hide two understatements: payables by $35,000 and assets by $35,000.",
-      "followups": [
-        "Is a small debit balance worth reclassifying?",
-        "What evidence supports a vendor's agreement to refund?",
-        "How does an advance become inventory later?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

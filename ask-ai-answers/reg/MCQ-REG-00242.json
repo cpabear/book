@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00242.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "M for Mention, F for Form.\n\n| Warranty | What the disclaimer needs |\n|---|---|\n| **M**erchantability | Must **mention** merchantability; conspicuous only if written |\n| **F**itness | Must be in written **form**, and conspicuous |\n\nSo a spoken disclaimer can kill merchantability but never fitness, and a written one must stand out either way.\n\nThe trap is that the oral statement looks like the weakest choice. The three written clauses look more formal, but each misses a requirement: one never says \"merchantability,\" one hides it in fine print, and one disclaims the wrong kind of warranty.",
-      "followups": [
-        "Would \"with all faults\" exclude merchantability on this oven?",
-        "Can an oral statement disclaim fitness?",
-        "Would this disclaimer affect an express warranty about the oven?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

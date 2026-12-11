@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00568.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The balance says how much; the terms say whether. A customer can agree to the how-much while a side deal undoes the whether.\n\nSo when the risk is that a sale should not have been recognized, a clean balance confirmation is not the end of the work. The auditor confirms the terms, including that no side agreements exist, with the person at the customer who knows them.\n\nThe trap is that every wrong choice gathers more of the same kind of evidence: another balance confirmation, Kodiak's own documents, or the word of the person paid on revenue. None of them reaches an agreement made outside the written contract.",
-      "followups": [
-        "What red flags suggest a possible side agreement?",
-        "Are terms confirmations used for bill-and-hold sales too?",
-        "Does the sales director's bonus raise the fraud risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00101.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Ratification is a race, and the third party can leave the track before the principal reaches it.**\n\nBefore ratification, both sides are free: the principal can adopt or reject, and the third party can withdraw. Whoever acts first decides.\n\n| First to act | Result |\n|---|---|\n| The principal ratifies | Both sides are bound |\n| The third party withdraws | No contract |\n\nThe trap is \"relates back.\" Ratification does treat the agent as authorized from the start, which makes it sound as if Panda's June 12 ratification reaches back past June 10. It doesn't: relation back applies only to a ratification that took effect, and a withdrawal earlier in time leaves nothing to ratify.",
-      "followups": [
-        "Why isn't the third party bound before ratification?",
-        "What if Polar had withdrawn after Panda ratified?",
-        "What if the truck had been destroyed before ratification?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

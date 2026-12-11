@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00399.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "ABC ranks by **dollars, not units and not price**. Multiply the two before ranking anything.\n\nA quick picture: a $500 motor feels like a big-ticket item, but if only 300 go out the door a year, just $150,000 flows through it. A $40 frame that moves 30,000 times carries $1,200,000. Control follows the money, so frames are the A item.\n\nThe question sets one trap for each wrong choice:\n\n| Trap | Part it points to |\n|---|---|\n| Highest unit price | Motors |\n| Most units | Bearings |\n| A recent problem | Filters |\n\nOnly dollar usage, the product of units and price, decides the class.",
-      "followups": [
-        "Would bearings be an A item or a B item?",
-        "Can an expensive item be a C item?",
-        "Does ABC analysis replace the EOQ?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

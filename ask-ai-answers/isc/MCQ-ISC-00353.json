@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00353.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The representative lives where the customers live.**\n\nTwo questions settle almost every Article 27 problem:\n\n1. **Is the organization covered but outside the EU?** Then it needs a representative, unless it is a public body or its processing is occasional **and** involves no large-scale sensitive or criminal data **and** is low risk.\n2. **Where are the data subjects?** The representative must be established in one of those member states.\n\nThe trap is treating the exemption as a menu. Kingfisher handles no special categories, which is one of the three conditions, so it looks exempt. But the conditions are joined by \"and\": daily sales for three years fail the occasional test, and one failure ends the exemption.",
-      "followups": [
-        "Why does an EU-established company never need a representative?",
-        "Must the representative be designated in writing?",
-        "Which GDPR branch brings Kingfisher under the regulation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00538.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words for the file: **expected, found, did.**\n\n- **Expected:** the expectation and the factors behind it.\n- **Found:** the result of comparing it with the recorded amount.\n- **Did:** any follow-up on significant differences, with the results.\n\nA clean result empties only the last word. \"Expected\" and \"found\" are always there, because they are the procedure itself.\n\nThe trap is thinking a difference inside the threshold means there is nothing to write down. The other wrong choices add things the standard never asks for: management signing off, an industry comparison, or tests of details on every payment.",
-      "followups": [
-        "Can industry data help build an interest expectation?",
-        "What would \"did\" include if the difference were large?",
-        "How precise must an interest expense expectation be?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

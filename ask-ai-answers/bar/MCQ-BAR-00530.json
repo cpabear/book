@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00530.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the contract liability as a **bathtub**: billings are the tap, and revenue is the drain.\n\n- Tap steady, drain steady, water level steady: normal.\n- Tap steady, drain suddenly wide open, water level dropping: revenue is leaving before it is earned.\n\nThe quick check is the roll-forward: beginning balance + billings - revenue = ending balance. When revenue jumps while billings and new subscriptions hold still, the tub has to drop, and here it dropped $550,000.\n\nThe trap is the receivables line. A revenue spike sends many readers toward collection problems or longer payment terms, but receivables barely moved. In a bill-in-advance business, read the contract liability first.",
-      "followups": [
-        "Why might receivables stay flat in this error?",
-        "Why does ratable revenue usually change slowly?",
-        "How does DSO help when receivables rise instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

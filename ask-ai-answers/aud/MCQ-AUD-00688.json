@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00688.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three ways out of confirming a nonissuer's receivables: small, silent, or safe.\n\n- **Small:** the balance is immaterial.\n- **Silent:** the customers will not answer, so confirming is ineffective.\n- **Safe:** the assessed risk is low, and other substantive procedures cover it.\n\nAnything else, however sensible it sounds, keeps the presumption. Bear's balance is material and its risk is moderate, so \"small\" and \"safe\" are out, leaving \"silent.\"\n\nThe traps are reasons that feel practical: cost, management's word, and last year's clean confirmations. None of them is on the list.",
-      "followups": [
-        "Does a moderate risk ever qualify as \"safe\"?",
-        "Can management's representation replace any procedure?",
-        "What evidence does the auditor use when customers stay silent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

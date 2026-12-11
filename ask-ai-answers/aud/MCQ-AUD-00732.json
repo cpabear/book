@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00732.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the search by its one question: \"When did Bear get it?\" Not when the bill came, not when the check went out.\n\n- **Got it in December, not on the listing:** unrecorded liability.\n- **Got it in December, on the listing:** recorded, nothing missing.\n- **Got it in January or later:** a Year 2 item, whatever the terms or deposits.\n\nThe trap is the FOB shipping point payment. Those words usually signal \"the buyer owns it earlier,\" so they look like a year-end liability. But ownership passes on the shipping date, and January 3 is after year-end. Read the date before the terms.",
-      "followups": [
-        "What if the materials had shipped on December 30?",
-        "How should Bear treat the equipment deposit?",
-        "Why do larger payments get more attention in the search?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

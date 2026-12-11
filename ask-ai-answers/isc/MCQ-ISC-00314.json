@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00314.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One failure proves a failure; one success proves nothing about the year.\n\nA walkthrough is a single test drive. If the brakes fail once, they have a problem, and the question becomes how often. If they work once, that is not a year of safe driving.\n\nThe trap is the buyer's reason. \"The manager was traveling\" sounds like a one-off, but a reason explains a deviation without measuring it. Only a sample of large orders from the whole period shows whether the skip is rare or routine.",
-      "followups": [
-        "Why isn't this a control gap?",
-        "How does a walkthrough differ from a test of operating effectiveness?",
-        "What would the auditor do if many orders lacked approval?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

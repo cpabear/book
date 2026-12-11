@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00236.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the procedure is for. If it shows where to look, it is a risk assessment procedure. If it tests an amount or a control, it is a further audit procedure.\n\nA quick cue for this question is the \"re-\" words. Recalculating and reperforming redo the entity's own work, and confirming asks a customer to vouch for a balance. Each produces evidence about something specific, in response to a risk. Charting a year of daily sales produces no evidence about any balance; it only shows where the spikes are.\n\nThe trap is the setting. All four procedures happen \"while planning,\" but timing does not decide the label. Purpose does: find the risk, or respond to it.",
-      "followups": [
-        "Is reading the board minutes a risk assessment procedure?",
-        "What kinds of further audit procedures are there?",
-        "Are risk assessment procedures required in every audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

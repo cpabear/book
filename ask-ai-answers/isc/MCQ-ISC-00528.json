@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00528.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of Bear's system as a bank branch:\n\n- **CC6.1** is the locks and keys inside: who can open which door.\n- **CC6.6** is the outer wall and front gate: keeping outsiders out.\n- **CC6.7** is the armored truck: protecting valuables when they leave the building.\n\nEmailing unencrypted payroll reports is sending cash out in an open pickup. The locks, the wall, and the guards (anti-malware) can all work perfectly and the cash is still exposed on the road.\n\nThe trap is CC6.6, because the internet is outside Bear's boundary. But CC6.6 keeps outsiders from getting in; CC6.7 protects what Bear sends out.",
-      "followups": [
-        "Would unencrypted USB copies also fall under CC6.7?",
-        "Which criterion covers discarding unwiped drives?",
-        "What fix would satisfy CC6.7 for these reports?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

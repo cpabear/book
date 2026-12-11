@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00025.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture **a ladder inside the company, climbed before anyone steps off it**:\n\n1. Is the supervisor's position acceptable? If yes, stop.\n2. Talk to the supervisor.\n3. Go up: the supervisor's superior, senior management, those charged with governance.\n4. Only then look outside or at the exit: document, consider leaving, consider telling third parties, consult counsel.\n\nShe has done the first two rungs, so the next rung is the CFO.\n\nThe trap is the two dramatic choices, resigning and calling the external auditor. Both are real options, but only on the last rung, after the company's higher levels have had their chance.",
-      "followups": [
-        "What if the CFO and audit committee refuse too?",
-        "Is going along with a supervisor ever acceptable?",
-        "Must she tell the external auditor at the end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

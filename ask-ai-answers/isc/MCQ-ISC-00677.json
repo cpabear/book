@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00677.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "DC4 asks two questions. A yes to either one makes the incident disclosable:\n\n1. **Did a control break?**\n2. **Did a promise break, significantly?**\n\nThe phishing email and the port scan: the controls held, and no promise broke. The announced maintenance: the promise itself excludes it. The 14-hour outage: the change-testing control did not operate, and 840 minutes of downtime against a limit of about 45 broke the availability promise. Yes to both.\n\nThe trap is thinking of DC4 as a breach list. The three security-sounding items are the ones that do not count, and the one with no attacker at all is the one that does.",
-      "followups": [
-        "Is an outage a security incident or an availability incident?",
-        "How much downtime does 99.9% allow in a month?",
-        "What if the maintenance had been announced one day ahead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

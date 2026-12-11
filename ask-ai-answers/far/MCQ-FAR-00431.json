@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00431.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A TDR needs **trouble and a gift**, both at once:\n\n- **Trouble:** the debtor is in financial difficulty (default, bankruptcy, going concern doubt, no market-rate funds elsewhere).\n- **Gift:** the creditor grants a concession, measured by one test: the new effective rate is **lower** than the old effective rate.\n\nNo trouble, no TDR, however generous the new terms. No gift, no TDR, however troubled the debtor.\n\nThe trap in this question is that three choices have one element and miss the other. The strong borrower gets a lower rate but is not in trouble. The borrower whose maturity is extended at a higher rate, and the one refinancing at market rates elsewhere, are in trouble but receive no gift.",
-      "followups": [
-        "What happens to changes that are not TDRs?",
-        "Can a debtor recognize a gain without a TDR?",
-        "How does a TDR settled with shares work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

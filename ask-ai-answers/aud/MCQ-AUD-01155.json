@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01155.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Historical statements can go without notes; prospective ones cannot go without their assumptions.**\n\nA forecast or projection is only as meaningful as what it assumes. So in a preparation engagement:\n\n- Every forecast or projection needs a **summary of significant assumptions**.\n- Every projection, on top of that, needs its **hypothetical assumptions identified** and its **limitations described**.\n\nThe trap is the owner's one-page request, borrowed from historical preparation, where omitting substantially all disclosures is allowed. Applied to a projection, it means the CPA does not prepare it.",
-      "followups": [
-        "Does the CPA's brother being controller matter here?",
-        "What is the hypothetical assumption in Grizzly's projection?",
-        "What legend goes on each page of a prepared projection?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

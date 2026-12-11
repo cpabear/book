@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00689.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the sets of statements, and disclose one date for each:\n\n- Original statements: one evaluation date, March 3.\n- Revised statements: a second evaluation date, August 20.\n- The revised statements show both: two sets, two dates.\n\nThe SEC filer rule sits on top: an SEC filer need not disclose an evaluation date at all, and Polar is not one.\n\nThe trap is \"neither,\" which flips the filer rule. Not being an SEC filer is what makes the disclosure required, not what excuses it.",
-      "followups": [
-        "Why do readers need the original evaluation date too?",
-        "What date does an entity disclose in its first issuance?",
-        "How does an SEC filer handle revised statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

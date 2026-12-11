@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01153.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No report, so the warning rides on every page.**\n\n| | Preparation | Compilation |\n|---|---|---|\n| Where \"no assurance\" is said | On each page of the statements | In the compilation report |\n| Lack of independence | Never disclosed | Stated in the report |\n\nOmitted notes are fine in both, as long as the omission is clearly indicated.\n\nThe trap is the CPA's 5% stake. It sounds like something that must be disclosed, but disclosing a lack of independence happens in a report, and a preparation engagement has none.",
-      "followups": [
-        "Could Polar's CPA perform a review with that 5% stake?",
-        "What does the legend say about omitted disclosures?",
-        "When would the CPA issue a disclaimer instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

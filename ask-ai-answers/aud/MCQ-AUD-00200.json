@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00200.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a house being built. The **permit** comes first, the **construction** happens next, and the **workers get hired** once the project is under way. That is the order of the indicator groups:\n\n- **Leading:** building permits, new orders, stock prices. Signs of what is coming.\n- **Coincident:** GDP, industrial production. What is happening now.\n- **Lagging:** unemployment, consumer prices. What already happened.\n\nAn auditor testing a forecast of recovery wants the first group, and if possible one tied to the client's market.\n\nThe trap is GDP. It is the broadest measure of the economy, so it feels like the best evidence of a recovery. But it moves with the economy, so it confirms a recovery rather than predicting one.",
-      "followups": [
-        "Is the prime rate a leading or lagging indicator?",
-        "What audit risks rise during a recession?",
-        "Why prefer an indicator tied to Polar's own market?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

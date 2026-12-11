@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00557.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Primary at home, foreign abroad.** A key is primary in its home table, where it identifies each record once. When it travels to another table to point back home, it is foreign. The customer number is at home in the customers table and abroad on each invoice.\n\nFor the scale, try the nonsense test: **if adding or averaging it is nonsense, it is a label**, and labels are nominal. Nobody adds two customer numbers.\n\nThe trap is the digits. Customer numbers look like numbers, which pulls toward ordinal or ratio. But digits that only name something carry no order and no size.",
-      "followups": [
-        "Is an invoice number nominal data too?",
-        "What makes a field unique enough to be a primary key?",
-        "Are vendor IDs measured on the same scale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

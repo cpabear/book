@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00390.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A lockbox moves the mailbox, not the customer.\n\nIt fixes one thing: who holds the check. Custody moves from Polar's employees to the bank. So ask of each risk, \"Does it depend on who opens the mail?\"\n\n- Theft of checks on arrival: yes, so the lockbox addresses it.\n- Misapplied payments: no, the ERP still applies the bank's file.\n- Late payers and uncollectible balances: no, they depend on the customer, not on the mail.\n\nWatch the two collection choices. A lockbox speeds collections, which sounds like better receivables, but faster handling of cash does not make a weak customer able to pay.",
-      "followups": [
-        "Which duties still need separating with a lockbox?",
-        "How does a lockbox affect the risk of lapping?",
-        "What controls should cover the bank's remittance file?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

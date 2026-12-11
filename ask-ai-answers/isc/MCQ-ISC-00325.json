@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00325.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A flowchart follows the invoice; a monthly reconciliation doesn't follow any single invoice.\n\n| Kind of control | Where it shows |\n|---|---|\n| Acts on each transaction as it passes: match, approval, signature | The flowchart and the narrative |\n| Runs periodically, apart from the flow: monthly reconciliation | Usually the narrative only |\n\nSo when a question asks which control a diagram leaves out, look first for the periodic one. The trap is assuming the documents agree. Read both, because the walkthrough must list every control from either.",
-      "followups": [
-        "Is the reconciliation a preventive or detective control?",
-        "What did the walkthrough record for step 7?",
-        "Does the flowchart show the vendor callback in step 1?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00155.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A key should say the rule out loud. Polar's rule reads \"one rate **per currency per day**,\" and each \"per\" names a key field: CurrencyCode and RateDate. The thing being limited, the rate, stays out of the key.\n\nContrast the two mistakes:\n\n- **Too few fields** (CurrencyCode or RateDate alone) forbids rows the business needs.\n- **Too many fields** (adding Rate) lets through the rows the rule forbids, because a different rate makes a different key.\n\nThe trap is the three-field key, which feels safest because it is the most specific. But the value a key is meant to limit can never be part of that key.",
-      "followups": [
-        "Does the same \"per\" test work for InvoiceLines?",
-        "Why is RateDate alone too narrow a key?",
-        "Could two currencies have the same rate on one day?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00866.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two roads lead to PCAOB standards: being an issuer, or being a broker-dealer registered with the SEC. Either one is enough.\n\nA way to hold it: the SEC registers either the securities or the firm. Registered securities make the company an issuer. A registered broker-dealer, even one owned by its founders with nothing registered, gets an audit under PCAOB standards because SEC rules say so.\n\nThe trap is reasoning that sounds airtight: no registered securities, so not an issuer, so AICPA standards. The first two steps are right, and the third is where it breaks.",
-      "followups": [
-        "What makes a company an issuer?",
-        "Who oversees the audits of registered broker-dealers?",
-        "Does a bank's audit requirement ever change the standards?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

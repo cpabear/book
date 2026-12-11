@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00181.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Exceptions run both ways. Management by exception flags what is large or persistent, whatever its sign.\n\nA line to keep: **a steady favorable variance is a stale standard until proven otherwise.** When a variance holds at the same favorable level month after month, and it began with a change in method, the standard is still measuring the old way of working. Rushed work looks different: the favorable variance arrives with rising defects or returns, and here quality has not changed.\n\nThe trap is \"ignore it, since it is favorable.\" Favorable variances get investigated too, both to update standards and to spread good ideas, such as Panda's new fixture.",
-      "followups": [
-        "When is a favorable labor efficiency variance bad news?",
-        "How does a stale standard affect performance evaluation?",
-        "Should the new fixture be used in other departments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

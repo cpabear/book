@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00489.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Know, have, are: MFA means two different words.\n\nSort each credential into a word, then count the words, not the credentials:\n\n- Smart card = have; PIN = know. Two words. MFA.\n- Password = know; PIN = know. One word.\n- Fingerprint = are; face = are. One word.\n- Password = know; security answer = know. One word.\n\nThe trap is the biometric pair. Two scanners sound like the most secure option on the list, but a fingerprint and a face are both \"are,\" so it is one factor checked twice.",
-      "followups": [
-        "Is a hardware token \"have\" or \"know\"?",
-        "Does a password plus a fingerprint count as MFA?",
-        "Why is a PIN alone so weak?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

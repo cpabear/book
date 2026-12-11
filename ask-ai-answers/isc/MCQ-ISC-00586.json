@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00586.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The first innocent person to know starts the clock.\n\nUnder HIPAA, Polar knows whatever any workforce member or agent knows, except the person who caused the breach. So walk through the dates and stop at the first person who knew and did not do it:\n\n- March 2, the receptionist: she did it, so skip her.\n- March 9, the IT analyst: innocent and aware. The clock starts.\n- March 30, the privacy officer: too late to matter.\n\nThere are two traps, one on each side: counting from the wrongdoer's own knowledge, and waiting for the report to reach the privacy officer. The answer sits between them.",
-      "followups": [
-        "Does reasonable diligence ever start the clock earlier?",
-        "Is May 8 a deadline Polar should aim for?",
-        "Which exception might excuse a receptionist's mistaken lookup?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

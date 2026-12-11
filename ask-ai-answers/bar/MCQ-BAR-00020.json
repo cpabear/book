@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00020.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A scatter plot answers **\"Do they move together?\"** It never answers **\"Why?\"**\n\n| The plot can say | The plot cannot say |\n|---|---|\n| Months with more advertising had higher sales | Advertising caused the sales |\n| The two are correlated, more or less closely | Which one drives the other |\n| | What would happen if Polar changed one |\n\nA quick test: if a conclusion says \"causes\" or \"would,\" it goes beyond a scatter plot. Three choices here make that leap; only \"move together\" stays within what the plot shows.\n\nThe trap is the reverse-causation choice. It sounds careful, because it questions the obvious story, but it is still a causal claim.",
-      "followups": [
-        "What does the correlation coefficient measure?",
-        "Could seasonality explain Polar's pattern?",
-        "What output shows how sales respond to a driver?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

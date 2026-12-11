@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00034.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions in order, and expense the cost now if both answers are no:\n\n1. **Is the cost caused by specific sales?** Match it directly: cost of goods sold, commissions.\n2. **Does it clearly benefit later periods?** Allocate it: depreciation, prepaid insurance, prepaid rent.\n\nThe trap is advertising. It may well help future sales, but because that benefit cannot be reasonably measured or allocated, it is expensed immediately. An insurance policy has a defined coverage period, which is what makes systematic allocation possible.",
-      "followups": [
-        "Which assumption makes cost allocation necessary?",
-        "What happens to the unexpired insurance at year-end?",
-        "Are administrative salaries ever allocated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

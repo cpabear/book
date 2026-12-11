@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00332.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A blank line on a checklist could mean \"fine\" or \"forgot.\" Fill it in.\n\nThe reconciliation table is a full comparison, not a list of problems. Every documented step ends with a result, and \"no difference, evidence inspected\" is a result.\n\nThe trap is the phrase \"only differences.\" It sounds efficient, but it makes a checked step look like an unchecked one. And do not dress an agreeing step up as another classification: nothing changed, so it is not a documentation update, and a control that finds nothing is still a control, not an inefficiency.",
-      "followups": [
-        "What makes a reconciliation a detective control?",
-        "How did the Polar case record its matching step?",
-        "Is a reconciliation with no exceptions still worth keeping?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

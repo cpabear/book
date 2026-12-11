@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01084.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No documents in hand, nothing to name. The Other Information section exists to identify the other information the auditor obtained by the report date. With none obtained, the section has no job, so it is left out.\n\nWhat does not change: the auditor still reads the letter and highlights when they arrive, backed by management's written representation that it will provide them.\n\nThe trap is delaying the report date. The date follows the evidence for the opinion on the financial statements, and other information is not part of that evidence.",
-      "followups": [
-        "What if only the letter is ready by the report date?",
-        "Is an other-matter paragraph ever used for other information?",
-        "Who gives the written representation about the annual report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

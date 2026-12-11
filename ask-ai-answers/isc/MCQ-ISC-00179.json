@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00179.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The schema is the promise; the data is the proof. A `REFERENCES` clause promises no orphans. Three rows from the orphan check prove the promise was broken at some point, and the usual reason is that enforcement was off: switched off for a load, skipped when the constraint was added, or never turned on.\n\nTo keep the query straight, read it from the left: `FROM Invoices LEFT JOIN Customers` keeps every invoice, and `WHERE c.CustomerID IS NULL` keeps the ones with nobody on the right. Invoices without customers, not customers without invoices.\n\nThe trap is the cascade choice: a cascade deletes the children with the parent, so it leaves no orphans behind.",
-      "followups": [
-        "What would the query return with an inner join?",
-        "Why might a migration turn enforcement off?",
-        "Should the orphan check run on every relationship?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

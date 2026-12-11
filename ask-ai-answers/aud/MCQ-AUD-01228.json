@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01228.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask first: **did the auditor find a problem, or could it not look?**\n\n- **Found noncompliance:** qualified, or **adverse** if pervasive.\n- **Could not look:** qualified, or **disclaimer** if pervasive.\n\n\"Adverse\" means the auditor saw the program break the rules. \"Disclaimer\" means the auditor could not see enough to say. The flood took the evidence, so Grizzly Foundation's program gets a disclaimer.\n\nThe trap is the adverse opinion: missing eligibility records feel like failed eligibility. But an auditor does not issue an adverse opinion on noncompliance it never found.",
-      "followups": [
-        "Does the disclaimer change the other programs' opinions?",
-        "Can a scope limitation ever lead to an adverse opinion?",
-        "Does the financial statement opinion change too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

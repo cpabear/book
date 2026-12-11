@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00785.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Put two dates side by side: **the due date and the hold date.**\n\n- Hold in place by the due date: the hold excused the deletion. Neither.\n- Hold dated after the due date: nothing excused it when it mattered. Operating deviation.\n\nA hold works like a doctor's note for a missed exam: it counts only if it covers the exam day. A note dated six weeks later explains an absence now, not the missed exam then.\n\nThe trap is how valid the hold looks: approved by the general counsel and recorded in the register. Valid, yes, but late.",
-      "followups": [
-        "Does a late hold ever change the report's opinion?",
-        "What else does the service auditor inspect for a hold?",
-        "Why isn't the late hold a design deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

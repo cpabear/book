@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00776.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Events go on the 8-K; systems go in the 10-K.**\n\n- **Item 1.05 of Form 8-K** is for an event: a material incident, reported within four business days after Panda determines it is material.\n- **Item 106 of Regulation S-K**, in Form 10-K, is for the system: how Panda assesses and manages cybersecurity risk, the board's oversight, and management's role, described once a year.\n\nThe trap is that the wrong choices name real cybersecurity disclosures. Item 106 and the risk factors both appear in the 10-K, but they describe risk and how it is managed, not an incident that has already happened.",
-      "followups": [
-        "Which Regulation S-K item covers risk factors?",
-        "When was Item 106 added to Form 10-K?",
-        "What else did the 2023 cybersecurity rules add?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

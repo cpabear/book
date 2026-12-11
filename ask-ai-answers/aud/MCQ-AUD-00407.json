@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00407.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The perfect-performance test: picture the control done flawlessly, every time.\n\n- **Still fails?** Design.\n- **Would work, but was skipped, switched off, or rubber-stamped?** Operation.\n\nSloth's bank reconciliation fails even when done flawlessly, because the clerk who records receipts is checking her own work and could hide a theft in it. The other three findings would be fine if the controls were done as intended.\n\nThe trap is the rubber-stamped credit memos, which feel like a flaw in the control itself. But the design, a manager approving each credit, is sound; the manager just is not doing it.",
-      "followups": [
-        "Who should reconcile the bank account?",
-        "How do probing questions expose rubber-stamping?",
-        "Is a missing control always a design deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

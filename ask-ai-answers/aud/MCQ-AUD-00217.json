@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00217.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Design is the blueprint; implementation is the building.\n\nA written policy is the blueprint: it shows how the match should work. To know the building exists, someone has to walk through it. A walkthrough of one payment does both at once: it reads the blueprint in action and confirms the building is standing.\n\n- Inquiry: someone tells you about the building.\n- Policy: you read the blueprint.\n- Last year's file: last year's photo of the building.\n- Walkthrough: you walk through it.\n\nThe trap is the written policy, especially one in place \"for many years.\" A long-standing rule sounds reliable, but a policy on paper says nothing about whether anyone follows it today.",
-      "followups": [
-        "Which controls must the auditor identify and evaluate?",
-        "Why isn't the clerk's description enough?",
-        "When can last year's documentation of the match be reused?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

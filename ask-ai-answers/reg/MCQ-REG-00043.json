@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00043.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The board holds the stopwatch; NASBA only wrote the suggested time.\n\n- **Who sets the window:** the candidate's own board of accountancy.\n- **The model:** NASBA's rolling 30 months, which boards may adopt, change, or lengthen.\n- **The old number:** 18 months, a window many boards have since lengthened.\n\nThe trap is the word \"uniform.\" Two choices describe a single national window, one from the AICPA and one from NASBA, and the NASBA choice even has the right number. But no national body sets licensing rules for every jurisdiction, so a choice that makes the window uniform across the country is wrong.",
-      "followups": [
-        "Where should Leah check her board's rules?",
-        "What happens to a section passed outside the window?",
-        "Does NASBA set any binding rules for the boards?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

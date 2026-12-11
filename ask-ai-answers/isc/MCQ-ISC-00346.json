@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00346.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Small breaches wait for New Year's. Under HIPAA, the people always hear within 60 days; HHS hears now only when the breach is big.\n\n- **Everyone affected:** within 60 days of discovery, without unreasonable delay.\n- **HHS:** at the same time if 500 or more people; otherwise in the year-end log, within 60 days after the calendar year closes.\n- **Media:** only when more than 500 residents of one state are affected.\n\nThree numbers to keep straight: **60** days for people, **500** total for HHS now, **more than 500** in one state for the press.\n\nThe trap is the 72-hour deadline. It belongs to the GDPR, where a controller notifies the supervisory authority. HIPAA has no 72-hour rule.",
-      "followups": [
-        "Who keeps the log of small breaches?",
-        "What if 501 affected members lived in one state?",
-        "Are paper records covered by the Breach Notification Rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

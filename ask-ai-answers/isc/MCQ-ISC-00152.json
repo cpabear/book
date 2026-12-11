@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00152.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "On a foreign key, repetition is the point. A foreign key is a pointer from the child to its parent, and many children can point to the same parent, the way many invoices carry the same customer's ID.\n\nSo match each rule to its field:\n\n- **Unique invoice number:** the primary key, InvoiceID.\n- **Customer must exist:** the foreign key, CustomerID.\n- **Customer with invoices cannot be deleted:** `RESTRICT` on that foreign key.\n- **`UNIQUE` on CustomerID:** one invoice per customer, ever.\n\nThe trap is the developer's goal. \"Stop duplicate billing\" sounds like a uniqueness rule, so `UNIQUE` sounds right, but it lands on the wrong field. Ask what would be duplicated: the shipment, not the customer.",
-      "followups": [
-        "Why may Sun Bear Sporting have no invoices?",
-        "Can a foreign key be NULL?",
-        "What are the foreign keys in InvoiceLines?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

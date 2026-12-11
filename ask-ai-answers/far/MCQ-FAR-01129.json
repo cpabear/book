@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01129.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **who stopped the work, and why?**\n\n| Pause | Cause | Capitalization |\n|---|---|---|\n| Inspector's review | An outside party | Continues |\n| Concrete curing | The construction process | Continues |\n| Holiday week | A brief break | Continues |\n| Waiting for lower steel prices | Bear's own choice | Stops |\n\nA memory aid: capitalization stops only when the company **chooses** to stop. Pauses the company cannot avoid, or that come with building, keep the meter running. In this question, only Bear's four-month halt to wait for lower steel prices is its own deliberate decision, so only that period's interest is expensed.",
-      "followups": [
-        "When does the capitalization period end?",
-        "What if the inspector's halt lasted six months?",
-        "Is interest capitalized on routinely produced inventory?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

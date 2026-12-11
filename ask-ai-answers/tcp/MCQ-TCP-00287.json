@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00287.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The lock clicks on the due date, not the filing date.\n\n| Before the due date, with extensions | After it |\n|---|---|\n| The group can still switch between consolidated and separate returns | The consolidated return stands, and the election binds later years |\n\nFiling early does not start the lock. Bear Co. filed on June 1, but the extended due date, October 15, 2027, is what binds the group.\n\nThe trap is mixing up two kinds of change. IRS permission is how a group leaves consolidated returns for a later year. It is not needed to change this year's return before its due date, and after that date nothing, not even an amended return, changes it.",
-      "followups": [
-        "When is an unextended 2026 return due?",
-        "Can one subsidiary file separately after the lock?",
-        "Is Form 851 needed with separate returns?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

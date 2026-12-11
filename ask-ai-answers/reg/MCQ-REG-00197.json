@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00197.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"The exception excuses the payment, not the paperwork.\"\n\nThe facilitating payment exception lives inside the anti-bribery provisions, so it answers only one question: was the payment itself allowed? The accounting provisions ask a different question of every issuer: is each transaction recorded as what it really was?\n\n| Question | Honey's answer | Provision |\n|---|---|---|\n| Was the payment allowed? | Yes, a $60 visa payment is grease | Anti-bribery: no violation |\n| Was it recorded truthfully? | No, it was called office supplies | Accounting: violation |\n\nThe trap is the small amount. A $60 payment feels too minor for any law to care about, but the books and records provisions apply to small payments as well as large ones.",
-      "followups": [
-        "What would make the visa payment a bribe instead?",
-        "What penalties can a books and records violation bring?",
-        "Did the 2025 enforcement shift change these rules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

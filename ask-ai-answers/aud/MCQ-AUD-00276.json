@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00276.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each law: does it tell Kodiak how much to record or what to disclose?\n\n- **Yes:** a direct-effect law, such as tax or pension law. The auditor tests compliance like any other amount.\n- **No, it governs how the business runs:** an other law, such as safety, privacy, or anti-bribery rules. The auditor inquires, inspects regulatory correspondence, and stays alert.\n\nPut another way, some laws write numbers into the books, and others write rules for the factory floor.\n\nThe trap here is the fines. Every law in the list could cost Kodiak more than materiality, which makes the operating laws feel just as important. But the category depends on what the law determines, not on how much breaking it would cost.",
-      "followups": [
-        "What are the specified procedures for other laws?",
-        "Can an other law still cause a material misstatement?",
-        "Who is responsible for Kodiak's compliance with these laws?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

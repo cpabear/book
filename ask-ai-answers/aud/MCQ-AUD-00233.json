@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00233.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A hook: the PCAOB doesn't perform, it tolerates. \"Performance materiality\" never appears in AS 2105; issuer audits use \"tolerable misstatement\" for the account-level amount.\n\n- **Nonissuer (AICPA):** performance materiality for the audit, and tolerable misstatement when it is applied to a sample.\n- **Issuer (PCAOB):** tolerable misstatement for each account or disclosure, doing the job of performance materiality.\n\nThe trap is that the stem describes performance materiality's job word for word: below overall materiality, used to design procedures, room for undetected misstatements. So read the setting first. \"Issuer\" or \"PCAOB\" in the stem decides the term, not the description.",
-      "followups": [
-        "Does an integrated audit use the same terms?",
-        "How is tolerable misstatement used in a nonissuer sample?",
-        "Where does the clearly trivial amount fit in?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

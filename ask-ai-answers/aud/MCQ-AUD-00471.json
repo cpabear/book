@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00471.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the heads and weigh the bag. A bag of coins can weigh the right amount even if some coins are missing and others are swapped in, so you count the coins too. An extract needs both its dollar total and its record count to agree before the auditor relies on it.\n\nAnd any gap gets explained, however small: \"small\" describes the count, not what the missing records might hold.\n\nThe trap is the dollar total. It agrees to the penny, so the extract looks complete. The count says otherwise, and the count wins until the auditor knows why.",
-      "followups": [
-        "Which control total would catch a changed vendor number?",
-        "Should the auditor rerun the extraction?",
-        "Does performance materiality ever limit this investigation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

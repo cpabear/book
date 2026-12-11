@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01472.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Follow the paper.\"** Whichever record matches the source document is right; fix the other one.\n\n| Source document | Books | Bank | Fix |\n|---|---|---|---|\n| $2,840 | $2,840 | $2,480 | Bank side: subtract $360 |\n| $2,930 | $2,390 | $2,930 | Books: entry for $540 |\n\nThe second row is check 2209 in the chapter's exercise. For Bear's check 4417, the paper agrees with the books, so the bank is wrong: its balance is $360 too high, and the $360 is subtracted from the balance per bank.",
-      "followups": [
-        "What entry corrected check 2209 in the chapter?",
-        "How should a bank error be shown on the reconciliation?",
-        "Why is a plug the most common trap?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

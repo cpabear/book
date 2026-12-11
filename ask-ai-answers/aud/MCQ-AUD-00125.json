@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00125.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Assembly tidies the past; it does not add to it.\n\nAsk one question about anything the senior wants to put in the file during assembly: **did this evidence exist, and was it agreed with the team, before the report date?**\n\n- Yes: write it up. That is assembly.\n- No: it is new work. It is not part of assembly, and if it is ever done, it goes in as an addition with its real date, who did it, and why.\n\nThe trap is the backdated memo. It sounds harmless, because the memo itself is only paperwork, but its date would claim the analysis existed when the report was dated, and it did not.",
-      "followups": [
-        "Does cross-referencing workpapers count as assembly?",
-        "What must an addition to the file show?",
-        "Who must have agreed on evidence before the report date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

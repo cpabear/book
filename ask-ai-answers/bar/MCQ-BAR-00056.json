@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00056.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Watch for scissors: one line falling, the other rising. When GAAP net income drops while adjusted EBITDA climbs, the blades are opening, and whatever sits between them is what management left out.\n\nThen apply a simple frequency test: a charge that shows up every year is a cost of the business, not an exception. Polar's \"non-recurring\" charges appeared three years running, $80,000, $160,000, and $260,000.\n\nThe traps in this question are invitations. The rising adjusted EBITDA invites you to see improvement, the label \"non-recurring\" invites you to trust it, and the disclosure invites you to treat a transparent adjustment as a sound one. None of them changes the pattern. The SEC's look-back points the same way: a charge with a similar one in the prior two years cannot be called non-recurring in a filing.",
-      "followups": [
-        "What else makes a non-GAAP adjustment one-sided?",
-        "How should an analyst adjust Polar's figures?",
-        "Which other limitations of non-GAAP measures should I know?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

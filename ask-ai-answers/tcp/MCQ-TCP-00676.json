@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00676.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Deferred, not forgiven: the gain hides in the replacement's basis. That is the one thing both rules share.\n\nThe differences come down to who gets a choice and what counts:\n\n- **Only §1031** defers losses and applies without an election.\n- **Only §1033** asks for an election (for cash proceeds) and usually wants a replacement that does the same job.\n- **Both** lower the replacement's basis by the deferred gain and tack on the old holding period.\n\nThe trap is the like-kind choice. It is true for §1031, and for condemned business or investment real property under §1033, but not for a fire or theft.",
-      "followups": [
-        "Which rule lets a taxpayer choose not to defer?",
-        "Is the replacement period the same under both rules?",
-        "When is a §1033 deferral automatic?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

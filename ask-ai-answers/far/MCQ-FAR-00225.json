@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00225.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One line covers both years: **ending inventory moves net income the same way; beginning inventory moves it the opposite way.**\n\n| Error | Effect on net income |\n|---|---|\n| Ending inventory understated (Year 1) | Understated |\n| Beginning inventory understated (Year 2) | Overstated |\n\nA quick check: ending inventory is what is left after selling, and net income is what is left after expenses. Leave goods out of what is left, and income comes out short too.\n\nThe trap is thinking the error has no effect in Year 2, or that it repeats in the same direction. It flips: Year 2 net income is overstated by the same $15,000, so the two years cancel, and retained earnings are correct by December 31, Year 2.",
-      "followups": [
-        "What if ending inventory had been overstated instead?",
-        "Does the error affect total assets at Year 2 end?",
-        "How long does a counterbalancing error take to correct itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

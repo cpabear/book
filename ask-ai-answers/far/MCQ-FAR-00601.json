@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00601.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Changes in principle go back, with two exceptions that go forward:\n\n1. **A change in depreciation method:** treated as a change in estimate.\n2. **A change to LIFO:** earlier LIFO layers can't be rebuilt, so LIFO starts with this year's beginning inventory.\n\nFor inventory, direction matters. Going **to** LIFO starts fresh, because the past can't be redone in LIFO terms. Coming **from** LIFO can be traced back, so it is retrospective like any other change in principle.\n\nThe trap in this question is the pair of inventory changes. They look alike, but FIFO to LIFO is prospective, and LIFO to FIFO is retrospective.",
-      "followups": [
-        "What is a LIFO layer?",
-        "Which changes count as changes in estimate?",
-        "Is a change in reporting entity retrospective too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

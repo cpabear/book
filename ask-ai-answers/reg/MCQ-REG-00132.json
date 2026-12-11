@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00132.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Delegate the work, keep the responsibility.\n\nCub can hand the brushes to Grizzly without asking Polar. What it cannot hand over without Polar's agreement is its own liability. Cub stands behind every delegate it uses: if the delegate's work falls short, Polar comes back to Cub.\n\nThe only way out is a novation, and that takes Polar's agreement to release Cub and accept Grizzly in its place.\n\nThe trap is Polar's silence. Polar knew of the delegation and let Grizzly's crew work, which feels like consent. But consenting to the delegate's performance is not agreeing to release Cub.",
-      "followups": [
-        "Which rights can't be assigned?",
-        "How is a novation different from an accord?",
-        "Is Cub liable if Grizzly never shows up?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

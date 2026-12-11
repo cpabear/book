@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00782.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask three short questions of any component:\n\n1. **Can it earn?** It engages in activities from which it may earn revenue. \"May\" is enough; a start-up qualifies.\n2. **Is it watched?** The CODM regularly reviews its results to allocate resources and assess performance.\n3. **Is it counted?** Discrete financial information exists for it.\n\nThree yeses make an operating segment. One no, and it is not.\n\nThe trap is \"no revenue yet,\" which sounds disqualifying. The test is whether the component may earn revenue, not whether it already has. Headquarters fails the first question, the product line the second, and the sales region the third.",
-      "followups": [
-        "Why is corporate headquarters usually not an operating segment?",
-        "Does the CODM have to be a single person?",
-        "What happens to operating segments that are not reportable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

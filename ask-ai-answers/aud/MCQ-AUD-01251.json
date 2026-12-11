@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01251.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**When the assertion is wrong, skip it and go straight to the facts.**\n\n- **No material noncompliance:** the CPA may report on compliance or on management's assertion, which say the same thing.\n- **Material noncompliance:** management's assertion that Polar complied is now false, so the CPA reports **directly on compliance**.\n\nThen size the problem: one bad report out of twelve is material but not pervasive, so **qualified**, not adverse.\n\nThe trap is the first choice: it gets the type right, a qualified opinion, but aims it at management's assertion, which the CPA knows is wrong.",
-      "followups": [
-        "Why did the chapter's environmental example get an adverse opinion?",
-        "What wording does a qualified compliance opinion use?",
-        "Is an emphasis paragraph ever enough for material noncompliance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

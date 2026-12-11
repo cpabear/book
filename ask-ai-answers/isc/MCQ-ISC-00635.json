@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00635.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short line to keep: **disclosed is not done**.\n\nBear Co.'s report tells Grizzly's auditor what Grizzly is supposed to do; only Grizzly's own records can show that Grizzly did it. So the work on a CUEC belongs to whoever audits the company that performs it, here Grizzly's auditor.\n\nThe trap is reading \"unmodified opinion\" as \"nothing left to check.\" The opinion is clean on the condition that user entities perform the CUECs. Neither Bear Co. nor its service auditor can confirm that for Grizzly: Bear Co. cannot represent what its customers do, and its service auditor does not test controls at user entities.",
-      "followups": [
-        "How is a CUEC different from a CSOC?",
-        "What should Grizzly's auditor do if Grizzly skips the CUEC?",
-        "Which party identifies the CUECs in the description?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

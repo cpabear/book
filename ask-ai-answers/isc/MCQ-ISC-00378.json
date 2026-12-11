@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00378.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Give each audience its own clock:\n\n| Under the GDPR, tell... | Deadline |\n|---|---|\n| The supervisory authority | 72 hours from becoming aware |\n| The people, when the risk is high | Without undue delay |\n\nA quick way to hold it: the regulator gets a stopwatch, the people get urgency. Neither gets HIPAA's 60 days.\n\nThe trap is blending the two laws. Grizzly Health is under both, so 60 days sounds familiar, but 60 days is HIPAA's limit for individuals, and HIPAA's notices run alongside the GDPR's rather than replacing them. Count 72 hours on the clock, too: Tuesday at 2:00 p.m. becomes Friday at 2:00 p.m.",
-      "followups": [
-        "What does the processor owe in a GDPR breach?",
-        "When does HIPAA require notice to HHS at once?",
-        "Why does the GDPR reach a U.S. hospital?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

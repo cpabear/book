@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00040.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Freeze the clock at the report date. A judgment is graded with the information on the desk that day, March 3, Year 2, and nothing that arrived later.\n\nThe trap is the vivid later event. A fire and a bankruptcy make the allowance look obviously too small, and it is tempting to call the team's judgment wrong. But the question is never \"Was the estimate right in the end?\" It is \"Was the judgment competent with what the team knew?\"\n\nTwo other wrong yardsticks to reject on sight: the evaluator's own preference, and management's agreement.",
-      "followups": [
-        "Can a judgment be sound even if the estimate was wrong?",
-        "What if the team ignored warning signs before March 3?",
-        "Is the allowance management's judgment or the auditor's?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

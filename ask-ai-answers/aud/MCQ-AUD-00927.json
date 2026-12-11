@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00927.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The issuer report is a studio apartment: everything happens in one room.** That room is Basis for Opinion.\n\n- Management's responsibility: Basis for Opinion.\n- The auditor's responsibility: Basis for Opinion.\n- PCAOB registration and independence: Basis for Opinion.\n- Reasonable assurance and what the audit included: Basis for Opinion.\n\nThe nonissuer report, by contrast, has separate rooms: Basis for Opinion, then Responsibilities of Management, then Auditor's Responsibilities.\n\nThe trap is the separate Auditor's Responsibilities section, which is where the nonissuer report says it. Check the setting before you pick a section name.",
-      "followups": [
-        "Which sections does the issuer report have in all?",
-        "Does the issuer report describe fraud risk the same way?",
-        "Where does the issuer report's tenure statement appear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00133.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Valid means it could be true. Accurate means it is true.**\n\n$80,000 could be a credit limit: it is a whole-dollar amount inside the $1,000 to $100,000 range. It just isn't this customer's limit, which is $8,000.\n\n| Dimension | What can check it |\n|---|---|\n| Validity | The system, with format and range rules |\n| Accuracy | A comparison with the source document, by someone independent |\n\nThe trap is that the stem describes the input check in detail. That detail is there to show validity passed, so look past it for the dimension that failed.",
-      "followups": [
-        "What kind of error would the range check catch?",
-        "How is timeliness different from accuracy?",
-        "What would a completeness failure look like for credit limits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00109.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: did the **need** change, or did the **news**?\n\n- **The need changed:** a lender now accepts reviewed statements, or the client misunderstood what it originally asked for. Justified.\n- **The news changed:** the auditor found a problem, proposed painful adjustments, hit unreliable records, or was blocked from evidence. Not justified, because the change would bury the news.\n\nThe timing is a strong tell. A request that arrives right after bad news is the classic unjustified change.\n\nThe trap is that each unjustified choice gives a reason that sounds practical, such as \"the records are unreliable anyway.\" The question is whether the change serves a real shift in what users need, or helps the client escape what the audit found.",
-      "followups": [
-        "Does the auditor consider the work left to finish the audit?",
-        "Can a scope limitation ever justify switching to a review?",
-        "What should the firm do if it refuses the change?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

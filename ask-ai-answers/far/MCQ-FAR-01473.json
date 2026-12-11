@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01473.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Fix the records, fix the count, and only the leftover is shrinkage.\"** A write-down to the count is a plug, and a plug puts errors in the wrong account even when the balance comes out right.\n\n| Difference | Treatment |\n|---|---|\n| Recording error, such as a cutoff error | Its own entry, here against accounts payable |\n| Ownership item, such as consigned goods | Adjust the count, no entry |\n| What is left | Shrinkage, to cost of goods sold |\n\nHere inventory ends right because the lanterns were never Kodiak's, but the lantern invoice stays in payables, overstating them by $5,000.",
-      "followups": [
-        "What entry reverses the lantern purchase?",
-        "How are goods out on consignment handled in the count?",
-        "What does the staff's entry do to cost of goods sold?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

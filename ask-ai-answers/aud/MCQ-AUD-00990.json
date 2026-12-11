@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00990.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a ladder of effort, one rung for each category:\n\n| Category | Key verb |\n|---|---|\n| Other information | Read |\n| Required supplementary information | Ask and compare |\n| Supplementary information the auditor reports on | Reconcile |\n\nThe rung for an \"in relation to\" opinion adds reconciling to the records, at the same materiality as the audit. It stops below auditing the schedule as if it stood alone.\n\nThe trap is the $90,000 line. It tempts a separate, lower materiality for the schedule, but the opinion is in relation to the statements as a whole, so the $150,000 stays.",
-      "followups": [
-        "Which category gets only read and consider?",
-        "What are the limited procedures for RSI?",
-        "Can the schedule be reported on in a separate report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00162.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two clocks, and the later one wins.\n\n- **Clock 1** stops at the discharge.\n- **Clock 2** runs 60 days from the day the agreement is **filed with the court**, not the day it is signed.\n\nAva may rescind until whichever clock stops last. Here clock 1 stops on May 20 and clock 2 on June 4, so she has until June 4.\n\nThe traps are each a wrong starting point for the 60 days: the signing date (which gives May 31) and the discharge date (which gives July 19). The 60 days always start at the court filing.",
-      "followups": [
-        "When must a reaffirmation agreement be made?",
-        "Who must approve it if Ava has no lawyer?",
-        "Does the lawyer's declaration change the deadline?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

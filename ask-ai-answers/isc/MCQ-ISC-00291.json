@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00291.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read each lane as a key ring, and look for two keys to the same asset. Here the clerk holds both: the key to the checks (listing and depositing them) and the key to the books (posting to customer accounts). With both, the clerk can pocket one customer's check and cover it with the next customer's payment, which is lapping.\n\nFix it by taking one key away. Moving custody out of the lane works; adding review around the lane does not.\n\nThe trap is the weekly reconciliation. It sounds like a stronger control, but the bank only knows about the deposits the clerk chose to make, so it still agrees.",
-      "followups": [
-        "Who should list the checks instead of the clerk?",
-        "What independent comparison should follow the change?",
-        "Would system roles need to change as well?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

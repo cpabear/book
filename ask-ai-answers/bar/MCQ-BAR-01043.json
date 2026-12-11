@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01043.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The funds track spendable money; the government-wide statements track everything the government owns and owes. So ask: did the government get something back that the funds cannot see?\n\n| Item | Fund balance | Net position |\n|---|---|---|\n| Principal repaid | Falls: cash is spent | No change: the debt falls by the same amount |\n| Depreciation | No change: the funds hold no capital assets | Falls: it is an expense |\n\nMemory aid: \"Paying debt is a swap, not a cost.\" Each dollar of principal removes a dollar of liability, so net position breaks even, while the funds, which never recorded the debt, see only cash leaving.\n\nThe trap is depreciation. It belongs to the same pair, but in reverse: it lowers net position and leaves fund balance alone.",
-      "followups": [
-        "Which other items reduce fund balance but not net position?",
-        "What items raise fund balance but not net position?",
-        "Why don't the funds record the bonds as a liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

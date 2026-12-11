@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-00872.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Match the ratio to the time frame and to the assets that matter:\n\n| Creditor's horizon | Ratio group | Best ratio when inventory sells slowly |\n|---|---|---|\n| Days to a year | Liquidity | Quick ratio, not the current ratio |\n| Years | Solvency | Debt-to-equity or debt-to-assets |\n\nThe name is the memory aid: the quick ratio counts only the assets that turn into cash quickly.\n\nThe trap is the current ratio. It is a liquidity ratio, so it sounds right, but it counts the slow inventory the stem warns about. Inventory turnover is a second lure, since the blueprint lists it with the liquidity ratios, but it measures how fast inventory sells, not whether Cub can pay. When a question says inventory is slow-moving, it is pointing you to the quick ratio.",
-      "followups": [
-        "When is the current ratio good enough?",
-        "Why does the blueprint list inventory turnover as a liquidity ratio?",
-        "How does the quick ratio treat prepaid expenses?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

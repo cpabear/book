@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00773.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the four events by the rule each one touches, and ask whether that rule is actually broken:\n\n| Event | Rule it touches | Broken? |\n|---|---|---|\n| Sale to a nonresident alien | Eligible shareholders | Yes |\n| Nonvoting common stock | One class of stock | No: votes may differ, economics may not |\n| 40% passive income for 3 years | Passive income test | No: needs C corporation E&P |\n| §501(c)(3) charity buys in | Eligible shareholders | No: charities are allowed |\n\nA short way to hold the one-class rule: \"Votes can vary, dollars cannot.\"\n\nThe trap is that each wrong choice sounds like a known termination rule. Every one of them is missing a condition: the nonvoting shares have the same economic rights, Bear has no C corporation history, and the charity is on the eligible list.",
-      "followups": [
-        "What would create a second class of stock?",
-        "Why does the passive income test need C corporation E&P?",
-        "Are qualified retirement plan trusts eligible shareholders too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00119.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a department store. The warehouse is the whole store, stocked from every supplier. A **data mart** is one department, filled from the store's own shelves rather than from the suppliers, so it carries only what its customers want, and they find it faster.\n\nTwo things to hold on to:\n\n- A mart is **smaller**: one function's data, so faster, simpler reports.\n- A mart is **drawn from the warehouse**: one source, so its figures agree.\n\nThe trap is the second warehouse loaded from the ERP. It sounds like a faster store of finance's own, but it repeats the ETL work and can drift from the main warehouse's figures.",
-      "followups": [
-        "How does a data mart differ from a data lake?",
-        "Which other departments might get their own marts?",
-        "Why is a spreadsheet export riskier than a mart?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

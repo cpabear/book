@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00995.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Bend the shape, never the address. When the budget is adopted by program instead of by fund, the schedule takes the budget's shape. Its address stays the same: RSI, with original and final budgets compared with budgetary-basis actuals.\n\nThe trap is the choice that sounds helpful: allocating program budgets to the general fund by estimate. It produces a neat general fund schedule, but it compares actual spending with numbers the council never adopted, so it cannot show compliance. The other trap fixes the shape but moves the address to the basic statements, which GASB 103 no longer allows.",
-      "followups": [
-        "What if the council later adopted its budget by fund?",
-        "Does a program budget create a basis difference too?",
-        "Where are significant program variances explained?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00672.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four F's for a strong broker quote:\n\n- **Fresh:** dated as of the measurement date.\n- **Firm:** binding, a price the dealer will trade at.\n- **Free** of disclaimers.\n- **From a stranger:** an unaffiliated market maker in that type of security.\n\nThe trap is that every choice sounds respectable, because each wrong one breaks only one F. Read the choices side by side and find the single word that changes: \"indicative,\" \"February 15,\" \"owned by Bear's chief executive officer.\" The quote with no such word is the answer.",
-      "followups": [
-        "Is a binding quote always enough on its own?",
-        "Why does a CEO-owned broker weaken the evidence?",
-        "Can a pricing service replace a broker quote here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

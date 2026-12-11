@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00331.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Diagrams describe; access decides.\n\nA flowchart is a map of who should do what. ERP roles are the locks on the doors. Polar's map was right all along, with the vendor master in Purchasing, but AP clerks had keys to that room. Redrawing the map would not change a single lock.\n\nThe trap is the first choice, moving the vendor master into the ERP box. It treats a drawing problem as the cause, when the finding was about permissions. When a fix is offered for an access gap, look for the one that changes roles.",
-      "followups": [
-        "Why can't a flowchart show a control gap in access?",
-        "What does the AP clerk's lane hold in the improved process?",
-        "Does the monthly change report review still matter after the fix?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01187.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the accrual test as **\"P and E go through I\"**: probable and estimable losses go through income.\n\n| Treatment | When it fits | Why not here |\n|---|---|---|\n| Loss and liability | Probable and estimable | Fits |\n| Disclosure only | Reasonably possible, or not estimable | $75,000 is an estimate |\n| Direct to retained earnings | Error corrections | No error |\n| Appropriation | Signaling a general risk | Records no loss |\n\nThe common confusion is between an estimate and a final amount. Kodiak does not need the agency's ruling to accrue; counsel's reasonable estimate of $75,000 is enough.",
-      "followups": [
-        "What happens if the agency sets the fine at $90,000?",
-        "Can a range be a reasonable estimate?",
-        "How does disclosure differ for a reasonably possible fine?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

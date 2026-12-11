@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00427.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count it as 1 + 2: one year filing jointly, two years as a qualifying surviving spouse, then out.\n\n- **Year of death (2024):** joint return\n- **The next two years (2025, 2026):** qualifying surviving spouse\n- **After that (2027 on):** head of household with a qualifying person, single without one\n\nThe trap is a status that still looks right. Ellen meets every other qualifying surviving spouse test: she has not remarried, her son lives with her all year, and she pays the costs of the home. Only the calendar has run out, and when it does, a dependent child at home makes her head of household.",
-      "followups": [
-        "What if her husband had died in 2025 instead?",
-        "Must the son live with Ellen all year for head of household?",
-        "Which is better, head of household or single?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00215.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the SOX sections by what they do, and 402 stands alone:\n\n- **Say something:** 406 (code of ethics) and 407 (financial expert) are disclosures.\n- **Sign or report something:** 302 (certifications) and 404 (internal control reports).\n- **Set up the committee:** 301 (independent audit committee).\n- **Stop something:** 402, the only outright ban on the list. No personal loans to directors or executive officers.\n\nBecause 402 is a ban, the terms of the loan do not rescue it. The trap is the market rate of interest: it makes the loan sound like a fair, arm's-length deal, but fairness is not the test. Only the narrow exceptions, such as ordinary consumer credit from a lender on public terms, are.",
-      "followups": [
-        "How might the auditor learn about a loan like this?",
-        "Which SOX sections require disclosure only?",
-        "Which SOX duties belong to the audit committee?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

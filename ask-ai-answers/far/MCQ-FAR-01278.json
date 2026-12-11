@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01278.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **the nonpublic minimum is \"when,\" not \"where\" or \"what.\"**\n\n| Question | Category | Nonpublic minimum? |\n|---|---|---|\n| When is control transferred? | Timing of transfer | Yes, plus qualitative information |\n| Where is it sold? | Geography | Optional |\n| What is sold? | Type of good or service | Optional |\n| Who buys the most? | Major customers | Segment reporting, not this rule |\n\nGrizzly sells products (point in time) and services (over time), so its minimum disclosure splits revenue on that line and explains it in words.",
-      "followups": [
-        "Does a public company have the same election?",
-        "What qualitative information goes with the timing split?",
-        "How does Grizzly present revenue on the income statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

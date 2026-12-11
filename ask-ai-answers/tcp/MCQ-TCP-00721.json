@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00721.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Anchor on one date: July 4, 2025.\n\n- **Bought after it:** the new ladder, 3 years for 50%, 4 for 75%, 5 for 100%.\n- **Bought on or before it:** the old cliff. Nothing until more than 5 years, then the full exclusion for stock acquired after September 27, 2010.\n\nA cliff gives nothing short of the edge, and Dana stopped at about 4 years and 3 months.\n\nThe second trap is the 28% rate. It belongs only to the taxable slice of a **partial** exclusion. No exclusion at all means no 28% rate: the gain is plain long-term capital gain at 0%, 15%, or 20%.",
-      "followups": [
-        "What is the 28% rate used for under §1202?",
-        "What if Polar's gross assets had been $60 million?",
-        "How long must Dana hold stock to use §1045?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

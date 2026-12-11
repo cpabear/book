@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00415.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Encyclopedia or checklist?** SP 800-53 is the encyclopedia: everything, organized into families, for you to select from and tailor. The CIS Controls are the checklist: 18 Controls in priority order, with IG1 marking where a small shop begins.\n\nThen sort all five by level:\n\n- **Govern:** COBIT.\n- **Outcomes:** CSF and Privacy Framework.\n- **Controls:** SP 800-53 and CIS.\n\nThe trap is SP 800-53, the only other source of controls among the choices. \"Short,\" \"prioritized,\" and \"small team\" all point to CIS.",
-      "followups": [
-        "What makes the CIS Controls \"prioritized\"?",
-        "Which Implementation Group adds advanced safeguards?",
-        "Does the CSF itself list any controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

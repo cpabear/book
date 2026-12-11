@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00597.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two signatures, two promises:\n\n- **The company promises hands off:** its internal auditors may follow the external auditor's instructions, and it will not interfere.\n- **The internal auditors promise lips sealed and eyes open:** they keep audit matters confidential and report any threat to their objectivity.\n\nThe trap is the confidentiality choice. It is a genuine requirement, so it feels right, but it is the internal auditors' promise, not Polar's. When a question names who signs, match the promise to the signer.",
-      "followups": [
-        "Why does confidentiality fall to the internal auditors?",
-        "Must both agreements be in writing?",
-        "What safeguards apply besides the written agreements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

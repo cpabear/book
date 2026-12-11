@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01276.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each bias to what the auditor leans on:\n\n| Bias | Leans on |\n|---|---|\n| Confirmation | What I already believe |\n| Anchoring | A starting number |\n| Availability | Something recent or vivid |\n| Overconfidence | My own knowledge |\n| Automation | The system's output |\n\nThe Kodiak senior leaned on the tool: its selection looked authoritative, so no one checked that it saw all 46,500 entries. When a question shows an auditor trusting a report, an analytics tool, or an AI result without testing its data, think automation bias.",
-      "followups": [
-        "How would I spot confirmation bias in a question?",
-        "What structure counters automation bias?",
-        "Is trusting an ERP report also automation bias?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

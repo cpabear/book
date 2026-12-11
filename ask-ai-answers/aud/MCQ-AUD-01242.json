@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01242.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No assertion, no examination.** The written assertion is a required part of a compliance examination, so when management refuses it, the CPA ordinarily withdraws rather than issuing any opinion.\n\nContrast the two kinds of missing piece:\n\n| What is missing | Response |\n|---|---|\n| Evidence for part of the period, such as lost records | A qualified opinion or a disclaimer, depending on how pervasive the possible effects are |\n| Management's written assertion itself | Ordinarily withdraw |\n\nThe trap is \"testing found no exceptions.\" Clean results feel as if they should earn a clean opinion, but the assertion is not a piece of evidence the CPA can work around.",
-      "followups": [
-        "When does a scope limitation lead to a disclaimer?",
-        "Can management give the assertion orally instead?",
-        "Is a review of compliance ever allowed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

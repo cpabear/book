@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00630.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **whose income is the difference?**\n\n| Whose is it? | Fix |\n|---|---|\n| Someone else's | Nominee: report the full amount, subtract the other person's share |\n| No one's: the form is wrong | Report the correct amount and document the error |\n\nBo's $3,780 is no one's, so it is the second row.\n\nThe trap is the nominee choice. It makes Schedule B tie to the form, so it looks tidy, but a nominee line says the income belongs to another taxpayer. Here no taxpayer earned it, so the return should show only the $420 and a paper trail for the rest.",
-      "followups": [
-        "Who issues the corrected Form 1099-INT?",
-        "What if the bank's error had understated the interest?",
-        "Should Bo give anyone a Form 1099 here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

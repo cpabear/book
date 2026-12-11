@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00690.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A CUEC lands one step down the chain, on the provider's own customer.** Ask, \"Whose customer is Bear Co.?\" Kingfisher's. So Kingfisher's homework for its customers is Bear Co.'s homework.\n\n- Kingfisher's report lists CUECs: they fall on Bear Co.\n- Bear Co.'s description lists CUECs: they fall on Bear Co.'s clients.\n\nDo not pass the homework down two steps. Bear Co.'s clients have nothing to do with who walks into Kingfisher's data center, so the review cannot become their CUEC.\n\nThe trap is the word \"carve-out.\" It tempts the reader to put everything about Kingfisher outside the examination. But only Kingfisher's controls are carved out; what Bear Co. must do for Kingfisher's controls to work stays with Bear Co.",
-      "followups": [
-        "What is a CSOC, compared with a CUEC?",
-        "Should Bear Co.'s description mention the monthly review?",
-        "Who removes the staff from Kingfisher's access list?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

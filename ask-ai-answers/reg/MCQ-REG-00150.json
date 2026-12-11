@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00150.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ten days, counted from the lender's money, not the debtor's pen.\n\n| Collateral | How far \"later acquires\" reaches |\n|---|---|\n| Equipment, inventory, accounts | Every item the debtor later acquires |\n| Consumer goods | Only items acquired within 10 days after the secured party gives value |\n\nThis question sets two traps. The first is starting the clock on May 28, when Ava signed, which would leave out the June 9 painting. Value came on June 1, when Polar Bank first committed to and advanced the loan. The second is forgetting the consumer limit and sweeping in the June 20 painting, as if Ava's paintings were business equipment.",
-      "followups": [
-        "What counts as the secured party giving value?",
-        "Can an after-acquired clause cover a business's future inventory?",
-        "When does a security interest in consumer goods attach?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

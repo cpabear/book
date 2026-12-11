@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00021.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The provider's stack ends inside its own environment.** Everything Polar's people carry is on Polar's side.\n\n| Inside the provider's environment | Outside it |\n|---|---|\n| Facilities, hardware, operating systems, the SaaS application | Company laptops, personal phones, the browsers on them |\n| The provider secures it | Polar secures it |\n\nThe trap is the word \"whole\" in \"the whole stack.\" Under SaaS the provider does run the whole stack, but only its own stack. A phone in an accountant's pocket was never part of it, and who owns the phone does not change that.",
-      "followups": [
-        "Would the answer change under IaaS?",
-        "Which device control protects a lost, offline laptop?",
-        "Who classifies the data the accountants work with?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

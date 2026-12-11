@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00320.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the daylight test: would management be comfortable writing down why it departed from the procedure and telling the people who oversee it?\n\n- **Yes, and it did:** intervention. Legitimate purpose, documented, approved, reported.\n- **No, or it said nothing:** override. Concealed or unexplained, and aimed at a reported result or a personal benefit.\n\nThe trap is treating any departure from the usual process as override. The urgent payment skips the normal cycle, which sounds like a red flag, but bypassing a routine is fine when the purpose is legitimate and the handling is open. Each of the other three serves a profit target or a personal benefit.",
-      "followups": [
-        "Who defines the difference between override and intervention?",
-        "Is year-end timing always a sign of override?",
-        "How does override show up in accounting estimates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00198.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the anomaly after the operation that hurt:\n\n- **Update:** a fact was changed, and some of its copies were not.\n- **Insert:** a fact was ready to add, and it had nowhere to go.\n- **Delete:** one fact was removed, and another went with it.\n\nGrizzly's clerk deleted a billing and lost a client. The operation was a delete, so the anomaly is too.\n\nThe trap is the orphan record. Both involve a missing piece, but an orphan is a row left behind, pointing to a parent that is gone. A delete anomaly leaves nothing behind: the client's details vanished with the row that held them.",
-      "followups": [
-        "Which anomaly would a client with no billings cause?",
-        "Where do orphan records come from?",
-        "How does a Clients table keep the client from vanishing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

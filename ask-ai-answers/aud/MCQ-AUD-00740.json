@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00740.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An unmatched receiving report is a debt waiting for its paperwork. The goods are in Bear's warehouse; the bill just has not caught up.\n\nRemember the direction:\n\n- **From the records out** (vouching recorded payables): existence. It cannot find what was never recorded.\n- **From outside evidence in** (receiving reports, January payments, vendor statements): completeness.\n\nThe trap is the existence choice. It mentions real purchases and payables, so it sounds like what any payables test does. But these reports have no payable to test, which is exactly why they matter.",
-      "followups": [
-        "Which assertion matters most for accounts payable?",
-        "What if a report in the file were dated January 2?",
-        "Why can vouching never find an unrecorded liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

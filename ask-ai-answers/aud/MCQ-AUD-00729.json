@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00729.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three short rules, one for each wrong choice:\n\n- **A lien is not title.** The bank has a claim on the plant; Grizzly still owns it.\n- **Collateral is not netted.** The plant stays at $4,000,000, and the loan stays in debt.\n- **A pledge needs a note.** Users must be told the plant secures the loan.\n\nThe trap is the netted $2,500,000. It looks like Grizzly's real stake in the plant, but assets and liabilities are reported separately, and the mortgage already appears as debt.",
-      "followups": [
-        "What document proves Grizzly owns the plant?",
-        "How does the auditor confirm the mortgage terms?",
-        "What if the plant were leased rather than owned?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

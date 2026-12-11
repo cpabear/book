@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00617.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the assertion as the ticket at the door and the representation letter as the exit interview.\n\n- **No ticket (no written assertion):** the engagement cannot go on. Withdraw where law or regulation permits.\n- **Exit interview refused (no written representations):** a scope limitation, which can mean a qualified opinion, a disclaimer, or withdrawal.\n\nThe trap is the qualified opinion for a scope limitation. It is the right reflex for missing representations, so it sounds right here. But a missing assertion is not a gap in the evidence; it removes a precondition the engagement rests on. Drafting the assertion for management or accepting oral assurances fails for the same reason: the assertion has to be management's, and in writing.",
-      "followups": [
-        "When are management's written representations dated?",
-        "Does the opinion address the same matters as the assertion?",
-        "Does a SOC 3® engagement also need an assertion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00475.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the goodwill note as a bank statement for each reportable segment: opening balance, deposits, withdrawals, closing balance.\n\n| Statement line | Goodwill item |\n|---|---|\n| Deposits | Goodwill from acquisitions |\n| Withdrawals | Impairment losses and disposals |\n\nA statement shows what moved, not what the account might be worth. That rules out the three wrong choices: no fair value of goodwill (it cannot be measured alone), no what-if amortization (only the private company alternative amortizes goodwill), and no undiscounted cash flows (they belong to the ASC 360 test).\n\nThe trap is the word \"impairment.\" It pulls toward the test's inputs, but the notes report the outcome: the loss, its facts, and its place in the reconciliation.",
-      "followups": [
-        "Is the impairment loss also a separate income statement line?",
-        "When does a goodwill impairment go to discontinued operations?",
-        "What do the notes show for trade names and licenses?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

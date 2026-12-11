@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00037.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"discipline travels.\" When one regulator sanctions a CPA, the sanction becomes a new ground for the other regulators with authority over that CPA, so it opens doors rather than closing them.\n\n| Derek's argument | Why it fails |\n|---|---|\n| The IRS already sanctioned him | Discipline by another authority is itself a ground |\n| It was federal tax practice | The board covers all of a licensee's professional work |\n| The AICPA has not acted | The board's authority does not depend on membership |\n\nThe trap is the idea of one sanction per wrong. Regulators do not take turns: OPR controls practice before the IRS, and the State X board controls the license, so both can act on the same conduct.",
-      "followups": [
-        "Which other authorities' discipline counts as a ground?",
-        "Could Derek's disbarment lead to revocation of his license?",
-        "Is gross negligence enough for board discipline?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

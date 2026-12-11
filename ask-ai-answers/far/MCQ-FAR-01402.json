@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01402.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions in order:\n\n1. **Whose money is it?** If it is held for others, it goes in a fiduciary fund and stays out of the government-wide statements.\n2. **Who benefits from the earnings?** The government's own programs point to a permanent fund (governmental, included government-wide). Individuals, private organizations, or other governments point to a private-purpose trust fund (fiduciary, excluded).\n\nA short contrast: \"permanent for us, private-purpose for them.\" Grizzly County's trust pays a separate school district, so it is \"for them\": a private-purpose trust fund, excluded.",
-      "followups": [
-        "What if no trust agreement covered the gift?",
-        "Which fiduciary fund holds retirement plan assets?",
-        "In which basic statements do fiduciary funds appear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

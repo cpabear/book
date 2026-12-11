@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00045.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Output controls answer two questions, and this stem asks only one of them.\n\n- **\"Is it right?\"** Reconcile the output to input and control totals before release.\n- **\"Who gets it?\"** Distribution lists, access-controlled folders, encryption, output logs.\n\nA file can be locked tight, sent to exactly the right bank, and archived for years, and still be missing a payment. Only the reconciliation looks inside it.\n\nThe trap is encryption, the most security-sounding choice. It answers \"who can read it,\" not \"is it complete.\" Match the control to the question asked: here, complete and accurate.",
-      "followups": [
-        "How did Kodiak tighten access to its payroll register?",
-        "Should the register itself be agreed to the pay run?",
-        "Which control protects the file while it travels?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

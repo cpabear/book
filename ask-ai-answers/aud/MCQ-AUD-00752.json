@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00752.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ghosts have pay stubs but no birth certificates. They live on the payroll register and nowhere in HR, so start where the ghost lives and look for the paperwork it lacks.\n\n| Start from | Look for | Finds |\n|---|---|---|\n| Payroll register | An HR file | Ghosts: paid but never hired |\n| HR files | The payroll register | Real employees who were not paid |\n\nThe trap is the HR-to-register choice. It uses the same two records, so it looks like the same test, but a sample drawn from HR can never pick someone HR does not know exists. The direction is the whole question.",
-      "followups": [
-        "Does a surprise payroll distribution still have a place?",
-        "Which assertion does register-to-HR tracing address?",
-        "What should the auditor do if a ghost turns up?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

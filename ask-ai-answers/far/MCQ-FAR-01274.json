@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01274.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **who controls it before the customer does?** The three signs of control spell **R-I-P**:\n\n- **R**esponsible for fulfilling the promise\n- **I**nventory risk\n- **P**rice set by the entity\n\nR-I-P means principal: report gross. No control means agent: report the commission, net.\n\nCash flow is the common trap. Collecting the full price from customers proves nothing, because agents collect and remit all the time. For Panda, setting the price is the only R-I-P fact among the choices.",
-      "followups": [
-        "What revenue would Panda report on a $1,000 sale as agent?",
-        "Does a fixed commission always mean the seller is an agent?",
-        "How does a consignee fit the principal and agent rules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

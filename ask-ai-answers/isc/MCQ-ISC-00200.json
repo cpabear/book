@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00200.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A rule of thumb: **when the count can grow, add rows, not columns.**\n\n- Numbered columns (Phone1, Phone2, Phone3) set a limit that some vendor will exceed.\n- A list in one field hides values inside text.\n- A child table with one row per number has no limit and one value per field.\n\nThe trap is a fix that looks like progress. Phone4 and Phone5, a wider Phone3, and a one-to-one table with the same three columns all keep the phones spread across columns or packed into one cell. Only one row per number takes the repeating group apart.",
-      "followups": [
-        "What foreign key links VendorPhones back to Vendors?",
-        "Is a comma-separated list ever acceptable in a field?",
-        "How does this fix help a vendor-employee phone match?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

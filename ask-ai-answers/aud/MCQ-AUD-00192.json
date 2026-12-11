@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00192.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The time budget is a smoke detector, not a stopwatch. When it goes off, you look for the fire; you do not take out the battery.\n\n- **Smoke detector:** the overrun tells the team something in receivables is not as expected. Investigate the confirmation differences and revise the plan and budget for what they show.\n- **Stopwatch:** treating the budget as a limit to hit leads to cutting work or assuming the differences are harmless.\n\nThe trap is the choice that sounds efficient: reduce the remaining work to stay within budget. It cuts evidence in the one area where exceptions are turning up, the opposite of what the overrun is telling the team.",
-      "followups": [
-        "Is a budget overrun always a sign of misstatement?",
-        "When should the team revise the audit strategy, not just the plan?",
-        "Does planning ever stop once fieldwork begins?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

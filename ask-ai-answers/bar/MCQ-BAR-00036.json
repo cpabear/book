@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00036.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The short version: **the rule limits the label, not the adjustment.**\n\nPicture a two-year window on each side of the charge. If a similar charge sits inside the window, behind it or reasonably likely ahead of it, Panda loses the right to call this one non-recurring, infrequent, or unusual. It keeps the right to exclude it, with a reconciliation and an honest description.\n\nContrast it with the prominence and placement rules, which are about where the measure goes: never ahead of the GAAP figure, and never in the statements or notes.\n\nThe trap here is reading the look-back as a ban on excluding the charge at all. Panda's Year 1 charge falls inside the window, so only the word \"non-recurring\" is off the table.",
-      "followups": [
-        "Does the two-year window look forward as well?",
-        "Why does the SEC care about the non-recurring label?",
-        "Can Panda show the measure in its earnings release?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

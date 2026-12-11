@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00733.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Start the clock on the effective date, then add five years:\n\nJanuary 1, 2025 + 5 years = January 1, 2030.\n\nSixty months is exactly five years, so the arithmetic is easy once the starting point is right. Two other dates in the stem pull away from it:\n\n- 2019, the formation date, is too early. The default years before the election do not count.\n- 2027, the year the members decide, is too late. Wanting a change starts nothing, and counting from it gives the January 1, 2032, choice.\n\nOnly the effective date of the last election starts the 60 months.",
-      "followups": [
-        "Is a classification election ever permanent?",
-        "What if the election had taken effect July 1, 2025?",
-        "Does Polar Ventures pay corporate tax until 2030?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

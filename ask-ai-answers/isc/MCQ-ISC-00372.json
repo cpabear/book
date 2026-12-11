@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00372.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Tailored, not off the rack, and the tailor measures first.**\n\n- **Tailored:** each covered entity chooses safeguards that fit its size and risks. No product list, no size exemption.\n- **Measures first:** the risk analysis is required. It is how the entity learns what fits.\n\nSo the right answer needs both halves: freedom to choose, and a risk analysis behind the choice.\n\nThe trap is the third choice, which keeps the freedom and drops the measuring. A choice can sound right because its first half is right; read to the end. The other trap is 500, which belongs to breach notification, not to the Security Rule.",
-      "followups": [
-        "Which safeguard category does a risk analysis fall in?",
-        "Would a hospital system have to buy more safeguards than Panda?",
-        "What does the Privacy Rule require for paper records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

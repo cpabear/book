@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00266.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A test for opportunity: could a control fix it?\n\n- **The CFO's unreviewed reimbursements:** yes, a reviewer would close the gap. That is an opportunity.\n- **The cashier's gambling debts:** no control pays off a debt. That is a pressure.\n- **The clerk's complaints about pay:** no control changes a mindset. That is a rationalization.\n- **The lockbox:** it already is a control, removing an opportunity rather than creating one.\n\nThe trap is the cashier. Gambling debts and access to cash feel like the setup for theft, but the debts are only the motive, and nothing in the stem says the controls over her register are weak.",
-      "followups": [
-        "Can strong controls remove pressure or rationalization?",
-        "Which assets are most open to theft?",
-        "What does inadequate segregation of duties allow?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

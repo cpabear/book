@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00206.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the calculator test: **if a calculator could produce the field from the rest of its row, the field is a copy.**\n\nLineTotal fails the test, since Quantity × UnitPrice gives it. The other fields pass:\n\n- InvoiceID and ProductID are pointers. Pointers repeat by design; that is how tables link.\n- UnitPrice is history. No calculator can tell what Panda actually charged on an old invoice.\n\nThe trap is that the wrong choices look more repetitive than LineTotal does. InvoiceID repeats down the rows, and UnitPrice may match a list price, but repetition alone is not redundancy. What matters is whether the value can be worked out from data already stored, and only LineTotal can.",
-      "followups": [
-        "How can a stored LineTotal end up wrong?",
-        "What fixes does Panda have besides dropping LineTotal?",
-        "Is the invoice's stored Amount a calculated field too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

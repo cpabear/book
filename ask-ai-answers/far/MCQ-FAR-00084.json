@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00084.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **the format is a choice, the detail is not.**\n\n| Grizzly can choose | Grizzly cannot skip |\n|---|---|\n| Components net of tax, or before tax with one aggregate tax line | Each component's tax effect, on the face or in the notes |\n\nIf the face shows only the aggregate line, the per-component detail moves to the notes. The trap is \"Nothing more, because the single tax line is enough\": the single line is a permitted way to present, but it leaves each component's tax effect still to be disclosed. The other trap, moving the tax to income tax expense, breaks the rule that the tax follows its item into OCI.",
-      "followups": [
-        "Could Grizzly show each tax effect on the face instead?",
-        "What would the notes disclosure list?",
-        "Is the aggregate tax line itself required?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00076.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Rate up next year, flip the moves.**\n\n| Next year's rate | Income | Deductions |\n|---|---|---|\n| Lower or the same | Defer | Accelerate |\n| Higher | Accelerate | Defer |\n\nA death moves a survivor with no dependent child from joint brackets this year to single brackets next year, about half as wide. That puts Ainsley in the second row, alongside a promotion, a spouse returning to work, and the end of start-up losses.\n\nThe trap is the two \"defer\" choices, which name filing statuses that would keep the brackets wide. Both need a qualifying person, and Ainsley has none.",
-      "followups": [
-        "How long does qualifying surviving spouse status last?",
-        "Is a Roth conversion a good 2026 move for Ainsley?",
-        "Does a lower rate next year always favor deferral?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

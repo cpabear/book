@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00647.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the parts of the assertion:\n\n| Report | Parts of management's assertion |\n|---|---|\n| SOC 2® Type 1 | Two: the description and the design, as of a date |\n| SOC 2® Type 2 | Three: the description, the design, and operating effectiveness, throughout the period |\n| SOC 3® | One: the controls were effective throughout the period |\n\nPublic report, one part. With no detailed description in a SOC 3® report, there is nothing for a description statement to cover.\n\nThe trap is the SOC 2® description wording. Security and availability are SOC 2® subjects, but \"for anyone to read\" rules SOC 2® out, because it is restricted.",
-      "followups": [
-        "What wording does a SOC 1® assertion use for the description?",
-        "What happens if management refuses to give an assertion?",
-        "Why must security be part of Kodiak's report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

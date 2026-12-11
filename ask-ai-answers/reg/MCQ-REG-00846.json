@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00846.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of three dials and one switch.\n\n- **Lobbying** is a dial: some is fine, and trouble starts only when it becomes a substantial part of the work.\n- **Unrelated business** is a dial: the income is taxed, and exemption is at risk only when the business takes over.\n- **Insider pay** is a dial: reasonable pay is fine, and inurement starts above fair value.\n- **Campaigns** are a switch: one endorsement or opposition of a candidate flips it.\n\nKeep issues and candidates apart. A literacy bill is an issue; a mayor's race has a candidate.\n\nThe trap is the word \"small.\" It rescues the lobbying and the gift shop, but no endorsement is small enough to be safe.",
-      "followups": [
-        "Is opposing a candidate treated the same as endorsing one?",
-        "What excise tax applies to a charity's campaign spending?",
-        "What happens if a charity's lobbying becomes substantial?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

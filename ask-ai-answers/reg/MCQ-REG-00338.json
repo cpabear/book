@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00338.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the intangibles from one purchase as a single bundle: a piece that breaks off goes back into the bundle, not onto the return.\n\n| Keeps any intangible from the same purchase? | Treatment of the lost one's basis |\n|---|---|\n| Yes | Added to the basis of those kept |\n| No, all are gone | Deducted |\n\nThe trap is choosing between a capital loss and an ordinary loss, which skips the first question: is any loss allowed at all? Here it is not. The other trap is thinking the basis vanishes. It survives inside the goodwill.",
-      "followups": [
-        "Does the bundle rule apply to a sale as well?",
-        "What if Cub had bought the goodwill in a separate deal?",
-        "How is goodwill amortized for tax?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

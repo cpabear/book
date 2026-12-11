@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00167.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**\"Paid 60, sell in 90.\"**\n\nOnce a consumer has paid 60% of the price or loan, the secured party loses the option to keep the goods and must sell them within 90 days after taking possession.\n\n| Collateral | Can the secured party keep it in full satisfaction? |\n|---|---|\n| Consumer goods with less than 60% paid, or any other goods | Yes, unless the debtor objects within 20 days |\n| Consumer goods with 60% or more paid | No: sell within 90 days |\n\nThe trap is the 20-day rule. It is the real general rule for keeping collateral, so it sounds right, but Ava's 70% payment on a piano for her home takes her case out of it.",
-      "followups": [
-        "Why is the piano consumer goods and not inventory?",
-        "Does the 60% rule apply to equipment?",
-        "Must Polar give Ava notice before the sale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

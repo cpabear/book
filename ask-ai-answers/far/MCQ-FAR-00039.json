@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00039.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Recognition and disclosure are two separate gates:\n\n| Gate | The question | Kodiak's lawsuit |\n|---|---|---|\n| Recognize? | Element, measurable, faithfully represented? | No: it cannot be measured |\n| Disclose? | Would leaving it out mislead? | Yes: it is material |\n\n\"Probable\" alone never earns recognition; the amount has to be measurable too.\n\nThe trap is the choice that says a note cannot substitute for recognition. That is true only for an item that meets the recognition criteria, and Kodiak's lawsuit does not.",
-      "followups": [
-        "What are the three recognition criteria?",
-        "What happens once an estimate becomes possible?",
-        "Why aren't gain contingencies recognized when probable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00614.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A hook for the four supplemental groups, CC6 through CC9: \"Who gets in, what's running, what changed, what could go wrong.\"\n\n| Criterion | Hook | Topic |\n|---|---|---|\n| CC6 | Who gets in | Logical and physical access |\n| CC7 | What's running | System operations |\n| CC8 | What changed | Change management |\n| CC9 | What could go wrong | Risk mitigation: business disruption and vendor risk |\n\nEverything in CC1 through CC5 restates one of COSO's 17 principles: board oversight, fraud risk, separate evaluations, and the rest.\n\nThe trap is that all four controls sound like good security practice. Ask instead whether the control is one of COSO's principles. Board oversight, fraud risk, and separate evaluations each are. Change management is not named among them, which is why it has its own supplemental criterion.",
-      "followups": [
-        "Where would a physical badge access control map?",
-        "What do the CC5 criteria cover?",
-        "How many criteria come from COSO's principles?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

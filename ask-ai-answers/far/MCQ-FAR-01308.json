@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01308.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three gates as \"effort, intent, hindsight\":\n\n- **Effort:** every reasonable effort to apply the principle has failed.\n- **Intent:** it needs management's past intent, which cannot be substantiated.\n- **Hindsight:** it needs significant estimates in which the facts known then cannot be separated from what was learned later.\n\nIf the reason is not one of these three, retrospective application stands. Cost, inconvenience, the direction of the effect, and a change of auditors are not gates. Kodiak's problem is intent, so it qualifies.",
-      "followups": [
-        "What happens once a change is found impracticable?",
-        "Is a change to LIFO impracticable under these gates?",
-        "Does the entity disclose why restatement is impracticable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

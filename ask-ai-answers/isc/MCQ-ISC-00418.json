@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00418.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "SP 800-53 is an all-hazards catalog. Picture four Hs: the **hacker**, the **hurricane**, the **hardware** that fails (including the power), and the **human** who slips. All four are threats its controls address, along with foreign intelligence entities and privacy risks.\n\nKeep purpose and applicability apart, since questions mix them:\n\n| Question | Answer |\n|---|---|\n| What does it protect against? | A wide range of threats, not only attacks |\n| Who must use it? | Federal systems must; anyone else may |\n\nThe trap is the director's \"only cyberattacks,\" and behind it the \"federal only\" choice, which answers the applicability question when the stem asks about purpose.",
-      "followups": [
-        "Is SP 800-53 required for any private company?",
-        "What did Revision 5 change about how controls are written?",
-        "Which CIS Control covers security awareness training?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00053.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the common criteria as the foundation every SOC 2® house is built on. Each category in scope is a room added on top. Processing integrity adds five rooms, PI1.1 through PI1.5, and categories not in scope add nothing.\n\nSo the formula is always: **common criteria + the criteria of each category in scope.**\n\nEach wrong choice breaks the formula in its own way. One drops the foundation (processing integrity criteria only), one adds rooms nobody ordered (every category's criteria), and one forgets the room that was ordered (common criteria only).",
-      "followups": [
-        "What does processing integrity mean?",
-        "What do PI1.2 through PI1.4 have in common?",
-        "Why aren't the common criteria enough on their own?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

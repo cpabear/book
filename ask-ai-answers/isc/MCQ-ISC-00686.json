@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00686.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Not mine to do** is the only good reason. Every valid DC8 reason says the activity happens outside the system.\n\nThree bad reasons each sound like \"not mine\" but are not:\n\n- **\"My vendor does it.\"** The vendor is inside the system, through CSOCs.\n- **\"My policy forbids it.\"** A rule is not a control; the risk is still there.\n- **\"Some points of focus don't fit.\"** Points of focus are guidance; the criterion stands.\n\nThe trap is the carved-out vendor. It sounds like the cleanest \"someone else does it\" reason. But a carved-out vendor works for Bear Co., inside its system. The employers are Bear Co.'s customers, outside it.",
-      "followups": [
-        "Would P2.1 be relevant if Bear Co. collected the data?",
-        "What controls would a no-disclosure policy need?",
-        "Which criterion covers disposing of storage devices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

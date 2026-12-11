@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00606.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the five names with two questions: is it a company or a CPA, and which side of the arrangement is it on?\n\n| | Provider side | Customer side |\n|---|---|---|\n| Company | Service organization (Bear Co.), subservice organization (Kingfisher) | User entity (Grizzly) |\n| CPA | Service auditor (Honeycomb & Hollow) | User auditor (Grizzly's CPA firm) |\n\n\"Service\" names belong to the provider's side and \"user\" names to the customer's. \"Entity\" and \"organization\" are companies; \"auditor\" is a CPA.\n\nThe trap is that Grizzly's auditor handles Bear Co.'s report and reads its tests of controls, which feels like work on the service side. But it audits a customer, so it sits in the customer column: user auditor.",
-      "followups": [
-        "Where would a data center host fit in this grid?",
-        "Why does one SOC report serve many customers at once?",
-        "Does the user auditor test Bear Co.'s controls itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

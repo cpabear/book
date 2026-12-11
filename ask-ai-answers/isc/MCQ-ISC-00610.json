@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00610.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Management picks the measuring stick for the controls, and the stick only has to pass two checks, suitable and available, wherever it was made.\n\n| Myth | Rule |\n|---|---|\n| Only the Trust Services Criteria will do | They are one suitable choice; NIST and ISO/IEC 27001 can serve too |\n| Criteria must be issued by the AICPA | Any framework that is suitable and available to users can serve |\n| Non-AICPA criteria restrict the report | A SOC for Cybersecurity report stays general use |\n\nThe trap is the AICPA label. Because the AICPA writes the SOC guidance, it is tempting to think it must also supply the yardstick. It supplies the description criteria; for the control criteria, management may look elsewhere.",
-      "followups": [
-        "Which Trust Services categories can serve as control criteria?",
-        "Is SOC for Cybersecurity limited to service organizations?",
-        "What does management assert about its controls here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

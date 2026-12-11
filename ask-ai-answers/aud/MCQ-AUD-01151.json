@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01151.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Attest work needs independence; only a compilation can go ahead without it, and it must say so.**\n\n| Engagement | Lack of independence? |\n|---|---|\n| Examination, review, or agreed-upon procedures (SSAEs) | Not allowed: decline |\n| Compilation (SSARSs) | Allowed, if disclosed in the report |\n\nThe trap is Kodiak Bank's offer to engage the CPA. It sounds as if the modified AUP rules come to the rescue, but those rules look to the responsible party, and Panda is responsible for its own covenant compliance whoever signs the engagement letter.",
-      "followups": [
-        "Which party must an AUP practitioner be independent of?",
-        "How does a compilation report disclose a lack of independence?",
-        "Would a board seat bar a compilation engagement too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

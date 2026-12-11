@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00440.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The higher the number, the wider the audience:\n\n- **SOC 1:** the service organization, its customers, and their auditors. Financial reporting.\n- **SOC 2:** specified parties who know the system. Trust Services Criteria, in detail.\n- **SOC 3:** anyone. Trust Services Criteria, in brief.\n\nA short way to hold the last two: SOC 2 is the full report for readers who know the system; SOC 3 is the summary for the website.\n\nThe trap is the SOC 2 Type 2 report. It covers exactly the right subject with the most detail, so it feels like the strongest choice. But it goes only to specified parties who know the system. \"Public website\" means general use, and general use means SOC 3.",
-      "followups": [
-        "Does a SOC 3 report describe the tests and results?",
-        "Which SOC report does a financial statement auditor use?",
-        "Which Trust Services categories can a SOC 2 report cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

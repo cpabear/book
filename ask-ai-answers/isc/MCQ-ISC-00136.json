@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00136.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No door to the database? Use the window the vendor provides.**\n\nSort the methods by what they touch:\n\n- **The database:** query-based extraction, change data capture.\n- **The application:** manual export (a person clicks), API (a program asks).\n\nA cloud vendor that keeps customers out of its database leaves only the application side, and \"with no one logging in\" leaves only the program. That is the API.\n\nThe trap is the manual export, which does work through the application, just not without a person.",
-      "followups": [
-        "What does API stand for?",
-        "Which methods need direct database access?",
-        "When is a manual export the right choice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

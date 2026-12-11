@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01088.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask, don't test.\n\n| Situation | What the auditor does |\n|---|---|\n| Audit knowledge raises doubt about a claim | Raises it with management |\n| The claim is outside the auditor's expertise | Asks whether management consulted a qualified party, such as legal counsel |\n| Ever, for other information | Does not test the product or gather evidence to verify the claim |\n\nThe trap is the specialist. Engaging an expert sounds thorough and responsible, and in the audit of the statements it can be. For other information, it turns reading into auditing, which the auditor is not engaged to do.",
-      "followups": [
-        "Does the auditor's report mention the filter claim?",
-        "What makes a claim \"outside the auditor's knowledge\"?",
-        "Is the auditor responsible for finding unsupported marketing claims?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

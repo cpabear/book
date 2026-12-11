@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00031.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two requisitions, two directions:\n\n| Requisition | Asks for | Process |\n|---|---|---|\n| Purchase requisition | Goods bought from a vendor | Purchasing |\n| Material requisition | Goods already owned, released to the factory | Production |\n\nA short way to hold it: a purchase requisition looks outward, a material requisition looks inward.\n\nThe trap is the shared word. \"Requisition\" sounds like purchasing, and the stem adds a buying department to make the pull stronger. Look at where the goods come from. Materials moving from Panda's own warehouse to its own factory floor, against a work order, never touch a vendor.",
-      "followups": [
-        "What documents does the sales process produce?",
-        "Is labor tracking part of production or payroll?",
-        "What triggers a purchase requisition at Panda?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

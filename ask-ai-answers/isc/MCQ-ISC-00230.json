@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00230.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture each clause as a fence around the customers wanted:\n\n- `IN (102, 104)` names two customers, and only they get in. Written out, that is `= 102 OR = 104`.\n- `BETWEEN 102 AND 104` fences a whole stretch, so 103 gets in too.\n- `NOT IN (101, 103)` fences two customers out, so everyone else gets in, including 199, the customer nobody remembered.\n\nThe trap is assuming that every description that fits the expected customers is the same. Only a list of what to keep matches exactly. And `IN` always unpacks into `OR`, never `AND`: no row is customer 102 and customer 104 at once.",
-      "followups": [
-        "What total do the invoices for customers 102 and 104 come to?",
-        "Why is invoice 5007 called an orphan?",
-        "How would I write IN for the Open and Disputed statuses?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

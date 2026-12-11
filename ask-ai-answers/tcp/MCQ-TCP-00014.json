@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00014.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the ISO adjustment as a loan from the AMT. At exercise, the AMT taxes the bargain element early, before the regular tax sees it. When the shares are sold in a later year, the AMT pays it back with a negative adjustment, because the AMT basis already includes that amount. Borrowed first, repaid later: only items that work this way can ever be negative.\n\nThe standard deduction and private activity bond interest are never repaid. They are added every year, so they can never be negative.\n\nThe trap is the ISO exercise itself. It is an ISO item, so it looks like the answer, but it is the borrowing half, the positive one. The sale in a later year is the repayment.",
-      "followups": [
-        "Which AMT items create a minimum tax credit?",
-        "How is the AMT gain on ISO shares computed?",
-        "What if the 2024 shares were sold at a loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

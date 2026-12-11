@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00601.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Naming needs both P's: permission and presentation. Birch & Burrow has given permission, but its report will not appear alongside the group report, so its name stays out.\n\nWhat stays in, whenever the partner makes reference: the fact that another auditor audited part of the group, and how big that part is.\n\nThe trap is permission. It is the condition people remember, so a stem that grants it tempts the naming choice, but without the referred-to auditor's report presented with the group report, the firm stays unnamed.",
-      "followups": [
-        "Does making reference ever require naming the other auditor?",
-        "Is the size given in dollars or percentages?",
-        "Would naming the firm change how responsibility is divided?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

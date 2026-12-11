@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01375.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three conditions as **\"show it, save it, swap it\":**\n\n- **Show it:** held for public exhibition, education, or research.\n- **Save it:** protected, kept unencumbered, cared for, and preserved.\n- **Swap it:** sale proceeds go only to other collection items or the direct care of the collection.\n\nMiss any one and the exception is gone: the item is recognized at fair value as an asset and revenue. Here the policy lets proceeds pay general operating costs, so \"swap it\" fails and Polar must capitalize the painting.",
-      "followups": [
-        "What does Polar record if all three conditions hold?",
-        "Is the collections policy disclosed in the notes?",
-        "How are donated materials and supplies measured?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

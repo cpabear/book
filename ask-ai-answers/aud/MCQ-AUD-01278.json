@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01278.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **the budget sets the cost, not the evidence.**\n\nA budget, a fixed fee, a deadline, or a valued client can change what the audit costs the firm or how long it takes. None of them changes what the opinion needs. So when a question asks what to do when time or money runs short, the answer is to finish the work the risks call for and deal with the cost separately. At Panda, the revenue tests for a significant risk get done, even at 95% of the budget with a fixed fee.",
-      "followups": [
-        "Which pressures does the chapter list?",
-        "What is the firm's role in fixing budget pressure?",
-        "Is deadline pressure treated the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00572.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order: \"Paid on what?\" and then \"Paid in what?\"\n\n- **Paid on what?** Equity value puts the award in Topic 718. An operating metric, such as net income, makes it ASC 710 profit sharing.\n- **Paid in what?** Equity units make it an equity award, measured once at the grant date. Cash makes it a liability award, remeasured every reporting date.\n\nKodiak's phantom units are paid on equity value and paid in cash: Topic 718, liability, remeasured.\n\nThe trap is the word \"phantom.\" It sounds like a bonus plan, and phantom units that pay a share of net income are indeed profit sharing. What decides is the basis of the payout, not the award's name.",
-      "followups": [
-        "What makes a profits interest a share-based payment?",
-        "Why are liability awards remeasured but equity awards not?",
-        "What if the units also paid a share of annual profits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

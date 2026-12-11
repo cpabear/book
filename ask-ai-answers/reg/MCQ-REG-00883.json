@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00883.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A unitary group is \"owned together and works together.\"\n\n- **Owned together:** common ownership, as with a parent and its wholly owned subsidiary. A 10% stake or an unrelated customer does not count.\n- **Works together:** operations that are integrated, interdependent, or contribute to one another. Two businesses that share only a parent do not count.\n\nThe trap is that each wrong pair has one of the two. The retailer and the supplier work with the maker but are not owned with it; the hotel chain and the farm are owned together but do not work together. Only a pair that has both is reported as one.",
-      "followups": [
-        "Do both companies need nexus in State M?",
-        "Does every state require combined reporting?",
-        "What if the hotel chain bought all the farm's produce?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

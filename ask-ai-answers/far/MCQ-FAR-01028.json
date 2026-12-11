@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01028.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each cost: **\"Does it leave with the division?\"**\n\n| Cost | Leaves with the division? | Treatment |\n|---|---|---|\n| Interest on debt repaid or assumed in the sale | Yes | Must be allocated |\n| Head office overhead | No | Stays in continuing operations |\n| Other corporate interest | Not necessarily | May be allocated, not required |\n| Depreciation after held for sale | Not recorded | Stops on the classification date |\n\nA short chant helps: **\"Depreciation stops, debt follows, overhead stays.\"** For Grizzly, only the interest on the loan that must be repaid when the division is sold must be included.",
-      "followups": [
-        "Does interest on the division's own liabilities keep accruing?",
-        "What if the buyer assumed the loan instead?",
-        "Is amortization of intangibles also stopped?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

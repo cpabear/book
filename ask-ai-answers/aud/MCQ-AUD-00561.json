@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00561.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two rules for a control tested across the whole population:\n\n- **Count causes, not dollars.** A control works or fails by its deviations and why they happened, not by how much money passed through them.\n- **All means all.** Six exceptions out of every disbursement are not a sample result. There is nothing to project.\n\nThen the order of work: **explain, then decide.** Find out why each of the six lacks approval, and only then judge reliance and, if needed, severity.\n\nThe trap is the $600,000 of tolerable misstatement. A small dollar total next to it feels like reassurance, but it measures misstatement, not whether a control operated.",
-      "followups": [
-        "What counts as a deviation from the approval control?",
-        "How would a sample-based test of this control differ?",
-        "What are the steps for evaluating flagged items?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

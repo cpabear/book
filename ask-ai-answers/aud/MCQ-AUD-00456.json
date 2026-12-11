@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00456.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Ask around, then look.\"\n\n| Step | Why |\n|---|---|\n| Ask around: people outside accounting, such as sales staff | They see deals before they become entries, and they do not report to the person being checked |\n| Then look: inspect the documents, such as the contracts | The terms themselves outrank anyone's description of them |\n\nThe trap is that three of the choices keep the evidence inside management's circle. Putting the CFO's claim in writing, asking the CFO's own controller, or noting the answer all repeat the same view. Corroboration has to come from somewhere the claim could be wrong.",
-      "followups": [
-        "Which other employees might know about side agreements?",
-        "Is inquiry ever sufficient for a low-risk area?",
-        "Why doesn't asking the controller count as corroboration?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

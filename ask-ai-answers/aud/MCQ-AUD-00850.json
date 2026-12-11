@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00850.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The phrase hedges how, not what. \"To the best of our knowledge and belief\" softens how management makes each representation, but it cannot drop one.\n\n| The letter... | Result |\n|---|---|\n| Includes every requested representation, hedged with \"best of our knowledge and belief,\" signed by the CEO and CFO | Acceptable |\n| Leaves out a requested representation | A refusal, with consequences for the opinion |\n\nThe trap is the division controllers. Asking the people below them is how the CEO and CFO inform themselves before signing; it does not move the signature down to the controllers.",
-      "followups": [
-        "To whom is the representation letter addressed?",
-        "Who else besides management may give representations?",
-        "What counts as a refusal to provide representations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

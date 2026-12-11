@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01156.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Read, don't hunt, but don't look away.** A compilation accountant reads the statements but does not search for errors. When an obvious error jumps out, the response is a request, not a procedure: ask management for corrected information.\n\nTwo near-miss choices are borrowed from a review: analytical procedures, which a review uses to gather evidence, and a qualified conclusion, which only a review report can give. A compilation report has no conclusion, so a departure that management will not fix goes in a separate paragraph.\n\nThe trap is \"a compilation does not involve verifying.\" That is true and beside the point: the problem is obvious without verifying anything.",
-      "followups": [
-        "Does the CPA have to make inquiries in a compilation?",
-        "Does a compilation report need a title?",
-        "What goes in the report if management won't fix it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01070.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No enforcer, no restriction. A self-imposed restriction is real only while someone outside the government can force the government to keep it.\n\n| Constraint | Who can enforce it? | Net position |\n|---|---|---|\n| Ordinance whose purpose citizens or courts can compel | An external party | Restricted |\n| Ordinance no one can compel, even if never repealed | No one | Unrestricted |\n\nThe trap is the unrepealed ordinance. It sounds like the restriction still stands, but what matters is enforceability, not whether the law is still on the books. A second trap is \"committed\": it is a fund balance label, and net position has only three components.",
-      "followups": [
-        "What prompts the city to reevaluate a restriction?",
-        "Is a council resolution ever enforceable enough?",
-        "Which restrictions come from outside the government instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

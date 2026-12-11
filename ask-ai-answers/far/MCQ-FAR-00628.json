@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00628.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions; one \"yes\" is enough:\n\n| Ask | If yes | Examples |\n|---|---|---|\n| Is there a contract or legal right? | Recognize (contractual-legal) | Patents, trademarks, customer contracts, non-competes |\n| Could it be sold or licensed on its own? | Recognize (separable) | Customer lists, databases, unpatented technology |\n\nTwo \"no\" answers send the item to goodwill. A hook for the usual three: people, plans, and prospects. That is the assembled workforce, the synergies the acquirer plans, and the contracts still being negotiated.\n\nThe trap in this question is that all four items sound valuable, and none was on Polar's books. Neither value nor prior recording decides it; only the two criteria do.",
-      "followups": [
-        "Which criterion does a non-compete agreement meet?",
-        "Does a customer contract count if it cannot be sold?",
-        "Why does a customer list pass only the separability test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

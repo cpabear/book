@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00914.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Each year gets its own verdict.** Ask the question once per period: \"Is this year's set of statements misstated?\"\n\nA quick way to find the year: trace the misstatement back to when it started. Polar's warranty problem began with a product launched in Year 2, so Year 2 is misstated and Year 1, before the launch, is clean.\n\nContrast it with the chapter's inventory sample, where write-downs were needed at both year-ends, so both years were qualified. Same report layout, different facts, different result.\n\nThe trap is \"qualified; qualified\": once the report is qualified, it is easy to assume the whole report is tainted. It is not. A clean year keeps its clean opinion.",
-      "followups": [
-        "What if Year 1 sales had also carried warranties?",
-        "Is one report issued for both years?",
-        "Which balances does the Year 2 misstatement affect?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

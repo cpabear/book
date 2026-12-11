@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00016.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the boomerang test: does the item ever come back the other way?\n\n- **Depreciation:** larger deductions for regular tax early, smaller later. It comes back, so AMT it causes is a credit.\n- **ISO bargain element:** added at exercise, subtracted at a later sale. It comes back, so it is a credit item too.\n- **Standard deduction, state and local taxes, private activity bond interest:** denied for AMT every year, for good. They never come back, so AMT they cause is never recovered.\n\nThe trap is sorting by label. The standard deduction and state and local taxes are called adjustments, just like depreciation, yet they never reverse. For the credit, what matters is whether the item reverses, not what it is called.",
-      "followups": [
-        "What makes the depreciation adjustment turn negative?",
-        "Can the credit be carried back to earlier years?",
-        "Which AMT items are preferences rather than adjustments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

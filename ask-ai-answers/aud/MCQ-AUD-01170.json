@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01170.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No letter, no report.** In a review, the representation letter is not a formality at the end; it is part of the evidence. If management will not sign it:\n\n- No qualified conclusion: that answers a known departure.\n- No disclaimer: a review does not have one.\n- No clean report: the oral answers alone are not enough.\n\nJust no review report.\n\nThe trap is the disclaimer, which is how an audit can respond to refused representations. Bringing audit logic into a review is the mistake the question is built around.",
-      "followups": [
-        "Should the accountant also consider withdrawing?",
-        "How does a review handle a known departure instead?",
-        "Why might the refusal matter beyond this review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01139.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the rate follow the money that will pay each benefit:\n\n| Benefit payments | Paid from | Discount rate |\n|---|---|---|\n| Through Year 40 | Plan assets in the trust | 7% expected return |\n| After Year 40 | Not covered by plan assets | 4% municipal bond rate |\n\nA plan with no qualifying trust has no plan assets at all, so every payment falls in the second row, and the municipal bond rate applies to all periods.\n\nThe trap is the county's 4.5% borrowing rate. It sounds sensible for benefits the county will have to fund itself, but GASB names a 20-year, tax-exempt AA/Aa municipal bond rate for those years, never the employer's own rate.",
-      "followups": [
-        "Does the municipal bond rate change from year to year?",
-        "What happens to the rate if plan assets grow?",
-        "How does a non-trust OPEB plan choose its rate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

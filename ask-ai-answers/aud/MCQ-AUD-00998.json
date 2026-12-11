@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00998.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No audit, no relation. \"In relation to the financial statements as a whole\" means in relation to the audit the auditor performed on them: its materiality, its evidence, its opinion. A firm that did not audit the statements has nothing to relate the schedule to.\n\nThe trap is the checklist feeling. The stem ticks off several conditions (same ledger, same year, an unmodified opinion), so everything seems in place. But those conditions describe the statements and the schedule; the first question is who audited the statements. Preparing Panda's tax returns is not an audit.",
-      "followups": [
-        "Does a qualified opinion on the statements block this opinion?",
-        "Is a sales schedule ever required supplementary information?",
-        "What other conditions does an \"in relation to\" opinion need?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

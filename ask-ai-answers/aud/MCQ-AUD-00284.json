@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00284.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of Section 10A as a relay with one-business-day legs.\n\n- **First leg:** the auditor hands its conclusions to the board.\n- **Second leg:** the board has one business day to notify the SEC and hand the auditor a copy.\n- **Last leg:** if no copy arrives, the auditor has one business day to carry its own report to the SEC.\n\nEvery leg runs toward the SEC, never the PCAOB, and dropping out of the race by resigning does not excuse the last leg.\n\nThe trap is resignation. Walking away feels like the strongest response, but under Section 10A a resigning auditor still owes the SEC its report.",
-      "followups": [
-        "Does the auditor tell the audit committee before the board?",
-        "What if Panda had taken prompt remedial action?",
-        "Is \"its report\" the same as the audit opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

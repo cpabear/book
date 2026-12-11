@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00603.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Attributes count, variables weigh. Attribute sampling counts how often a control fails; variables sampling weighs how many dollars are wrong. A dual-purpose test pulls one sample but keeps two scorecards:\n\n| Finding at Grizzly | Kind | Compared with |\n|---|---|---|\n| 3 invoices without approval | Deviation rate | Tolerable deviation rate |\n| $2,400 of pricing errors | Dollar misstatement, projected | Tolerable misstatement |\n\nThe trap is that \"one sample\" sounds like \"one result.\" The two findings answer different questions, so neither can be folded into the other, and neither can be dropped because of how the test started.",
-      "followups": [
-        "What counts as a deviation in a control test?",
-        "Is a missing approval ever a dollar misstatement?",
-        "When would the auditor stop relying on the approval control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

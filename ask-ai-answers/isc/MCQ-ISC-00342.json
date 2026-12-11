@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00342.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Carry it and you may be a conduit; keep it and you are a business associate.**\n\n| Verb | Example | Business associate? |\n|---|---|---|\n| Carries PHI through and lets it go | Courier, internet service provider | No: a conduit |\n| Keeps PHI, even locked | Cloud host of encrypted ePHI, offsite backup firm | Yes |\n\nThe other two exclusions are about relationship, not verbs: your own supervised people (workforce) and another provider treating your patient.\n\nThe trap is the phrase \"holds no key to read it.\" It sounds as if a host that cannot see the data has nothing to protect. But the host can still lose, corrupt, or fail to back up the records, so it is responsible for their integrity and availability.",
-      "followups": [
-        "How long may a conduit hold data in transit?",
-        "Is a billing company a business associate?",
-        "What safeguards protect integrity and availability under HIPAA?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

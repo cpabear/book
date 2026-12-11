@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00425.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The short list grows; the big catalog trims.**\n\n- The CIS Controls start small and **add groups**: IG1, then IG2, then IG3.\n- SP 800-53 starts big and **trims to fit**: begin from a baseline, then tailor.\n\nPicture CIS handing you a staircase to climb one step at a time, and NIST handing you a ready-made suit to alter.\n\nThe trap is the reversed pair. The two right frameworks appear together in two choices, so the order of the \"respectively\" decides it. The other choices each swap in a framework that scales another way: the CSF through Tiers and Profiles, COBIT through design factors.",
-      "followups": [
-        "Does COBIT use control baselines?",
-        "What do Tiers measure in the CSF?",
-        "What are organization-defined parameters?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00151.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A two-question test for any proposed primary key: **\"Does every record have one?\"** and **\"Does each record have its own?\"** Both answers must be yes.\n\n- Every asset has a tag, and each has its own: AssetTag passes.\n- Each serial number is its own, but not every asset has one: SerialNumber fails the first question.\n- Every asset has a description and a location, but they are shared: both fail the second.\n\nThe trap is the field that is unique wherever it appears. \"Unique\" is only half the test; a primary key cannot be missing for even one record, so look for the NULL in the sample rows.",
-      "followups": [
-        "Is SerialNumber a candidate key?",
-        "Why can a primary key never be NULL?",
-        "Would AssetTag and Location together make a better key?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

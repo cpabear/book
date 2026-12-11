@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00343.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as **no dates, no number, but still a note.**\n\n| Can Polar estimate the possible settlement dates? | Accounting |\n|---|---|\n| Yes, even if uncertain | Recognize the ARO at a probability-weighted present value |\n| No basis at all | Disclose the obligation and why fair value cannot be estimated |\n\nThe trap is the loss contingency habit. For a lawsuit, a range with no best estimate means accruing the low end. An ARO is different: it is measured at fair value, a present value, and present value needs timing. Without dates there is no number to accrue, but the legal duty still exists, so it is never simply ignored.",
-      "followups": [
-        "What if Polar planned to renovate in about 15 years?",
-        "Is uncertain timing alone a reason to wait?",
-        "What does the disclosure need to include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

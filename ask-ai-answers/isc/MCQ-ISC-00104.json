@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00104.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One change, one conclusion.** A walkthrough earns exactly one: the controls are implemented as documented.\n\nMatch each bigger claim to the evidence it would take:\n\n- \"All year\": a **sample** from across the year.\n- \"No bypass\": the **production log**, not the ticket system.\n- \"No access\": the **access settings**, not who happened to deploy.\n\nThe trap is overreaching. Every step agreeing with the policy feels like strong evidence, so it is tempting to conclude that the controls worked all year or that nothing slipped through. But a single change picked from the tracking system cannot speak for the rest of the year or for changes that never entered the system.",
-      "followups": [
-        "Is a walkthrough a test of design or operation?",
-        "Where should a completeness test of changes start?",
-        "Can a walkthrough reveal a design gap?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00783.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the built-in gains tax as needing two keys, an old gain and a recent conversion:\n\n- **Old gain:** the asset was owned, and had already gone up in value, on the conversion date.\n- **Recent conversion:** the sale comes within five years after the S election took effect.\n\nOne key alone opens nothing. The 2018 converter has an old gain but sells after its five years ended on December 31, 2022. The 2023 converter selling land bought in 2024 is within five years but has no old gain. The always-S corporation has neither.\n\nThe trap is grabbing whichever fact looks most suspicious, an old purchase date or a recent conversion. The tax needs both at once.",
-      "followups": [
-        "How is the five-year period counted for a 2023 conversion?",
-        "Would a 2027 sale by the 2023 converter be taxed?",
-        "Do the shareholders pay the built-in gains tax themselves?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

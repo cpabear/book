@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00079.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Pain first, then promises, then purchases.**\n\n- **Pain:** how much a disruption hurts each function, and how fast it gets worse.\n- **Promises:** the recovery time and recovery point objectives, set from that pain.\n- **Purchases:** recovery sites, backup types, and other resources, chosen to keep the promises.\n\nThe trap is jumping ahead to purchases. A recovery site vendor and a backup type are concrete and familiar, so choosing them feels like planning. But they cannot be chosen until the objectives say how fast and how current recovery must be, and the objectives cannot be set until the pain is measured.",
-      "followups": [
-        "Where does prioritizing recovery fit in the order?",
-        "What kinds of impact does the assessment weigh?",
-        "Which metric caps the recovery time objective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

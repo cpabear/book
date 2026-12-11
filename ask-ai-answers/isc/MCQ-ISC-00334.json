@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00334.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Moving house: count the boxes onto the truck, count them off, and check the inventory list against what arrived.\n\nFor a data conversion that means:\n\n- **Count:** the same number of records in the new system as in the old.\n- **Total:** the same dollar amount.\n- **Detail, if needed:** a hash total or a record-by-record comparison, which catches errors that offset.\n\nThe trap is that every wrong choice is a real control for a system change. Ask which risk the question names. Lost or changed data calls for a check on the data itself.",
-      "followups": [
-        "Why would a hash total use the invoice numbers?",
-        "What other controls does a system change need?",
-        "When is a record-by-record comparison worth the effort?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

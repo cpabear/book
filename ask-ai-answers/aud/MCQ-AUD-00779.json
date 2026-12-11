@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00779.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Client's letterhead, auditor's mailbox.\"\n\n- **Prepared by management,** because the attorney-client relationship is the client's.\n- **Answered to the auditor,** because evidence that passes through management's hands could be altered or withheld.\n\nThe trap is that each wrong choice gets one half right, so check both halves of a \"respectively\" answer separately.\n\nOne detail does differ by standard, and it is not what this question asks: who sends the letter. Under AU-C 501 the auditor sends it; under AS 2505 the auditor asks management to send it. Who prepares it and where the reply goes are the same under both.",
-      "followups": [
-        "When can the auditor skip the inquiry letter?",
-        "What else does the letter ask the lawyer?",
-        "What if Bear were an issuer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

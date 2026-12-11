@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01245.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of **three bins**, sorted by how much the matter matters:\n\n1. **Material:** into the report.\n2. **Not material, but the board should know:** into a written communication to officials.\n3. **Neither:** handled as the auditor judges best.\n\nThe $8,000 goes in the second bin. Because it is not material, it neither reaches the report nor touches the opinion, and because it warrants the attention of those charged with governance, a quiet word to management is not enough.\n\nThe wrong choices sit on either side of the right bin: qualifying the opinion or describing the matter in the report treats it as material, and an oral mention treats it as trivial.",
-      "followups": [
-        "Where do significant deficiencies go under GAGAS?",
-        "Does the written communication change the opinion?",
-        "What if the auditor suspected the charges were fraud?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

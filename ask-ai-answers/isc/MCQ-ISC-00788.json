@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00788.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the name: inclusive means Kingfisher is included in everything, the description, the tests, the opinion, and the assertions.\n\nThen apply one test to any feature: does it treat Kingfisher as outside? Assumed controls (CSOCs), an exclusion in the scope, a pointer to Kingfisher's own report: each one keeps Kingfisher at arm's length, so each belongs to the carve-out method.\n\nThe trap here is that three choices are true statements about carve-out reports. Only the assertion from Kingfisher's own management fits a report that pulls Kingfisher inside.",
-      "followups": [
-        "Why would Kingfisher refuse to take part?",
-        "How does carve-out change what users must do?",
-        "Which method is the most common in practice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

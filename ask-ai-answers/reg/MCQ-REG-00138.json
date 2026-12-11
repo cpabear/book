@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00138.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Change a term, reject the offer.\n\nAn acceptance has to be a mirror image of the offer. Any changed term turns a reply into a counteroffer, and a counteroffer ends the original offer. An offer that has ended cannot be accepted later, even before its time would have run out.\n\nThe first trap is the words \"We accept.\" Labels do not control: \"We accept, provided the price is $16,000\" is a counteroffer dressed as an acceptance.\n\nThe second trap is lapse. Running out of time is only one way an offer ends. Rejection, a counteroffer, revocation, and death or incapacity end it too.",
-      "followups": [
-        "How does the UCC relax the mirror image rule?",
-        "Is a rejection effective when it is mailed?",
-        "Can an offer that has ended be revived?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

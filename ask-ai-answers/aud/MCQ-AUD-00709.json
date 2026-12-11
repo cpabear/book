@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00709.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The balance sheet is a snapshot; the income statement is a movie.\n\n- **The snapshot (financial position)** was taken at the year-end count the auditor watched. Unmodified.\n- **The movie (results of operations and cash flows)** starts from opening inventory the auditor never saw. Qualified.\n\nThe traps are reversing the two, or qualifying both because \"inventory\" sounds like a balance sheet problem. And missing evidence never leads to an adverse opinion: a scope limitation gives a qualified opinion or, when the possible effects are pervasive, a disclaimer.",
-      "followups": [
-        "What changes if the possible effects were pervasive?",
-        "Why is the year-end balance sheet still supported?",
-        "What procedures might have rescued the opening balance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

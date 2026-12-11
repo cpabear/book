@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00818.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Section 7872 measures a gap, not a relationship. Picture two bars side by side: the interest Bear charges and the AFR for the loan's term. If Bear's bar is as tall as the AFR's, there is no gap and nothing to recast.\n\nThe other choices either move the AFR bar (a demand loan or a 3-year term switches to the short-term rate) or borrow a threshold from another rule ($250,000 belongs to seller financing).\n\nThe trap is the $250,000 limit. The only dollar escape from §7872 for a loan to a shareholder is a loan of $10,000 or less.",
-      "followups": [
-        "What is §7872's de minimis limit for shareholder loans?",
-        "Does a demand loan at the short-term AFR escape §7872?",
-        "Can Bear charge the short-term rate on a 5-year loan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

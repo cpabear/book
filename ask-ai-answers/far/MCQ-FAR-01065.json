@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01065.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **did assets leave, or did a liability to the owners arise?** If yes, total equity falls. If shares are only relabeled or amounts only moved between columns, it does not.\n\n| Action | Assets out or liability to owners? | Total equity |\n|---|---|---|\n| Declare a cash or property dividend | Yes, a liability arises | Decreases |\n| Pay a dividend declared earlier | Already counted at declaration | No effect |\n| Stock dividend | No, only new shares | No effect |\n| Stock split | No, only new shares | No effect |\n\nA short phrase to hold on to: **declare, not pay; stock, not cash.** Here, only the property dividend declared in Year 2 sends an asset to the owners.",
-      "followups": [
-        "Do stock dividends ever reduce total equity?",
-        "Does buying treasury stock reduce total equity?",
-        "How does the gain on the land affect retained earnings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

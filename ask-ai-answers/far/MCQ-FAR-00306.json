@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00306.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a plain coin like bitcoin: **interchangeable, no strings, and someone else's.**\n\n| Trait | Fails when the token is |\n|---|---|\n| Interchangeable (fungible) | Unique, like an NFT |\n| No strings | Redeemable for gold or other assets |\n| Someone else's | Created by Bear or a related party |\n\nThe other three conditions (an intangible asset, on a blockchain, secured by cryptography) are shared by most tokens, so the three above do most of the sorting.\n\nThe trap is that every choice here is a crypto token, so all of them feel like they should qualify. Fair value through net income applies only when all six conditions are met. Fail one, and the holding is outside the fair value guidance.",
-      "followups": [
-        "Does ether meet the six conditions too?",
-        "What happens to the NFT if its value drops?",
-        "Are crypto remeasurement gains reported in OCI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

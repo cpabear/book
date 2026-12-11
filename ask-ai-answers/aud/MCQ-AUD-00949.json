@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00949.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four short phrases capture the supplementary information representations: **own it, stand behind it, explain changes, reveal assumptions.**\n\n- Own it: management is responsible for presenting it under the criteria.\n- Stand behind it: management believes it is fairly presented, form and content included.\n- Explain changes: say whether methods changed, and why.\n- Reveal assumptions: disclose significant assumptions or interpretations.\n\nA fifth applies only when the schedule travels without the audited statements: those statements will be readily available.\n\nThe trap is the \"methods unchanged\" choice. It sounds like a standard representation, and it is one in a year with no change. Bear changed its rent allocation, so the letter must say so.",
-      "followups": [
-        "Does the auditor audit the schedule separately?",
-        "When does the availability representation apply?",
-        "Who signs these extra representations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

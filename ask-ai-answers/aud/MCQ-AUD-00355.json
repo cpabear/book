@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00355.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**\"Test once\" is a promise that rests on \"nothing changed.\"** Program change controls are the proof that nothing changed. Take away the proof, and the promise goes with it, for every automated control in that system at once.\n\nKeep two ideas apart:\n\n- **A control weakness** means the auditor changes the plan: less reliance, more substantive work. The opinion is unaffected for that reason.\n- **A scope limitation** means the auditor cannot obtain sufficient appropriate evidence. That can lead to a modified opinion.\n\nThe trap is the effective access and operations controls. They are real strengths, but they answer different questions. Only change controls answer whether the logic stayed the same.",
-      "followups": [
-        "Why is a GITC weakness called pervasive?",
-        "Could weak access controls cause the same problem?",
-        "Why can't the change log show which programs changed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00700.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Floor first finds the forgotten; tags first find the fakes.\n\n- **Start on the floor, trace to the tags:** finds goods that were forgotten in the records. That is completeness.\n- **Start with the tags, find the goods:** finds recorded goods that are fake or overstated. That is existence.\n\nThe trap is that existence is the assertion most people tie to observing inventory, so it feels like the safe pick for any test count. Read where the auditor starts. Here it starts with bins on the warehouse floor, so the test is for completeness.",
-      "followups": [
-        "Can test counts show whether goods are obsolete?",
-        "Which assertion covers goods held on consignment for others?",
-        "How does the auditor follow up a disagreeing test count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

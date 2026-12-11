@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01314.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each change to its signature disclosure:\n\n| Change | Signature disclosure |\n|---|---|\n| Principle | Why the new principle is preferable |\n| Estimate | Effect on the current period |\n| Error | That statements were restated, and the nature of the error |\n\nThink of an error correction as a confession: say what was wrong and fix every prior period presented, back to the opening retained earnings of the earliest one. Grizzly is correcting an error, so it discloses the restatement and the error, not preferability or Year 3 effects.",
-      "followups": [
-        "What is the cumulative-effect date for Grizzly?",
-        "Does a change in reporting entity need a preferability disclosure?",
-        "Which change discloses effects on other comprehensive income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

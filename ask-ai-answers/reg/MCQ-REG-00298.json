@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00298.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture worthless stock dying on **New Year's Eve**. Whatever day the company actually fails, the tax law treats the shares as sold for $0 on December 31 of that year. Two things follow: the loss goes on that year's return, and the holding period stretches to year-end, which can carry a loss past the one-year line into long-term.\n\nThe trap here is February 15, 2026. Counted from March 2025, it is under a year, which tempts you toward short-term. Counted to December 31, 2026, it is well over.\n\nKeep §1244 apart: worthless stock gives a capital loss unless the owner bought it directly from a small business corporation. Shares bought on an exchange give a capital loss, never an ordinary one.",
-      "followups": [
-        "Is a worthless nonbusiness loan treated the same way?",
-        "What if the shares became worthless in December 2025?",
-        "Can stock received for services qualify under §1244?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

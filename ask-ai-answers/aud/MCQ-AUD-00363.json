@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00363.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a handshake. The provider extends one hand, its controls over calculating and paying, on the assumption that Panda extends the other: approving rate changes and reviewing the registers. A handshake with one hand missing is not a handshake, so the auditor's understanding takes in both.\n\nFor the report, remember **1 for the numbers**: a SOC 1 report covers controls relevant to financial reporting, while a SOC 2 report covers the Trust Services Criteria.\n\nThe trap is the wording \"outsourced the entire process.\" The processing moved, but some of the controls stayed home at Panda, and the provider's controls depend on them.",
-      "followups": [
-        "Who performs complementary user entity controls?",
-        "When would a SOC 2 report matter to the auditor?",
-        "Are service organization controls part of Panda's internal control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

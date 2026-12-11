@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00193.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The first job on the partner's list answers two questions about the team: **who** and **how long**.\n\n- **Who:** does the team collectively have the competence and capabilities the audit needs?\n- **How long:** does it have the time to do the work?\n\nAn inexperienced senior is a \"who\" problem, and a short budget is a \"how long\" problem. Both land on the same responsibility.\n\nThe trap is the engagement quality reviewer. An objective review sounds like a safeguard against weak staffing, but the reviewer evaluates judgments the team has already made, and the partner does not review the reviewer. Getting the right people and hours onto the job comes first, and it is the partner's own task.",
-      "followups": [
-        "How does risk affect the time budget for an area?",
-        "How are actual hours compared with the budget?",
-        "When are staffing decisions made in the planning process?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

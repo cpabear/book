@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00430.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the attack by where the attacker stands:\n\n- **At the trash:** dumpster diving.\n- **At the door, behind an employee:** tailgating.\n- **Over a shoulder:** shoulder surfing.\n\nThen match the defense to the same spot. For the trash, the fix happens before anything goes in: shred paper with a cross-cut shredder and wipe or destroy drives, so the bins hold nothing worth taking.\n\nThe trap is the camera. It is aimed at the right place, but a camera watches the theft happen; it does not stop it. When a question asks what would prevent dumpster diving, look for the control that makes the trash worthless.",
-      "followups": [
-        "Which physical defense stops tailgating best?",
-        "What counts as sabotage among physical attacks?",
-        "Why are preventive controls preferred over detective ones here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00097.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each service one verb:\n\n- **Preparation:** prepare, and stamp the legend.\n- **Compilation:** present, then read.\n- **Review:** ask and analyze.\n- **Audit:** test and confirm.\n\nKodiak's engagement is the second rung, so the answer is the reading for obvious material misstatements.\n\nThe trap is that every wrong choice is the signature of a neighboring rung: the legend is preparation's, inquiry and analytics for limited assurance are a review's, and confirmation is an audit's. Match the verb to the engagement the stem names, and the neighbors fall away.",
-      "followups": [
-        "Which of these services require independence?",
-        "What does \"obvious\" mean in a compilation?",
-        "Which SSARSs section governs compilations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

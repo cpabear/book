@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00935.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No opinion, no extras.** A nonissuer disclaimer is cut down to the essentials, and two optional sections go out with the opinion:\n\n- Key audit matters.\n- The Other Information section.\n\nThe trap is the three choices that each say something about the other information. Each sounds like a reasonable, careful thing to report. But they all live in a section the disclaimer removes, so the right amount to say is nothing.",
-      "followups": [
-        "Is a disclaimer ever right for a known misstatement?",
-        "Does an issuer disclaimer drop critical audit matters too?",
-        "What stays in a nonissuer disclaimer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00158.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three B's come back into the estate within 180 days: **bequests, breakups, and beneficiary payouts**.\n\n- **Bequest:** an inheritance\n- **Breakup:** property from a divorce settlement or decree\n- **Beneficiary payout:** life insurance proceeds payable to the debtor\n\nAnything else acquired after a Chapter 7 filing, such as a gift or wages for work done after filing, stays with the debtor.\n\nTwo traps sit in this question. The gift arrives early, on March 15, but it is not one of the three B's. The aunt's bequest is the right kind of property but arrives too late, after the 180 days end around the end of July.",
-      "followups": [
-        "Is a lottery win after filing in the estate?",
-        "Do later wages count in a Chapter 13 estate?",
-        "When does the 180-day window start?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

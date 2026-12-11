@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00659.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of each item: \"Who deducted it?\"\n\n| Item | Books | Return | Schedule M-1 |\n|---|---|---|---|\n| Impairment loss | Yes | No | Add back |\n| Section 197 amortization | No | Yes | Subtract |\n\nBooks only means add back; return only means subtract. Then net the two: $400,000 - $100,000 = add $300,000.\n\nThe trap is stopping at one line. In most years, a public company's goodwill takes a single adjustment, the amortization subtraction. In an impairment year, that subtraction keeps going alongside the add-back, and the larger add-back decides the direction.",
-      "followups": [
-        "What if the impairment loss were only $60,000?",
-        "Does an impairment ever make the difference permanent?",
-        "Does the impairment add-back point to a deferred tax asset?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

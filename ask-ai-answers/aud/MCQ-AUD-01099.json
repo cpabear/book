@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01099.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Date the work, not the paperwork's travels.\n\nA report's date answers one question: when did the auditor finish? For a review, that is the day the review procedures, written representations included, were done.\n\nThe other dates in the stem each tell a different story:\n\n- June 30 says what period was reviewed.\n- August 9 says when the report changed hands.\n- August 15 says when the lender got it.\n\nNone of them says when the work ended. The trap is August 9, the day the report was delivered, because it feels like the day the report became official.",
-      "followups": [
-        "What if representations were obtained after August 6?",
-        "Does the report date limit what the auditor knows?",
-        "Whom is the review report addressed to?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

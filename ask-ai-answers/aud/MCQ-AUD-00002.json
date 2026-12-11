@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00002.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Only one reason works, and it is about the statements themselves:\n\n| Reason for the departure | Lets the member state conformity with GAAP? |\n|---|---|\n| Unusual circumstances would make following GAAP misleading | Yes, with the departure, its effects, and the reasons disclosed |\n| Others do it, a user agreed to it, or GAAP costs too much | No |\n\nPut it as a question to ask every time: \"Would GAAP mislead here?\" If the answer is no, nobody's permission and no amount of cost changes it.\n\nThe trap is the lender's written agreement. It sounds official and comes from the user most affected, but the rule does not care who approved the departure.",
-      "followups": [
-        "What does the Compliance With Standards Rule require?",
-        "Does a disclosed departure ever make GAAP compliance optional?",
-        "What are the three levels of guidance in the Code?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

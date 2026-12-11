@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00934.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Fair is \"and\"; unfair is \"or.\"**\n\n- Fair: the statements present fairly the position **and** the results **and** the cash flows, in all material respects.\n- Unfair: the statements do not present fairly the position **or** the results **or** the cash flows.\n\nThink of how you would say it in everyday speech: \"I like apples and pears,\" but \"I don't like apples or pears.\" The negative takes \"or.\"\n\nAnd \"in all material respects\" goes with \"fairly,\" so when the fairness goes, the phrase goes with it.\n\nThe trap is the first choice, which keeps \"in all material respects\" after \"do not present fairly.\" It reads naturally, but it belongs only to a positive opinion.",
-      "followups": [
-        "Is \"in all material respects\" kept in a qualified opinion?",
-        "What section explains the reason for an adverse opinion?",
-        "Can an adverse opinion cover just one year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

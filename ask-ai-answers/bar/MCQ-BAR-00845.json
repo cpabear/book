@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00845.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each transaction through two questions:\n\n1. **Was it a real exchange at outside prices?** Then keep it, as revenue for the seller and expense for the buyer.\n2. **If not, does it cross between governmental and business-type activities?** If it does, it goes on the transfers line; if it stays in one column, it is eliminated.\n\nThe water purchase passes the first question, so it stays. The transfer to the capital projects fund fails both, so it disappears.\n\nThe trap is the word \"interfund.\" It sounds like something to eliminate, but a purchase at regular rates is a real sale, and the water utility needs it in its revenue to show what its services earn.",
-      "followups": [
-        "Why does the utility keep the $150,000 as revenue?",
-        "Is internal service fund billing treated like the water purchase?",
-        "What happens to the capital projects fund's transfer in?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

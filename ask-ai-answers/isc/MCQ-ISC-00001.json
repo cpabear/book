@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00001.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A control guards only its own layer. Strong application controls on a weak operating system are like a vault door set in a cardboard wall: no one needs to open the door.\n\n- **Application controls** watch what passes through the application's screens.\n- **Operating system controls** (accounts, file permissions, logs) watch everything on the server, including direct access to the ledger's files.\n\nThe trap is the impressive list in the stem: 14-character passwords, screen limits, an entry log. All of them are real, and none of them covers the server's administrator account, which still has the vendor's default password. With logging at the operating system level off, a change made that way leaves no trace.\n\nWhen a question pairs strong application controls with a weak layer beneath them, look for the bypass.",
-      "followups": [
-        "Who should hold administrator rights on the server?",
-        "What should the operating system's logs record?",
-        "What does the operating system do that applications rely on?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

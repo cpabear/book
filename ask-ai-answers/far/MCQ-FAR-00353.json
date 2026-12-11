@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00353.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of every item: \"Does the condition exist today?\" and \"Will a future event decide the outcome?\" A contingency needs a yes to both.\n\n| Item | Exists today? | Future event decides? |\n|---|---|---|\n| Expropriation threat | Yes | Yes: a contingency |\n| Truck useful life | Yes | No: the wear is certain |\n| Estimated utility bill | Yes | No: Bear already owes it |\n| Possible tariff increase | No | Not a contingency at all |\n\nThe trap is the word \"estimate.\" An uncertain amount is ordinary accounting, not ASC 450. A useful life or an estimated bill is accrued or allocated as usual.",
-      "followups": [
-        "Is a product warranty a loss contingency?",
-        "Does a recession risk ever get disclosed?",
-        "Are gain contingencies defined the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

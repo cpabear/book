@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00764.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask, then build, then report:\n\n1. **Ask:** management addresses the uncertainty, and the auditor evaluates the response.\n2. **Build:** the auditor's own estimate or range, only for what management's response leaves unaddressed.\n3. **Report:** any internal control deficiency, under AU-C 265.\n\nThe question says \"first,\" and that word is the trap. Developing a range and evaluating a control deficiency are both things the auditor will do, so they look right. But the estimate belongs to management, and management gets the first chance to fix it.",
-      "followups": [
-        "When would the auditor skip building its own range?",
-        "What if management's response only partly helps?",
-        "What counts as an appropriate step by management?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

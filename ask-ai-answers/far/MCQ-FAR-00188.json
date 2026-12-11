@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00188.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the allowance as a reserve already set aside. A write-off spends the reserve; it does not create a new loss.\n\n| Method | Net receivables | Net income |\n|---|---|---|\n| Allowance method (GAAP) | No effect | No effect |\n| Direct write-off | Decreases | Decreases |\n\nA short rule: \"The expense comes when the allowance is built, not when the account dies.\" The write-off moves the same $4,000 out of two balance sheet accounts that offset each other, so the net is unchanged.\n\nThe trap is \"Decreases; decreases,\" which describes the direct write-off method. It looks natural, since a customer failed to pay, but under the allowance method that loss was recorded earlier.",
-      "followups": [
-        "How would a later recovery affect net receivables?",
-        "What entry reinstates an account written off earlier?",
-        "Is the direct write-off method ever acceptable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

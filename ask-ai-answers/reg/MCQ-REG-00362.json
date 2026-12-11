@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00362.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Asleep or gone?\"\n\n- **Asleep (temporarily idle):** still in service, so the full year's depreciation continues. It can wake up.\n- **Gone (abandoned, scrapped, junked):** disposed of, so a partial year under its convention, then the remaining basis comes off as an ordinary loss.\n\nThe evidence decides which. A line Polar keeps maintained and plans to restart for a new contract is asleep.\n\nThe trap is thinking an unused asset should rest its depreciation too. It cannot: basis falls by the depreciation allowable whether or not it is claimed, so the draft's zero gives up the deduction without saving any basis.",
-      "followups": [
-        "How much depreciation does an abandoned asset get?",
-        "Is an abandonment loss capital or ordinary?",
-        "Does a seasonal shutdown stop depreciation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

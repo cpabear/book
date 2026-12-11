@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00653.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Add the books, subtract the W-2s.\"\n\nIn the year a nonqualified option is exercised, the corporation has one Schedule M-1 line from each side:\n\n- **Add the books:** this year's book expense, $40,000, never deductible as such.\n- **Subtract the W-2s:** the spread the officers report as wages, $200,000, which is the corporation's deduction.\n\nNet: $40,000 - $200,000 = subtract $160,000.\n\nEach trap drops or changes one line. Subtracting $200,000 forgets that 2026 had its own book expense to add back. Subtracting $80,000 assumes the deduction equals the $120,000 of total book expense, but the W-2 amount follows the stock price at exercise. An incentive stock option, by contrast, has no W-2 line when the holding periods are met, so its book expense is added back and never offset.",
-      "followups": [
-        "What if the officers exercised in 2027 instead?",
-        "What if the spread equaled the total book expense?",
-        "How do incentive stock options differ at exercise?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

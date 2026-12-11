@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00246.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A NULL never passes a comparison.** `>= 40000` and `< 40000` look like a perfect split, but an unknown limit is neither larger nor smaller, so it slips past both and lands wherever the query sends rows that matched nothing:\n\n| Where NULL meets the test | What happens to the row |\n|---|---|\n| `WHERE` | Dropped |\n| `CASE` with an `ELSE` | Kept, with the `ELSE` label: None |\n| `CASE` without an `ELSE` | Kept, with a NULL label |\n\nThe trap is treating the NULL as zero, which would put Sun Bear Sporting in Low and give High 2 and Low 3. An unknown limit is not a small one.",
-      "followups": [
-        "Would an IS NULL test as the first WHEN change anything?",
-        "Does GROUP BY keep a NULL label as its own group?",
-        "Why is an unknown limit not treated as zero?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

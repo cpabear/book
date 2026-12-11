@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00292.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Doubt plus adequate disclosure equals a clean opinion with a flag.\n\n- **Clean opinion:** the notes tell the story adequately, so nothing is misstated.\n- **With a flag:** substantial doubt about going concern gets its own section in the report (an explanatory paragraph for issuers).\n\nKeep the flag apart from the optional one. An emphasis-of-matter paragraph is the auditor's choice; the going concern section is required.\n\nThe trap is the word \"uncertain.\" An uncertain hearing tempts a disclaimer, but a disclaimer is for missing evidence. The auditor knows exactly what the uncertainty is, and Cub has disclosed it.",
-      "followups": [
-        "Is a liquor license law a direct-effect law?",
-        "What if management refused to disclose the hearing?",
-        "How would the auditor learn of the commission's action?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

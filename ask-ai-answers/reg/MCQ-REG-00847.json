@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00847.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions about any §501(c)(3) organization:\n\n1. **Who pays?** Many donors or the government: public charity.\n2. **Who does the work?** The organization itself runs the church, school, or hospital: public charity.\n\nIf both answers are \"one family\" and \"someone else,\" it is a private foundation. The family fund fails both tests: one family pays, and the schools do the work.\n\nThe trap is the grantee. Grants to schools sound educational, but status depends on the organization's own funding and activity, not on whom it supports. And the default runs toward private foundation: an organization has to prove its way out.",
-      "followups": [
-        "Does a church need broad public support to qualify?",
-        "What annual return does a private foundation file?",
-        "Is a fund set up by one company a private foundation too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

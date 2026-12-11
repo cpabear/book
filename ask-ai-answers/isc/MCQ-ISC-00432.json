@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00432.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think about who does the carrying:\n\n- A **virus** hitches a ride: it needs a person to open the file it lives in.\n- A **Trojan horse** is invited in: a person installs it, thinking it is useful.\n- A **worm** walks on its own: it crawls from machine to machine through network flaws, and nobody has to do anything.\n\nSo when a stem stresses that no one opened, clicked, or installed anything, and the malware still spread fast across many machines, the answer is a worm.\n\nThe trap is rootkit, which sounds serious enough to fit a big incident. But a rootkit's job is to hide and keep access after a compromise, not to spread.",
-      "followups": [
-        "Which malware type hides in the operating system?",
-        "How does a Trojan horse usually get installed?",
-        "What defenses work best against worms?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

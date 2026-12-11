@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00374.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three quick answers settle most questions on this rule:\n\n| Question | Answer |\n|---|---|\n| Required with no planned reliance? | Yes, in every audit |\n| Is inquiry alone enough? | No, never |\n| Is a walkthrough required? | No, but one that goes beyond inquiry usually suffices |\n\nThe trap is \"fully substantive approach with no reliance.\" It sounds as if it switches off all work on controls, but it switches off only tests of operating effectiveness. Design and implementation belong to risk assessment, which every audit performs.",
-      "followups": [
-        "What does a walkthrough add to inquiry?",
-        "Is \"placed in operation\" the same as implemented?",
-        "When must the auditor test operating effectiveness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

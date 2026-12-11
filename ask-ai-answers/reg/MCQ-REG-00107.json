@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00107.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each blow: **whose business was Lee on when he struck?**\n\n- **Panda's business:** stopping a stranger at the fence. Panda is liable, even though it banned force.\n- **Lee's own business:** settling a private gambling debt. Only Lee is liable, even though he was on the clock.\n\nThe trap is the clock. \"On duty\" sounds like the test, but timing is only part of it. A purely personal quarrel stays personal, whatever the hour. The second trap is the word \"intentional\": respondeat superior reaches deliberate acts too, when they serve the job.",
-      "followups": [
-        "What if Lee had hit the stranger over a personal grudge?",
-        "Does Panda's no-force rule give it any protection?",
-        "Is Lee personally liable for the stranger's injury?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

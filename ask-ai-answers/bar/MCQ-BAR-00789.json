@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00789.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of reportable status as **sticky for one year**. Once a segment is reportable, a single bad year does not knock it out, as long as management judges it to be of continuing significance.\n\nContrast it with the rule that runs the other way:\n\n| What happened | Treatment |\n|---|---|\n| Was reportable last year, now below all tests | Keep it separate if of continuing significance |\n| Below all tests before, reportable now | Show it separately now and restate prior years |\n\nBoth rules aim at the same thing: comparable years.\n\nThe trap is \"meets none of the 10% tests,\" which invites applying each year alone. Look back one period, and check management's judgment.",
-      "followups": [
-        "Does the 75% test ever remove a reportable segment?",
-        "What happens when a company reorganizes its segments?",
-        "Who decides whether a segment has continuing significance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

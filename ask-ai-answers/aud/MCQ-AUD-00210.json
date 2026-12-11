@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00210.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A quick test: can you point to the transaction the control checks?\n\n- **Yes:** it is a process-level control. The three-way match checks an invoice, the credit check a new customer, the edit a sales order.\n- **No, it governs how everyone works:** it is an entity-level control. Audit committee oversight, tone at the top, monitoring by internal audit.\n\nThink of a building: process-level controls are the locks on individual doors, and entity-level controls are the building's security policy and the people who enforce it.\n\nThe trap is the automated edit. It relies on IT general controls, which reach across systems, so it can look entity-wide. But the edit itself rejects individual sales in one application.",
-      "followups": [
-        "What does the auditor do about IT general controls?",
-        "How does a monthly review by location catch misstatements?",
-        "Does tone at the top count as a control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

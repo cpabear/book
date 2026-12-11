@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00889.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a door and two gates:\n\n- **Door:** communicated, or required to be communicated, to the audit committee.\n- **Gate 1:** a material account or disclosure.\n- **Gate 2:** especially challenging, subjective, or complex judgment.\n\nShort version: a CAM is **material and hard**. Hard but immaterial fails, like the investment valuation. Material but easy fails, like the cash confirmations.\n\nThe trap is the audit committee communication. All four matters went to the committee, so that fact alone proves nothing. Independence is the clearest example: discussed with the committee, but tied to no account at all.",
-      "followups": [
-        "Are key audit matters chosen the same way?",
-        "Can reporting a CAM replace a qualified opinion?",
-        "What does the report say if there are no CAMs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

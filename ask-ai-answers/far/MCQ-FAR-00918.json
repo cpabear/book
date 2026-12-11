@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00918.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: voiding a check undoes the payment, not the debt.\n\n| | Cash | The debt |\n|---|---|---|\n| Writing the check | Goes down | Paid, on the books |\n| Voiding the check | Comes back | Owed again |\n\nSo the credit goes back to the liability. A liability leaves the books only when it is paid or the creditor legally releases the debtor. When the owner cannot be found, unclaimed property law sends the money to the state, and paying the state settles it.\n\nThe trap is income. An uncashed check feels like found money, but Bear still owes it to someone.",
-      "followups": [
-        "Is a stale check still listed as outstanding?",
-        "What if the check had paid wages instead?",
-        "Why can't Bear keep the money after three years?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

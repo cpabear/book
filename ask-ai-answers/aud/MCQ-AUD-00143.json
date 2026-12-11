@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00143.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the **three \"evens.\"** A significant deficiency or material weakness goes in writing to those charged with governance:\n\n- **even if** it was discussed orally,\n- **even if** it was reported last year and is still uncorrected, and\n- **even if** management fixed it during the audit.\n\nThis question tests the third. \"Fixed\" describes the present; the letter reports what the auditor found.\n\nThe trap is the mirror-image choice: a written statement that no significant deficiencies existed at year-end. The auditor never writes that, because the audit was not designed to find every deficiency.",
-      "followups": [
-        "Would a fixed material weakness also be reported?",
-        "Who else gets the letter besides those charged with governance?",
-        "How soon after release is the letter due?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

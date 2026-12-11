@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00710.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A consignment can change the number; a pledge changes only the note.\n\n- **Consignment** is about who owns the goods, so it can move them into or out of inventory.\n- **A pledge** leaves ownership alone. Bear still owns the goods, so the amount and the classification stay put, and the note gains a disclosure.\n\nThe trap is accepting the note because the bank confirmation already shows the pledge. The confirmation sits in the auditor's working papers, and users never see it. If the pledge is not in the notes, users do not know about it.",
-      "followups": [
-        "Does a pledge ever make inventory noncurrent?",
-        "Which other inventory facts must the notes disclose?",
-        "What if the pledged goods were held in a public warehouse?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

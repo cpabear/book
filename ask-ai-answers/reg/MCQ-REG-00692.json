@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00692.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Bring property, pay no tax; bring labor, get paid.\n\nSection 721 protects what a partner puts in, cash or property. Services are not property, so a fully vested capital interest received for them is treated like a paycheck: ordinary income at the interest's fair market value.\n\nEach of the other partners offers a tempting wrong answer:\n\n- Jamie's $50,000 of appreciation looks taxable, but §721 defers it.\n- Pat's $20,000 loan looks like a gain trigger, but the net $14,000 of debt relief is under her $60,000 basis.\n- Sarah's cash simply becomes basis.\n\nThe trap is that Jordan put in no money at all, which makes him look like the one partner with nothing to tax. He is the only one with income: $24,000.",
-      "followups": [
-        "When would debt relief on a contribution create gain?",
-        "Could Jamie deduct a loss on land worth less than basis?",
-        "How does a guaranteed payment differ from Jordan's interest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

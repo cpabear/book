@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00649.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the test as a snapshot taken once a year, on the last day of the tax year, of one number: total assets.\n\n| Fact | Part of the test? |\n|---|---|\n| Total assets on December 31, 2026 | Yes |\n| Total assets on January 1, total receipts, last year's schedule | No |\n\nIn the snapshot, $10 million or more means Schedule M-3; less means Schedule M-1, with Schedule M-3 allowed by choice.\n\nThe trap is that the question gives three facts pointing toward Schedule M-3, and none of them is the snapshot. Kodiak's $9.4 million on December 31 is the only figure that counts. Receipts matter only at the bottom of the scale, where a corporation with receipts and assets both under $250,000 skips Schedule M-1.",
-      "followups": [
-        "What if Kodiak's year-end assets were exactly $10 million?",
-        "Does a corporation under $250,000 file any reconciliation?",
-        "Would filing Schedule M-3 voluntarily bind Kodiak next year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

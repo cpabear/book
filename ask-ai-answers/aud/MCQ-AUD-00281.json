@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00281.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The auditor's role here is investigator, not judge and not rubber stamp.\n\n| Role | What it would do | Right? |\n|---|---|---|\n| Rubber stamp | Take management's word that Kodiak complied | No |\n| Judge | Decide whether Kodiak broke the wage laws | No |\n| Investigator | Understand the matter, gather information on its effect, discuss it with management, consider the implications, and document it | Yes |\n\nWithdrawal is held back for worse facts, such as management's involvement or a refusal to act.\n\nThe trap is management's reassurance alongside an open investigation. Management may be right, but the auditor still needs the information to judge whether back pay and penalties belong in the statements.",
-      "followups": [
-        "Should the auditor suggest that Kodiak consult legal counsel?",
-        "How might the overtime matter change the risk assessment?",
-        "What does the auditor document about the investigation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

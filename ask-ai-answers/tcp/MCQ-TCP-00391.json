@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00391.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the K-1 as Cub talking about itself. It can report what Cub earned, spent, and paid out, but it has no line for what Cub owes its shareholder.\n\n| Comes from Cub's operations | Comes from a deal between Kim and Cub |\n|---|---|\n| Income, losses, deductions | Kim's loan to Cub |\n| Tax-exempt income, nondeductible expenses | A contribution of property |\n| Distributions | A guarantee |\n| Supported by the K-1 | Supported by its own documents |\n\nThe trap is box 16, code E, which reports repayments of shareholder loans. Seeing a loan mentioned on the K-1 makes it tempting to think the K-1 supports debt basis. It does not: the amount of debt basis comes from the note and last year's Form 7203.",
-      "followups": [
-        "What does box 16, code E tell a reviewer?",
-        "What evidence shows Kim advanced her own money?",
-        "Do the same documents apply to a partner's loan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

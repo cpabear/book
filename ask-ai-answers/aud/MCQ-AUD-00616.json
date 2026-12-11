@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00616.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A block is a snapshot, and the test needs the whole film. However many items it holds, a block from December describes December.\n\nTo keep the selection weaknesses from blurring:\n\n- **Block:** the wrong slice of time.\n- **Systematic:** an interval that matches a pattern.\n- **Monetary unit:** bigger items picked more often, on purpose.\n\nThe trap is the size of the block. Testing all 400 disbursements in the busiest month feels thorough, but 400 items from one month tell the auditor no more about the other eleven months than 40 would.",
-      "followups": [
-        "Would random selection within December fix it?",
-        "How does systematic selection cover the whole year?",
-        "Why is haphazard selection nonstatistical only?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00360.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The right to be forgotten has a memory for three things: the law, public health, and lawsuits.**\n\nWhen a person asks for erasure, sort the data into two piles:\n\n1. Data with no reason left to keep it: erase.\n2. Data a limit still covers, such as records needed to defend a legal claim: keep, and say why.\n\nThe trap is thinking in all-or-nothing terms. Two choices erase everything, and two refuse everything. The GDPR's answer is usually both piles at once: erase most of the customer's data, and keep only the account records the lawsuit needs.",
-      "followups": [
-        "How long does Sun Bear have to reply to him?",
-        "Does public health ever override an erasure request?",
-        "What should Sun Bear's reply to him include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

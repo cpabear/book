@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00025.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a storage unit at the end of a lease. The storage company hands the boxes back to the renter, then clears the unit out for good. It never keeps the boxes, never throws them out first, and never ships them somewhere on its own say-so.\n\n**Return, then delete, on the customer's terms.**\n\nEach wrong choice breaks one part of that rule:\n\n- Keeping the data indefinitely skips the delete.\n- Deleting at once skips the return.\n- Transferring on its own initiative skips Polar's instructions.",
-      "followups": [
-        "Should Polar confirm that the provider deleted its copies?",
-        "How does Polar monitor that the provider meets its duties?",
-        "Why must the contract assign these duties clearly?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

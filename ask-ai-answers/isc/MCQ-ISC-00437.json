@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00437.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Phishing hands the victim a bad map; pharming changes the street signs.\n\nWith phishing, the victim follows directions from a message and ends up in the wrong place. With pharming, the victim gives the right address, and the signpost that turns the address into a location, DNS or the hosts file, points to the attacker's server.\n\nSo when the facts say the employees typed the correct address and received no message, think pharming, and think of defenses that protect the signposts: DNSSEC, control over DNS changes, and attention to certificate warnings.\n\nThe trap is the up-to-date antivirus software, which seems to matter but does not. Pharming needs no malware, so there was nothing for antivirus to catch.",
-      "followups": [
-        "What does planting false answers in a DNS cache mean?",
-        "Does a watering hole attack also need DNS changes?",
-        "Why don't warnings about suspicious links help with pharming?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

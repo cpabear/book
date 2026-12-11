@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01199.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before any nonaudit service, find the grown-up in the room: someone at the entity with the skill to oversee the work and the willingness to own the results.\n\n| Requirement | Whose rule? |\n|---|---|\n| A designated official with suitable skill oversees the service | GAGAS |\n| Audit committee preapproves the service | SEC and PCAOB, for issuers |\n| Separate staff perform the service | A possible safeguard, not a requirement |\n\nThe trap is audit committee preapproval. It is a familiar independence rule, but it belongs to issuer audits, not to a city's GAGAS audit.",
-      "followups": [
-        "Could the firm hold the city's investments for safekeeping?",
-        "Which nonaudit services does GAGAS forbid outright?",
-        "Does the official have to be an accountant?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

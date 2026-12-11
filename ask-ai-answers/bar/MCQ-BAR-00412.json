@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00412.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run two filters, in this order:\n\n1. **Does the source last as long as the need?** A permanent need takes a permanent source. That knocks out the seasonal line.\n2. **Of what is left, which costs least per dollar?** Divide annual cost by the cash each source provides.\n\nThe trap is the bank line's 5.5%, the lowest rate on the page. Starting with cost picks it; starting with maturity rules it out, because a line that is never paid down turns into the aggressive strategy, with refinancing risk. Among the permanent sources, just-in-time at 6.0% beats the term loan at 7.5%, and stretching at 15.0% is out on cost alone.",
-      "followups": [
-        "What does the aggressive strategy risk, exactly?",
-        "Should Grizzly keep the bank line for seasonal needs?",
-        "How far could just-in-time's costs rise before the loan wins?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

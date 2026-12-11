@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00606.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pair the two codes for an unpaid plan loan:\n\n| Code | What happened | Rollover |\n|---|---|---|\n| L | Payments lapsed while still employed | None: locked in as income |\n| M | Loan offset on moving on (leaving the job, or the plan ending) | More time: until the return's due date, with extensions |\n\n\"L is locked; M means more time.\"\n\nThe trap is the familiar 60-day rule, the default for most rollovers, so it is the deadline people reach for. The five-year choice is a second trap: five years is the term for repaying a plan loan, not a rollover deadline.",
-      "followups": [
-        "What does code G mean on Dan's other Form 1099-R?",
-        "What happens to any part Dan does not roll over?",
-        "Does a qualified plan loan offset bear the 10% tax?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

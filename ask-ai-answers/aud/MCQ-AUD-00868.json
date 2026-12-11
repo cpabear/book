@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00868.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Judge the audit by its process, not by its outcome. GAAS asks whether the auditor planned and performed the audit properly to obtain reasonable assurance. It does not promise that no material misstatement survives.\n\nThree ways fraud slips past a sound audit, all named in the chapter: collusion, forgery, and management override. Bear's scheme used the first two.\n\nThe trap comes in two forms. One overstates the audit, treating the opinion as a guarantee. The other understates it, treating fraud as outside the audit's scope. Fraud is within scope; it is just harder to find.",
-      "followups": [
-        "Is the auditor responsible for detecting fraud at all?",
-        "What are the three inherent limitations of an audit?",
-        "Why must an audit be timely and cost-effective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

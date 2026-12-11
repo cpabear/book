@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01008.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the four enhancing characteristics as **CVTU**: comparability, verifiability, timeliness, understandability. Then match each to the question it answers:\n\n| Characteristic | Question it answers |\n|---|---|\n| Comparability | Can I compare it with other periods or entities? |\n| Verifiability | Would independent experts agree it is faithful? |\n| Timeliness | Did it arrive before I had to decide? |\n| Understandability | Is it presented clearly and concisely? |\n\nKodiak's statements pass every question but the third: they came out after the lenders had decided.",
-      "followups": [
-        "What is the cost constraint?",
-        "How does materiality fit with relevance?",
-        "Can timely information still fail faithful representation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

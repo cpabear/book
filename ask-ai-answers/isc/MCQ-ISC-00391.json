@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00391.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Each resource points somewhere different:\n\n- **Informative References** point **outward**, to other documents such as SP 800-53.\n- **Implementation Examples** point to **action**: sample steps for one outcome.\n- **Quick-Start Guides** point to a **starting place** for a particular audience.\n\nThe word \"Examples\" in the name is the giveaway: when a stem asks for example steps toward a specific outcome, the answer is Implementation Examples.\n\nThe trap here is the Informative Reference, because it also concerns this exact outcome. But a mapping to a control says what else relates to the outcome, not what steps to take, and the manager already has it.",
-      "followups": [
-        "Are Implementation Examples mandatory?",
-        "Who are Quick-Start Guides usually written for?",
-        "Can Informative References map to the CIS Controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

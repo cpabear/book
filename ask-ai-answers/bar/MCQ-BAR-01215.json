@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01215.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the two measures as two cameras. The fund's camera films **money leaving**; the government-wide camera films **value being used up**.\n\n- Repaying principal: money leaves, but nothing is used up. Only the fund camera catches it, as an expenditure.\n- Depreciation: value is used up, but no money leaves. Only the government-wide camera catches it, as an expense.\n\nInterest and matured leave involve both money leaving and value used, so both cameras catch them.\n\nThe trap is principal, the mirror image of the answer. It is the classic item that is one but not the other, just in the opposite direction. Read which side the question asks for: here, expense but never expenditure.",
-      "followups": [
-        "Is buying the police vehicles an expense in any year?",
-        "Which side catches the increase in unmatured leave?",
-        "Does a proprietary fund record depreciation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

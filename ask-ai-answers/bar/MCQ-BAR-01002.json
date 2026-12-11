@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01002.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The word \"required\" does not buy more assurance. Rank the three categories by what the auditor says about them:\n\n| Rank | Category | What the auditor says |\n|---|---|---|\n| Most | Other supplementary information (combining statements) | An in-relation-to opinion, when engaged |\n| Less | RSI (budgetary, pension, OPEB) | An RSI section, but no opinion |\n| Least | Other information (statistical section) | Nothing, unless it is materially inconsistent |\n\nMemory aid: \"Built from the books, tested against the books.\" Combining statements come from the same records as the statements, so the auditor can report on them in relation to the whole.\n\nThe trap is assuming that because GASB requires RSI, it must get the strongest reporting. It is the other way around.",
-      "followups": [
-        "Does the introductory section get the same treatment as statistics?",
-        "What limited procedures does the auditor apply to RSI?",
-        "Could MD&A ever receive an in-relation-to opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

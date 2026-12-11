@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00072.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sell before you sign or start, whichever comes first. \"Start\" includes planning, so the deadline is the very first moment the engagement exists.\n\nThree conditions to remember together:\n\n- **New auditor:** the firm did not audit the immediately preceding year.\n- **Publicly traded:** sponsor stock listed on an exchange or regularly traded with published quotations.\n- **Sold in time:** before the letter is signed or any procedure, including planning, begins.\n\nThe trap is to think of the audit as starting with fieldwork, or of independence as mattering only at the report date. Under the DOL, the engagement period starts at the letter or the first procedure, and a holding then is fatal.",
-      "followups": [
-        "What if the partner sold the shares after planning began?",
-        "Does the exception apply to a plan the firm audited last year?",
-        "Must professional employees also sell their sponsor shares?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

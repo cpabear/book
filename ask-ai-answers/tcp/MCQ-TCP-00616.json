@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00616.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two slots: what leaves the partnership (Alex's land or other property) and who gets it (Alex or someone else). A **matched** pair is safe: his own land back to him, or other property to other partners. A **crossed** pair is taxed within 7 years: his land to someone else (§704(c)(1)(B)), or other property to him (§737).\n\nCash sits outside the grid. It follows the ordinary rule: tax-free up to outside basis.\n\nThe trap here is that two wrong choices look dangerous. The land going back to Alex looks like a distribution of appreciated property, and the equipment going to Dana involves the same equipment as the answer. Both are matched pairs. Only the equipment landing in Alex's hands is crossed.",
-      "followups": [
-        "What if Bruin distributed $50,000 of cash instead?",
-        "What if the land were worth $70,000 at contribution?",
-        "Does §737 apply to a built-in loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00386.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Each Tier adds one key word to the one before it:\n\n- **Partial:** ad hoc.\n- **Risk Informed:** approved (by management, but not yet policy).\n- **Repeatable:** policy, updated regularly.\n- **Adaptive:** predictive and continuous.\n\nSo ask two questions. Is it organization-wide policy? If yes, it is at least Tier 3. Does it adapt continuously from lessons learned and predictive indicators? Only then is it Tier 4.\n\nThe trap is the board's goal. A question that mentions where the organization wants to be is testing whether you can keep the target separate from where it stands today.",
-      "followups": [
-        "Is a higher Tier always better?",
-        "What does \"predictive indicators\" mean at Tier 4?",
-        "Where would informal threat-sharing emails place a company?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

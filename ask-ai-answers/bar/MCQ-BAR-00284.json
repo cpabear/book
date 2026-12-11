@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00284.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the deal as \"coupon for a ticket\": the investor hands back some coupon and gets a ticket to the stock's upside.\n\n| Party | Gives up | Gets |\n|---|---|---|\n| Investor | Current income, 4.5% instead of 7% | The option to convert if the stock rises |\n| Company | Possible dilution later | Cheaper financing now |\n\nEach wrong choice gives the convertible something it does not have: a different tax treatment (interest on both bonds is deductible), a higher rank in liquidation (the claim is the same), or protection from dilution (conversion is what causes dilution). The lower coupon buys an option, nothing else.",
-      "followups": [
-        "Who bears the cost of the lower coupon?",
-        "Why do convertibles suit a company expecting a price rise?",
-        "How does conversion change the capital structure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01086.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Thirty-three to sell, thirty-four to tell.\n\n| Act | What the filing does | Standard |\n|---|---|---|\n| Securities Act of 1933 | Sells new securities, through a registration statement | AS 4101 |\n| Securities Exchange Act of 1934 | Tells investors about the year, through annual reports such as the 10-K | AS 2710 |\n\nThe trap is that the same audited statements, and a version of the same MD&A, appear in both filings. That tempts you to apply one standard twice, or to swap the two. The act the document is filed under decides.",
-      "followups": [
-        "Which standard covers a nonissuer's annual report?",
-        "How far do subsequent events procedures reach in an offering?",
-        "What if the 10-K's MD&A conflicted with the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

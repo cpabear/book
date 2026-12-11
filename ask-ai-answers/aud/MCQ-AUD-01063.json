@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01063.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read, compare, and collect two letters.\n\n- **Read** the current statements.\n- **Compare** the prior-period statements with what is now presented.\n- **Collect** representation letters from management and from the successor.\n\nAnd one thing the predecessor keeps: its original report date.\n\nThe choice that looks responsible but is wrong is redating. A new date would suggest the predecessor's work runs to the later date, when all it did was read, compare, and collect. The predecessor is checking for problems, not re-auditing, so it relies on the successor's letter rather than its working papers.",
-      "followups": [
-        "What would trigger dual dating the reissued report?",
-        "Why not review the successor's working papers?",
-        "Does the successor mention a reissued predecessor report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

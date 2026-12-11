@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00133.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **did anything leave the company?**\n\n| Transaction | Retained earnings | Total equity | Why |\n|---|---|---|---|\n| Stock dividend | Decrease | No effect | Only shares go out; amounts move within equity |\n| Cash dividend | Decrease | Decrease | Cash goes out, or a liability arises |\n\nA stock split is the third look-alike: no effect on either, because only par value and the share count change.\n\nThe trap is \"Decrease; decrease,\" which treats every dividend as a distribution of assets. A stock dividend relabels retained earnings as contributed capital, so the total stays put.",
-      "followups": [
-        "How is a large stock dividend recorded?",
-        "Does a stock split need a journal entry?",
-        "How does a property dividend affect equity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

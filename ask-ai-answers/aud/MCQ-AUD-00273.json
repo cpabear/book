@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00273.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a coach. Overall responses change the whole team: who plays and how closely they are coached. Assertion-level responses are plays aimed at one spot on the field: the licensing contracts, the merchandise cutoff, the merchandise inventory.\n\nThe trap is \"Counting merchandise inventory at year-end at locations chosen without notice.\" \"Without notice\" sounds like unpredictability, which is an overall response, so it pulls toward the overall label. But the count is still a procedure on one account, and the chapter lists it with the assertion-level responses.",
-      "followups": [
-        "What overall response looks at accounting policies?",
-        "Can one procedure add unpredictability and target an account?",
-        "How does closer supervision help against fraud risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

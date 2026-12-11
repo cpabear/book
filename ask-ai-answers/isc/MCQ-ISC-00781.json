@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00781.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Read the promise, then count the copies.**\n\nBefore testing the script, list every place the data lives and when each copy disappears:\n\n- Production: gone on day 30, when the script runs.\n- Backups: gone about 12 months later, when they expire.\n\nIf any copy outlives the deadline the commitment names, the design fails, and no number of on-time script runs can change that.\n\nKeep two cases apart: a script that skipped one client is a deviation; a script that was never meant to reach the backups is a design gap.\n\nThe trap is \"encrypted at rest.\" Encryption erases nothing while Bear holds the one key that opens every client's copy.",
-      "followups": [
-        "What is crypto-shredding?",
-        "Would promising deletion from production only fix it?",
-        "How would the service auditor learn about backup retention?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

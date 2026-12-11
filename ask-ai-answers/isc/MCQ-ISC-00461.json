@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00461.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A covert channel is a message hidden in something that is not a message.\n\nThink of tapping a pencil on a desk during a test. Every tap is innocent; the rhythm spells out the answers. The engineer's workstation sent ordinary network messages all day, and the rhythm between them carried the design files.\n\nThe trap is race condition, because both involve timing. In a race condition, timing is a gap an attacker squeezes through. In a covert channel, timing is the envelope the data travels in.",
-      "followups": [
-        "Why do covert channels slip past data loss prevention?",
-        "Which technique exploits check-then-act logic?",
-        "Who typically uses covert channels to move data out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

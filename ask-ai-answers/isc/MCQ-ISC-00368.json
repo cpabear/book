@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00368.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Outsource the work, not the responsibility.** Then walk through the relationship in time order:\n\n- **Before:** due diligence, under an established process.\n- **At signing:** put Ursa on the list, get a written agreement acknowledging its responsibility, and record who manages which requirements.\n- **Every 12 months:** check Ursa's compliance status, usually its Attestation of Compliance.\n\nThe trap is the CFO's shortcut, \"Ursa is compliant, so we are done.\" A compliant provider helps Kodiak, but it never makes Kodiak compliant. The other traps overshoot: Kodiak monitors status rather than inspecting data centers, and no approval from the Council is involved.",
-      "followups": [
-        "What due diligence should Kodiak do before engaging Ursa?",
-        "What list of providers must Kodiak keep?",
-        "Must Ursa acknowledge its responsibility in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

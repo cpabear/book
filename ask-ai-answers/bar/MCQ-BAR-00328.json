@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00328.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Flip the call. Learn the call's directions once, then reverse these four for a put. Volatility does not flip:\n\n- A call wants a **low** strike, a **high** stock price, a **high** rate, and **low** dividends.\n- A put wants a **high** strike, a **low** stock price, a **low** rate, and **high** dividends.\n- Both want **high** volatility.\n\nA quick check for the strike: a put guarantees its holder a buyer at the exercise price, and a higher guaranteed price is worth more.\n\nThe trap is the dividend choice. Dividends hurt a call, so it is tempting to think lower dividends help any option. For a put it is the reverse: the price drop a dividend causes is what a put holder profits from.",
-      "followups": [
-        "Why is volatility the one input that doesn't flip?",
-        "How does more time to expiration affect a call?",
-        "What makes a put in the money?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

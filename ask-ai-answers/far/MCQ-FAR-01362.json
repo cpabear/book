@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01362.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"financial, and not already spoken for.\"\n\n1. **Is it financial?** The option covers financial assets, financial liabilities, and firm commitments that involve only financial instruments. Inventory fails here.\n2. **Is it already spoken for?** Items that another standard measures, or that the issuer classifies as its own equity, are out: consolidated subsidiaries, pensions and other deferred compensation, lease assets and liabilities, bank deposits, and instruments classified as equity. The preferred stock and the deferred compensation obligation fail here.\n\nOnly the firm commitment to buy loans for cash passes both tests, so it is the one item for which Polar may elect the option.",
-      "followups": [
-        "When may Polar make the election for the commitment?",
-        "Is the election revocable once made?",
-        "Are equity method investments eligible?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

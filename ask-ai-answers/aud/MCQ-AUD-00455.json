@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00455.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short contrasts settle it:\n\n- **Recalculate:** check their math.\n- **Reperform:** do their job.\n\nA recalculation starts with the entity's finished document and asks, \"Do the numbers add up?\" A reperformance starts with the same raw inputs the entity had and asks, \"If I do this myself, do I get the same answer?\"\n\nThe trap is recalculation, because a reconciliation is full of arithmetic. The tell in the stem is that the auditor began with the bank statement and the ledger, not with the accountant's reconciliation, and produced its own.",
-      "followups": [
-        "Is footing a journal recalculation or reperformance?",
-        "Does the controller's approval make this a test of controls?",
-        "Which procedure is watching the reconciliation being prepared?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

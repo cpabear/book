@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00264.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the behavior protects: a number or a secret.\n\n- Executive bonuses, related party deals, and a fixation on the stock price protect a **number**: reported results. They point to fraudulent financial reporting.\n- A cashier who never lets anyone near her work protects a **secret**: a shortage that a substitute would find. That points to misappropriation.\n\nThe trap is that all four look like red flags, and they are. The question asks which kind of fraud each one signals. Pressure and attitudes at the top point to the statements; hands-on employee behavior points to the assets.",
-      "followups": [
-        "Is living beyond one's means a sign of misappropriation?",
-        "Which fraud risk factors are attitudes?",
-        "What controls limit a cashier's opportunity to steal?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

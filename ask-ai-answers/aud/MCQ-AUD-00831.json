@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00831.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two P's for this question:\n\n- **Probable** is the threshold. Substantial doubt means it is probable, not merely reasonably possible, that the entity cannot meet its obligations as they come due within the look-ahead period.\n- **Piggyback** is the PCAOB's method. For an issuer, the evaluation rides on procedures performed for other objectives, with none designed solely to hunt for going concern problems.\n\nAnd one division of labor: management evaluates; the auditor evaluates the evaluation and the disclosures.\n\nThe trap is the second choice, which sounds diligent. More searching seems safer, but AS 2415 does not ask for it.",
-      "followups": [
-        "Does AU-C 570 work the same way for nonissuers?",
-        "What happens if management makes no evaluation?",
-        "How does the auditor report substantial doubt for an issuer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

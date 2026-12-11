@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01039.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **the reclassification is the mirror of the realized amount.** Whatever the sale does to net income, the reclassification does the opposite to OCI, so comprehensive income stays put.\n\n| Realized on sale | Net income | OCI (reclassification) |\n|---|---|---|\n| Gain | Increase | Decrease |\n| Loss | Decrease | Increase |\n\nKodiak realized a loss, so net income decreases and OCI increases. The trap is thinking a loss must reduce OCI too. It already did, in Year 1, when the fair value fell. In Year 2 the loss simply moves from AOCI into net income.",
-      "followups": [
-        "Does the same mirror rule apply to pension amortization?",
-        "What does AOCI hold for these securities after the sale?",
-        "How is the realized loss on the sale measured?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

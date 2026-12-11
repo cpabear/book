@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00631.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No moving the goalposts after kickoff. Management specifies the control objectives before the engagement starts. Once testing has begun, a change needs a reason that comes from users' needs, not from the score.\n\n| Request during the engagement | Reasonable justification? |\n|---|---|\n| A change in circumstances that affects users' needs | Yes |\n| Drop an objective because its opinion would likely be modified | No |\n| Switch a subservice organization to carve-out to keep its deviations out | No |\n\nThe trap is \"Agree, since management specifies the control objectives in SOC 1®.\" It is true at the start, which makes it convincing, but that right does not let management remove an objective once deviations appear.",
-      "followups": [
-        "Can the deviations simply be left out of the report?",
-        "What did Honeycomb & Hollow do about Cub Co.?",
-        "Does this rule apply to SOC 2® engagements too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

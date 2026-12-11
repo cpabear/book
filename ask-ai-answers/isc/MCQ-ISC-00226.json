@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00226.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A bear-sized mnemonic for the processing order: **Five Wild Grizzlies Hunt Salmon During October**.\n\nFROM, WHERE, GROUP BY, HAVING, SELECT, DISTINCT, ORDER BY.\n\nA clause's place in that line tells what it can see. `WHERE` (Wild) comes before `GROUP BY` (Grizzlies), so it sees single rows and nothing else: no groups, so no totals. `HAVING` (Hunt) comes right after the groups form, so it is the first clause that can test a `SUM`.\n\nThe trap is that `WHERE SUM(Amount) > 20000` reads naturally in English. Whenever an aggregate sits in a `WHERE`, expect an error, and look to `HAVING` for the fix.",
-      "followups": [
-        "What does HAVING do with groups that fail its test?",
-        "Why are rows lost only in the first four steps?",
-        "What does DISTINCT do at step 6?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

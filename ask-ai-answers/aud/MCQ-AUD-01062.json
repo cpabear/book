@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01062.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Emphasis points into the statements; other-matter points at the audit.\n\n| Paragraph | Points to | Here? |\n|---|---|---|\n| Emphasis of matter | Something presented or disclosed in the statements, such as a restatement | No: nothing in Grizzly's statements changed |\n| Other matter | Something about the audit or the report, such as an opinion that changed | Yes: the qualification on Year 1 has been lifted |\n\nA short cue: when the auditor changes its mind about a prior year, it says so in an other-matter paragraph. The tempting wrong turn is to think an unmodified opinion needs no explanation. It does whenever readers were told something different last year.",
-      "followups": [
-        "When would both paragraphs appear in one report?",
-        "What information does the other-matter paragraph give?",
-        "Does a restatement always mean an emphasis paragraph?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

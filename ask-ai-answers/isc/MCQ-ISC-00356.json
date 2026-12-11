@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00356.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The processor reports up; the controller reports out.**\n\nUrsa reports up the chain to the one client it works for. Sun Bear, which decides why the data is processed, reports out: to the supervisory authority within 72 hours, and to its customers without undue delay when the risk to them is high.\n\nThe trap is the 72 hours. It is the GDPR's most famous number, so it gets pinned on whoever discovers the breach. But the clock belongs to the controller, and it starts when the controller becomes aware of the breach, which is why the processor must not sit on the news.",
-      "followups": [
-        "What if Ursa decided the breach was low risk?",
-        "Does the GDPR set a 60-day deadline anywhere?",
-        "What would make Ursa a controller instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

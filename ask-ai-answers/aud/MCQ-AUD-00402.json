@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00402.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Multiply the gap by the volume.\n\nFor any tolerance or threshold, ask: if every item slipped just under the limit, how much could get through in a year? Then compare that with materiality. Here, 15% × $40,000,000 = $6,000,000 against materiality of $300,000. When the result dwarfs materiality, the control fails on precision, however well it covers, times, and follows up.\n\nThe trap is that everything else about this match is sound, which makes coverage, follow-up, or timing feel like the real issue. A control can be complete, prompt, and well staffed and still be too blunt to catch what matters.",
-      "followups": [
-        "Does the same test apply to a review threshold?",
-        "How did Kodiak's credit memo threshold fail similarly?",
-        "What are the other design questions to check?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

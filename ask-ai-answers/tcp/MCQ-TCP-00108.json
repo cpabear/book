@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00108.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each deadline to what the contribution rides on:\n\n| Who contributes | Rides on | Deadline for 2026 |\n|---|---|---|\n| Employee, out of pay (401(k)) | The paycheck | December 31, 2026 |\n| Individual (traditional IRA, HSA) | The calendar | April 15, 2027, extension or not |\n| Employer (SEP-IRA) | The employer's return | Its due date, with extensions |\n\nFor a sole proprietor, the employer's return is Form 1040, so Marlowe's extension carries the SEP deadline to October 15, 2027.\n\nThe question sets two traps. March 15 borrows the due date of a partnership or S corporation return, which Marlowe does not file. April 15 borrows the IRA and HSA deadline, which an extension does not move.",
-      "followups": [
-        "What would the deadline be without the extension?",
-        "Does a SEP contribution lower Marlowe's AGI?",
-        "Could Marlowe make a Roth conversion for 2026 in 2027?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

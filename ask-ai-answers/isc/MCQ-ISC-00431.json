@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00431.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each attack to the part of security it hits:\n\n- **Flood** the server so no one gets in: availability. That is a DDoS attack.\n- **Lock** the files and demand a ransom: also availability, but through encryption. That is ransomware.\n- **Change** the data: integrity.\n- **Take** or expose the data: confidentiality.\n\nA quick way to tell DDoS from ransomware: after a DDoS attack, the data is exactly as it was and the servers are just buried in traffic; after ransomware, the data itself is scrambled.\n\nThe trap here is the worm. The home devices may have been infected by one, but Panda was hit by the flood, and nothing was changed.",
-      "followups": [
-        "Can ransomware threaten confidentiality too?",
-        "Which IoT weaknesses let botnets grow so large?",
-        "What does command and control mean for a botnet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

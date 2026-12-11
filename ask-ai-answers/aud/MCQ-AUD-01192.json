@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01192.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Preparation: no report, no problem, a legend on every page.\n\n| Engagement | What readers see |\n|---|---|\n| Preparation | A legend on each page: \"No CPA provides any assurance on these financial statements.\" |\n| Compilation | A one-paragraph report, plus an independence paragraph if needed |\n\nThe trap is the compilation report with an independence paragraph. The stem's mention that Birch & Burrow is not independent invites the compilation rule, but that rule belongs one rung up. A preparation engagement has no report to put the paragraph in.",
-      "followups": [
-        "What are the three options if the legend can't be used?",
-        "Which engagement is one step above preparation?",
-        "Is a preparation engagement an attestation engagement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

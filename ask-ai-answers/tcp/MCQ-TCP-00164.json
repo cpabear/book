@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00164.mcq-remember.v3",
-      "preset": "mcq-remember",
-      "text": "Think of the gift as a snapshot. The estate is taxed on the picture taken today, and everything that develops afterward belongs to the child. So pick the asset with the most dollars of growth still to come.\n\nThen run two quick checks:\n\n| Asset type | Best move for a large estate |\n|---|---|\n| Big expected growth, small built-in gain | Give it |\n| Built-in loss | Sell it, deduct the loss, give the cash |\n\nThe trap here is the farmland. Its low basis makes it look like the asset with the most to gain, but its expected growth is only $240,000, against $600,000 for the Polar Inc. stock, and its $500,000 built-in gain would lose the step-up at death. Compare growth in dollars after the gift, not past appreciation.",
-      "followups": [
-        "Why does the Kodiak stock's loss disappear after a gift?",
-        "How much estate tax could the Polar Inc. gift save?",
-        "Does a gift of a minority interest freeze value too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

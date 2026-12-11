@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00308.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short rule: don't take their word, take a transaction.\n\nEvery wrong choice here collects more words. A second description, the narrative, and a signed statement all say how the process should work, and they can all agree with each other while the system does something else. Only a real order traced through the ERP shows what the system did, who approved it, and when.\n\nThe trap is the signed statement. Putting inquiry in writing makes it feel stronger, but it is still inquiry. Ask, then look: the looking is the evidence.",
-      "followups": [
-        "What should the walkthrough inspect for an over-limit order?",
-        "What does a walkthrough show about the rest of the year?",
-        "How does process mining extend a walkthrough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

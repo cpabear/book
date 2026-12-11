@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-00998.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"outsiders who put money in.\" The primary users are existing and potential investors, lenders, and other creditors: the people deciding whether to provide resources to Bear, who cannot simply ask for the numbers.\n\n| Reader | Primary user? | Why |\n|---|---|---|\n| Stockholders, the bank | Yes | They provide resources and rely on the reports |\n| Managers | No | They get information internally |\n| Regulators, tax authorities | No | They may use the reports, but the reports are not aimed at them |\n\nA quick test: anyone who reads the statements may find them useful, but only those deciding whether to invest or lend are the audience they are written for.",
-      "followups": [
-        "Do potential investors count, or only current ones?",
-        "What do lenders look for on the balance sheet?",
-        "What questions do users try to answer with the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

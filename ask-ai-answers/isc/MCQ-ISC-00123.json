@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00123.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**You can add up, but you can't split down.**\n\nPicture one jar of coins per product per month. Three of a product's monthly jars can be poured together into a quarter, and the jars of every product in a category can be poured together too. But nothing in a monthly jar says which day each coin came in, or who paid it.\n\nSo check any analysis against the grain (one product, one month):\n\n- Is everything it asks for at that level or coarser? Quarter, category, brand: yes.\n- Does it ask for anything finer? Customer, day, sales representative: not available.\n\nThe trap is the brand choice: brand is available, but \"daily\" sinks it.",
-      "followups": [
-        "What grain would let Panda report sales by day?",
-        "Can a coarse fact table be joined to a customer dimension?",
-        "Why did Panda's mart lose the customer detail?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00197.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the action to the use:\n\n| What the auditor does with the knowledge | Use of the understanding |\n|---|---|\n| Predicts an amount, then compares it with the recorded one | Expectations for analytical procedures |\n| Picks procedures after assessing a risk | Designing responses |\n| Judges amounts built on management's assumptions | Evaluating estimates |\n| Spots signs the entity may not survive | Recognizing going concern problems |\n\nHere the auditor predicts revenue (6% up) and compares, so it is the first row.\n\nThe trap is \"designing responses,\" because the auditor is about to do a procedure. But a response follows an assessed risk. Building a prediction from prices and volumes is the expectation step of an analytical procedure itself.",
-      "followups": [
-        "Why doesn't the payroll increase matter here?",
-        "When does the auditor design responses to risks?",
-        "How does professional skepticism fit into the understanding?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

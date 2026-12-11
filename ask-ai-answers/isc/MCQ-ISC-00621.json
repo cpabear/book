@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00621.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short rules:\n\n1. **Independent of the subject, not the audience.** Bear Co.'s system is the subject; Grizzly and the other user entities are the audience. Interests in, or audits of, the audience do not count.\n2. **Answer questions, never run controls.** Telling management whether a vendor is a subservice organization is fine. Running or monitoring a control is management's job, and a firm that did it would be testing its own work.\n\nThe trap is the partner's shares in Grizzly. A personal financial interest sounds like the classic independence problem, so it grabs attention first. But Grizzly is a user entity, not the attest client. It is the firm's own staff watching Bear Co.'s alerts that impairs independence.",
-      "followups": [
-        "Would designing Bear Co.'s alert rules also impair independence?",
-        "Is a subservice organization the subject or the audience?",
-        "Could safeguards cure the alert monitoring problem?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

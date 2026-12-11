@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01194.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Whoever holds the ruler may read the measurement.\n\nThe criteria are the ruler. If everyone can see them, everyone can use the report. If only Bear and Kodiak hold them, the report is restricted to Bear and Kodiak.\n\nThe trap is the decline choice. It treats \"available\" as \"public,\" but the test is whether the intended users have the criteria. Criteria in a confidential contract are fine for a report restricted to the parties to that contract.",
-      "followups": [
-        "Does the restriction change the examination opinion?",
-        "Which choice would fit unmetered wells instead?",
-        "Would a review of this schedule need the same alert?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

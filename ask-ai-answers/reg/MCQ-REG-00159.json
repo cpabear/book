@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00159.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Chapter 7 is a photograph; Chapter 13 is a video.\n\n- **Chapter 7** takes a picture of the debtor's property on the filing date. Later wages are not in the picture, so they stay with the debtor for a fresh start.\n- **Chapter 13** keeps recording until the case closes. The plan runs on future income, so later wages are in the estate.\n\nThe trap is the idea that a trustee \"collects everything.\" A Chapter 7 trustee collects what existed at filing (plus a few items acquired within 180 days), not what the debtor earns afterward.",
-      "followups": [
-        "What later property comes into a Chapter 7 estate?",
-        "Who may file under Chapter 13?",
-        "Does a Chapter 13 debtor keep their property?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

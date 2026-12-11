@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00028.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie each assumption to the question it answers:\n\n- **Economic entity:** whose transactions?\n- **Going concern:** will the business keep operating?\n- **Monetary unit:** in what unit, and is it stable?\n- **Periodicity:** over what period?\n\nInflation is about the unit of measure, so it belongs to the monetary unit assumption.\n\nThe trap is going concern, the assumption that justifies cost over liquidation value. It explains why cost is used, not why the cost is never adjusted for inflation.",
-      "followups": [
-        "What happens if the going concern assumption no longer holds?",
-        "Is the economic entity always the same as the legal entity?",
-        "How does historical cost relate to the monetary unit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

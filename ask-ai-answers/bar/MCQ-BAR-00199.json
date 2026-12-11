@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00199.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the growth, then give each part its own yardstick:\n\n| Part of revenue growth | Test it against |\n|---|---|\n| Price | Inflation (CPI) |\n| Volume | Industry growth, net of price |\n\nIndustry revenue \"in dollars\" already contains price, so industry volume grows only about 4% - 3% = 1%. Kodiak's 9% volume growth therefore means taking share from competitors, which needs a reason such as a new product, location, or acquisition.\n\nTwo traps sit in the choices. GDP growth is the real growth of the whole economy, not a test of prices. And adding inflation to dollar growth counts price twice. Clearing inflation is not the same as being reasonable.",
-      "followups": [
-        "What if Kodiak planned to open new locations?",
-        "How should the analyst revise the volume assumption?",
-        "Would industry growth in units change the test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

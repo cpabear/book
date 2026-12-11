@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00151.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"The goods go free; the money stays bound.\"\n\nWhen a dealer sells inventory to a buyer in the ordinary course, the lender's security interest splits at the moment of sale:\n\n- **The goods** leave with the buyer, free of the interest, even a perfected one.\n- **The money** the dealer receives (the check, and the deposit it becomes) carries the interest forward, automatically and with the same perfection, as long as it stays identifiable.\n\nThe trap is thinking the lender loses everything when the tractor drives away, or that it keeps a claim on the tractor because it filed. It does neither: it trades a claim on the tractor for a claim on the $30,000.",
-      "followups": [
-        "Must a security agreement mention proceeds?",
-        "Who has priority between two lenders in the same inventory?",
-        "Does a consumer buying from a neighbor take free too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

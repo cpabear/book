@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00427.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Security is the entry ticket: no SOC 2 report gets in without it. The other four categories are add-ons, chosen for the service.\n\nTo recall all five, picture the questions a customer asks a cloud provider:\n\n1. Is my data protected? **Security** (always)\n2. Can I get to it when I need it? **Availability**\n3. Is it processed completely and accurately? **Processing integrity**\n4. Is it kept confidential? **Confidentiality**\n5. Is personal information handled as promised? **Privacy**\n\nThe trap is the stem's focus on what customers care about most. It explains why availability and confidentiality are in the report, and it tempts the answer that the provider picks everything. The provider picks the add-ons, never the ticket.",
-      "followups": [
-        "Which SOC report could the provider post on its website?",
-        "Does a SOC 2 report help a financial statement auditor?",
-        "Who decides which optional categories go in?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

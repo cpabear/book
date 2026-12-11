@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00264.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each stage to its question word:\n\n- **Descriptive: what?** Sales fell 12%.\n- **Diagnostic: why?** A venue was closed.\n- **Predictive: what next?**\n- **Prescriptive: what should we do?**\n\nA visit to the doctor follows the same order: the temperature reading describes, finding the infection diagnoses, saying how long the illness will last predicts, and writing the prescription prescribes. Two of the stage names come straight from that visit.\n\nThe trap is descriptive analytics. The analyst started from a descriptive fact, but finding the cause moved the work to \"why.\"",
-      "followups": [
-        "Is forecasting next quarter's ticket sales predictive?",
-        "Can one analysis span more than one stage?",
-        "How does predictive analytics differ from diagnostic?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

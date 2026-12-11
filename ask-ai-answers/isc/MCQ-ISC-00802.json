@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00802.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the SOC 3® report as the summary on the back cover of the SOC 2® report. It keeps the verdict (the opinion), management's one-line claim (the assertion), and a sketch of what the book is about (a brief description and the system's boundaries). It drops the chapters of evidence: every test and every result.\n\nThe quick rule: anything that shows the work, the tests, exceptions, or the detailed description, is SOC 2® only.\n\nThe trap is \"boundaries.\" It sounds like technical detail, but a reader needs to know what the opinion covers, so even the short report keeps it.",
-      "followups": [
-        "Does a SOC 3® report mention subservice organizations?",
-        "Is the SOC 3® opinion on the same criteria?",
-        "Can a bank use Polar's SOC 3® report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

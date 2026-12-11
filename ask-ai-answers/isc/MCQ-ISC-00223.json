@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00223.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each rule the question it asks of a row:\n\n- **Entity integrity:** \"Who am I?\" The row's own primary key is unique and never NULL.\n- **Referential integrity:** \"Who do I point to?\" Each foreign key lands on a real row in the parent table.\n- **Domain integrity:** \"Is each value allowed?\" Each value fits its column's type and list.\n\nInvoice 5007 knows who it is (InvoiceID 5007) and holds a valid number, but it points to customer 199, who is not there. A pointer to nowhere is a referential integrity failure.\n\nThe trap is normalization, which sounds like a data-quality rule but is about storing each fact once. Bear's tables are normalized and still have the orphan.",
-      "followups": [
-        "What would an entity integrity failure look like in Invoices?",
-        "Does customer 199 count in COUNT(DISTINCT CustomerID)?",
-        "Why is a NULL credit limit not the same as zero?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

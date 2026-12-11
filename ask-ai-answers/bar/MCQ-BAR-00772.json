@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00772.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the statements as photos and films:\n\n- **Photos** (balance sheets) capture one moment. Two are enough to compare: the two most recent year-ends.\n- **Films** (income, comprehensive income, cash flows, and changes in equity) run over a stretch of time. Three years show a trend.\n\n\"Two photos, three films.\" A smaller reporting company cuts the films to two; the photos stay at two for everyone.\n\nThe traps here are the filer label and the number five. \"Large accelerated filer\" decides how fast Bear files, not how many years it shows, and five years belongs to the old selected financial data table, which no longer exists.",
-      "followups": [
-        "Which Regulation S-K item did the SEC eliminate in 2020?",
-        "Does filer status change any of the periods presented?",
-        "How many years does a smaller company's equity statement cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

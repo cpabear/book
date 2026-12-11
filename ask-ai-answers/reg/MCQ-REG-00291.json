@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00291.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pair the two kinds of bad debt with their treatment:\n\n| Who lent the money | Character | Partly worthless? |\n|---|---|---|\n| A business, in its trade | Ordinary loss | Deductible |\n| A person, outside any business | Short-term capital loss | Not deductible |\n\nA short tag for the second row: a personal loan that goes bad is always short-term. The Code treats it as a capital asset held one year or less, so the clock never matters.\n\nThe question sets two traps. The loan was outstanding from 2024 to 2026, which tempts you toward long-term. And the borrower was a former coworker, which tempts you toward \"personal, nondeductible.\" A signed note, interest, and a real expectation of repayment make it a genuine debt, not a gift, so the loss is deductible, as a short-term capital loss.",
-      "followups": [
-        "In which year is a worthless personal loan deducted?",
-        "What if Riley regularly made loans as a business?",
-        "Is a gift to a friend ever deductible as a loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

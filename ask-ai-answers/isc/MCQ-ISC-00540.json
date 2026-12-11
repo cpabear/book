@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00540.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A salt is a pinch of randomness for each user. Two dishes cooked from the same recipe (the same password) come out different once each gets its own pinch, so a cookbook of known results (a rainbow table) can no longer identify them.\n\n| Defense | Stops |\n|---|---|\n| A salt unique to each user | Precomputed tables, and spotting users who share a password |\n| An account lockout | Guessing at the live sign-in page |\n\nThe trap is the lockout. It is a real control, but it guards the front door. An attacker with a copy of the password table is guessing at home, where Bear's lockout never applies.",
-      "followups": [
-        "Should Bear also slow down its hash function?",
-        "Would one salt shared by every user work?",
-        "What would double hashing change, if anything?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

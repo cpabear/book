@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00344.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the returns: \"Once is a mistake; twice is a method.\"\n\n- **One return wrong:** amend that return.\n- **Two or more consecutive returns wrong:** the taxpayer has adopted a method of accounting. File Form 3115 and catch up through a §481(a) adjustment in the current year.\n\nGrizzly's machine is missing from 2024 and 2025, so it is a method. The trap is the open statute of limitations, which makes amending sound available. Open years do not matter once two consecutive returns share the error. And doing nothing saves nothing, because basis falls by the depreciation allowable anyway.",
-      "followups": [
-        "Is a negative §481(a) adjustment spread over four years?",
-        "Does the method rule cover a wrong convention too?",
-        "What if Grizzly had depreciated the machine in 2024?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

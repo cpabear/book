@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00483.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"From the data out: right and real. From outside in: all there.\"\n\n- Start in the extract and go out to the documents: you learn whether records are **right** (accuracy) and **real** (authenticity).\n- Start outside, with documents or a control total, and come in to the extract: you learn whether it is **all there** (completeness).\n\nThe trap is \"completeness and accuracy,\" the pairing people reach for by habit. The direction of this test rules out completeness, however many records are checked.",
-      "followups": [
-        "Which attribute does a record count address?",
-        "Which direction tests an extract for missing items?",
-        "Can a 100% check of the extract prove completeness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

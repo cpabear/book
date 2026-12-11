@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00454.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as a Trojan horse with a receipt. A supply chain compromise arrives as a genuine product from a genuine supplier, through the official channel, with a valid signature. That is the whole point: the attacker borrows the supplier's trust.\n\nContrast it with its neighbor in the chapter's table:\n\n- **Vendor with too much access:** the vendor's account or connection is the way in.\n- **Supply chain compromise:** the vendor's product is the way in.\n\nThe trap is trusting the signature. A signature shows that the vendor shipped the file, not that the vendor's own systems were clean when it did.",
-      "followups": [
-        "How else can Panda verify software integrity?",
-        "Can hardware carry a supply chain compromise too?",
-        "Which controls fit vendors with network access?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

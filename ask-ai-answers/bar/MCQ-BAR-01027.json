@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01027.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **majority, then will or wallet**.\n\n- **Will:** the city can steer the authority (remove members at will, approve the budget or rates, veto decisions, hire managers).\n- **Wallet:** money can flow either way (the city can reach the authority's resources, must cover its deficits, or stands behind its debt).\n\nBear City has no will here, but it has the wallet: the surplus flows to its general fund.\n\nThe trap is reading \"removed only for cause\" and \"sets its own rates and budget\" as the end of the analysis, which leads to a related organization. Those facts close only the will door. Check the wallet door before concluding that the city is not financially accountable.",
-      "followups": [
-        "Does a surplus right make the authority blended?",
-        "What if the city appointed only three of seven?",
-        "Is a related organization ever shown in the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00610.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the \"test everything\" check. Imagine Kodiak's auditor examined every disbursement instead of 60:\n\n- A sample that happened to look better or worse than the population can no longer happen, so that risk was **sampling risk**.\n- A staff auditor who misses a missing approval would miss it just the same, so that risk is **nonsampling risk**.\n\nSampling risk is the luck of the draw; nonsampling risk is a mistake in the design or the doing.\n\nThe trap is that the right answer happens inside the sample, which makes it feel like a sampling problem. But the item was selected; the error came in examining it.",
-      "followups": [
-        "What are the four sampling risks?",
-        "Does misreading evidence count as nonsampling risk?",
-        "Can both kinds of risk affect the same test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

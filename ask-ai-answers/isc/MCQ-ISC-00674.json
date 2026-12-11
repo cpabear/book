@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00674.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Show, don't point. A description that says \"see the contract\" is like a restaurant menu that says \"ask your server what we cook.\" The reader holding the menu still does not know what is on offer.\n\n| Draft says | DC2 |\n|---|---|\n| \"Commitments are in the agreement, available on request\" | Not met |\n| \"Polar commits to 99.95% monthly availability and to notify customers of breaches within 72 hours\" | Met |\n\nThe trap is the friendly-sounding reasons. \"Available to every customer\" and \"the same for every customer\" both sound like they satisfy DC2. The second is actually the reason the commitments must be stated: being the same for everyone is what makes them principal.",
-      "followups": [
-        "Must every negotiated contract term be described too?",
-        "What if a commitment applied to only one customer?",
-        "Which commitments can Polar leave out of the description?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

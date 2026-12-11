@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00335.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Outsource the work, not the responsibility.\n\nSort any task under outsourcing into one of three piles:\n\n- **Doing the work:** the provider (keying, matching).\n- **Vouching for the provider's controls:** the service auditor (the opinion).\n- **Owning the result:** the company (exceptions, vendor master, reviewing the report, user entity controls).\n\nThe trap is the opinion. It sounds like part of \"dealing with the SOC 1® report,\" but the company reads and evaluates the report; only the independent service auditor writes the opinion.",
-      "followups": [
-        "What does a SOC 1® report cover?",
-        "Who engages the service auditor?",
-        "What would Polar's clerks still do if it configured the ERP?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

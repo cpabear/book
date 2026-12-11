@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00374.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The principle is the company's promise; the right is the customer's lever.**\n\n- **Accuracy** is Sun Bear's standing promise to keep her data right.\n- **Rectification** is the lever she pulls when the promise is broken.\n\nMatch the lever to what she wants done to the data:\n\n- Fix it: rectification.\n- Delete it: erasure.\n- Pause it: restriction.\n- Take it elsewhere: portability.\n\nShe wants her address fixed, so the lever is rectification, and the broken promise is accuracy.\n\nThe trap is erasure. It is the best-known right, but deleting her record would stop the invoices altogether, which is not what she asked for.",
-      "followups": [
-        "Can she ask Sun Bear for a copy of her data?",
-        "What right lets her move her data to a competitor?",
-        "Can Sun Bear charge her for the correction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

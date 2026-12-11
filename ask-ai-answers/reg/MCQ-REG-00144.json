@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00144.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Hear \"subrogation\" as \"substitution\": the surety who pays is substituted for the creditor and inherits everything the creditor held, collateral included.\n\nSort the other three by timing and target:\n\n- **Exoneration** comes first, before paying. The surety asks a court to make the debtor pay, so the surety is cleared without spending its own money.\n- **Reimbursement** comes after paying, against the debtor, for the money only.\n- **Contribution** comes after paying, against co-sureties.\n\nThe trap is reimbursement. It is the right most candidates think of first, and Grizzly has it, but it is a bare unsecured claim. Only subrogation reaches the truck.",
-      "followups": [
-        "Can a surety use subrogation before paying the debt?",
-        "Which right helps a surety that has not paid yet?",
-        "How are co-sureties' shares figured?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

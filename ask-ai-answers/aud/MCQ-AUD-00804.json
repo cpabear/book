@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00804.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four parts, in the order a reader would ask about them: who, what, how much, and what is still owed.\n\n- **Who:** Kodiak, owned by Bear's CFO.\n- **What:** sales of goods.\n- **How much:** $500,000 for Year 1.\n- **Still owed:** $200,000 at year-end.\n\nThen one thing to leave out: an arm's-length claim management cannot back up.\n\nThe trap is \"ordinary course of business.\" Selling goods is Bear's ordinary business, but the exception covers compensation arrangements, expense allowances, and similar items, such as salaries and travel reimbursements, not sales.",
-      "followups": [
-        "Does the $200,000 balance need special audit attention?",
-        "What else falls under the ordinary-course exception?",
-        "What if the sales were eliminated in consolidation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

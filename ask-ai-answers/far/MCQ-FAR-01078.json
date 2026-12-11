@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01078.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **same face, deeper note.** The expense disaggregation rules change nothing on the income statement; they open up its expense captions in a note.\n\n| Disclosure | What it breaks down | Source |\n|---|---|---|\n| Expense disaggregation | Expense captions into inventory purchases, employee compensation, depreciation, amortization, depletion | ASU 2024-03, public business entities |\n| Revenue disaggregation | Revenue by product, geography, timing | ASC 606 |\n| Significant segment expenses | Expenses reported to the chief operating decision maker | ASC 280, tested in BAR |\n\nFor Polar, the required item is the note that splits cost of sales and selling, general, and administrative expenses into those natural categories, with total selling expenses and its definition of them.",
-      "followups": [
-        "Does Polar need a new line for employee compensation?",
-        "What does Polar disclose about selling expenses?",
-        "Would a private company need this note?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

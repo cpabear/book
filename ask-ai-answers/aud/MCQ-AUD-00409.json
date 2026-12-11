@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00409.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Each feature answers one question: whether, how much, or when.\n\n- **Whether** the sale happened: only confirmed shipments are invoiced. Occurrence.\n- **How much:** shipped quantities at order prices. Accuracy.\n- **When:** the ship date. Cutoff.\n\nA date always answers \"when,\" and \"when\" is cutoff.\n\nCompleteness is the lure, the other assertion people link with year-end. Completeness asks whether every shipment was invoiced at all; a correct date on an invoice cannot help a shipment that never got one.",
-      "followups": [
-        "What control would address completeness here?",
-        "How does classification differ from cutoff?",
-        "Why do the shipping terms matter for cutoff?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

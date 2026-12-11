@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00666.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Prepaid tax is an asset; postponed tax is a liability.\"\n\n- When taxable income is **higher** than book income now, the corporation pays tax early, like a prepaid expense: a deferred tax **asset**. Warranty accruals and advance rent do this.\n- When taxable income is **lower** now, the corporation puts off tax it will pay later, like a bill not yet due: a deferred tax **liability**. Installment sales and accelerated tax depreciation do this.\n\nThe trap is that three choices are real book-tax differences, so a candidate who stops at \"temporary\" still has two wrong answers left. Then check the direction. And municipal bond interest is a decoy of another kind: it never reverses, so it creates no deferred tax at all.",
-      "followups": [
-        "Which way does a goodwill impairment push deferred taxes?",
-        "What if the warranty claims had all been paid?",
-        "Do fair value gains on stock create a deferred tax liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

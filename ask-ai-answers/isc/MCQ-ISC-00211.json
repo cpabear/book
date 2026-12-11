@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00211.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Clean up, then lock up.\n\n1. **Clean up:** fix the 14 rows from the shipping records, since those errors already happened.\n2. **Lock up:** declare `NOT NULL`, so the database refuses the next one from any source.\n\nSkip the cleanup, and the database may refuse the lock, or the 14 undated invoices stay behind it. Lock only the front door, the billing screen, and imports and direct inserts come in the back.\n\nThe trap is rewriting the dictionary. When the documentation and the schema disagree, ask which one is right, and an invoice with no date cannot be assigned to a period.",
-      "followups": [
-        "Does the same order apply to adding a UNIQUE constraint?",
-        "Which integrity rule does a missing InvoiceDate break?",
-        "How would an examiner find the 14 undated invoices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

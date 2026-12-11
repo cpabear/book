@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00159.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Each standard guards a different door:\n\n- **AICPA (Bear):** the report cannot **leave** the firm, by release, until the review is complete.\n- **PCAOB (Grizzly):** the client cannot **use** the report until the reviewer gives concurring approval of issuance.\n- **Dating** belongs to a different rule: under AU-C 220, an unresolved difference of opinion keeps the report from being dated.\n\nA short hook: the review holds the release; a disagreement holds the date.\n\nThe trap is the report date. Candidates link it to so many audit deadlines that \"date the report\" looks natural for both clients. It appears in three of the four choices, and it is right for neither.",
-      "followups": [
-        "Does the review have to be done by the report date?",
-        "What does the reviewer read before giving approval?",
-        "Who gives concurring approval on an issuer audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

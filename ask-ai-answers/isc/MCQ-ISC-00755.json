@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00755.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Design flows downstream; operation does not flow upstream.**\n\nA design deficiency runs down into operating effectiveness, because a control that could not work on its best day cannot have worked over the period. An operating failure stays put: it says nothing about whether the design was sound.\n\nThe description is a separate stream. It is touched only when it misrepresents the system, and here it describes the faulty configuration exactly.\n\nThe trap is \"suitability of design only.\" It would be right in a Type 1 report, so read the report type before choosing.",
-      "followups": [
-        "Can a design deficiency appear in a Type 1 report?",
-        "When is an opinion adverse instead of qualified?",
-        "Does every exception lead to a modified opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

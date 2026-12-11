@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00307.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Built in or brought in.\n\n- **Built in:** ongoing evaluations happen inside normal operations, as the work is done, like a smoke detector that is always on.\n- **Brought in:** separate evaluations come from people outside the process, periodically, like an annual inspection.\n\nInternal audit, testing payroll once a year without performing any payroll controls, is brought in: a separate evaluation.\n\nThe trap is the supervisory control. A supervisor and internal audit both review other people's work, but the supervisor's review is part of the process, a control activity, while internal audit stands outside the process and evaluates whether the controls work.",
-      "followups": [
-        "Which principle covers reporting deficiencies to the board?",
-        "Is a controller's review of exception reports ongoing?",
-        "Must management check that reported deficiencies get fixed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

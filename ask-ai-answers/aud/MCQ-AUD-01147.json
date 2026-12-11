@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01147.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whether the CPA saw a problem or could not see at all.\n\n- **Saw a misstatement:** qualified, or adverse if pervasive. The CPA knows something is wrong and says so.\n- **Could not see (scope limitation):** qualified, or disclaimer if pervasive. The CPA cannot vouch for what it could not examine.\n\nThe trap is the adverse opinion in the pervasive case. \"Pervasive\" makes adverse sound right, but adverse means the CPA has evidence the schedule is wrong. Missing records give no evidence either way, so the most severe outcome is a disclaimer.",
-      "followups": [
-        "Does an emphasis paragraph ever fix a scope limitation?",
-        "Who is the responsible party for Grizzly's royalty schedule?",
-        "Could the CPA examine the schedule without an assertion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

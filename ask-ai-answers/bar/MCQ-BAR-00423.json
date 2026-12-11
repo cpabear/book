@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00423.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Demand shifts move price and quantity together; supply shifts split them.\n\n| Curve that shifts | Price and quantity |\n|---|---|\n| Demand | Move the same way: both up or both down |\n| Supply | Move opposite ways: one up, one down |\n\nSo ask first, \"Whose side changed?\" New manufacturers are sellers, so supply shifted, and price and quantity must move in opposite directions. More supply means more jackets, so quantity rises and price falls.\n\nThe trap is \"Falls; falls.\" A lower price can feel like a weaker market, but a price that falls because supply grew comes with more jackets sold, not fewer.",
-      "followups": [
-        "What would make both price and quantity fall?",
-        "Is a subsidy a supply shifter or a demand shifter?",
-        "How do I handle two shifts at once?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

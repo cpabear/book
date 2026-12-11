@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01240.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Same cash out, same total equity; only the labels move.**\n\n| At purchase | Cost method | Par value method |\n|---|---|---|\n| Treasury stock | Full cost | Par only |\n| APIC | Untouched | Original APIC removed |\n| Total equity | Down by cash paid | Down by cash paid |\n\nA way to keep it straight: the par value method \"pretends to retire\" the shares, so it cleans out their par and APIC right away. The cost method \"parks\" the shares at cost and waits. For Grizzly, the par value method strips out $15,000 of APIC, but either way equity drops by the $32,000 paid.",
-      "followups": [
-        "How is a later reissuance recorded under the par value method?",
-        "Which method charges retained earnings at purchase?",
-        "How is treasury stock presented under each method?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

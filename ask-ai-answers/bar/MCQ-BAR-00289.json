@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00289.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the order as \"own, owe, sell\": use the company's own money first, then owe a lender, and sell shares last.\n\nThe reason for the order is what each step tells investors:\n\n- **Own (retained earnings):** tells them nothing.\n- **Owe (debt):** tells them little.\n- **Sell (new stock):** suggests managers think the shares are overpriced, so the price drops.\n\nThe trap is mixing up the theories. A target mix of debt and equity belongs to the trade-off theory; the pecking order has no target, only an order. And \"maximize the tax shield\" is M&M with corporate taxes, not either of them.",
-      "followups": [
-        "What is information asymmetry?",
-        "How would the trade-off theory finance the park?",
-        "Why is new stock the last resort?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

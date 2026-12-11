@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00704.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Score each contract on three letters, U, N, N:\n\n- **U**nderlying, applied to a notional amount\n- **N**o or little initial net investment\n- **N**et settlement\n\nA contract needs all three. One miss, and it is not a derivative.\n\nThe trap is the shares. Their value moves with Polar's stock price, so they feel like a derivative, but owning an asset outright is the opposite of a derivative: the buyer has paid in full. The note fails the same way, since lending the principal is a full investment. A derivative gives the price exposure without the up-front cost, which is why a forward that costs nothing to enter is the classic example.",
-      "followups": [
-        "Why is an option a derivative if it costs a premium?",
-        "Which test does the building contract fail?",
-        "Is a futures contract settled the same way as a forward?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

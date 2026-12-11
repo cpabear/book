@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00165.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Consultation ends with a handshake: **agree, then apply.**\n\n- **Agree:** the team and the party consulted see the question and the answer the same way.\n- **Apply:** the conclusion actually shows up in the audit.\n\nKeep the loop small: the engagement team, its partner, and the people consulted. Each wrong choice pulls in someone outside it: Kodiak's management, an engagement quality reviewer the firm may not even require, or a national office partner signing the report.\n\nThe trap is management's written acceptance. It sounds like a sensible step, but the consultation's conclusion is the auditor's, and management may well resist the adjustment it leads to.",
-      "followups": [
-        "Who decides the level at which to consult?",
-        "What if the conclusions are agreed but never implemented?",
-        "How do consultations figure in an engagement quality review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

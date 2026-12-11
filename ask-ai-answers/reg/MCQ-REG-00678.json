@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00678.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Log everything now; add a receipt for a bed or for $75 and up.\"\n\n- **The log:** every travel, gift, or car expense needs a record made at or near the time with the amount, time and place, and business purpose.\n- **The receipt:** required on top of the log for any lodging, at any price, and for anything else costing $75 or more.\n\nEach wrong choice is missing one piece. The hotel has the log but not the receipt a bed always needs. The airfare has the receipt but no record of its purpose, which a receipt does not show. The mileage has only a later estimate, not a record made at the time. The $60 cab fare needs only the log, and it has one.",
-      "followups": [
-        "What if the hotel bill had been only $50?",
-        "Does the $75 receipt rule cover car expenses too?",
-        "Why doesn't a reasonable year-end estimate count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

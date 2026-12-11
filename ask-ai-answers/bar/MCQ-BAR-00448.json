@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00448.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The door and the room. The threat of new entrants is about the **door**: how easily outsiders get in. Competitive rivalry is about the **room**: how hard the firms already inside fight each other.\n\nClue words for the door: capital needed, technology, licenses, brand loyalty, how easily a new company can start. Clue words for the room: price wars and how intensely existing firms compete.\n\nSloth's facts are all about the door: little capital, no technology, no licenses, and new installers walking in every year.\n\nThe trap is competitive rivalry. Newcomers do end up competing in the room, but the question asks which force the facts identify, and they describe a wide-open door.",
-      "followups": [
-        "Which force do several competing distributors describe?",
-        "What would a high barrier to entry look like here?",
-        "Is brand loyalty a barrier to entry?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

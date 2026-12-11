@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00214.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each kind of dissolution with who ends the corporation:\n\n- **Voluntary:** the insiders, board first, then shareholders. A deadlock jams it.\n- **Administrative:** the state, for missed reports, unpaid fees, or no registered agent.\n- **Judicial:** a court, when the insiders cannot or should not keep running it, such as in a deadlock.\n\nWhen the insiders are stuck, the court is the way out.\n\nThe trap is the withdrawal choice, carried over from partnerships. Notice of withdrawal dissolves an at-will general partnership, but a shareholder walking away does nothing to a corporation, which exists apart from its owners.",
-      "followups": [
-        "Can a court dissolve a corporation whose assets are being wasted?",
-        "What filing ends a voluntary dissolution?",
-        "Does a partner's withdrawal always dissolve a partnership?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

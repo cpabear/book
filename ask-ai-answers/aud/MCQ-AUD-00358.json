@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00358.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A review is only as good as the report it reads.** Garbage in, garbage reviewed.\n\nWhen a manual control uses a system report, test two layers:\n\n| Layer | What the auditor checks |\n|---|---|\n| The person | How the review is performed |\n| The report | Whether it is complete and accurate |\n\nThe question takes the first layer off the table, so the answer has to be the second.\n\nThe trap is the initials. They feel like control evidence, and they are, for the first layer only: they show the review happened. They say nothing about whether the report listed every customer or aged each balance correctly.",
-      "followups": [
-        "What is information produced by the entity?",
-        "Do automated controls rely on reports too?",
-        "What if the aging came from a spreadsheet instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

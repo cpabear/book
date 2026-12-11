@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00228.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A new term needs a merchant on both sides to slip into the contract without anyone saying yes.\n\n- **Merchant and merchant:** the term gets in by default, unless an exception keeps it out.\n- **Anyone else:** the term stays a proposal until the offeror says yes.\n\nEither way, the contract itself forms. The UCC drops the mirror image rule, so Ann's \"I accept\" closes the deal at $1,800.\n\nThe trap is that Polar is a dealer. One merchant is not enough. Ann is buying for her home, so her free-installation term is only an invitation that Polar never accepted.",
-      "followups": [
-        "When does a reply with new terms form no contract?",
-        "What three exceptions keep a term out between merchants?",
-        "Does the mirror image rule still govern services contracts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

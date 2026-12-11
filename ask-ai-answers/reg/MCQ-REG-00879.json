@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00879.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short rules, each with a common misreading:\n\n| Rule | Misreading |\n|---|---|\n| Nexus can be economic: enough sales into a state is enough | \"No office, no employees, no nexus\" |\n| P.L. 86-272 shields only orders for goods | \"It shields any out-of-state seller\" |\n\nA way to hold the second one: \"86-272 is about boxes, not brains.\" It protects companies that solicit orders for things that ship in boxes. Consulting, a sale of brains, gets no protection.\n\nThe trap in this question is that three choices sound like fairness arguments, but each rests on one of the misreadings above.",
-      "followups": [
-        "Is installation of goods protected by P.L. 86-272?",
-        "Does economic nexus apply to gross receipts taxes too?",
-        "Are sales of intangibles protected by P.L. 86-272?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

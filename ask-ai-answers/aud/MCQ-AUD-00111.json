@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00111.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The procedure can come along; the audit cannot.\n\nThink of the new report as a list. An agreed-upon procedures report is nothing but procedures and findings, so an agreed procedure goes on the list, whenever it was performed. What stays off the list is the word \"audit,\" any mention of the original engagement, and any opinion.\n\nCompare it with a review or a compilation after a change: there, earlier procedures stay out entirely, because those reports do not list procedures.\n\nThe trap is the word \"never.\" The general rule is real and strong, so a choice that applies it without exception sounds safe. This question is about the exception.",
-      "followups": [
-        "Would a review report mention the earlier confirmations?",
-        "Does the agreed-upon procedures report give any assurance?",
-        "What written agreement does the new engagement need?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

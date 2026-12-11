@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00487.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Check the ingredients before you bake.\"\n\nOnce the cake is in the oven, tasting it tells you something went wrong, not which ingredient was missing. In an analytic, the ingredients are the extracts, and the check is reconciling each one to its source system's totals and record counts before the match runs.\n\nA quick exam filter: sort the choices by timing. Anything done after the analytic (vouching its results, asking which items will be exceptions) cannot validate the data the analytic uses.\n\nThe trap is the vouching choice, a sound audit step placed at the wrong point in the process.",
-      "followups": [
-        "Is vouching the analytic's exceptions still necessary later?",
-        "Why can't totals alone show each record is right?",
-        "Does the same rule apply to journal entry analytics?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

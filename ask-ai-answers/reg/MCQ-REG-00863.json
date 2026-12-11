@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00863.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The two kinds of exemption have opposite shapes:\n\n- **§501(c) organizations: exempt unless.** Everything is exempt unless it is unrelated business income, or, for one that spends on campaigns, §527(f) income.\n- **§527 organizations: taxed unless.** Everything is taxed unless it is exempt function income: contributions, dues, and political fundraising proceeds.\n\nBank interest falls through both. It is not business income, so the §501(c) organizations keep it; it is not political money, so the PAC pays tax on it.\n\nThe trap is the social welfare organization. It can be taxed on investment income, but only up to its political spending, and here it spent none.",
-      "followups": [
-        "What if the business league backed a candidate?",
-        "What tax rate applies to the PAC's interest?",
-        "Would a labor union owe tax on its bank interest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

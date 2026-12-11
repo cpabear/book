@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00108.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Control covers conduct; authority covers talk.**\n\n| Kind of wrong | What makes the principal liable | Independent contractor? |\n|---|---|---|\n| Most torts, such as a car accident | Control: respondeat superior, employees only | Generally not liable |\n| Misrepresentations | Authority to speak on the subject | Liable |\n\nSo the first question is what kind of wrong the agent committed. Ivy's was a statement about goods she was authorized to sell, so her independent contractor status does not matter.\n\nThe trap is the stem's careful build-up: commission pay, her own car, her own office, her own hours. It all proves she is an independent contractor, which would settle a question about a car accident. It does not settle a lie told while selling.",
-      "followups": [
-        "Would the answer change if Ivy were Bear's employee?",
-        "Could Polar sue only Ivy if it wished?",
-        "Can apparent authority make Bear liable for a misrepresentation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

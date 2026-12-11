@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00041.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort by the verb. Skepticism verbs are about doubt: notice, question, doubt, probe. Judgment verbs are about decisions: decide, choose, design, conclude.\n\nRun the four choices through it: noticing, questioning, and doubting are skepticism; deciding which procedures to perform is judgment.\n\nThe cycle in four words: spot, plan, check, conclude. Skepticism handles spot and check; judgment handles plan and conclude.\n\nThe trap is that every choice is something a good auditor should do. The question is not which step is right, but which one is a decision.",
-      "followups": [
-        "Why is choosing whom to interview a judgment?",
-        "Can an auditor have good judgment but weak skepticism?",
-        "Where does the related-party land sale example fit the cycle?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

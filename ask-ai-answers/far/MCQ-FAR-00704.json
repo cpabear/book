@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00704.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The option is open to **plain financial instruments** and closed wherever **another standard already owns the measurement**:\n\n| Owned by another standard (excluded) | Plain financial instrument (eligible) |\n|---|---|\n| Consolidated subsidiaries | Notes and loans receivable |\n| Pension and other postretirement obligations | Investments in debt securities |\n| Lease assets and liabilities | Bonds and notes payable |\n| Bank deposit liabilities; the issuer's own equity instruments | Equity method investments |\n\nThe trap is the finance lease: a lease liability looks like ordinary debt, but leases are excluded. A second trap runs the other way: an equity method investment is eligible, while a consolidated subsidiary is not.",
-      "followups": [
-        "Is a bond payable Bear issued eligible?",
-        "What if Bear stops consolidating Panda but keeps an interest?",
-        "Can Bear revoke the election later?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

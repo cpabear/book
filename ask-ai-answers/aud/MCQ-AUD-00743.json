@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00743.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A two-word rule: vouch back, trace forward.\n\n| Direction | Starts from | Tests | Finds |\n|---|---|---|---|\n| Vouch | The recorded payable | Existence | Payables that are not real |\n| Trace | Outside evidence | Completeness | Payables that were left out |\n\nThe trap is that payables training points one way. Because completeness is the main risk for payables, the search for unrecorded liabilities and zero-balance confirmations feel like the answer to every payables question. Read what the question asks for: \"recorded payables represent goods actually received\" is existence, and only vouching starts where existence lives.",
-      "followups": [
-        "Which documents does the auditor vouch payables to?",
-        "Does tracing receiving reports test completeness too?",
-        "Does vouching to the purchase order add anything?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

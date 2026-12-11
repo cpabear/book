@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00388.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two phrases are Tier 4's signature: **\"real time\"** and **\"authorized third parties.\"** If either shows up in a stem about suppliers or information sharing, think Adaptive.\n\nWalk the ladder with one verb for each Tier:\n\n- Tier 1: unaware.\n- Tier 2: aware.\n- Tier 3: acts formally (written agreements, routine sharing inside).\n- Tier 4: acts in real time (constant sharing, inside and out).\n\nThe trap is that Grizzly's written agreements are a genuine Tier 3 practice, so a candidate who spots them stops too early. Read every fact before placing the Tier. The Recover gaps are a second trap: they belong to the Profile, not the Tier.",
-      "followups": [
-        "What does a risk council have to do with Tier 3?",
-        "Where does Tier 2 information sharing fall short?",
-        "What is a Current Profile?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

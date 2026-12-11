@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00764.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the rule as a three-part check: **usage-based rent, left out, leads to a loss: operating.**\n\n| Variable payment depends on | In the receivable? | Can trigger the operating override? |\n|---|---|---|\n| An index or rate, such as the CPI | Yes, at the commencement level | No |\n| Usage or performance, such as $12 an hour | No | Yes, if leaving it out produces a selling loss |\n\nThe override runs after the five criteria. A lease can meet a criterion as clearly as this one, a term equal to the whole economic life, and still end up operating.\n\nThe trap is the full-life term, which makes sales-type look certain. Before you settle on sales-type, check whether excluded variable payments turn the profit into a loss.",
-      "followups": [
-        "What if the hourly charges were expected to be small?",
-        "How is a lessee's usage-based payment treated?",
-        "Does Grizzly ever recognize the $30,000 loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

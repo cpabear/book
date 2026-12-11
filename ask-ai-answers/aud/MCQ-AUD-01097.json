@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01097.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A red flag in the minutes outranks a shrug from the CFO.\n\nThink of the auditor's response as three steps in order:\n\n1. **Ask** (inquiry is where every review starts).\n2. **Dig** when the answer conflicts with what the auditor has seen: more inquiries, or procedures such as reading lawyers' correspondence.\n3. **Report** only once the matter is resolved, with an exception if Polar will not record or disclose what is required.\n\nThe two traps sit on either side of the dig step. Accepting the CFO's word stops at step 1, and modifying the report leaps to step 3.",
-      "followups": [
-        "How is this different from accepting a plausible explanation?",
-        "Does the auditor need to contact Polar's lawyers?",
-        "Is reading board minutes a required review procedure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

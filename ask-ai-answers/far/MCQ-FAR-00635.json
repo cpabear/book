@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00635.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember one test: **who is in control?** Ownership of more than 50% presumes that Bear is, and only an outside authority can take that away.\n\n| Situation | Who controls | Consolidate? |\n|---|---|---|\n| Bankruptcy court or severe foreign government restrictions | The court or the government | No |\n| Different business, plan to sell, negative noncontrolling interest | Bear | Yes |\n\nA quick way to hold it: \"Court or country, leave it out. Anything else, bring it in.\"\n\nThe trap is that the wrong choices sound like good reasons to keep a subsidiary off the books: it does something different, it is about to be sold, or it is losing money. None of them changes who makes the decisions, so none of them stops consolidation.",
-      "followups": [
-        "What happens when a parent loses control of a subsidiary?",
-        "Why are 100% of a subsidiary's assets consolidated?",
-        "Where does the noncontrolling interest appear on the balance sheet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

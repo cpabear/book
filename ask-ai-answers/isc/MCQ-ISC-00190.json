@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00190.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two clauses, two jobs:\n\n- **`PRIMARY KEY`** says **once**: each employee gets at most one row.\n- **`REFERENCES`** says **real**: each row belongs to an existing employee.\n\nOne-to-one needs both, on the same field. Without the primary key, the link is one-to-many; without the reference, a row can name anyone.\n\nThe trap is the `ON DELETE CASCADE` choice. It sounds like it ties the two tables tightly, but a referential action only says what happens when an employee is deleted. It never limits how many rows an employee may have.",
-      "followups": [
-        "Which sample table is built the same way?",
-        "Why does the many side hold the foreign key?",
-        "Can a primary key also be a foreign key elsewhere?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

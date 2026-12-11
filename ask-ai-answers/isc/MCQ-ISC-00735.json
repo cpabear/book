@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00735.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Silence has to be proved, then reported as silence.** Two steps, in order:\n\n1. **Prove it.** \"Nothing happened\" is management's claim. Check the system that would have recorded it, for the whole period.\n2. **Say it plainly.** \"No critical alerts occurred, so the control was not tested.\" Never \"No exceptions noted,\" which claims a test passed.\n\nNeither step makes it a deviation or a design deficiency: a fire alarm that never rang during a year with no fires is not broken.\n\nThe trap is the 14 lower-priority tickets. They look like a population to sample, but they belong to a different kind of alert.",
-      "followups": [
-        "What wording does the chapter use for a never-triggered control?",
-        "Could the auditor test the alert routing another way?",
-        "Is management's statement ever enough on its own?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

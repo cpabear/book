@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00210.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Billed is not sold until the seller has truly let go. Hold the four criteria as **Reason, Identified, Ready, Hands off**:\n\n| Can the seller still use the goods or ship them elsewhere? | Result |\n|---|---|\n| No, and the other three criteria are met | The customer's goods; the seller recognizes revenue |\n| Yes | The seller's inventory; no revenue |\n\nThe trap in this question is the bill. Invoicing the customer feels like a sale, but control, not the invoice, moves goods out of inventory. The warehouse is a trap the other way: consigned goods and goods in for repair sit there but belong to others.",
-      "followups": [
-        "How do I tell consigned goods from bill-and-hold goods?",
-        "Do consigned goods follow the same control test?",
-        "What if the customer had not requested the arrangement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

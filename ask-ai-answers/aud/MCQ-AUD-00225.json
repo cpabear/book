@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00225.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Performance materiality is a safety margin, and safety margins widen with doubt.\n\nMore expected misstatement means a bigger cushion, and a bigger cushion means a lower performance materiality. The three things that push it down:\n\n- Many misstatements in prior audits\n- More misstatements expected this year\n- A limited understanding of the entity, as in a first-year audit\n\nPanda has two of them, so it lands at the low end of the range. Bear Co., with a clean history and effective controls, lands at the high end.\n\nThe trap is reaching for a fact that sounds technical, a revenue benchmark or statistical sampling. Neither tells the auditor how much misstatement might go undetected, so neither moves the cushion.",
-      "followups": [
-        "How do I compute the cushion from the two amounts?",
-        "Is the cushion the same as the clearly trivial amount?",
-        "Does a new client also change overall materiality?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

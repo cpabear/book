@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00373.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"Planned ending, ARO; accident, remediation.\"\n\n| Source of the duty | Type | Cost goes to |\n|---|---|---|\n| Normal operation and retirement | ARO | Asset, at fair value |\n| Improper operation (leak, spill) | Remediation | Expense, under ASC 450 |\n\nThe trap is that every choice describes a legal duty, created by a permit, a law, a lease, or contamination. Who imposed the duty does not decide anything. Ask instead whether the asset was used as intended. Only the leaking tank was not.",
-      "followups": [
-        "Does a lease-required removal always count as an ARO?",
-        "How is the remediation accrual measured?",
-        "What costs belong in a remediation estimate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

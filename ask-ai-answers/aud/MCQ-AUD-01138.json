@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01138.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Independent of the records, not of the paycheck.** In an agreed-upon procedures engagement, look at whose records the CPA is testing. That party, the responsible party, is the one the CPA must be independent of. The party that pays for the work and agrees to the procedures, the engaging party, is outside the test.\n\nThen apply the usual attribution: a spouse's direct financial interest counts as the CPA's own.\n\nThe trap is the bank. Three of the four choices involve Kodiak Bank, and each would matter if the bank were the responsible party. Here it only engaged the CPA, so only the spouse's Panda stock counts.",
-      "followups": [
-        "Would the answer change if Panda engaged the CPA itself?",
-        "Does the AUP report say the CPA is independent?",
-        "Is independence required in every AUP engagement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

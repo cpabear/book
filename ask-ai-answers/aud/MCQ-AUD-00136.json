@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00136.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Said it? Write down that you said it.**\n\nTwo kinds of matters, two rules about form:\n\n- **Significant findings** (qualitative aspects of accounting practices, significant difficulties): oral is fine when the auditor judges it adequate, but the file records what was said, when, and to whom.\n- **Significant deficiencies and material weaknesses:** always in writing, within 60 days of the report release date for a nonissuer.\n\nThe trap is the 60-day choice. It mixes the two rules, attaching the deficiency deadline to findings that were allowed to stay oral. The other trap, \"nothing further,\" confuses communicating a matter with documenting it.",
-      "followups": [
-        "Who decides whether oral communication is adequate?",
-        "Does any other deadline use the same 60 days?",
-        "Does a phone call with the committee chair need documenting?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

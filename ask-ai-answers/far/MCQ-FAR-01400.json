@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01400.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort governmental resources by one question, \"spent on what?\":\n\n| Spent on | Fund |\n|---|---|\n| Building or buying capital assets | Capital projects |\n| Paying general long-term debt | Debt service |\n| Any other restricted or committed purpose | Special revenue |\n| Nothing but earnings, for own programs | Permanent |\n| Anything else | General |\n\nThe trap is the special revenue fund. Its definition carves out the two purposes that have their own funds, so \"a specific tax committed to a purpose\" points to special revenue only when the purpose is neither debt service nor capital projects. Bear City's sales tax pays bonds, so it goes to the debt service fund.",
-      "followups": [
-        "What if the tax paid the arena's operating costs?",
-        "Which fund pays an enterprise fund's revenue bonds?",
-        "What does GRaSPP stand for?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

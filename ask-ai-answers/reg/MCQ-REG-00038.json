@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00038.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A picture: the AICPA can take back Jamie's membership card, but only State X can take down the license on the wall.\n\n- **AICPA:** a voluntary association. Its top sanction is expulsion, and expulsion touches membership only.\n- **State board:** a government agency. It issued the license, and only it can suspend or revoke it.\n\nEach trap hands the license to the wrong body. \"Automatically\" gives it to the AICPA, \"until the AICPA readmits\" ties it to membership, and \"surrendered to NASBA\" gives it to the boards' association, which has no power over licenses. The expulsion may still prompt the board to investigate, but the board must act on its own.",
-      "followups": [
-        "Could the State X board sanction Jamie for the same conduct?",
-        "Who can file a complaint with a state board?",
-        "Can a court review a board's sanction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

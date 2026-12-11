@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00571.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An event is a knock on the door. An incident is someone already inside, or about to be.\n\nAsk one question of each occurrence: is information or a system actually or imminently harmed? A port scan stopped at the firewall is a knock that went unanswered. An authorized administrator at midnight is a resident coming home late. One mistyped password is a resident fumbling with the key. Malware shipping files to an outside server is someone inside carrying things out.\n\nThe trap is the night-time sign-in, which feels suspicious because of the hour. Odd timing alone does not make an incident; signs of misuse or harm do.",
-      "followups": [
-        "Is a blocked attack ever an incident?",
-        "What makes ransomware a critical-severity incident?",
-        "Does an incident always involve an outside attacker?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

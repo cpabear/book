@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00827.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask, \"Would an investor want to know this now, and did it happen to the company itself?\" The 8-K list covers big company events: deals, distress, control, the people at the top, and the auditor.\n\n| 8-K | Not an 8-K |\n|---|---|\n| Auditor hired or dismissed | Auditor's routine quarterly review |\n| Director or principal officer leaves or joins | Other employees, such as a sales manager |\n| Material agreement, acquisition, bankruptcy | Movements in the company's stock price |\n\nThe trap in this question is that every wrong choice sounds newsworthy. The auditor appears in two choices: the routine review belongs in the 10-Q, while a change of auditor is a triggering event.",
-      "followups": [
-        "How many days does Kodiak have to file this 8-K?",
-        "Is a restatement decision an 8-K event?",
-        "Does issuing unregistered shares require an 8-K?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00322.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep the two measures in separate boxes:\n\n| | Question it answers | Rate used |\n|---|---|---|\n| NPV | How many dollars of value? | The required return (10%) |\n| IRR | What rate does it earn? | The rate that makes NPV zero |\n\nFor even cash flows, IRR is a lookup: investment ÷ annual cash flow = 3.6, then find the factor nearest 3.6.\n\nTwo traps sit in the choices. Using the IRR as the discount rate gives an NPV near zero ($239). And one year's cash flow divided by the cost (28%) is just the inverse of the 3.6-year payback period, not a rate of return.",
-      "followups": [
-        "What reinvestment rate does IRR assume?",
-        "What if the factor fell between two table rates?",
-        "Does a higher IRR always mean a higher NPV?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

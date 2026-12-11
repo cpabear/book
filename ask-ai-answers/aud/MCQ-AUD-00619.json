@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00619.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "People vary; programs repeat. Sample the people, spot-check the programs.\n\n- **Manual control** (an approval, a match, a monthly review): can be done well today and skipped tomorrow, so the auditor samples to estimate how often it was skipped.\n- **Automated control** (a system edit): does the same thing every time, so one or a few instances plus effective IT general controls are enough.\n\nThe trap is to read \"four controls the auditor will rely on\" as four samples. The clue in the stem is the effective IT general controls: they are what let a test of one or a few instances of an automated control speak for the whole period.",
-      "followups": [
-        "Does an automated control ever need a full sample?",
-        "What are the steps of attribute sampling?",
-        "Why does attribute sampling ignore dollar amounts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00013.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a ladder that Grizzly climbs only as far as it has to:\n\n| Step | Where to look | Authoritative? |\n|---|---|---|\n| 1 | A Codification topic that addresses the transaction | Yes |\n| 2 | Codification guidance on similar transactions | Yes |\n| 3 | Concepts Statements, industry practice, textbooks | No |\n\nA short line to keep: the Concepts Statements guide the rule makers, they are not the rules.\n\nThe trap is the choice that says they \"become\" GAAP when no topic applies. Reaching the third step changes where Grizzly looks, not the status of what it finds there.",
-      "followups": [
-        "What topics does SFAC No. 8 cover?",
-        "Is widely followed industry practice ever authoritative?",
-        "Who are the framework's primary users?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

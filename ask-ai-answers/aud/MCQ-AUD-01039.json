@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01039.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Management repairs; the auditor re-tests.\n\n| Who | Does what |\n|---|---|\n| Management | Examines the whole area, finds the cause, and corrects the errors |\n| Auditor | Performs additional procedures to see whether misstatements remain |\n\nManagement's fix is a response to the problem, not evidence that the problem is gone.\n\nThe tempting distractor is the $20,000. It looks like tidy arithmetic, $210,000 - $190,000, but a projection minus management's corrections measures nothing. Only the auditor's own testing of the repriced inventory can show what remains.",
-      "followups": [
-        "Do management's corrections still count as accumulated misstatements?",
-        "What makes a sampling projection signal a wider problem?",
-        "Could the remaining misstatement be larger than $20,000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

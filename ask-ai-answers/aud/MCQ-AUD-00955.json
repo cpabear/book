@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00955.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Management's three responsibilities are three P's: **Prepare, Protect, Provide.**\n\n- **Prepare** the financial statements, fairly presented under the framework.\n- **Protect** them with internal control: design, implement, and maintain it.\n- **Provide** the auditor with information, additional information on request, and unrestricted access to people.\n\nEverything about finding, testing, and reporting belongs to the auditor. The trap is the choice about significant deficiencies: it concerns internal control, which is management's area, so it sounds like management's duty. But writing up the deficiencies is the auditor's job; management's job is the controls themselves.",
-      "followups": [
-        "Does the auditor give an opinion on Bear's internal control?",
-        "What are the auditor's responsibilities in the letter?",
-        "Is the issuer engagement letter agreed with management too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

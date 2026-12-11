@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00527.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short hook: **sold in December, back in January.** That is the shape of a side agreement, and the returns-by-month comparison is built to catch it.\n\nFor the rest, remember that analytical procedures flag surprises, not numbers. A result that agrees with something the auditor trusts (the company's own history, the industry, or an independent measure such as units shipped) is reassuring. A result that breaks from all of them is the flag.\n\nThe trap is to treat every revenue figure as suspicious because revenue carries a presumed fraud risk. Three of these results are reassuring precisely because each one matches an expectation. Only the January returns do not.",
-      "followups": [
-        "What does a year-end buildup in monthly revenue look like?",
-        "What if the returns had spiked in December instead?",
-        "Which assertion do heavy post-year-end returns point to?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

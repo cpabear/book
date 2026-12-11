@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00011.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of ROE as three dials: **earn, use, borrow**.\n\n| Dial | Ratio | Bear, Year 1 to Year 2 |\n|---|---|---|\n| Earn | Net profit margin | 8% to 8% |\n| Use | Asset turnover | 1.5 to 1.5 |\n| Borrow | Equity multiplier | 1.67 to 2.50 |\n\nWhen ROE moves, check which dial turned. Here only \"borrow\" did.\n\nThe rising net income is the first trap: it tempts you to credit profitability, but income grew exactly in step with revenue. The debt-to-equity choice is the second: more borrowing raises both the multiplier and debt-to-equity, so a lower debt-to-equity ratio can never explain a rise in ROE that comes from leverage.",
-      "followups": [
-        "Why is ROE that comes from leverage riskier?",
-        "How would a slower asset turnover show up in ROE?",
-        "What does an equity multiplier of 2.50 mean?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

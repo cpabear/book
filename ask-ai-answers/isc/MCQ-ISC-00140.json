@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00140.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Referential integrity: every reference must point to something real.**\n\nAn orphan is a child row whose parent is gone: an invoice whose customer no longer exists. The rule protects the link, so the database should have refused when the user tried to delete a customer with 14 open invoices.\n\n| Problem | Rule broken |\n|---|---|\n| Two rows with the same key | Entity |\n| A key pointing to a missing record | Referential |\n| A value outside its allowed type or range | Domain |\n\nThe trap is domain integrity. The CustomerID values themselves are fine; it is the customer they refer to that is missing.",
-      "followups": [
-        "What does a foreign key constraint do on delete?",
-        "Which rule would duplicate invoice numbers break?",
-        "How do orphaned invoices understate receivables?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

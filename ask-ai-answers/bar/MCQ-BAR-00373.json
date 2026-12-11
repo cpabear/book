@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00373.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the direction of the money.\n\n- **Concentration banking concentrates what comes in.** Many collection accounts pour into one central account each day.\n- **Zero-balance accounts zero out what goes out.** One master account feeds many payment accounts, just enough each day to cover the checks presented.\n\nKodiak's five accounts exist to pay payroll and divisional bills, so the money flows out of the master account to them: zero-balance accounts.\n\nThe number trap is the same one as in lockbox questions. Freeing $300,000 happens once; the benefit each year is what it earns, $12,000, less the $3,000 annual fee.",
-      "followups": [
-        "Where does a lockbox fit among these tools?",
-        "What is the net benefit if Kodiak earned 5%?",
-        "Does each division still keep its own records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

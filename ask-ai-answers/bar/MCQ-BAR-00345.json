@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00345.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the strategy as a sentence: \"Panda uses its ___ to deal with ___.\" The first blank is the internal factor and the second the external one, and the two letters follow.\n\nPanda uses its **low costs** (S) to deal with **price cuts** (T): ST.\n\nThe trap is the SO choice. \"Use a strength\" is the most familiar pattern, and SO strategies are usually the most attractive, so SO is easy to reach for. But a competitor's price cuts work against Panda, which makes them a threat, not an opportunity. Ask whether the outside factor helps or hurts before naming the cell.",
-      "followups": [
-        "Could Panda's strong brand also counter the price cuts?",
-        "How could Panda fix its small Canadian network?",
-        "Why is TOWS called SWOT read backward?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

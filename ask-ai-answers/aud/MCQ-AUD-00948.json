@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00948.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The report waits for the last signature.\n\nPicture the representation letter as the final piece of evidence the report is built on. Until it is signed, the report cannot be finished, however much other work is done. Then:\n\n| Situation | Report date |\n|---|---|\n| Letter signed on the planned report date | The planned date |\n| Letter signed later | The signing date, with subsequent events work extended to it |\n\nThe trap is dual dating. It looks like a clever way to keep March 6, but it is reserved for a subsequent event disclosed in a note. A late representation letter affects the whole opinion, so the whole report moves to March 11.",
-      "followups": [
-        "Why is a reluctant signer a bigger worry than a traveling one?",
-        "Is the release date ever the report date?",
-        "Must the letter itself be dated March 11?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

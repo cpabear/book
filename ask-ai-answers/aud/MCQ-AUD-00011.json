@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00011.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One title and one number catch most questions here:\n\n- **The title is partner.** Only partners are covered by where they sit, in the lead engagement partner's office.\n- **The number is 10.** A partner or manager becomes covered by providing nonattest services to the client once those services reach 10 hours in a fiscal year.\n\nAnyone on the team, or able to influence it, is covered whatever the title.\n\nSo for someone with no role on the engagement, ask: \"Partner in the lead partner's office? Or 10 hours of services?\" A yes to either makes a covered member.\n\nThe trap is the Denver staff accountant, who sits in the right office but holds the wrong title.",
-      "followups": [
-        "What if the Chicago manager passes 10 hours later this year?",
-        "Is a supervisor of the engagement partner covered?",
-        "Who counts as a covered member's immediate family?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

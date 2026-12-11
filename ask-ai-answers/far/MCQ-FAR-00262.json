@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00262.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the fair value option as \"fair value, through net income, forever\":\n\n- **Fair value** on the balance sheet.\n- **Through net income:** every change, never OCI.\n- **Forever:** the election is irrevocable.\n\nThe question sets two traps. The board's vote tempts you to think the election can be undone once prices fall; it cannot, and the intent to hold to maturity stopped mattering the day Bear elected the option. And the words \"fair value\" pull toward the available-for-sale answer, but that category sends changes to OCI, while the fair value option sends them to net income.",
-      "followups": [
-        "How do available-for-sale bonds handle credit losses?",
-        "Can a held-to-maturity bond be moved to another category?",
-        "Why are trading securities reported at fair value?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

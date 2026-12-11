@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00673.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An adjustment is an assumption, and assumptions need evidence.\n\n| Response to management's $46 | Problem |\n|---|---|\n| Accept it | Too trusting: management's judgment does not support itself |\n| Force the $40 back | Too rigid: an outside price can be stale |\n| Test it against what market participants would assume | The answer |\n\nThen check which way it moves. A 15% increase that helps reported results is the direction to watch. The trap is the confirmation choice, which sounds like strong outside evidence, but a pricing service cannot confirm a price it never produced.",
-      "followups": [
-        "Is a discount for lack of marketability an adjustment too?",
-        "What makes an assumption significant for the auditor?",
-        "Would a downward adjustment get the same scrutiny?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

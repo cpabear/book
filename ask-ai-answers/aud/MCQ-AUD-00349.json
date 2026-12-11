@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00349.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two checks, two questions:\n\n- **Validity check:** \"Is this a number we know?\"\n- **Check digit:** \"Do these digits fit together?\"\n\nA transposed number can answer yes to the first and still fail the second. 40217 is a customer Bear knows, so the validity check waves it through, but its digits no longer satisfy the formula built into the correct number.\n\nA cue for the exam: when the stem says the wrong number belongs to another real customer or vendor, it is telling you the validity check fails. Swapped digits point to the check digit.",
-      "followups": [
-        "Why do large customer files use both checks?",
-        "Which input control catches a blank required field?",
-        "What do input controls protect against, in general?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

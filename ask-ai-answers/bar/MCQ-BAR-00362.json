@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00362.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture a seesaw with liquidity on one end and return on the other.\n\n| Strategy | Current ratio | Expected return | Risk |\n|---|---|---|---|\n| Conservative | Highest | Lowest | Lowest |\n| Aggressive | Lowest | Highest | Highest |\n\nAny move toward financing permanent assets with short-term debt pushes the return end up and the liquidity end down, which gives \"decrease; increase\" here.\n\nThe trap is reading \"repay long-term debt\" as good news for liquidity. Long-term debt is not in the current ratio at all, so repaying it does nothing for the ratio. What matters is the new 90-day notes, which land in current liabilities.",
-      "followups": [
-        "Where does the matching strategy sit on the seesaw?",
-        "What is refinancing risk, exactly?",
-        "Does the aggressive strategy also hold fewer current assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

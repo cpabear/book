@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00225.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two habits settle it: **filter first, sort last**, and **no direction means up**.\n\nRead the `WHERE` as a gate. Only rows that pass it reach the sort, so Kodiak Partners ($20,000 fails the test) and Sun Bear Sporting (a NULL comparison is unknown, so it never passes) are gone before anything is ordered. Then read `ORDER BY` as a ladder climbed from the bottom rung: ascending unless `DESC` says otherwise.\n\nThe trap is sorting the whole table before filtering it. Done that way, Kodiak's $20,000 or Sun Bear's NULL looks like the first row. Panda Industries is first only among the rows that get through the gate.",
-      "followups": [
-        "What does >= do with a value equal to the boundary?",
-        "How would IS NULL bring Sun Bear Sporting back?",
-        "Can a sort ever drop rows from a result?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

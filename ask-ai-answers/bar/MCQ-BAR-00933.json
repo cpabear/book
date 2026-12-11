@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00933.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"No control, no fiduciary fund.\" GASB 84 asks about control before anything else, and a government that only writes checks to a plan does not control it.\n\n| Bear City as... | What it reports |\n|---|---|\n| Fiduciary for the plan | Nothing: it does not hold or direct the assets |\n| Employer in the plan | Its share of the net pension liability, and contributions as expenditures |\n\nThe trap is the qualifying trust and the $85,000,000. The trust makes the second test look passed, and the large share looks reportable. But the trust test is never reached without control, and the share belongs in the city's employer reporting, not its fiduciary statements.",
-      "followups": [
-        "What are the two parts of the fiduciary test?",
-        "Where does the city report its pension liability?",
-        "Who controls the assets of a statewide plan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

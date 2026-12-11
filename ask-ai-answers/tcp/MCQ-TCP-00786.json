@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00786.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the controlled group as one house with two rooms. Moving the land from Polar's room to Grizzly's is not a real goodbye, so the loss waits with Polar until the land walks out the front door.\n\n| Buyer | Seller's loss | Later benefit |\n|---|---|---|\n| Other related party | Disallowed | The buyer may reduce its own later gain |\n| Member of the seller's controlled group | Deferred | The seller deducts it when the property leaves the group |\n\nThe trap is the choice that lets Grizzly reduce its gain, which borrows the buyer's benefit from ordinary related party sales. In a controlled group, the loss never moves to the buyer, and Grizzly reports its own $30,000 gain in full.",
-      "followups": [
-        "What event triggers recognition of the deferred loss?",
-        "How does Grizzly measure its own gain on the sale?",
-        "Is a 60% parent-subsidiary pair a controlled group here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

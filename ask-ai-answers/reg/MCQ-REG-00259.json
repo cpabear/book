@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00259.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "With a bailee, the paper moves the risk.\n\n- **Negotiable document of title:** the risk moves when the buyer gets the paper.\n- **No negotiable document:** the risk moves when the warehouse acknowledges the buyer.\n\nThe goods never move, so nothing physical can mark the change. The law uses the paper, or the warehouse's word, instead.\n\nThe trap is the unfinished paperwork. Polar had not presented the receipt or told the warehouse, which feels like the deal was not complete. But once Polar holds a negotiable receipt, it holds the goods, and the risk that goes with them.",
-      "followups": [
-        "Does the warehouse have to be told of the sale?",
-        "Why does a negotiable receipt shift the risk?",
-        "What if the sale were a sale on approval?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

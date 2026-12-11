@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00770.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Three opinions, three questions. Match each fact to its question.**\n\n- Would the control work if performed? Yes, so **design** is untouched.\n- Did it work? No, for six weeks, and CC6.2 was not met, so **operating effectiveness** is qualified.\n- Does the description tell the truth about the period? No, it leaves out the download, so the **description** opinion is modified.\n\nThe trap is to think only about controls. Most of the stem is about access removal, which pulls attention to design and operation, but the single sentence \"Panda's description does not mention the download\" brings in the description opinion.",
-      "followups": [
-        "Which description criterion requires disclosing a system incident?",
-        "What makes the download a system incident?",
-        "Does harm matter when deciding whether CC6.2 was met?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

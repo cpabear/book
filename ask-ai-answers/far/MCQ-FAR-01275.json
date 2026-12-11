@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01275.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort it with two questions: **who holds the right, and how does the repurchase price compare with the original price?**\n\n| Who holds it | Below original price | At or above original price |\n|---|---|---|\n| Seller (forward or call) | Lease | Financing |\n| Customer (put) | Lease if strong incentive; else sale with return | Financing if above expected market value; else sale with return |\n\nMemory aid: **below means renting the asset (lease), above means borrowing money (financing).** Grizzly's put is below the original price and worth exercising, so it is a lease.",
-      "followups": [
-        "Why does a higher repurchase price suggest a loan?",
-        "What if Grizzly had no incentive to exercise?",
-        "How is a sale with a right of return recorded?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

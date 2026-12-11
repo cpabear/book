@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01222.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The budgetary accounts are a **mirror image** of the actual accounts they plan for:\n\n| Actual account | Normal balance | Its budgetary mirror | Normal balance |\n|---|---|---|---|\n| Revenues | Credit | Estimated Revenues | Debit |\n| Other Financing Sources | Credit | Estimated Other Financing Sources | Debit |\n| Expenditures | Debit | Appropriations | Credit |\n| Other Financing Uses | Debit | Estimated Other Financing Uses | Credit |\n\nSo if the actual account is a credit, its estimate is a debit, and the reverse. Transfers in are other financing sources (credit when they happen), so their estimate is a debit.\n\nThe trap is the word \"Reserved\" in Budgetary Fund Balance Reserved for Encumbrances. It sounds like an asset set aside, but it is the credit side of the encumbrance entry.",
-      "followups": [
-        "What is the normal balance of Encumbrances?",
-        "Why does the budget entry need a balancing figure?",
-        "How do actual revenues get closed at year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00855.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run every gift through three gates. It must pass all three.\n\n1. **Who:** an organization on the §170(c) list, such as a charity, a government, a veterans' group, a fraternal lodge, or a nonprofit cemetery.\n2. **Where:** organized in the United States.\n3. **For what:** a public or charitable use, not one particular person, family, or members' social event.\n\n| Gift | Gate it fails |\n|---|---|\n| French children's hospital | Where |\n| Lodge banquet | For what |\n| Care of the family plot | For what |\n| City playground | None |\n\nThe trap is that the lodge and the cemetery are both on the list, so they look safe. Passing the first gate is not enough; what the money pays for still has to pass the third.",
-      "followups": [
-        "Is a general gift to the cemetery company deductible?",
-        "Is a gift to a state for a public road deductible?",
-        "Does exempt status alone make a gift deductible?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

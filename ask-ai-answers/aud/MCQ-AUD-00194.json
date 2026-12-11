@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00194.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of each change: \"Does it change how transactions are recorded and processed?\" Only a yes leads to IT audit work.\n\n| Change | Touches the IT environment? |\n|---|---|\n| New controller | No: new people, same system |\n| Growth in line with the industry | No: more volume, same system |\n| Early loan repayment | No: less debt work, same system |\n| New cloud-based general ledger and billing | Yes: new system, new controls, converted balances |\n\nThe trap is the new controller. A change in key personnel is on the list of things the plan is updated for, so it feels significant, and the controller's CPA firm background sounds technical. But it changes who does the accounting, not the system that records it.",
-      "followups": [
-        "Which planning factor covers data analytics?",
-        "Why does the IT environment shape the auditor's approach?",
-        "Does a new system also change the time budget?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

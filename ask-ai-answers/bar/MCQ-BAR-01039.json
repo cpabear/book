@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01039.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the statement of activities as a grid. A discretely presented component unit gets **its own rows and its own columns**, so it never shares a cell with the primary government.\n\n- **Rows:** its expenses and program revenues, below the primary government's activities\n- **Columns:** its net (expense) revenue and changes in net position, beside the primary government's\n\nThe trap is sorting the hospital by what it does: health care to health and welfare, fees to business-type activities. Functions and activity types sort only the primary government's own activities and its blended units. A discretely presented unit is placed by what it is, not by what it does.",
-      "followups": [
-        "Do blended component units get separate rows too?",
-        "What changed for major component units under GASB 103?",
-        "What decides whether the hospital authority is major?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

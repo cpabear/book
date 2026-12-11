@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00043.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Batch totals guard the front door. Run-to-run totals guard the hallways between rooms.\n\nA card that came through the front door correctly and then vanished in a hallway leaves every front-door check happy: the slip agreed, the employee numbers agreed, each hours figure was in range. Only a count at each doorway inside, the closing total of one run checked against the opening total of the next, notices it missing.\n\nThe trap is the two entry totals, of hours and of employee numbers. Both are real controls and both agreed, which is exactly why they cannot help: they checked the card at entry, before it was lost.",
-      "followups": [
-        "Can a run-to-run total use gross pay instead of hours?",
-        "Which control catches gaps in prenumbered checks?",
-        "What output check follows the pay calculation run?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00010.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the tenants and ask what lets them in:\n\n- One organization: **private**.\n- A club whose members share the same rules: **community**.\n- Anyone who signs up: **public**.\n- Private and public used together: **hybrid**.\n\nThe counties are a club: four governments, admitted because they share one state security policy. That makes this a community cloud.\n\nThe trap is \"hosted by a third party.\" Who runs the hardware does not decide the model. A private cloud can be hosted by a third party, but it still has only one tenant, and this cloud has four.",
-      "followups": [
-        "Is a cloud for one state's agencies a community cloud?",
-        "Which deployment model suits cost-effective standard workloads?",
-        "Could one county's own cloud be hosted by a provider?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

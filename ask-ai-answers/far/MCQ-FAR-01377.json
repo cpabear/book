@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01377.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **record on the promise, release on the purpose.**\n\n| Question | Driven by | Here |\n|---|---|---|\n| When is it revenue? | When received or unconditionally pledged | Year 1 |\n| When is it released? | When the donor's restriction is satisfied | Year 3 |\n\nCash collection drives neither, and it is the event most often confused with both. Bruin's pledge is revenue when made in Year 1 and released when the camp runs in Year 3; the Year 2 collection only turns a receivable into cash.",
-      "followups": [
-        "When is a pure time restriction released?",
-        "Does a conditional pledge follow the same rule?",
-        "Where does the release appear on the statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

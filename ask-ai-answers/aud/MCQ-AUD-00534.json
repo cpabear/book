@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00534.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Found late, fixed now.** A risk that surfaces in the final review is handled before the report goes out, the same as one found in planning. The order is: revise the risk assessment, then perform more procedures, then issue the report.\n\nContrast the two things the review is and is not:\n\n- It is **not** a substantive test, so it never proves a balance is right.\n- It **is** a final alarm, so when it goes off, the auditor goes back to work.\n\nThe trap is the deadline. Five days to the bank makes \"issue now, fix next year\" or \"just document it\" look practical. Neither resolves a risk to this year's statements, and the report waits until the risk is addressed.",
-      "followups": [
-        "What should the planning analytics have shown about December?",
-        "What if management has an explanation for the spike?",
-        "Does the overall review use audited or unaudited figures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

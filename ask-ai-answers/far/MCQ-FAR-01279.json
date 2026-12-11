@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01279.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a lease as two gates: **\"Which asset?\"** and **\"Whose call?\"**\n\n1. **Which asset?** There must be a specific, identified asset. This gate fails if the supplier can swap the asset and gains from doing so, or if the customer gets only a slice of capacity that is neither physically distinct nor substantially all of it.\n2. **Whose call?** The customer must direct how and for what purpose the asset is used and get substantially all of its benefits.\n\nPass both gates and it is a lease; fail either and it is a service. Here, the third floor passes both. The pipeline share and the movable storage space fail the first gate, and the ship, routed by Polar, fails the second.",
-      "followups": [
-        "Why does Polar's benefit from swapping matter?",
-        "What if Bear decided where the ship sails?",
-        "Does a lease have to cover a whole asset?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

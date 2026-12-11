@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00101.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the rulebook to the kind of entity it was written for:\n\n- **FASB:** businesses and other nongovernmental entities.\n- **IASB:** profit-oriented entities.\n- **GASB:** state and local governments.\n- **FASAB:** the federal government.\n\nA recognized framework carries a presumption of acceptability only for its own kind of entity. A quick check: would a county use it? Then it does not fit a manufacturer.\n\nThe trap is the label. \"U.S. GAAP issued by the GASB\" sounds as solid as FASB GAAP, while \"income tax basis\" sounds second-rate. But the tax basis can be acceptable for statements going to owners and a bank, and GASB standards do not fit Grizzly at all.",
-      "followups": [
-        "Is the cash basis also a special purpose framework?",
-        "Would GASB standards suit Bear County?",
-        "Is a contractual basis ever acceptable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

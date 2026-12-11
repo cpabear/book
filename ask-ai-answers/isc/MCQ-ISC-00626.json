@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00626.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Past trouble predicts future trouble. When a control failed last year, assume it may fail again until testing shows otherwise, and test more.\n\nA quick sort for any finding: does it make a failure more likely, or less?\n\n- **More likely:** prior deviations, significant changes, heavy reliance on complex IT, fraud risk.\n- **Less likely:** unchanged controls, automated controls with effective general IT controls, competent internal audit work.\n\nThe trap is internal audit's Year 2 testing. It is the only choice that is itself a test of the controls, so it feels like the finding that should change the plan. It may, but toward helping the service auditor plan, not toward more testing, and it never replaces the service auditor's own tests.",
-      "followups": [
-        "Must every deviation found be reported in the SOC report?",
-        "Do unchanged controls still need testing all year?",
-        "Why do automated controls lower the risk of deviations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

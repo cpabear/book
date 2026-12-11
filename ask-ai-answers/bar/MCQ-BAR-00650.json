@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00650.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat the VIE conditions as a checklist where any single \"yes\" makes a VIE, not a scorecard where good facts outweigh a bad one.\n\n| Ordinary owners have | Den's owners |\n|---|---|\n| Enough equity at risk | Yes |\n| The power to direct, through votes | Yes |\n| The upside: expected residual returns | No, capped at 6% |\n\nMemory aid: \"Capped owners are not full owners.\" Owners whose upside stops at 6% have handed the residual returns to someone else.\n\nThe trap is the two reassuring facts, sufficient equity and control by vote. They clear two items and invite you to stop. The last choice is a second trap: it reaches \"VIE\" for the wrong reason, since holding a variable interest never makes an entity a VIE.",
-      "followups": [
-        "Is a guaranteed return to equity holders also a warning sign?",
-        "What if the 6% cap were later removed?",
-        "Does sufficient equity at risk ever settle the question alone?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

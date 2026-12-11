@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00461.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as map resolution. A map of a country can be perfectly accurate and still useless for finding a street. Kodiak's report is the country map: accurate, complete, and agreed to the ledger, but drawn at the level of four regions and a full year. A store-by-month test needs the street map.\n\nKeep both questions together: \"Is it right?\" and \"Is it fine enough?\" The trap in this question is that the first one has already been answered yes, which makes it easy to stop there.",
-      "followups": [
-        "Which comes first, testing accuracy or checking detail?",
-        "How detailed should an aging be for the allowance?",
-        "Can the auditor build the detailed report itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

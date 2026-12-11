@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00234.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep the two parts of the question in separate boxes:\n\n- **Who earns more?** Ask where the expected volume sits relative to the indifference point. Below it, low fixed costs win (manual). Above it, high margin wins (automated).\n- **Who swings more?** Ask who carries more fixed costs. That line usually has the higher operating leverage; here it is the automated line, 4.24 against 2.09.\n\nMemory aid: \"Low volume favors low fixed costs; high fixed costs mean high swing.\"\n\nThe trap here is assuming one line wins on both counts. Twelve thousand units is below the 15,000-unit tie, so the manual line earns more, yet the automated line still has the higher DOL. Profit and risk are separate answers, and here they point to different lines.",
-      "followups": [
-        "What happens to the gap above 15,000 units?",
-        "Does a higher DOL always mean lower income?",
-        "How do I find the indifference point quickly?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

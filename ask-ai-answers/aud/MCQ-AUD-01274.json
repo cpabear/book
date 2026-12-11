@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01274.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the yardstick as **\"competent, then-known.\"**\n\n- **Competent:** was it a competent application of auditing and accounting principles?\n- **Then-known:** was it consistent with the facts known up to the report date?\n\nTwo things are not on the yardstick: what happened later (hindsight) and what the evaluator would have done (a second opinion). Polar's inspector is offering a second opinion on the same facts, so it cannot make the team's documented judgment deficient.",
-      "followups": [
-        "How is hindsight different from a second opinion?",
-        "What date marks the facts known to the auditor?",
-        "Why can competent auditors reach different conclusions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

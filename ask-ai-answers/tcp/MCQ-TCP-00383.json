@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00383.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the third test as a **\"who waits longest\" sum**. For each candidate year end (each partner's own year end), count the months each partner waits after it until its own year ends, multiply by the partner's share, and add. The smallest total wins.\n\nKeep it apart from the first two tests. They do no arithmetic: they only ask who shares a year, weighed by interest (a group over 50%, then all the 5% partners). The sum starts only when both fail, and it always produces a year.\n\nThe trap in this question is heads instead of interests. Thirty-five individuals make December 31 look like the natural choice, and the \"any year\" choice tempts anyone who forgets that the third test always produces a year.",
-      "followups": [
-        "What if Panda used a June 30 year too?",
-        "What if Polar owned 51% instead of 40%?",
-        "Why are the months weighted by each partner's interest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

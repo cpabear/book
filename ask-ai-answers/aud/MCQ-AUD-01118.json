@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01118.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Disclose like GAAP, measure like the basis.\n\nRecording a loan on a modified cash basis brings GAAP-style disclosure with it, such as terms, maturities, and covenants, because the loan is an item GAAP statements would also show. It does not bring GAAP-style measurement, so there is no accrued interest and no figure showing the loan under GAAP.\n\nThe trap is the accrual choice, which sounds like the natural partner of disclosure \"as GAAP would require.\" The informative-disclosure rule borrows GAAP's notes, never GAAP's numbers.",
-      "followups": [
-        "What does Note 1 have to say about the basis?",
-        "What disclosures go beyond those GAAP requires?",
-        "Do these disclosure rules apply to tax-basis statements too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

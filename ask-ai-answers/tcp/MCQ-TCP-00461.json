@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00461.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For §677, think of the grantor and the spouse as one taxpayer: if the trust's income can reach Alex's wife, it is treated as able to reach Alex. An adult child does not count. Income required to go to an adult son has left Alex, so the son is taxed on it.\n\nFor the reversion, the line is \"more than 5%.\" A 3% reversion is too small a string to pull the income back.\n\nThe trap is the son. A required payout to a family member sounds like the grantor keeping the money in the family, but only the grantor and the grantor's spouse count. The other trap is the bank's investment power, which sounds like control but is just a trustee doing its ordinary job.",
-      "followups": [
-        "Who reports the trust's income if Alex's wife receives it?",
-        "Which administrative powers do create grantor trust status?",
-        "Is a power to revoke treated the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

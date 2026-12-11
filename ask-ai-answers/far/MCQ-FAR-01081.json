@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01081.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **private entities may skip the future, not the balances.**\n\n| Revenue disclosure | Public business entity | Other entity |\n|---|---|---|\n| Remaining performance obligations | Required | May omit |\n| Opening and closing contract balances | Required | Required |\n| Revenue from the opening contract liability | Required | May omit |\n| Revenue disaggregation | Detailed categories | At least timing of transfer |\n\nThe \"future\" is the remaining performance obligation, the contracted revenue still to come, and Grizzly may drop it. The balances at the start and end of the year stay for everyone, and so does the revenue policy in Note 1.",
-      "followups": [
-        "Can a public entity skip short contracts in that disclosure?",
-        "What does the opening contract liability disclosure tell readers?",
-        "Must Grizzly still describe its revenue policy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00462.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate two questions that are easy to blend:\n\n- **How did it travel?** Directly to the auditor, in writing. That guards against tampering on the way.\n- **Who sent it?** Someone independent of the entity. That guards against a biased answer at the source.\n\nA sealed envelope from a friend of the CEO is still a letter from a friend of the CEO. A clean route never fixes a compromised source.\n\nThe trap is the first choice: \"reached the auditor directly\" is a real reliability factor, so it sounds like the whole story. Independence of the sender matters more.",
-      "followups": [
-        "Is a confirmation from an unrelated customer more reliable?",
-        "What makes the CEO's ownership a red flag?",
-        "Why does the direct route still matter at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

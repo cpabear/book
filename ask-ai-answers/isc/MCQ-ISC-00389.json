@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00389.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a road trip. The Current Profile is where you are, the Target Profile is where you are going, and the action plan is the route between them. A Community Profile is a guidebook other travelers wrote: useful, but it does not choose your destination.\n\nThe Tier is the quality of your driving, not the destination, so a Tier rating never answers a question about which outcomes to reach.\n\nThe trap is the industry association's baseline. It is close to what the board wants, but the board asked for Kodiak's own goals. \"Outcomes we should achieve\" means Target Profile.",
-      "followups": [
-        "Who develops a Community Profile?",
-        "What turns the gap into an action plan?",
-        "Does a Target Profile have to match a Community Profile?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

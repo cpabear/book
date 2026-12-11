@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00250.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Squared is the share.\" The statistic labeled R Square is the percentage of variation explained; Multiple R is only its square root.\n\nTwo pairs are easy to swap:\n\n| Pair | Which is which |\n|---|---|\n| Multiple R and R Square | R Square is the share explained (81%); Multiple R is its square root (0.900) |\n| R Square and Adjusted R Square | R Square always rises with a new variable; adjusted R Square charges for each one |\n\nAnd one habit: read every coefficient with its p-value. A coefficient with p above 0.05, like temporary workers' 150 at p = 0.620, is not evidence of any effect, however precise it looks.",
-      "followups": [
-        "Why does R Square always rise when a variable is added?",
-        "What counts as a statistically significant driver?",
-        "Should Sun Bear keep package weight in the model?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

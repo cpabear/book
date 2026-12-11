@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00156.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the new income tax note as **\"cash for everyone, the table for the public, and two old items for no one.\"**\n\n| Who | Must disclose |\n|---|---|\n| Every entity | Income taxes paid by federal, state, and foreign; domestic and foreign pretax income; federal, state, and foreign tax expense |\n| Public business entities only | The tabular rate reconciliation, in percentages and dollars |\n\nThe trap here is the two older disclosures, unrecognized tax benefit changes over 12 months and temporary differences on subsidiaries. They sound like real requirements because they were, before ASU 2023-09 removed them. If a practice question treats either as required, it is testing the old rules.",
-      "followups": [
-        "Must a private company split pretax income domestic and foreign?",
-        "Does the rate table apply to every public company?",
-        "Does the rate table show dollars or percentages?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

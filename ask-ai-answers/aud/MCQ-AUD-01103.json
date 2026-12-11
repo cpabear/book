@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01103.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A quarterly review is a scouting report, not a down payment.\n\n- **Scouting report:** it tells the auditor where the risks are, so the year-end plan aims at the right places.\n- **Not a down payment:** it does not pay off any part of the evidence the audit needs. The opinion covers all twelve months with reasonable assurance.\n\nThe trap runs in both directions. Two choices treat the reviews as partial audits that shrink the year-end work, and one treats them as useless to the audit. The truth sits between: they improve the plan, not the evidence count.",
-      "followups": [
-        "Do control deficiencies from a review affect the audit?",
-        "Is a review ever enough for part of the year?",
-        "How does the auditor use review findings in planning?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

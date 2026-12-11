@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00052.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The clock moves the date, not the bar. A deadline can change when the report is issued; it cannot change how much evidence the opinion needs.\n\nBefore rolling anything forward, ask one question: what is different this year? Here the answer is a perishable product line, so last year's inventory procedures are out of date.\n\nThe trap is the choice that documents the deadline. It sounds responsible, but a well-documented gap is still a gap. Writing down why evidence is missing is not the same as obtaining it.",
-      "followups": [
-        "What incentives besides deadlines impede skepticism?",
-        "Does a new product line change the risk assessment?",
-        "Is assuming an engagement is \"just like\" another a shortcut?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

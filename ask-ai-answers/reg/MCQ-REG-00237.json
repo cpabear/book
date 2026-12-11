@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00237.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the shelf. Goods headed for the buyer's own store shelf, to be resold, are treated as the buyer's from the moment they arrive: title, risk, and exposure to the buyer's creditors all move with them. Goods taken home to try stay the seller's until the buyer says yes.\n\nA quick check: who is the buyer, and what will it do with the goods?\n\n- A retailer that will resell: sale or return.\n- A user who will try them: sale on approval.\n\nThe trap is the right to return. It sounds like Polar still owns the jackets, but in a sale or return the right to send goods back does not stop title from passing on delivery.",
-      "followups": [
-        "What happens to title when unsold jackets go back?",
-        "Why does the buyer's purpose decide which rule applies?",
-        "Who pays to ship goods back after a sale on approval?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

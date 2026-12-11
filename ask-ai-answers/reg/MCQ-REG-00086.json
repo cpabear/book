@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00086.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each third party: **did the CPA know about this party when doing the work?**\n\n| Third party | Known to the CPA? | Restatement result |\n|---|---|---|\n| Polar Bank | Yes, named, with its purpose | Recovers |\n| The vendor | No, it appeared after the returns were done | Does not recover |\n\nThen place the state's approach on a dial from tight to loose: Ultramares (a known user, for a known purpose), Restatement (a known user or limited group, even unnamed), foreseeable users (anyone foreseeable). The Restatement sits in the middle and is the majority rule.\n\nThe trap is that the vendor's reliance was foreseeable in a general sense, since companies often share their returns. Foreseeable is the loosest test, and few states use it.",
-      "followups": [
-        "Would the bank recover in an Ultramares state?",
-        "Who counts as a limited group under the Restatement?",
-        "Can an unknown vendor ever recover from the CPA?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

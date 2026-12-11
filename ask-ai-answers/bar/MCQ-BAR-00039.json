@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00039.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the measure first, then pick the rulebook:\n\n| Kind of measure | Example | Rulebook |\n|---|---|---|\n| Non-GAAP financial measure | Adjusted EBITDA | Regulation G and Item 10(e): reconcile, give GAAP prominence, state the purpose |\n| Operating metric (KPI) | Monitored homes | 2020 MD&A guidance: define it, explain it, and disclose changes |\n\nA short cue: **dollars adjusted from GAAP get reconciled; counts get defined.**\n\nThe trap is that every wrong choice comes from the first row. Reconciliation, prominence, and the two-year look-back all sound like SEC disclosure rules, but none applies to a count of homes. For a changed metric, the answer is always some version of \"what changed, why, and by how much.\"",
-      "followups": [
-        "Is revenue per monitored home a non-GAAP measure?",
-        "Which kind of measure is free cash flow?",
-        "Does a KPI in MD&A need a reconciliation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

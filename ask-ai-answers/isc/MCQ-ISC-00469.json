@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00469.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each endpoint control the one question it answers:\n\n- **Encryption:** \"Is the data safe if the laptop is stolen?\"\n- **Antivirus:** \"Is there malware on it?\"\n- **EDR:** \"Is something on it behaving strangely?\"\n- **Host-based firewall:** \"Who may connect to it?\"\n- **MDM:** \"Can we enforce settings or wipe the phone?\"\n\nPolar's question is \"who may connect,\" so the answer is the host-based firewall.\n\nThe trap is reaching for the most advanced-sounding tool. EDR watches and responds, which feels like it should cover everything, but it watches behavior on the device. It does not hold the door shut by rule. The firewall does.",
-      "followups": [
-        "Why does endpoint security matter more off the corporate network?",
-        "Is a host-based firewall preventive or detective?",
-        "What else should a traveling laptop have?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

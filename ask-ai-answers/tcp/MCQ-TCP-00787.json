@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00787.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of every loss sale, in this order:\n\n1. **Who bought it?** If a related party, §267 disallows the loss, whatever the property.\n2. **What did the seller buy back?** If substantially identical stock or securities within 30 days, the wash sale rule disallows it.\n\n\"Who\" reaches everything; \"what\" reaches only stock and securities. Bitcoin is not a security, so it slips past the second question but never the first.\n\nThe trap is the bitcoin sold to the brother. It is tempting to think digital assets escape every loss rule because they escape the wash sale rule, but a sale to a related party is caught whatever is sold.",
-      "followups": [
-        "Is a cousin a related party under §267?",
-        "Does §267 apply to a sale at fair market value?",
-        "What basis do the new Polar shares take after a wash sale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

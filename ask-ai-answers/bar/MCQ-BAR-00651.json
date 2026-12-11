@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00651.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture one driver and several passengers. The driver, with the steering wheel (power) and a stake in the trip (exposure), consolidates the VIE. Passengers have a stake but no wheel: they do not consolidate, and they tell readers how they are involved and how much they could lose.\n\n| Role | Treatment |\n|---|---|\n| Driver (primary beneficiary) | Consolidates all of the VIE |\n| Passenger (other variable interest holder) | Discloses involvement and maximum exposure to loss |\n\nTwo contrasts keep the rule straight: consolidation is all or nothing, never the guaranteed share, and the equity method needs significant influence, which a guarantor with no say does not have.\n\nThe trap is the guarantee. Backing Den's debt feels like control, but a guarantee buys exposure, not power.",
-      "followups": [
-        "How does the other investor present Den's debt?",
-        "What other arrangements count as variable interests?",
-        "What if Grizzly also held half of Den's equity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

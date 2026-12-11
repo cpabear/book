@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00591.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the books recorded first.\n\n| Books record first... | Tax catches up later with... | Creates |\n|---|---|---|\n| Income | More taxable income | DTL |\n| Expense | A deduction | DTA |\n\nThe unrealized gain is income in the books first, so it creates a deferred tax liability. The lawsuit loss and the vacation pay are expenses in the books first, so they create deferred tax assets. When the tax return goes first instead, flip it: accelerated tax depreciation creates a DTL, and rent taxed in advance creates a DTA.\n\nThe trap is the life insurance premiums. They look like the accrued expenses, a book expense now, but they are never deductible, so tax never catches up. A difference with no catch-up is permanent and creates no deferred taxes.",
-      "followups": [
-        "How is the deferred tax on these items measured?",
-        "Which other permanent differences show up on the exam?",
-        "How would an unrealized loss on equity securities be classified?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

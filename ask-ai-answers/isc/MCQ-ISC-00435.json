@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00435.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the first letter name the channel:\n\n- **V**ishing: **v**oice.\n- **S**mishing: **S**MS, a text message.\n- Phishing, spear phishing, whaling, and business email compromise: all email.\n\nWhaling also has a target rule: the \"whale\" is a senior executive, the big catch. A payroll clerk on the phone is neither a whale nor reading an email.\n\nThe trap here is business email compromise, which, like this call, involves impersonation around money. But BEC arrives by email, and this caller wanted a password over the phone.",
-      "followups": [
-        "What would smishing look like in this scenario?",
-        "When does phishing become spear phishing?",
-        "How does a deepfake call differ from ordinary vishing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

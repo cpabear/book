@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01275.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the cycle as **spot, plan, probe, decide**:\n\n- **Spot** (skepticism): notice what does not fit.\n- **Plan** (judgment): choose the procedures.\n- **Probe** (skepticism): test the results and the explanation.\n- **Decide** (judgment): misstated, and material?\n\nThe two qualities alternate, skepticism on the odd steps and judgment on the even ones. At Ursa, spot and plan are done, so the next step is probe: does the evidence support the new supplier explanation? Deciding comes last.",
-      "followups": [
-        "Which steps in the cycle are skepticism?",
-        "Why can't the auditor decide before probing?",
-        "How does the cycle apply to a related-party sale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

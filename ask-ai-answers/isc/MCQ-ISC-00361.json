@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00361.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The future arrived on March 31, 2025.**\n\nTwo facts about the current standard:\n\n- **4.0.1 = 4.0 plus clarifications.** Nothing added, nothing dropped. Version 4.0 was retired at the end of 2024.\n- **Future-dated means \"best practice until a date.\"** That date, March 31, 2025, has passed, so every future-dated requirement is now simply a requirement.\n\nThe trap is the IT manager's reasoning that the requirements can stay optional until Kodiak gets around to revising its program. The effective date was set by the standard, not by each entity's own schedule. A second trap is \"not a law\": true, but the contract with the acquiring bank makes it binding anyway.",
-      "followups": [
-        "What does \"enforced by contract\" mean for a merchant?",
-        "Which version of PCI DSS does the exam cite?",
-        "Did v4.0.1 add any new requirements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

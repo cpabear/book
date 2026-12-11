@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01344.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the window as closing when the statements are **ready to go out**, not when they actually go out, unless the company files with the SEC.\n\n| Entity | Window closes | Disclose the date? |\n|---|---|---|\n| SEC filer | Issued (filed) | No |\n| Everyone else | Available to be issued | Yes |\n\n\"Available\" means **done and signed off by everyone who must sign off**: complete under GAAP, plus every required approval. Ask two questions: is it complete, and has everyone approved it? Only then is it available.\n\nFor Sloth, the last required sign-off was the majority shareholder's on March 11, Year 2, so that is the date. February 20 (done but not approved) and March 20 (sent out, the SEC filer's test) are the two traps.",
-      "followups": [
-        "What if Sloth filed its statements with the SEC?",
-        "What does Sloth disclose about its evaluation date?",
-        "How do state and local governments handle this date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01403.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie the fund to the promise: \"on the hook, on the books.\"\n\n| Bear City's promise to bondholders | Debt service in | Bonds government-wide |\n|---|---|---|\n| Any promise (obligated in some manner) | Debt service fund | Liability |\n| No promise at all | Custodial fund | Notes only |\n\nBecause \"some manner\" is read broadly, the custodial case is rare: it takes something like a law barring the government from paying. Bear City must cover shortfalls from its General Fund, so it is on the hook, and the bonds are on its books, serviced through a debt service fund.",
-      "followups": [
-        "Who repays the bonds if Bear City is not obligated?",
-        "Which fund reports building the streetlights?",
-        "Why does an agent role lead to a custodial fund?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

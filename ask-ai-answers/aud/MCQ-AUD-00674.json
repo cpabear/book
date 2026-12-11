@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00674.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One procedure per level, climbing in effort:\n\n- **Level 1: look it up.** Agree to the closing exchange price.\n- **Level 2: cross-check it.** Compare the pricing service with a second source.\n- **Level 3: rebuild it.** Test the model and its assumptions, often with a specialist.\n\nPanda's bonds are priced from trades of similar bonds, so they sit on the middle rung. The trap is reaching for the rung above or below: there is no exchange price to look up, and observable inputs make a model unnecessary. The committee minutes address a different question entirely, whether the purchase was approved.",
-      "followups": [
-        "What tells you a bond is Level 2, not Level 1?",
-        "Does Level 2 ever need a valuation specialist?",
-        "What do investment committee minutes help the auditor test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

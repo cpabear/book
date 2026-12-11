@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00656.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Management can sign only for its own **past and present**:\n\n- **Can confirm:** what it knows (incidents, deviations, fraud), what it did (prepared the description, chose the criteria), and what it handed over (all relevant information and access).\n- **Cannot confirm:** tomorrow (Year 2 deviations), other people's actions (customers' CUECs), or someone else's judgment (the service auditor's evidence).\n\nThe trap is that each wrong choice sounds reassuring. They are things a user might like to hear, but a representation is only worth what the person signing it actually knows.",
-      "followups": [
-        "Is a refused representation a scope limitation?",
-        "Who decides whether the evidence supports the opinion?",
-        "Does the letter cover events after December 31, Year 1?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

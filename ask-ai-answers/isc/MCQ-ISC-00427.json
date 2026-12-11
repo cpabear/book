@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00427.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who handed this person a key. If the organization did, directly or through a contractor or partner, the threat is internal, whatever company name is on his badge. Then ask who pays: a government, or someone else?\n\n- **Internal:** the key came from the organization (employees, contractors, temps, partners with access).\n- **External:** no key at all; the person has to break in or steal one.\n- **Nation-state sponsored:** a government is the paymaster.\n\nThe trap here is \"he's not a Bear employee, so he's external.\" The contractor's VPN access is Bear's key, so he is internal. And a criminal buyer is a customer for stolen goods, not a government sponsor.",
-      "followups": [
-        "Is a business partner with system access also internal?",
-        "What makes an APT different from an ordinary insider?",
-        "Does revoking access end someone's internal status?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00897.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask why the entry exists:\n\n- **Because time passed** (interest earned, wages owed, insurance used up): adjusting entry.\n- **Because someone made a mistake** (a missed posting, the wrong account): correcting entry.\n\nThe shape is a quick screen. An entry with cash, or with two balance sheet accounts or two income statement accounts, cannot be an adjustment. But passing the screen isn't enough. The trap in this question is the supplies entry: one balance sheet account, one income statement account, and no cash, yet it exists only to fix a misposting, so it is a correcting entry.",
-      "followups": [
-        "What are the four types of adjusting entries?",
-        "Which accounts does an interest accrual touch?",
-        "Why must an adjustment pair the two statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

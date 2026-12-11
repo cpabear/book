@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00084.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A quick test: if a change can alter how a system behaves or who can reach it, it is a change, whatever it is made of.\n\n| The administrator's view | The rule |\n|---|---|\n| Change management is for program code | Change management covers infrastructure, data, software, and procedures |\n\nThink \"code, config, or cable\": all three ride the same process of request, approval, testing, documentation, and rollback.\n\nThe trap is the word \"setting.\" Calling a firewall rule a network setting makes it sound minor, but it guards the accounting servers. A change to a control is never too small for the process.",
-      "followups": [
-        "Does replacing a server need a change ticket too?",
-        "What makes a change reversible?",
-        "Which SOC 2 criterion covers change management?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

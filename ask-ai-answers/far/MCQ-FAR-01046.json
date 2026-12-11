@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01046.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as a **three-step dial** set by how likely the lender is to use its judgment call:\n\n| Acceleration is | Report the debt as |\n|---|---|\n| Likely | Current |\n| Possible (in between) | Noncurrent, clause disclosed |\n| Remote | Noncurrent, no disclosure |\n\nContrast it with the rule it is most often confused with: a **demand note** is current no matter how patient the lender has been, because the lender's right is unconditional. A subjective clause is conditional, so the borrower's circumstances decide. Grizzly's single loss year turns the dial to \"possible\": noncurrent, with the clause disclosed.",
-      "followups": [
-        "What counts as recurring losses or liquidity problems?",
-        "How does a grace period affect a covenant violation?",
-        "Would a measurable ratio covenant change the analysis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

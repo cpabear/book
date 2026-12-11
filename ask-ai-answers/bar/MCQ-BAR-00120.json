@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00120.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the method to the audience:\n\n- **Outsiders get the full cost.** GAAP statements absorb every manufacturing cost, fixed overhead included, into inventory.\n- **Insiders get the variable view.** Internal reports expense fixed overhead as incurred, so income tracks sales.\n\nIn one line: \"GAAP absorbs; managers vary.\"\n\nThe trap is \"Variable costing; variable costing.\" It is tempting to use one method everywhere, but variable costing is never acceptable for GAAP statements, however well it serves internal reporting. Check the external half of a pair first: if it is not absorption costing, the choice is wrong.",
-      "followups": [
-        "Why does absorption income reward building inventory?",
-        "What do the two methods inventory differently?",
-        "When do the two methods report the same income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

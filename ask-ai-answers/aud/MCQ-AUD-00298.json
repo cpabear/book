@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00298.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whether the item shapes the organization or performs a task.\n\n- **Shapes the organization:** who leads, who oversees, how authority is set, how people are hired and held to account. That is the control environment.\n- **Performs a task:** reconcile, analyze a change, test controls. Those are control activities, risk assessment, and monitoring.\n\nA board putting independent directors on its audit committee shapes who watches management, so it is the control environment.\n\nThe trap is internal audit's report to the audit committee. It mentions the audit committee, which points toward governance, but the activity described is testing controls, which is monitoring.",
-      "followups": [
-        "Is a code of conduct part of the control environment?",
-        "Which component does a bank reconciliation belong to?",
-        "Where does training accounting staff fit in COSO?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

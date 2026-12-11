@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00962.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions in order: when did the invoice arrive, and was the estimate reasonable?\n\n| Invoice arrives | Where the difference goes |\n|---|---|\n| Before the statements are issued | Back into the year-end accrual |\n| After, with a reasonable estimate | Into the current year's expense |\n\nA hook: once the statements are out the door, a good estimate stays put. Only an error, such as ignoring known information or bad arithmetic, reopens them.\n\nThe trap here is the subsequent event choice. It is the right answer for an invoice that arrives before issuance, so it looks familiar, but the window closed on February 20.",
-      "followups": [
-        "What would make the difference an error instead?",
-        "What if the invoice had been lower than the accrual?",
-        "How does the chapter's electricity example compare?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

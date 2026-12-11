@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00564.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a fill-in-the-blank test next to a true-or-false one. Fill-in-the-blank shows far more about what someone actually knows, but fewer people finish it. True-or-false gets an answer from everyone, and some of those answers are guesses.\n\nThe blank confirmation is the fill-in-the-blank test: the customer must produce the balance itself, so the reply is more reliable, but the effort means fewer replies. The formatted form is true-or-false: easy to answer, so more come back, but a respondent can agree without checking.\n\nThe trap is expecting the better form to win on both counts. Reliability and response rate move in opposite directions.",
-      "followups": [
-        "Does a lower response rate mean more alternative procedures?",
-        "Where does the negative form fit in this comparison?",
-        "Why might a formatted reply be signed without checking?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

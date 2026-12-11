@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00710.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of documentation as a ticket bought before the train leaves. No ticket at departure, no ride from that station: Kodiak can board only at the stop where it finally documents the hedge, and until then the swap rides as an ordinary derivative, with its changes in earnings.\n\nThe trap is the 90% offset. A number in a stem feels decisive, but 90% sits comfortably inside the 80% to 125% range for a highly effective hedge. Forecasted interest payments and a swap are both normal parts of a cash flow hedge. Of the four facts, only the late documentation breaks a rule.",
-      "followups": [
-        "Can Kodiak apply hedge accounting once it documents the hedge?",
-        "Does the shortcut method also require documentation?",
-        "What happens if the hedge stops being highly effective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

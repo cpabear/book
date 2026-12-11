@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00130.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "On a team audit, every workpaper carries **two dated signatures**: the person who did the work and the person who checked it. Panda's has only the first.\n\nThe other two elements bracket them: the items at the top, so someone could find them again, and the conclusion at the bottom. Employee numbers and pay dates cover the items, and the staff accountant's statement covers the conclusion, so the missing piece is the reviewer's sign-off, with the date and the extent of the review.\n\nThe trap is the dollar total. It looks like a natural addition to a test of 25 paychecks, but identification is already done, and a total would not identify anything anyway.",
-      "followups": [
-        "Must the file show when the staff accountant finished?",
-        "Would this sign-off also satisfy PCAOB standards?",
-        "Would a total ever identify the items tested?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

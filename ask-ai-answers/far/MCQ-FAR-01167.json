@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01167.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the agreement as a promise the lender cannot easily take back. It counts only if it passes all four tests:\n\n| Test | Grizzly's case |\n|---|---|\n| **Long**: no expiry within one year | Five years: passes |\n| **Locked**: cancelable only for objective violations | Current ratio test: passes |\n| **Clean**: no unwaived violation through issuance | Ratio of 1.3 in February: fails |\n| **Capable**: lender can fund it | Financially sound bank: passes |\n\nThree facts do not matter: when the agreement was signed (any time before issuance is fine), which lender signs it, and whether the company has borrowed yet. One failed test, here the unwaived February breach, sends the whole note back to current.",
-      "followups": [
-        "What if the lender waived the February violation?",
-        "Can a 10-month agreement ever qualify?",
-        "What is excluded if the agreement covers less than the note?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

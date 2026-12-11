@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00743.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the classification to when the $15,000 shows up:\n\n- **Sales-type: now.** The lessee has effectively bought the asset, so the profit is earned on day one.\n- **Direct financing: drip.** The profit drips into income through interest over the term.\n- **Operating: none.** Nothing is sold, so there is no selling profit; the lessor earns rent and depreciates the asset.\n\nOne exception keeps the pattern honest: a loss is never dripped. A direct financing lease recognizes a selling loss at commencement.\n\nThe trap is \"evenly over the lease term.\" It sounds like a deferral, but straight-line is the operating pattern. Deferred profit in a direct financing lease follows the interest method.",
-      "followups": [
-        "What does an operating lessor recognize each year?",
-        "How does the deferred profit change the interest rate used?",
-        "What if the equipment's fair value were below $185,000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

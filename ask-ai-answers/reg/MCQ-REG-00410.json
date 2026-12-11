@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00410.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Give the tree, not the fruit.\"\n\n| Gift | Image | Taxed to |\n|---|---|---|\n| A fee, interest, or a declared dividend | Picking fruit and handing it over | Mona |\n| The shares, before a dividend is declared | Handing over the tree | Her son |\n\nServices are a tree Mona can never give away, since she does the work herself. Property is a tree she can give, but only fruit that grows after the gift belongs to the new owner.\n\nThe trap is the declared dividend. It looks like a gift of property income, but the dividend was declared while Mona owned the stock, and she kept the stock: the fruit was already on her tree.",
-      "followups": [
-        "What was decided in Lucas v. Earl?",
-        "Who reports interest on a savings account given away?",
-        "Why can service income never be shifted to someone else?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

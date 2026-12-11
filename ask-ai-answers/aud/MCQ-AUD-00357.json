@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00357.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**In, through, out.** Place each control on the path data travels:\n\n- **In:** checking data as it is keyed (limit checks, check digits, validity checks). Input.\n- **Through:** watching transactions as the system works on them (sequence checks, run-to-run totals). Processing.\n- **Out:** checking results and controlling who gets them (reconciling totals, restricting reports, reviewing exceptions). Output.\n\nThe trap is the sequence check. Paycheck numbers sound like output, since paychecks are what payroll produces, but the stem says the check flags gaps \"during processing.\" Read for when the control acts, not what it mentions.",
-      "followups": [
-        "Where does a hash total fit in this scheme?",
-        "Why restrict who receives the payroll register?",
-        "What risks do processing controls guard against?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

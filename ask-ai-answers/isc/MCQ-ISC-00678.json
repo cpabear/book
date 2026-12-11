@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00678.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tell the story, not the recipe. A disclosure answers four plain questions and stops:\n\n- **What happened?** (nature)\n- **When?** (timing)\n- **How bad?** (extent, or effect)\n- **How was it handled?** (disposition)\n\n\"Which software version, and which flaw?\" is the recipe. It would let someone repeat the attack, so it stays out.\n\nThe trap is that every choice is accurate and relevant to the breach, so none looks wrong at first. Ask which detail helps a user understand the incident and which helps an attacker reproduce it.",
-      "followups": [
-        "Would the attacker's IP address belong in the disclosure?",
-        "What makes a breach significant enough to disclose?",
-        "Does public knowledge of a breach affect disclosure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

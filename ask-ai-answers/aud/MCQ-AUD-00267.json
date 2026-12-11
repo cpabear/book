@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00267.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Revenue gets a presumption; override gets a guarantee.\n\n- **Revenue recognition:** presumed, rebuttable, and a rebuttal must be written down.\n- **Management override:** always there, never rebuttable.\n\nA short hook: \"rebut it, write it.\" No rebuttal without documented reasons.\n\nThe trap is \"Treat revenue as a significant risk anyway, because the presumption cannot be rebutted.\" It borrows management override's rule and pins it on revenue. Keep the two straight: the presumption that can be rebutted is the one about revenue.",
-      "followups": [
-        "Does rebutting the revenue presumption need anyone's approval?",
-        "Why is revenue so easy to manipulate?",
-        "What procedures does management override always require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

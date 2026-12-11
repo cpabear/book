@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00089.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Regress\" means to go back, and regression testing goes back over old ground: it reruns tests the system already passed to make sure the change did not break them.\n\nA useful split:\n\n- Unit, integration, system, and acceptance testing ask, **\"Does the new thing work?\"** at wider and wider scope.\n- Regression testing asks, **\"Does the old stuff still work?\"**\n\nWatch for clue words such as \"reran,\" \"previously passed,\" \"unrelated features,\" or \"still work.\" They point to regression testing whatever the scope. The trap here is integration testing, because the test set spans several billing features, but nothing in the stem is about how components pass data to each other.",
-      "followups": [
-        "What clue words point to integration testing instead?",
-        "Is regression testing done before or after acceptance?",
-        "Can automated pipelines run regression tests?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

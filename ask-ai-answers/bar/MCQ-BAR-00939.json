@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00939.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use a yes-and-no rule: asked whether an item is part of the basic financial statements, **the notes are always yes, RSI is always no**.\n\nThen place the RSI with a hook: **\"MD&A before, schedules after.\"** MD&A comes before the statements. The schedules (budgetary comparisons, pension and OPEB, and the modified approach) come after the notes. Combining statements come later still, as supplementary information.\n\nThe trap is a pair that share a subject. The pension note and the pension schedules both describe the plan, but only the note is inside the basic statements. Decide by the form, a note or a schedule, not by the topic.",
-      "followups": [
-        "What does the first note usually cover?",
-        "Where do combining statements appear?",
-        "Could a budgetary comparison ever be a basic statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

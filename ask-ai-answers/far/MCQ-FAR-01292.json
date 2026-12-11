@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01292.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: will it ever reverse? If never, it is permanent: no deferred tax, but the effective rate moves. If later, it is temporary: deferred tax, and the effective rate stays at the statutory rate.\n\nFor the direction of the rate, compare the tax with book income:\n\n| Permanent difference | Tax compared with book income | Effective rate |\n|---|---|---|\n| Nondeductible expense (fines, officer life insurance premiums) | More | Up |\n| Nontaxable income (municipal bond interest, life insurance proceeds) | Less | Down |\n\nGrizzly's fine is a nondeductible expense that never reverses, so there is no deferred tax, and the rate rises to about 22.3%.",
-      "followups": [
-        "Which temporary differences create deferred tax assets?",
-        "How is the effective tax rate computed?",
-        "Do penalties work the same way as fines?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

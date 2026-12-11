@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01404.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Each reconciling item is a row of the measurement focus table. Remember them as the four things the funds leave out or put off:\n\n- **Capital assets:** in the funds, spent; government-wide, kept and depreciated\n- **Long-term debt:** in the funds, a financing source; government-wide, owed\n- **Accrued interest:** in the funds, when due; government-wide, as it builds up\n- **Unavailable revenue:** in the funds, deferred; government-wide, revenue\n\nFiduciary funds sit on neither side of the reconciliation, and enterprise funds are business-type activities, so neither explains the gap. Bear City's general obligation bonds are the second item.",
-      "followups": [
-        "Do taxes paid in advance ever create a reconciling item?",
-        "How does depreciation enter the reconciliation?",
-        "Which statements make up the government-wide statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

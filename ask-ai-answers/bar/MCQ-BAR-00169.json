@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00169.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every favorable variance: **saved, or just postponed?**\n\n| Saved | Postponed or shifted |\n|---|---|\n| Same grade, lower price | Lower grade, lower price |\n| Faster work, defects unchanged | Faster work, then returns and warranty claims |\n| Lower rate for the same power | Skipped maintenance or training |\n\nA saved cost is gone for good. A postponed one comes back later, usually larger, as breakdowns and repair bills.\n\nThe trap is to read \"favorable\" as praise. It only means actual cost was below budget. In this question, the causes the managers gave are the clues: the same grade, unchanged defect rates, and a lower rate for the same power all leave quality intact. Postponed maintenance does not.",
-      "followups": [
-        "Can a favorable sales price variance be bad news?",
-        "Which favorable variance comes from overproduction?",
-        "Why does buying far ahead of need look favorable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

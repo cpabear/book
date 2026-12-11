@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00426.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A survivor gets one joint return for the year, and a new spouse on December 31 takes it.\n\n- **Vera:** married to Ned on December 31, so she files with Ned. Remarrying before year-end gives up the joint return with Hugo.\n- **Hugo:** his status was fixed on March 3, the day he died, when he was married. A married person with no joint return files separately.\n\nThe trap is calling Hugo single because he was not married on December 31. For a decedent, never look at December 31: marital status is tested on the day of death.",
-      "followups": [
-        "What if Vera and Ned chose to file separately?",
-        "When may a survivor file jointly with a deceased spouse?",
-        "Does a joint return with a decedent get full joint brackets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00684.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Settle the home first, then the direction.\n\n**Home.** Functional currency is the dollar, so Cub is remeasured, and remeasurement always lands in net income. OCI is only for translation adjustments, so the second part is \"no effect\" before you do any thinking about direction.\n\n**Direction.** Look only at the monetary items and say it plainly: \"Owe it, and its rise hurts. Hold it, and its rise helps.\" Cub owes more Australian dollars than it holds, and the Australian dollar rose, so Cub loses.\n\nThe trap is the line that total assets exceed total liabilities. Positive net assets are what translation looks at, and they would point to a gain. Under remeasurement, the equipment and inventory are frozen at historical rates, so the net monetary liability is the whole story.",
-      "followups": [
-        "What if the Australian dollar had weakened instead?",
-        "Which balance sheet items are monetary under remeasurement?",
-        "What would the effect be under translation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

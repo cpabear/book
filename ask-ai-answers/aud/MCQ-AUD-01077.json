@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01077.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Judge the document by its job, not its cover.\n\n| Document | Annual report? |\n|---|---|\n| Prepared each year to report on operations and finances, with the audited statements and report inside, attached, or incorporated by reference | Yes, whatever its title and whether or not a law requires it |\n| A brochure mailed on its own, with no link to the audited statements | No |\n\nThe question sets two kinds of trap. Two \"not an annual report\" choices bait you with surface features, the title and the lack of a legal requirement. The choice that says the auditor must audit the program statistics gets the classification right and then overreaches: other information is read and considered, never audited.",
-      "followups": [
-        "What does \"incorporates by reference\" mean here?",
-        "Is the auditor's report itself other information?",
-        "Does a government's annual report follow the same test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

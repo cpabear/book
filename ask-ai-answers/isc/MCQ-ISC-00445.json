@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00445.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a burglary:\n\n1. Casing the house: **reconnaissance**.\n2. Getting in through a window: **gaining access**.\n3. Finding the master key: **escalation of privileges**.\n4. Copying the key and leaving a back window unlatched: **maintaining access**.\n5. Going room to room for valuables: **network exploitation**.\n6. Wiping the fingerprints: **covering tracks**.\n\nThe new account and hidden program are the copied key and the unlatched window: they let the attacker back in after the owner changes the front-door lock, as Panda's help desk did.\n\nThe trap is escalation of privileges, because a new administrator account sounds like more power. But the attacker already had administrator rights; the new account keeps them, it does not raise them.",
-      "followups": [
-        "What tools do attackers use to maintain access?",
-        "Which stage is hardest for defenders to detect?",
-        "Where does a rootkit fit among the stages?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

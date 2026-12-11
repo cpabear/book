@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00397.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Test what the conclusion leans on. A key control is a load-bearing wall; the other controls mapped to the same risk can stay untested once the wall is proven.\n\n| On the matrix | Must be tested? |\n|---|---|\n| Controls the conclusion rests on (key controls) | Yes |\n| Redundant controls | No, unless redundancy is itself a control objective |\n\nTwo traps sit in the wrong choices. One is \"test everything mapped,\" which confuses the matrix with the test plan. The other is \"automated controls need no testing\": they need less, often one test when the general IT controls are effective, but never none.",
-      "followups": [
-        "Why does an automated control rely on general IT controls?",
-        "How large a sample does a manual control need?",
-        "Is the AP supervisor's review useful at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

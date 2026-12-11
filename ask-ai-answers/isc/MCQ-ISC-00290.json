@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00290.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Solid stays home; dashed crosses the border.\n\n- A **solid** arrow (sequence flow) moves work from one step to the next inside one pool, even across its lanes.\n- A **dashed** arrow (message flow) carries a message from one pool to another.\n\nSo before choosing an arrow, ask one question: does it cross the edge of a pool? The customer has its own pool, so its purchase order crosses, and it is a message flow.\n\nThe trap is the \"data flow\" choice. It describes the purchase order sensibly, an arrow labeled with the document's name, but it borrows its vocabulary from the DFD. In BPMN, communication between participants is a message flow.",
-      "followups": [
-        "Does a sequence flow ever cross between lanes?",
-        "What triggers the start event in the sales lane?",
-        "Why do auditors look closely at message flows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

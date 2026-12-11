@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00645.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of PPS as a raffle in which every recorded dollar is a ticket. A bigger balance holds more tickets, so it is more likely to be drawn. A balance recorded at zero holds none.\n\nThat gives a one-line rule: **PPS finds what is there, not what is missing.**\n\n- **Overstatement** (existence of receivables): the extra dollars are in the records, holding tickets. PPS fits.\n- **Understatement** (completeness of payables): the missing dollars hold no tickets, and an unrecorded liability can never be drawn. PPS does not fit.\n\nThe trap is that the other three choices sound like hard cases. They are the conditions PPS likes best: an overstatement assertion, few expected misstatements, and a few large items to emphasize.",
-      "followups": [
-        "Which assertion is usually an overstatement concern?",
-        "Are items larger than the interval always selected?",
-        "How should credit balances be handled in a PPS sample?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

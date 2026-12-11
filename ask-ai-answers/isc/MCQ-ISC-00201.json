@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00201.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each form to where its problem sits:\n\n- **1NF: inside one cell.** A list, or a set of numbered columns.\n- **2NF: part of the key.** Only a table with a composite key can fail it.\n- **3NF: beside the key.** A non-key field describes another non-key field.\n\nTo find a 1NF violation, look for a comma, not a dependency. \"Excel, SQL\" in one field is the giveaway.\n\nThe trap is the Staff and Timesheets tables. Each has a real flaw, so each looks like a violation, but both flaws belong to higher forms. Every one of their fields holds a single value, so both are in first normal form.",
-      "followups": [
-        "Which form does the Timesheets table break?",
-        "What makes Departments pass all three forms?",
-        "How would the Training table look after the fix?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

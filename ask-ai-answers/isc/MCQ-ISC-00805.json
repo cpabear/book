@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00805.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The report waits for the last piece of evidence to arrive. List the candidate dates and take the latest one that is evidence:\n\n- March 31: the end of the period, which is what is covered, not evidence.\n- May 6: tests done.\n- May 12: documentation reviewed.\n- May 16: final description and assertion in hand. Latest, so this one.\n- May 31: the client's wish, not evidence.\n\nTwo traps bracket the answer. The early one is treating the period end or the last test as the finish line. The late one is the client's May 31 deadline, which marks when Kodiak wants the report, not when the evidence was complete.",
-      "followups": [
-        "What date goes on the representation letter?",
-        "Why does the assertion count as evidence?",
-        "What if the final assertion had come on May 10?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

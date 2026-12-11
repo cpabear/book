@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00311.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the methods on a two-by-two grid:\n\n| | Uses cash flows | Uses income |\n|---|---|---|\n| Discounts | NPV, IRR, PI, discounted payback | EVA (through the WACC charge) |\n| Does not discount | Simple payback | ARR |\n\nARR sits alone in the corner that fails both tests. Its name gives it away: the \"accounting\" in accounting rate of return means income, and nothing in it looks at when the income arrives.\n\nThe trap is that two other choices each fail one test: simple payback ignores time value but uses cash, and EVA uses income but charges for capital.",
-      "followups": [
-        "Where does discounted payback fall short, then?",
-        "Why does EVA count as considering time value?",
-        "Which method is best for capital rationing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

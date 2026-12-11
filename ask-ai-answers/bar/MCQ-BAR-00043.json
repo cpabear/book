@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00043.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Labor productivity reads only Panda's time clock. When the door work moved to a supplier, 12,000 - 9,600 = 2,400 hours left the clock, but their cost came back on the supplier's invoice, which labor productivity never reads.\n\n- **Partial productivity** reads one input: output per labor hour.\n- **Total factor productivity** reads every input at the same prices: the time clock, the materials, and the invoices.\n\nWhenever a question says a company started buying something it used to make, or bought a machine that saves labor, expect labor productivity to rise and expect the question to ask whether that proves overall efficiency. It does not. The trap here is the 25%: it is real for labor, and only for labor.",
-      "followups": [
-        "How is total factor productivity calculated?",
-        "Can total factor productivity fall while labor productivity rises?",
-        "What other partial productivity measures are there?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

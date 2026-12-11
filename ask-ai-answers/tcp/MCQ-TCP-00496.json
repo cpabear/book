@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00496.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When an entity has limited liability and no regular entity tax, it is down to two candidates. Break the tie with debt basis:\n\n| Do the owners get basis for the entity's bank loans? | Entity |\n|---|---|\n| Yes, their shares of recourse and nonrecourse debt | LLC or partnership |\n| No, only for loans they make to it directly | S corporation |\n\nThe built-in gains tax is a second tell: it taxes an S corporation on appreciation carried over from its C corporation years, so a partnership never owes it.\n\nThe trap is the LLC taxed as a partnership. It matches the first facts in the stem, limited liability and no entity tax, so it is easy to stop reading there. The last two facts are the ones that decide it.",
-      "followups": [
-        "Why can a partnership never owe the built-in gains tax?",
-        "What is the limit on the number of S shareholders?",
-        "Can an LLC elect to be taxed as an S corporation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

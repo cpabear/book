@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00765.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **\"Moving between pockets doesn't change the coat.\"** Net assets with and without donor restrictions are two pockets of the same coat.\n\n| Kind of correction | Total net assets |\n|---|---|\n| Moves an amount between the two classes (designations, releases, misclassified gifts) | No change |\n| Changes an asset or a liability (refundable advances, fair value, discounts) | Changes |\n\nThe trap is that the endowment and board designation errors feel large and important. They are, for each class, but they never touch the total. Ask one question: did an asset or a liability change? Only the conditional grant correction adds one, a refundable advance.",
-      "followups": [
-        "Would recording contributed land change total net assets?",
-        "Which class does the conditional grant correction reduce?",
-        "How does a pledge discount affect total net assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

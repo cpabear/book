@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00285.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the opinion to what the auditor is missing:\n\n| The auditor... | Opinion |\n|---|---|\n| Can't see: no evidence about the matter | Qualified or disclaimer |\n| Can see, and it's wrong: a material misstatement | Qualified or adverse |\n\nA shortcut: you disclaim when you are in the dark, and you go adverse only when you can see the error clearly.\n\nThe trap is that two choices start with \"a qualified opinion,\" so the second half decides. Grizzly's auditor has no evidence either way, so it cannot say the statements are wrong, which rules out adverse.",
-      "followups": [
-        "What if Grizzly disclosed the possible violation fully?",
-        "Who decides whether the export laws were actually broken?",
-        "Which indicators might have flagged the export shipments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

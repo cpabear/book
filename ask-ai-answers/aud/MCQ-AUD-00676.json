@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00676.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two ways the whole decline lands in earnings: Panda wants to sell, or Panda has to sell.\n\n- **Wants to:** a decision or vote to sell, shown in minutes or management's plans.\n- **Has to:** more likely than not a forced sale before recovery, shown in forecasts, maturities, and covenants.\n\nIf neither, only the credit loss goes to earnings and the rest goes to other comprehensive income.\n\nThe trap is the hold-to-maturity resolution. It sounds like strong evidence about the decline, but it is evidence that Panda wants to keep the bond, which keeps the noncredit part out of earnings. A forecast can override that wish, and that is why the auditor reads it.",
-      "followups": [
-        "Does a long-lasting decline ever force recognition by itself?",
-        "What if Panda's committee had voted to sell?",
-        "How do covenants point to a forced sale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

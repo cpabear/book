@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00413.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A design factor describes you; a focus area describes a subject.**\n\n- \"We rely on the cloud more each year\" is about Bear: a design factor (sourcing model).\n- \"Give us COBIT's guidance on cloud computing\" is about a subject: a focus area.\n\nThe same word, \"cloud,\" can sit on either side, which is the trap. Ask whether the stem describes the enterprise's circumstances or asks for guidance on a topic. Guidance built from a set of objectives and tailored component versions is always a focus area.",
-      "followups": [
-        "Is privacy a design factor or a focus area?",
-        "Why is the list of focus areas open-ended?",
-        "What are COBIT's governance framework principles?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00693.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A credit balance is the customer's money, not a smaller receivable. Panda owes it back, in cash or in goods.\n\n| Balance in a customer account | What it is | Where it goes |\n|---|---|---|\n| Debit | The customer owes Panda | Accounts receivable |\n| Credit | Panda owes the customer | A liability |\n\nThe trap is the agreement between the ledger and the trial balance. It sounds like a clean bill of health, but the trial balance total already nets the two kinds of balances, so the agreement hides exactly the problem the auditor is looking for.",
-      "followups": [
-        "How do customer credit balances usually arise?",
-        "Does the allowance change after the reclassification?",
-        "How do data analytics help find credit balances?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

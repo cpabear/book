@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00008.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Contingent fees are banned except in three rooms: the **exam room**, the **interest-and-penalty claim**, and the **courtroom**.\n\n- **Exam room:** the IRS is examining or challenging an original return, or an amended return or refund claim filed within 120 days after written notice of the exam.\n- **Interest-and-penalty claim:** a refund claim filed solely for statutory interest or penalties.\n- **Courtroom:** a judicial proceeding under the Code.\n\nPreparing a return is not one of the rooms, which rules out the fee on the original return's refund. The trap is the amended return filed 8 months after the notice: it sits next to the exam room, but the door closed at 120 days.",
-      "followups": [
-        "Does an IRS challenge count without a formal examination?",
-        "Can a refund claim for penalties carry a contingent fee?",
-        "What happens to a firm whose preparers charge these fees?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

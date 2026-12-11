@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00409.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The three framework principles spell **BOA**:\n\n- **B**ased on a conceptual model\n- **O**pen and flexible\n- **A**ligned to major standards\n\nPicture a boa wrapped around the COBIT book itself: these three describe the framework, not an enterprise's system.\n\nA second tell: if a choice contains the words \"governance system\" (dynamic governance system, end-to-end governance system), it belongs to the six system principles, not the three framework principles.\n\nThe trap is \"tailored to enterprise needs,\" which sounds as flexible as \"open and flexible.\" But \"enterprise needs\" gives it away: it is about the enterprise's system.",
-      "followups": [
-        "Which principle explains COBIT working with NIST frameworks?",
-        "Is \"holistic approach\" a framework principle?",
-        "What are COBIT's design factors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

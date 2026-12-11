@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00270.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A query can report only what its first table brings in.**\n\n| Starts from | Can it show orphan invoice 5007? | Can it show Sun Bear Sporting, with no invoices? |\n|---|---|---|\n| Invoices, with a left join | Yes | No |\n| Customers, with a left join | No | Yes |\n\nThe `IS NULL` test can catch only rows that reach it. Customer 199 reaches it through invoice 5007; Sun Bear Sporting never does.\n\nThe trap is spotting Sun Bear's NULL limit and adding it to the list. Check the `FROM` clause first: a query that starts from Invoices cannot list a customer that has no invoice.",
-      "followups": [
-        "Would a full outer join show both missing groups?",
-        "Why is a NULL credit limit a credit risk?",
-        "What does i.CustomerID show for invoice 5007?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

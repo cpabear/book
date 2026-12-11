@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01083.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The section answers five quick questions in order: who, what, not, how, and if.\n\n- **Who** is responsible? Management.\n- **What** is it? The documents obtained, named.\n- **Not:** the opinion does not cover it, and no assurance of any kind is given.\n- **How** did the auditor deal with it? Read it and considered it.\n- **If** an uncorrected material misstatement exists, the auditor describes it.\n\nThe trap is limited assurance. It sounds suitably modest, but the auditor gives no assurance at all on other information.",
-      "followups": [
-        "Why is reading other information not limited assurance?",
-        "Does the auditor sign off on the selected financial data?",
-        "What if only part of the annual report was obtained?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

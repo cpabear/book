@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00161.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For income taxes, use a three-year rearview mirror.\n\nStand on the petition date and look back 3 years. A tax whose return came due inside that window is still too close, and it survives. A tax whose return came due before it is discharged, as long as a return was filed and was not fraudulent.\n\n| Return due | Filed on time? | Result |\n|---|---|---|\n| 18 months before the petition | Yes | Survives: recent |\n| 4 years before the petition | Yes | Discharged |\n\nThe trap is assuming taxes are never discharged. Support, willful injury, and fraud debts survive, but an old, honestly reported income tax goes away with the rest.",
-      "followups": [
-        "What if no return had been filed for the old tax?",
-        "Is a government fine dischargeable?",
-        "What if Ava forgot to list a debt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

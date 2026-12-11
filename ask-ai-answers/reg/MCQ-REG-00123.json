@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00123.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: \"Did Polar get anything it wasn't already owed?\"\n\n- **An honest dispute:** yes. Bear gave up its claim that it owes less.\n- **Payment a month early:** yes. Bear had no duty to pay before June 1.\n- **A truck instead of cash:** yes. Bear owed money, not a truck.\n- **$9,000 cash on the due date, debt admitted:** no. That is just a smaller slice of what Bear already owed.\n\nLess of the same is no bargain; less of something different is.\n\nThe trap is Polar's written promise to accept less. Every situation has one, so the writing cannot decide the question. Consideration does.",
-      "followups": [
-        "Why doesn't Polar's written promise bind it?",
-        "What else counts as something new from a debtor?",
-        "How does the preexisting duty rule apply to contract changes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

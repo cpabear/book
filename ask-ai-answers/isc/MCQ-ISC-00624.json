@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00624.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "In SOC 2®, the only number in materiality is a rate: the tolerable rate of deviation. Everything else is judgment.\n\n- **SOC 1®:** two numbers, tolerable rates of deviation and the volume and dollar value of the transactions affected, because the subject is financial reporting.\n- **SOC 2®:** one number, tolerable rates of deviation. Sensitivity of data, effect on users, intent, and omissions are all qualitative.\n\nThe trap is the volume and dollar value of the transactions affected. It is a genuine quantitative factor, which makes it sound right, but it belongs to SOC 1®. Polar's examination covers security and confidentiality, where dollars do not measure the subject.",
-      "followups": [
-        "Is intent a qualitative factor in SOC 1® too?",
-        "What qualitative factors apply in a SOC 1® engagement?",
-        "Do quantitative factors outweigh qualitative ones in SOC 2®?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

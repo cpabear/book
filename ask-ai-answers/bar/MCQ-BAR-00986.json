@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00986.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember GASB 103 as \"no more choices.\" The older rules let a government pick in two places, and GASB 103 closed both:\n\n| Choice under the older rules | GASB 103 answer |\n|---|---|\n| Basic statement or RSI? | RSI, always |\n| Variance column or not? | Two of them, always |\n\nThe trap is a draft that looks finished because it follows the old rules, and a wrong choice that fixes only one of its two problems. When a question shows a comparison among the basic statements, fix the location and the columns together.",
-      "followups": [
-        "Are significant original-to-final variances explained too?",
-        "Which funds need the schedule under GASB 103?",
-        "Where does RSI sit in the annual report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

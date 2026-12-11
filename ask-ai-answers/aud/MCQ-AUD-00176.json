@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00176.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before the firm plans the audit, it asks three gatekeeping questions, every year:\n\n- **Should we keep this client?** (acceptance or continuance)\n- **Can we do it ethically?** (ethical requirements, including independence)\n- **Do we agree on the job?** (the terms of the engagement)\n\nOnly after all three are answered does planning begin: the strategy (where materiality is set), then the plan (where items to test are selected). Written representations close the audit, they do not open it.\n\nThe trap is the familiar client. \"Fourth annual audit\" and \"same management\" make it tempting to think the gate is already open. It is not: the three questions are asked at the start of every engagement, new or recurring.",
-      "followups": [
-        "What happens if the firm finds an independence threat?",
-        "How is the audit plan different from the strategy?",
-        "Does continuance cover the client or the engagement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

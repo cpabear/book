@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00887.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The date follows the last box checked. Three boxes must be checked before the report can be dated:\n\n- Documentation **reviewed**\n- Statements and notes **prepared**\n- Management's responsibility **owned**, in a written assertion\n\nThink \"reviewed, prepared, owned.\" The report can carry the date the last of the three is done, and no earlier.\n\nTwo dates in the question are traps. The end of fieldwork was the report date under older standards, so it still sounds right. The delivery date feels like the moment the report becomes real, but the report date marks when the evidence was complete, not when the report reached the board.",
-      "followups": [
-        "What if the notes were still unfinished on March 6?",
-        "What does the report date tell a reader?",
-        "How is the report dated when a new event arises?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00936.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the document break the tie. When the perpetual records and the ledger disagree, find the paper behind the difference and fix whichever record does not match it.\n\n| Item | What it is | Account debited |\n|---|---|---|\n| Goods missing with no document | Shrinkage | Cost of goods sold |\n| Goods returned under a debit memo | Purchase return | Accounts payable |\n\nThe trap is making the records agree in the easiest direction: adding the stoves back, or writing the gap off. Either one makes the numbers tie and leaves the books wrong. And a payables entry goes to the subledger too, or the payables reconciliation breaks.",
-      "followups": [
-        "What exactly does a debit memo document?",
-        "Why does the subledger need the debit memo too?",
-        "What if the ledger were right and the records wrong?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00572.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"The child always needs one; the adults need just one.\"\n\n- The **child** must have an SSN valid for employment and be under 17 at year-end. No exceptions.\n- The **adults** need only one SSN among them: a head of household must have one, and on a joint return one spouse's is enough.\n\nThe trap pairs Ana with Bo. Ana's husband has no SSN, which looks fatal, but the joint-return rule saves her. Bo has an ITIN, which looks like an ID number, but it is not an SSN, and he has no spouse to supply one. Di is the age trap: turning 17 in November means 17 at year-end.",
-      "followups": [
-        "Does a 17-year-old dependent get any credit at all?",
-        "What credit does a dependent parent bring?",
-        "How old can a child be for the care credit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00008.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture three rings around the senior:\n\n1. **Immediate family** (spouse, spousal equivalent, dependents): treated like her.\n2. **Close relatives** (parents, siblings, nondependent children): a key position or a known, material interest impairs independence.\n3. **Everyone else** (cousins, in-laws, friends): no automatic rule; the conceptual framework decides.\n\nCousins live in the outer ring, and the outer ring means \"evaluate,\" not \"ignore\" and not \"impaired.\"\n\nThe trap is the word controller. It is a key position, so it is tempting to jump straight to impairment without first checking which ring the person is in.",
-      "followups": [
-        "Does a dependent child in a key position impair independence?",
-        "What threat does a close personal tie create?",
-        "What if the senior moved off the engagement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

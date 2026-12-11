@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00257.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: who is the victim?\n\n- **The readers of the statements** are deceived: fraudulent financial reporting. The cutoff game, the omitted lawsuit, and the missing write-down make Panda look better without taking anything from it.\n- **The entity** is robbed: misappropriation of assets. The shell company drains Panda's cash.\n\nThe trap is the job title. \"Purchasing manager\" sounds like management, and management usually means fraudulent financial reporting. But usually is not always: misappropriation can be committed by employees at any level, managers included. Follow the money, not the title.",
-      "followups": [
-        "Which type of fraud does management usually commit?",
-        "What are other examples of misappropriation?",
-        "What false records typically hide a theft?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

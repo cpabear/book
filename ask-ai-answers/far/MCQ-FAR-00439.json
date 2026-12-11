@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00439.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **can the bondholders still come after Bear?** If yes, the debt stays.\n\n| Extinguished | Not extinguished |\n|---|---|\n| Bear pays the creditor, including buying back its own bonds, canceled or held | Bear sets assets aside to pay the creditor (a defeasance trust) |\n| The creditor or a court legally releases Bear | Someone else promises to pay, but Bear is still liable |\n| | Bear has a way to get the cash (a line of credit) |\n\nRemember it as **paid or released**. Anything else, however certain the payment looks, leaves the claim in place.\n\nThe trap in this question is the irrevocable trust: it covers the debt in economic terms, so it feels settled. But the bondholders have not been paid and have not released Bear, so the bonds stay on its books.",
-      "followups": [
-        "What does \"in-substance\" defeasance mean, exactly?",
-        "Why doesn't a committed line of credit count as payment?",
-        "Does canceling the bonds differ from holding them as treasury bonds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

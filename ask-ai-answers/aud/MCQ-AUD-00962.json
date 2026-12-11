@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00962.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Move the report, move both letters.** The report date is an anchor, and two letters are tied to it with different lengths of rope:\n\n- **Representation letter: no rope.** It sits exactly on the report date.\n- **Lawyer's response: a short rope.** It should be effective close to the report date, about two weeks before in the sample.\n\nWhen the anchor moves from March 6 to March 27, the representations move with it, and the lawyer's response, still stuck at February 20, is now about five weeks back, so it needs an update.\n\nThe trap is the \"half right\" pairs: each one moves one letter and forgets the other.",
-      "followups": [
-        "What if the lawyer's response were effective March 20?",
-        "Who signs the representation letter?",
-        "Is the release date relevant to either letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

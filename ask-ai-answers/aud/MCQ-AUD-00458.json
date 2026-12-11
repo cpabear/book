@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00458.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Specific items speak only for themselves.\"\n\nThink of a census of the tallest buildings in a city. Measuring every skyscraper tells you exactly how tall the skyscrapers are, and nothing about the houses. To learn about the houses, you measure some houses.\n\nAt Grizzly, the balances over $50,000 are the skyscrapers. Their results stay with them; the $1,800,000 of smaller balances, 12 times performance materiality, needs its own procedures.\n\nThe trap is the 0.5% projection. It looks like careful math, but projection belongs to sampling, and nothing here was sampled.",
-      "followups": [
-        "Is 70% coverage ever enough on its own?",
-        "What is the difference between performance materiality and materiality?",
-        "Which means of selection removes sampling risk entirely?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01339.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: did the dollars Kodiak will collect go up or down? The pound fell from $1.25 to $1.21, so they went down, and the receivable is credited. A drop in a receivable is a loss, so the debit is Foreign currency loss.\n\n| Pound | Receivable | Entry |\n|---|---|---|\n| Strengthens | More dollars | Debit receivable, credit gain |\n| Weakens | Fewer dollars | Debit loss, credit receivable |\n\nThe contrast to remember: the other side of the entry never goes to sales revenue, which was fixed on the sale date, or to other comprehensive income, which holds translation adjustments. Transactions hit net income; translation hits OCI.",
-      "followups": [
-        "How would the entry differ for a pound payable?",
-        "What is the cumulative translation adjustment?",
-        "Would an indirect quote change the entry?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

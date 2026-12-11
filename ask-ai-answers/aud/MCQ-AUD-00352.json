@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00352.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Treat the spreadsheet like a small system: lock it, and let someone else check every change.**\n\nTwo questions sort the choices:\n\n| Choice | Limits who can change formulas? | Someone independent checks changes? |\n|---|---|---|\n| Month-end copies | No | No |\n| Preparer rechecks | No | No, it is a self-review |\n| Edit access for everyone | No, the opposite | No |\n| Locked formulas, second-person review | Yes | Yes |\n\nThe trap is the preparer's quarterly recheck. It sounds diligent, but checking one's own logic tends to confirm it. The same rule shows up with privileged access: reviewing one's own activity is not a control.",
-      "followups": [
-        "What other end-user tools carry the same risks?",
-        "Why are spreadsheets riskier than calculations inside the ERP?",
-        "Does locking formulas stop errors in the input data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

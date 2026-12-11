@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01279.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three shortcuts as **take, copy, clone**:\n\n- **Take** management's first explanation without corroboration.\n- **Copy** last year's workpapers forward without asking what changed.\n- **Clone** another engagement, assuming this one is just like it.\n\nGrizzly's manager cloned another client's program. The cure for every shortcut is the same: make the judgment it skipped, starting from this client's facts. Here that means procedures built from Grizzly's own risks, including its consignment sales.",
-      "followups": [
-        "Which shortcut does rolling forward last year's work fit?",
-        "What documentation requirement pushes back on shortcuts?",
-        "How is a shortcut different from overconfidence bias?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

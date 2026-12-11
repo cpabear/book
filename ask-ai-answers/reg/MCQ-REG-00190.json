@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00190.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Bribery binds everyone; books bind issuers.\"\n\nThe anti-bribery provisions follow the payment, so any U.S. business that pays a foreign official to win business is caught. The accounting provisions follow the SEC registration, so only issuers must keep accurate books and maintain internal accounting controls under the FCPA.\n\nThe trap is the false entry. Recording a bribe as a \"consulting fee\" looks like an obvious accounting violation, and it would be one for an issuer. For a privately held company like Grizzly, the FCPA's books and records rules never apply, so the mislabeling adds no second FCPA violation.",
-      "followups": [
-        "What would change if Grizzly were publicly traded?",
-        "Does a private company's bribe through an agent count?",
-        "Can a small bribe avoid the anti-bribery provisions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-00185.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Read the name: **Current Expected Credit Loss.** It answers both parts of the question.\n\n- **When:** day one, at recognition. \"Expected\" means Bear does not wait for anything to go wrong, not even a missed due date.\n- **How much:** the whole life of the receivable, every dollar Bear may fail to collect.\n\n| Model | Trigger | Amount |\n|---|---|---|\n| CECL | Recognition | Lifetime expected losses |\n| Incurred loss (replaced) | Loss probable | The incurred loss |\n\nThe trap is the past-due choice. It gets the amount right, lifetime losses, so it looks like CECL, but it waits for trouble. Aging schedules feed the confusion by charging higher rates to past-due balances, yet the current group gets a rate too. The other trap is the direct write-off method, which waits for the customer to fail to pay.",
-      "followups": [
-        "Does CECL apply to notes receivable too?",
-        "When is the direct write-off method acceptable?",
-        "What happens to the allowance when an account is written off?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

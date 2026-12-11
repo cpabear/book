@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00334.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the four required cases as four B's:\n\n- **Borders:** used mainly outside the United States\n- **Bonds:** financed with tax-exempt bonds\n- **Barely business:** listed property used 50% or less for business\n- **Buildings:** buildings and QIP of a real property business that elects out of the business interest limit\n\nThe trap is the near miss. A bank mortgage is financing, but not bond financing. A car is listed property, but at 70% it is not barely business. And claiming bonus depreciation never pushes property into ADS. Each case needs the exact trigger, and only the Canadian equipment has one.",
-      "followups": [
-        "Is ADS elected asset by asset or by class?",
-        "What is the ADS period for residential rental property?",
-        "What is the first-year ADS rate for a car?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

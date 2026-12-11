@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00494.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A partnership is a **window, not a wall**. Polar looks through it and sees a hotel, a commercial business with no educational purpose, so its share is unrelated business income, just as if Polar ran the front desk itself.\n\nThe other three choices each match an exclusion by name:\n\n- Cafeteria for students: run for their **convenience**.\n- Federal research: **research** income.\n- Thrift shop: **donated** merchandise.\n\nThe trap is treating partnership income as passive, like dividends or interest. It is not: the character of the partnership's business passes straight through to the exempt partner.",
-      "followups": [
-        "Which activities fall under the convenience exclusion?",
-        "How would income from debt-financed property owned by Polar be taxed?",
-        "Does Polar file Form 990-T for its hotel income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01048.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Severity measures the risk, not the damage.\n\nA smoke detector that was unplugged from August through December was a serious problem, even if there happened to be no fire. The same goes for a control: the auditor asks what could have gotten through, not what did.\n\n| Severity depends on | Severity does not depend on |\n|---|---|\n| How likely a misstatement is | Whether a misstatement actually occurred |\n| How large it could be | What the substantive tests happened to find |\n\nThe distractor sits in the last sentence of the stem. Clean substantive results feel reassuring, and they do support the opinion on the statements, but they do not shrink a material weakness into something smaller.",
-      "followups": [
-        "When does a deficiency stop short of a material weakness?",
-        "Do clean substantive results help in any way?",
-        "Who must be told about this material weakness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

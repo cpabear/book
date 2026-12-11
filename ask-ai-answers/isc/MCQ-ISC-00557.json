@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00557.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a legal hold as a **pause button on one file drawer**, not an off switch for the shredder.\n\n| | Grizzly's files | Other 40 clients' files |\n|---|---|---|\n| Covered by the hold? | Yes | No |\n| Next deletion job | Skip | Delete on schedule |\n\nTwo traps sit on either side of the answer. Deleting everything ignores the hold and is spoliation. Keeping everything treats the hold as a reason to stop the whole schedule, which keeps 40 clients' data past its purpose and adds risk for no legal reason. The hold reaches only what the matter needs.",
-      "followups": [
-        "When do Grizzly's files go back on the schedule?",
-        "What is spoliation, and what can it cost Polar?",
-        "Who at Polar issues a legal hold?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

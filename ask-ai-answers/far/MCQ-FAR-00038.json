@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00038.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep two short phrases apart:\n\n- **\"Too small to matter\"** is materiality.\n- **\"Too costly to track\"** is the cost constraint.\n\nBoth support expensing small items. Neither is conservatism, which the current framework leaves out.\n\nThe trap is the matching choice, because the policy is about when to expense a cost. But matching would capitalize these items and depreciate them; the policy departs from matching, and materiality is what permits the departure. The stem's note that the items last several years rules out periodicity too.",
-      "followups": [
-        "Why isn't conservatism a valid justification anymore?",
-        "What does the cost constraint say exactly?",
-        "Does materiality apply to disclosures as well?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

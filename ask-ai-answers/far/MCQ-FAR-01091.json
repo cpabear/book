@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01091.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a ladder with three rungs: **probable, reasonably possible, remote**. Accrual needs the top rung; disclosure reaches down one rung more.\n\n| Likelihood | Accrue? | Disclose? |\n|---|---|---|\n| Probable (and estimable) | Yes | Yes |\n| Reasonably possible | No | Yes |\n| Remote | No | No |\n\nA short line to remember: \"Probable gets booked, possible gets told, remote gets nothing.\"\n\nThe rule most often confused with it is the IFRS midpoint. Under U.S. GAAP, when a probable loss has only a range with no best estimate, accrue the low end, not the midpoint. Panda's loss sits on the middle rung, so it is told in a note, not booked.",
-      "followups": [
-        "What if counsel cannot estimate the possible loss?",
-        "Where does Bear disclose its own lawsuit?",
-        "Would a remote loss need any note at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

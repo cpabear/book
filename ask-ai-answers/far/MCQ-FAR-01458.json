@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01458.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Source, not self.\"** Every rollforward line comes from a source outside the account it tests, never from the account itself and never as the number that makes it agree.\n\n| Tempting source | Problem |\n|---|---|\n| Whole cash receipts journal | Includes cash sales and asset proceeds |\n| Control account credits | Taken from the account being tested |\n| Balancing figure | Agrees by construction |\n| Collections part of the journal | The right source |\n\nFor Polar, the van proceeds and the cash sales are in the journal but never touched receivables, so only the collections on account belong in the line.",
-      "followups": [
-        "Which sources support the other receivables rollforward lines?",
-        "How do cash sales differ from collections on account?",
-        "Why does a solved line prove nothing about the ledger?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

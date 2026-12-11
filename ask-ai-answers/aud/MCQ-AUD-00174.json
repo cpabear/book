@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00174.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the client, not the membership card. \"Issuer\" in the stem points to the PCAOB for everything about that audit:\n\n| Rule | Issuer audit | Nonissuer audit |\n|---|---|---|\n| Firm's system | QC 1000 | SQMS 1 |\n| Engagement quality review | AS 1220 | SQMS 2 |\n\nThe trap is \"Its partners are AICPA members.\" The fact is true and matters elsewhere, for the firm's nonissuer audits and its peer review, so it tempts an AICPA answer. But membership does not reach into an issuer audit, which runs on PCAOB standards from the firm's system down to the review.",
-      "followups": [
-        "Does the firm still need an AICPA peer review?",
-        "What did the PCAOB use before QC 1000?",
-        "Does every issuer audit need an engagement quality review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

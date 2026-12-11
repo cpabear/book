@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00747.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask when the hospital knew it would not be paid:\n\n| Situation | Treatment |\n|---|---|\n| Never expected payment (charity care) | No revenue; disclose at cost |\n| Expected less than full payment at the time of service | Implicit price concession, which reduces revenue |\n| Expected payment, but the patient's ability to pay fell later | Bad debt expense |\n\nMemory aid: \"Charity is never charged.\" It never enters revenue, so it is never written off or reduced; it lives only in the notes, at cost.\n\nThe trap is the last two choices. Both keep charity care out of revenue, but only one measures the disclosure correctly. Charges are what the hospital would have billed; cost is what the care actually took.",
-      "followups": [
-        "What does the charity care note disclose besides cost?",
-        "How is a self-pay patient's expected shortfall reported?",
-        "What if a patient loses a job after treatment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

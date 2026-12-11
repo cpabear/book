@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00976.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the sentence to the service performed on the prior year:\n\n- **Reviewed:** \"substantially less in scope than an audit\"\n- **Compiled:** \"did not provide any assurance\"\n- **Nobody touched it:** \"assumes no responsibility\"\n\nA way to hold the last line: no service, no responsibility. The report cannot describe work that was never done, so it disowns the statements instead, and the statements themselves are marked \"unaudited.\"\n\nThe trap is the disclaimer. It sounds like a fitting way to say \"we did not audit this,\" but a disclaimer is a response to missing evidence in an audit the firm was engaged to perform, and Honeycomb & Hollow was never engaged for Year 1.",
-      "followups": [
-        "Does marking Year 1 \"unaudited\" replace the paragraph?",
-        "When does an auditor actually disclaim an opinion?",
-        "Is this paragraph required or the auditor's choice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

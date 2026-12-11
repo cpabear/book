@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00871.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A surprise at the end means more work, not a verdict. The final analytical review is a last look at whether the numbers fit the auditor's understanding of the entity; when they do not, the auditor investigates before deciding anything.\n\n| At the final review, the auditor finds | Response |\n|---|---|\n| Results consistent with its understanding | Proceed toward the opinion |\n| A fluctuation no one can explain | Inquire, corroborate, and perform more procedures |\n\nThe trap is choosing an ending too early: a clean conclusion because earlier tests passed, or a qualified opinion because the change is unexplained. Neither is available until the fluctuation is investigated.",
-      "followups": [
-        "Why can't earlier clean tests settle the question?",
-        "Does a written representation help with the margin?",
-        "What completion matters come before the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

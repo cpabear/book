@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00595.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the treatment to the problem:\n\n| Problem with the component auditor | Treatment |\n|---|---|\n| Not independent | Not usable; get the evidence another way |\n| Serious competence concern | Not usable |\n| Less serious competence concern, such as no industry experience | More involvement: instructions, communication, visits, review |\n\nThe trap is the replace-the-firm choice. It treats every competence concern as serious, when the stem says the partner judged this one not serious. That judgment is what points to more involvement rather than a new firm.",
-      "followups": [
-        "What does reviewing more working papers accomplish?",
-        "Does more involvement change who is responsible for the opinion?",
-        "Would the report mention the extra supervision?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

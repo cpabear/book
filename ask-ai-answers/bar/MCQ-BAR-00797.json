@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00797.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A critical accounting estimate is a **guess**, a **hard** one, and a **big** one:\n\n- **Guess:** it must be an estimate. FIFO is a policy choice, so it fails here.\n- **Hard:** significant estimation uncertainty. Quoted market prices leave little to guess, so they fail here.\n- **Big:** a material effect, actual or reasonably likely. Immaterial furniture fails here.\n\nThe warranty cost on a new product with no claims history is all three.\n\nThe trap is stopping at one condition: a choice can be an estimate, or uncertain, or large, and still not be critical.",
-      "followups": [
-        "Where in MD&A are critical accounting estimates discussed?",
-        "What does \"how sensitive they are\" mean here?",
-        "Would a warranty with long claims history qualify?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

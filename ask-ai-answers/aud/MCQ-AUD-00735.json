@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00735.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what is wrong with the entry, then name the assertion that covers that one thing:\n\n- Did it happen? Occurrence.\n- Is anything missing? Completeness.\n- Is the amount right? Accuracy, valuation, and allocation.\n- Is it in the right period? Cutoff.\n- Is it in the right account? Classification.\n\nThe roof passes the first four: it happened, it was recorded, the $90,000 matches the invoice, and November is the right month. It fails only the last. \"Repairs\" is the wrong home for a cost that adds ten years of life.\n\nThe trap is occurrence. \"Repairs that are really a capital asset\" can sound like a fake repair, but the roof is real. Wrong account, not wrong event.",
-      "followups": [
-        "Is a misclassified capital expenditure usually an overstatement of expense?",
-        "Which assertions matter most for accounts payable?",
-        "How does this differ from the search for unrecorded liabilities?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00690.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The best proof that a receivable could be collected is that it was.\n\n| Ask | Best evidence |\n|---|---|\n| Does Grizzly owe it? | A confirmation |\n| Will Grizzly pay it? | Cash received after year-end |\n\nThe trap is the positive confirmation. It is one of the strongest procedures for receivables, so it feels like the safe choice, but a customer can sign \"yes, we owe $80,000\" and still never pay. Existence and collectibility are different questions, and only cash answers the second one.",
-      "followups": [
-        "What does the aging schedule contribute to the allowance?",
-        "What if Grizzly paid only half after year-end?",
-        "Which assertion does vouching a sales invoice support?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00168.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A foreign key asks \"Are you in the phone book?\" and never \"Are you still in business?\" A retired vendor is still in the phone book, its row in Vendors, so the order goes through.\n\nKeep the two retirement tools apart:\n\n- **`RESTRICT`** stops the vendor from being deleted. It acts only on deletes.\n- **InactiveDate** marks the vendor retired. It acts only when something reads it.\n\nWith nothing reading InactiveDate, the mark is just a date in a field. The trap is assuming that \"deactivated\" means \"blocked.\" It means \"kept, and labeled,\" until an application rule or a trigger turns the label into a control.",
-      "followups": [
-        "What should an auditor do if a trigger exists?",
-        "Why is a dormant vendor a fraud risk?",
-        "Does a deactivated vendor's history still join to it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

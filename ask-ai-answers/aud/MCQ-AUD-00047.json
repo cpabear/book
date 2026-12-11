@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00047.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Contrary evidence gets a paper trail, even when it loses the argument.\n\nThink of the file as telling the whole story, not just the ending. \"Inventory is fine\" is the ending. The email and how the team dealt with it are part of the story, and a reviewer needs both to trust the ending.\n\nThe trap is the word \"resolved.\" It makes doing nothing, or even deleting the email, sound tidy. But the requirement is triggered by finding the inconsistency, not by whether it changes the conclusion.",
-      "followups": [
-        "Why is deleting resolved evidence from the file a problem?",
-        "Does rolling forward last year's workpapers count as a shortcut?",
-        "Is this requirement part of skepticism or judgment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

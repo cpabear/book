@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01448.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **does it change what the customer pays?**\n\n| Item | Changes the price? | Type |\n|---|---|---|\n| Sales returns and allowances | Yes | Contra-revenue |\n| Sales discounts | Yes | Contra-revenue |\n| Freight-out, sales commissions | No, a cost of selling | Expense |\n| Allowance for credit losses | No, a collection risk | Contra-asset |\n\nContra-revenue accounts sit between gross sales and net sales. Polar's early-payment discount lowers the price of the gear, so it is contra-revenue; the other three are costs of selling or a risk of not collecting.",
-      "followups": [
-        "What normal balance does a contra-revenue account have?",
-        "How are sales discounts closed at year-end?",
-        "What other contra accounts does the chapter cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

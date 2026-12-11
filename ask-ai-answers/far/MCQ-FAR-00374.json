@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00374.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"Family guarantees are disclosed only; outsiders' guarantees are recorded.\"\n\n| Who is guaranteed | Record a liability at fair value? |\n|---|---|\n| Unrelated party | Yes, even if default is remote |\n| Parent, subsidiary, or company under common control | No, disclose only |\n\nWarranties are guarantees too, but they sit outside this table and follow the warranty rules.\n\nThe trap is the word \"remote.\" For a loss contingency, remote means no entry. For a guarantee of an outsider's debt, remote still means a liability, because the obligation to stand ready exists no matter how unlikely payment is.",
-      "followups": [
-        "Is the remote guarantee disclosed as well as recorded?",
-        "What is the maximum potential amount of future payments?",
-        "How do warranty accruals differ from guarantee liabilities?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

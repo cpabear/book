@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00326.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two keys open the liability door: **declared** and **cash** (or another asset). An item needs both.\n\n| Item | Declared? | Paid in assets? | Liability? |\n|---|---|---|---|\n| Cash dividend declared | Yes | Yes | Yes |\n| Stock dividend declared | Yes | No, shares | No |\n| Dividends in arrears | No | Yes, once declared | No |\n\nThe trap is that two wrong choices each hold one key. The stock dividend is declared, but it is paid in Bear's own shares, so it stays in equity. The dividends in arrears would be paid in cash, but no one has declared them. The storm losses hold neither: no storm, no obligation.",
-      "followups": [
-        "What if the cash dividend were declared on January 2?",
-        "How are dividends in arrears shown in the statements?",
-        "Why doesn't a stock dividend transfer an economic benefit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

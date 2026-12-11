@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00189.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Grease speeds the wheels; it never steers them.\"\n\nA facilitating payment is grease: it makes a routine action, which the official must take anyway, happen sooner. Once a payment steers the result, by lowering a duty, winning a contract, or tilting an evaluation, it is a bribe.\n\nSo ask one question of every payment: \"Does it change when, or does it change what?\" Only \"when\" is allowed.\n\nThe trap is size. The $40 payment is small, but that is not why it is permitted, and a small payment that steers a decision is still a bribe. The test is purpose, not price.",
-      "followups": [
-        "Is a $40 payment to approve a contract allowed?",
-        "Does the FCPA reach offers that are never paid?",
-        "What if Panda paid the grease through a local agent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00305.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the chapter's **WRaP** mnemonic for disallowed losses: **W**ash sales, **R**elated parties, and **P**ersonal-use property. Three of Marcus's four sales are wrapped up:\n\n- Sister and 60% corporation: **R**elated parties\n- Shares bought back within 30 days: **W**ash sale\n\nFor the family list, picture Marcus's family tree as a straight line up (parents, grandparents) and down (children, grandchildren), plus his siblings and his spouse. Anyone who reaches him only through his spouse, such as a brother-in-law, is off the tree, and so are the side branches: aunts, uncles, nieces, nephews, and cousins.\n\nThe trap is the word \"brother.\" His own sister is related; his wife's brother is not.",
-      "followups": [
-        "Which losses does the WRaP mnemonic cover?",
-        "Is a sale to Marcus's grandson a related-party sale?",
-        "Is a loss on selling a personal car deductible?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

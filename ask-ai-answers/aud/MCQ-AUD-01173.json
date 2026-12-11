@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01173.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Say it; explaining it is optional.\n\n| Item in the compilation report | Required? |\n|---|---|\n| \"We are not independent with respect to Panda Industries.\" | Yes |\n| The reasons | No, but if any are given, all must be |\n| A title | No |\n| A description of procedures | No |\n\nThe trap is the reasons choice. \"Describe all the reasons\" is a real rule, so it sounds right, but it switches on only when the accountant chooses to explain. The disclosure itself is what the report must contain.",
-      "followups": [
-        "Which engagements can a firm perform without independence?",
-        "Does the compilation report ever need a title?",
-        "What changes if the statements also omit the notes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

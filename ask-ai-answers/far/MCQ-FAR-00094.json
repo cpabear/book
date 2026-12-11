@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00094.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whether the lender can demand payment now.\n\n| Debt | Can the lender demand payment now? | Classification |\n|---|---|---|\n| Note due on demand | Yes, at any time | Current |\n| Subjective acceleration clause | Only if it judges that the borrower has deteriorated | Noncurrent, unless acceleration is likely |\n\nA memory aid: \"on demand\" means now; \"subjective\" means maybe someday. A subjective clause makes debt current only when the borrower's troubles, such as recurring losses or liquidity problems, make acceleration likely.\n\nThe question sets a trap on each note. First Bank's patience and Kodiak's plan to repay in Year 5 tempt you to call the demand note noncurrent, and the alarming-sounding clause tempts you to call the Second Bank note current. A strong borrower with a lender that has never used such a clause keeps that note noncurrent.",
-      "followups": [
-        "How does the demand note affect Kodiak's working capital?",
-        "What if the demand note had a stated Year 5 due date?",
-        "How does a waiver keep callable debt noncurrent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

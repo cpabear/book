@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00462.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Escalation goes up; exploitation goes across.\n\n- **Escalation of privileges** is climbing the ladder inside a system: ordinary account to administrator.\n- **Network exploitation** is walking down the hall to other systems: workstation to payroll server.\n\nWalls in the hallway, which is what network segments are, stop the walk.\n\nThe trap is mixing the two, because both follow gaining access. Ask which way the attacker moved. Using a captured password to reach a different server is movement across, not up.",
-      "followups": [
-        "What comes after network exploitation in the stages?",
-        "Can segmentation also protect IoT devices?",
-        "How did phishing give the attacker the first foothold?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

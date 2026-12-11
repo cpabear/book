@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01226.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count it as **two opinions, two descriptions, one list**:\n\n- **Two opinions:** the financial statements (with the SEFA in relation to them) and compliance for each major program.\n- **Two descriptions:** the GAGAS report on internal control and compliance, and the report on internal control over compliance. Both describe scope and findings, with no opinion.\n- **One list:** the schedule of findings and questioned costs, which presents results, not an opinion.\n\nThe trap is the report on internal control over compliance. It sits right beside the compliance opinion, often in the same combined report, and the auditor is required to test those controls. But tested is not the same as opined on.",
-      "followups": [
-        "Can a major program receive a disclaimer of opinion?",
-        "Why does the GAGAS report give no opinion?",
-        "Is the internal control report combined with the compliance report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

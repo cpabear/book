@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00835.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The auditor's response to a short evaluation: ask, don't fix, don't punish yet.\n\n- **Ask:** request that management extend its evaluation to the full period.\n- **Don't fix:** the auditor never prepares management's evaluation itself.\n- **Don't punish yet:** the report comes into it only if management refuses.\n\nTo find the full period for a nonissuer, start from the date the statements are available to be issued, March 15, Year 2, and add a year: March 15, Year 3.\n\nThe trap is the December 31, Year 2, period, which looks like a tidy \"one year.\" It is one year from the wrong starting point, the balance sheet date, which is the issuer auditor's measure.",
-      "followups": [
-        "What opinion follows if management won't extend it?",
-        "Does an issuer's management use the same period?",
-        "Why do managements often stop at year-end plus one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

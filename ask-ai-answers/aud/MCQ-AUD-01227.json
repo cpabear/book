@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01227.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Measure the splash against the pond it lands in.** $60,000 barely ripples the county's $3,000,000 financial statement materiality, but in a $500,000 program it is a big splash. Compliance materiality is set for each major program, never for the entity as a whole.\n\nThen pick the opinion as for any audit report: material but not pervasive noncompliance gives a **qualified** opinion; material and pervasive noncompliance gives an **adverse** one.\n\nTwo traps sit in the choices: judging $60,000 against the financial statements, and letting one program's problem spill into the other four. Each major program gets its own opinion.",
-      "followups": [
-        "When would a program get a disclaimer instead?",
-        "Does the financial statement opinion change at all?",
-        "Is the $60,000 reported as questioned costs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

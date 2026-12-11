@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00167.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A referential action is a request, and the field's constraints can say no.\n\n`ON DELETE SET NULL` asks, \"May I blank these invoices' CustomerID?\" `NOT NULL` answers, \"No.\" When any part of a delete is refused, the whole delete is refused, so the customer stays.\n\nThe trap is answering from the action alone. \"The invoices keep no CustomerID\" describes `SET NULL` perfectly, but only on a field that allows NULL. Read the whole declaration, constraint and action together, and ask whether the change the action makes would pass the field's own rules.",
-      "followups": [
-        "What would CASCADE have done to the three invoices?",
-        "How does RESTRICT differ from this outcome?",
-        "Which referential action suits invoice lines?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

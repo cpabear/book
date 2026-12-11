@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01307.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"restate the books, not the checks.\"\n\n| Effect | Example | Where it goes |\n|---|---|---|\n| Direct | Inventory, cost of goods sold, related taxes | Restated prior periods and opening retained earnings |\n| Indirect | Profit sharing or royalties based on reported income | Period of change only |\n\nDirect effects are pure accounting, so they can be recomputed for any year. Indirect effects are payments figured from the income reported at the time, so they are not rewritten. Grizzly's extra $3,000 profit share is an indirect effect, so it lands in Year 3, the year of the change.",
-      "followups": [
-        "What are the direct effects of Grizzly's change?",
-        "Why is the $3,000 not a prior period adjustment?",
-        "How is restated Year 2 cost of goods sold computed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

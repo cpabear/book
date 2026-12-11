@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00505.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each pair: **does the seller change the main item, or just add to it?**\n\n| The add-on... | Result |\n|---|---|\n| Leaves the main item as it was (routine installation, standard support, a course) | Separate obligations |\n| Reshapes it, weaves items into one output, or makes each depend on the other | One combined obligation |\n\nFor the three combining conditions, remember **\"three C's that combine\"**: **c**ustomization, a **c**ombined output from an integration service, and **c**odependence (high interdependence).\n\nThe trap is the \"other vendors could do it\" fact. An implementation others could perform passes the first test, which makes it tempting to call it distinct. The second test, separately identifiable, is the one that decides.",
-      "followups": [
-        "Which test does routine installation pass?",
-        "How many obligations would customized software plus support have?",
-        "Does selling an item separately prove it is distinct?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

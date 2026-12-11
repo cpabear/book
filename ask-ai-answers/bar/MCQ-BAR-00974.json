@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00974.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "MD&A's clock stops when the statements are issued, not when the fiscal year ends.\n\nSort any event by when it happened and what it touches:\n\n| Event | Where it goes in MD&A |\n|---|---|\n| Changed this year's results | Detailed analyses: explain why |\n| Known by issuance, will change future results | Final section: describe what is known |\n| Guessed at from assumptions | Nowhere: that is a forecast |\n\nThe question sets two traps. The date tempts you to omit the closing because it came after year-end. The other is the urge to put a number on it: MD&A can state known facts, such as the share of Year 2 property taxes the plant paid, but not a projected revenue loss.",
-      "followups": [
-        "What other items belong in the final section?",
-        "Where does a credit rating downgrade go in MD&A?",
-        "Why can't MD&A include a revenue forecast?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

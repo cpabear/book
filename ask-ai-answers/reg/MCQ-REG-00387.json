@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00387.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two gates, and passing either one means a return:\n\n| Gate | Test | Cal |\n|---|---|---|\n| Income tax gate | Gross income vs. the standard deduction for the filing status | $900 vs. $16,100: not passed |\n| Self-employment gate | Net earnings from self-employment vs. $400 | $831: passed |\n\nThink \"four hundred for the self-employed\": a small side business can require a return that a much larger paycheck would not.\n\nThe trap in this question is the bigger numbers. Avi, Bea, and Dee all have far more money than Cal, but wages and interest below the threshold, and a gift that never counts, do not reach the income tax gate. Cal's small profit reaches the other one.",
-      "followups": [
-        "Would $400 of wages require a return too?",
-        "Which items are excluded from gross income?",
-        "Must a married filing separately taxpayer with $100 file?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

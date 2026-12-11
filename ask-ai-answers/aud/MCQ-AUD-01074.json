@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01074.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Next year's cash proves last year's receivables.\n\nA receivable is a promise of cash. If the January 1 balances were real and collectible, the cash shows up during Year 2, and tracing it back is evidence about the opening balance.\n\nMatch the evidence to the date:\n\n- **January 1, Year 2, balance:** subsequent collections during Year 2.\n- **December 31, Year 2, balance:** year-end confirmations.\n\nThe confirmation choice is a real procedure aimed at the wrong date. And the compilation report, which carries no assurance, cannot stand in for evidence.",
-      "followups": [
-        "Do subsequent collections also test valuation?",
-        "What other opening balances need evidence?",
-        "Why can't the compilation report provide evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

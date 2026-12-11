@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00457.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask the actor one question: what do you want?\n\n- \"Change your policy\": **hacktivist**.\n- \"Pay us\": **organized crime**.\n- \"Serve our government\": **nation-state**.\n\nThen ask what happened to the data. Flooded but untouched: **DDoS**. Encrypted for ransom: **ransomware**.\n\nThe trap is the rented botnet. It ties the attack to a criminal service, but renting a tool does not change the renter's motive. The group wanted the mine stopped, not money.",
-      "followups": [
-        "What motivates competitors as threat actors?",
-        "How does ransomware differ from DDoS in its target?",
-        "What makes a botnet useful for DDoS attacks?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

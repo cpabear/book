@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00711.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Closed sequence, closed list. When every tag number from the count is accounted for, the final listing cannot gain or lose a tag without it showing:\n\n- **A dropped tag** means counted goods left out of the listing, understating it.\n- **An added tag** means goods that were never counted, overstating it.\n\nThat is why unused and voided tags are accounted for too: an unused tag is the easiest one to fill in after the count.\n\nThe trap is pinning the tag check on count-day work. Observing the teams and segregating goods held for others happen during the count, and pricing is tested on the listing with unit costs. The sequence check proves only that the listing is the count, whole and unpadded.",
-      "followups": [
-        "Which assertions does the tag check support?",
-        "How does tracing test counts add to the tag check?",
-        "Why does the auditor note damaged goods during the count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

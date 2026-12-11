@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01034.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tell the committee while the news can still change something.\n\n- **Difficulties and other significant findings:** during the audit, on a timely basis.\n- **Significant deficiencies and material weaknesses (nonissuer):** in writing, up to 60 days after the report release date.\n\nThe trap is the 60-day rule. It is the one hard deadline candidates remember, so they apply it to everything. It belongs only to internal control deficiencies.",
-      "followups": [
-        "Does the 60-day rule apply to issuers too?",
-        "What might the committee do about the delays?",
-        "Could an issuer's auditor wait until the report date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

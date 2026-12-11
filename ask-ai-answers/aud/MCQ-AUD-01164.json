@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01164.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Assurance follows the work.** The schedule gets exactly the assurance its procedures earned, and never more than the statements beside it:\n\n- Went through the review procedures: limited assurance, \"not aware of any material modifications.\"\n- Skipped them: no assurance, \"not audited or reviewed.\"\n- Part of a compilation: no assurance.\n- An opinion: never, in any SSARS engagement.\n\nThe trap is \"We have not audited or reviewed it,\" which sounds properly modest. But Kodiak's schedule went through the review procedures just as the statements did, so that wording would understate the work and the assurance.",
-      "followups": [
-        "Where does the accountant put this statement?",
-        "Does the paragraph mention management's responsibility?",
-        "Could the schedule get more assurance than the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

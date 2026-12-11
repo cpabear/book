@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01090.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order:\n\n1. **Did someone outside the government, or a constitution or enabling legislation, require it?** If yes, restricted.\n2. **Did the council act formally, and is the trigger rare?** Both must be yes for committed.\n\nIf either answer in the second question is no, the amount drops straight to **unassigned**. There is no stop at assigned for a stabilization amount.\n\nA quick test for \"rare\": could the trigger happen in any ordinary year? A budget that does not balance could, so it is routine. A governor's disaster declaration should not, so it can support a commitment.\n\nThe trap in this question is the ordinance. Formal action makes committed look automatic, but a routine trigger such as a revenue shortfall sinks it.",
-      "followups": [
-        "Is a reserve for a declared emergency committed?",
-        "What if the council only informally set the money aside?",
-        "Where is the $1,000,000 described in the financial statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

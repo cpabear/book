@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00934.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: reinstate, then collect.\n\n| Step | Entry | Polar recorded it? |\n|---|---|---|\n| 1. Reinstate | Debit receivables, credit allowance | No |\n| 2. Collect | Debit cash, credit receivables | Yes |\n\nSkip step 1 and the chain runs: receivables understated, the allowance short before adjustment, and the year-end adjustment overstates expense to fill the gap.\n\nThe trap is \"no effect.\" Cash is right, so the error looks harmless, but the credit landed in receivables instead of the allowance. A credit balance in a customer's account is the giveaway.",
-      "followups": [
-        "What if Polar had skipped the collection entry instead?",
-        "Would the subledger reconciliation reveal this error?",
-        "Where do recoveries go in the receivables rollforward?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

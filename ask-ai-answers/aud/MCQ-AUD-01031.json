@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01031.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Don't tip off the subject. Before discussing a matter with management first, ask: is management itself the subject? If the matter questions management's competence or integrity, it goes straight to those charged with governance.\n\nRoutine items, such as adjustments, delays, and fieldwork timing, are about the work, so management's input helps. The CFO's reserve is about the CFO.\n\nThe trap is the habit stated in the stem: \"as a rule,\" the partner talks to management first. The question asks for the exception.",
-      "followups": [
-        "Is fraud by any employee reported to the committee?",
-        "Which matters are best discussed with management first?",
-        "Would the answer differ if Bear had no audit committee?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

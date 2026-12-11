@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00254.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a light switch for each assertion. An assertion switches on as \"relevant\" when a material misstatement in it is reasonably possible, and one switch on lights up the whole account as significant.\n\nA remote possibility does not flip the switch, however material the account is.\n\nThe trap is the word \"significant.\" A significant account needs only one relevant assertion; a significant risk needs inherent risk close to the upper end of the spectrum. \"Valuation is relevant only if the risk is also assessed as significant\" mixes the two up.",
-      "followups": [
-        "Can an account be material but not significant?",
-        "What extra work does a significant risk bring?",
-        "Why doesn't materiality alone make an assertion relevant?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

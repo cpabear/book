@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01080.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Compare what is the same, the sum, or a split:\n\n- **Same:** an amount repeated from the statements, such as total revenue.\n- **Sum:** a summary of statement amounts, such as a financial highlights table.\n- **Split:** a breakdown that gives more detail, such as revenue by region.\n\nAnything else, such as customer counts, forecasts, and market rankings, has no counterpart to compare with. The auditor weighs it against its knowledge from the audit instead.\n\nThe trap is that two wrong choices talk about revenue and sales. Sounding financial is not enough: the item has to tie to an amount actually in the statements.",
-      "followups": [
-        "Does the auditor recompute percentages in the other information?",
-        "What if the regional table disagrees with the notes?",
-        "Does the auditor gather evidence for market share claims?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

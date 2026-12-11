@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00516.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A walkthrough is a photograph; a Type 2 conclusion needs the whole film.\n\nThe photo of March is sharp and correct: HR's notice, the IT ticket, access removed the same day. But a film of the year shows every month, and only a sample drawn from January through December lets the auditor see it.\n\nThe trap is how clean the March trace looks. A perfect single instance tempts you to conclude, but it shows only that the control is in place and how it works, not that it kept working all year.",
-      "followups": [
-        "What does the walkthrough prove if not operating effectiveness?",
-        "Why isn't management's representation enough on its own?",
-        "What evidence corroborates inquiry of the IT staff?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

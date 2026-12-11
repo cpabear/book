@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00152.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the benchmark to the question being asked:\n\n- \"Did we sell as many units as planned?\" Flexible budget against static budget.\n- \"Did we spend well for what we made?\" Actual against flexible budget.\n\nA memory aid: **flex before you judge**. Restate the budget for the volume the manager actually faced, so no one is blamed for the cost of extra sales or credited with the savings from lost ones.\n\nThe trap is the $41,000. It is a real number, the static budget variance, but $30,000 of it is simply the cost of 2,000 more units. The other trap is last year's cost per unit: history is not a standard, and it may build in last year's waste.",
-      "followups": [
-        "Do fixed costs change in a flexible budget?",
-        "What if volume had fallen below the static budget?",
-        "Can the static and flexible variances point opposite ways?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

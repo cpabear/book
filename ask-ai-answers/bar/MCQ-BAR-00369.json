@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00369.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask \"Who funds whom?\" in dollars, not days.\n\n| If | Then growth |\n|---|---|\n| Receivables + inventory exceed payables | Uses cash: the company funds the gap |\n| Payables exceed receivables + inventory | Releases cash: suppliers fund the gap |\n\nKodiak's $3,600,000 of payables dwarfs its $200,000 of receivables and $1,500,000 of inventory, so every 10% of growth adds more supplier credit than investment.\n\nTwo traps sit in this question. One assumes growth always uses cash, which reverses the direction. The other multiplies the -33-day cycle by one daily figure; convert receivables at sales per day and inventory and payables at cost per day, then net them.",
-      "followups": [
-        "How can a company move toward a negative cycle?",
-        "Why are receivables converted at sales per day here?",
-        "Why does a typical growing company need more financing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00716.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each receipt: did a donor lock this money into the long term?\n\n| Donor restriction | Classification |\n|---|---|\n| Long-term: endowment, or buying or building long-lived assets | Financing |\n| None, or a program or current operations | Operating |\n\nMemory aid: \"Endowments and buildings are capital, and capital is financing.\" It applies to gifts and to investment income alike.\n\nThe traps in this question: a restriction to a program, even next year's, is still operating; selling endowment investments is investing, because buying and selling investments is always investing; and only a donor's restriction counts, so a board designation never moves a receipt to financing.",
-      "followups": [
-        "Why are endowment gifts financing rather than investing?",
-        "How are donated securities sold right away classified?",
-        "Is a board-designated gift for construction operating?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

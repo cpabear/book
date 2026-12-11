@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00460.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions in order: **Who decides on redemption?** Then, **is the company an SEC registrant?**\n\n| Who decides | Classification |\n|---|---|\n| Nobody: redemption is required on a date | Liability; dividends are interest expense |\n| The holder | Temporary equity for an SEC registrant, equity otherwise; dividends reduce retained earnings |\n| The issuer | Equity |\n\nA memory aid: temporary equity is the mezzanine, a floor between liabilities and equity. It sits apart on the balance sheet, but it is still on the equity side of the building, so its dividends are dividends.\n\nThe trap here is splitting the two parts of the answer. Moving the stock out of permanent equity does not turn its dividends into interest expense.",
-      "followups": [
-        "Does a change in control count as outside the issuer's control?",
-        "How is mandatorily redeemable stock's dividend reported?",
-        "What happens when a holder exercises the right to redeem?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

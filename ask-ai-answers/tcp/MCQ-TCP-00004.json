@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00004.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a 3-month grace period. An ISO survives the end of employment for 3 months (1 year after leaving because of disability), and after that it is taxed as a nonqualified option.\n\nOnce it has turned, ask one question: when does a nonqualified option produce income? At exercise, every time.\n\n| Option at exercise | When the bargain element is income |\n|---|---|\n| Still an ISO | Not at exercise; AMT adjustment instead |\n| Nonqualified | Year of exercise, as compensation |\n\nThe trap here is the choice that taxes the bargain element at the sale. That timing belongs to a disqualifying ISO disposition, where the option was still an ISO at exercise and the shares were sold too soon. Reese's option lost ISO treatment before exercise, so the income comes at exercise.",
-      "followups": [
-        "How is a disqualifying ISO disposition different from this?",
-        "Why is there no AMT adjustment for Reese?",
-        "How does the $100,000 ISO limit work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

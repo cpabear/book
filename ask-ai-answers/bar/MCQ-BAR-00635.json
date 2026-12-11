@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00635.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each right: does it touch Monday-morning decisions, or once-in-a-lifetime ones?\n\n- **Monday-morning decisions** (the operating and capital budgets; hiring, firing, and paying managers) are participating rights. Substantive ones take control away from the majority owner.\n- **Once-in-a-lifetime decisions** (amending the charter, selling substantially all the assets, merging or liquidating, issuing or buying back shares) are protective rights. They leave control where it is.\n\nThe trap is that every choice starts with \"Approving,\" so all four sound like a veto. A veto over fundamental changes protects an investment; a veto over the budget runs the business.",
-      "followups": [
-        "Is a right to approve a liquidation protective?",
-        "Would the same right matter if the investor owned 10%?",
-        "Do these rights matter if Cub were a VIE?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

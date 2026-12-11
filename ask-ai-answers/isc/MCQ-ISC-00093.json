@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00093.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Each total guards one thing:\n\n- **Count** guards **how many** records arrived.\n- **Dollars** guard **how much** they are worth.\n- **Hash** guards **whose** they are.\n\nRead the totals in that order and stop at the first that disagrees. Here the count agrees (1,250), so no invoice was lost or doubled. The dollars disagree by $45,000, so amounts were altered. The hash agrees, so every invoice still belongs to the right vendor.\n\nThe trap is the extra fact: 40 invoices more than 90 days past due. It sounds like a problem, and it may be a collection problem, but no control total measures it and it says nothing about the conversion.",
-      "followups": [
-        "What does a hash total of customer numbers catch?",
-        "What should Panda reconcile besides the control totals?",
-        "Which total would reveal a duplicated invoice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

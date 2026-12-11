@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00251.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the rule as a trade: **no U.S. tax in, no foreign tax relief out.**\n\n| Dividend | U.S. tax on it | Relief for the foreign withholding tax |\n|---|---|---|\n| Qualifies for §245A | None (100% deduction) | None: no credit, no deduction |\n| Fails §245A | Fully taxed | Credit (or deduct, if the corporation elects) |\n\nThe credit only offsets U.S. tax on foreign income, so where §245A has already removed the U.S. tax, there is nothing for the foreign tax to relieve.\n\nThe trap is treating the withholding tax as an ordinary foreign income tax. It is one, but the dividend it is withheld from decides its fate. Check §245A first, and if the dividend qualifies, stop: the tax is just a cost of the dividend.",
-      "followups": [
-        "How does a VAT's treatment compare with this tax?",
-        "If the holding period failed, could Bear Co. credit the tax?",
-        "What does Bear Co. keep from the $500,000 dividend?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

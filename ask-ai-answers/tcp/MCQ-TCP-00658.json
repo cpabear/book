@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00658.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The clock starts at the fire, but the check sets the deadline.\n\n- **Start:** the day of the fire. Nothing bought before it counts.\n- **End:** find the year the insurance check paid more than basis, go to December 31 of that year, and add 2 years (3 for condemned business or investment real property).\n\nBear's check came in 2027, so the deadline is December 31, 2027, plus 2 years: December 31, 2029.\n\nThe trap is anchoring on the fire's year. Counting from 2026 gives December 31, 2028, a full year short.",
-      "followups": [
-        "What if the insurer had paid in December 2026?",
-        "What if the insurance had been less than basis?",
-        "Does a condemnation's deadline use the same starting year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

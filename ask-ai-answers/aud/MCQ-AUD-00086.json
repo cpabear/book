@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00086.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No internal auditors, no internal audit section.\n\nGAAS mean every relevant section, not every section. Relevance has two parts, and both must hold:\n\n1. The section is in effect.\n2. The circumstances it addresses exist.\n\nFail either, and the section simply drops out: nothing to comply with, nothing to document as a departure, nothing to mention in the report.\n\nThe trap is the missing word. \"GAAS requires compliance with every AU-C section\" sounds strict and correct, but the rule says every section relevant to the audit. The two \"yes, but only if\" choices are the same mistake in a gentler form: they assume an irrelevant section still needs some kind of explanation.",
-      "followups": [
-        "Does a departure apply only to relevant requirements?",
-        "What does \"in effect\" mean for an AU-C section?",
-        "What must the auditor obtain besides compliance with sections?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

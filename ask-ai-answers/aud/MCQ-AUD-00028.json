@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00028.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the exceptions as **four S's**:\n\n- **Standards:** complying with professional standards.\n- **Subpoenas:** a valid, enforceable subpoena or summons, or applicable laws and regulations.\n- **Second look:** a peer review or similar quality review.\n- **Societies:** inquiries by, or complaints to, the AICPA, a state society, or a board of accountancy.\n\nAnyone else, including a lender, needs the client's specific consent.\n\nThe trap is the bank's request. The bank works closely with Bear and has a business reason to ask, which makes the request feel official. It is not on the list.",
-      "followups": [
-        "Do these exceptions cover an outside AI tool?",
-        "What if the subpoena were not enforceable?",
-        "Does a peer reviewer need Bear's consent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

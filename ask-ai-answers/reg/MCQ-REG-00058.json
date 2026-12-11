@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00058.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture four documents, each with its trigger:\n\n- **The log** (amount, time, place, purpose, kept as you go): every travel, gift, and listed property item. Never an estimate.\n- **The receipt:** every night of lodging, and anything else of $75 or more.\n- **The charity's letter:** any gift of $250 or more.\n- **The appraisal:** a noncash gift over $5,000, in most cases.\n\nThen ask of each item which documents it triggers, and whether Taylor has all of them. The $60 taxi triggers only the log, and she has it. The $150 hotel triggers the log and a receipt, and she has only the log.\n\nThe trap is the hotel: the log looks complete, but a log alone never substantiates lodging, which needs a receipt at any amount.",
-      "followups": [
-        "Does a $50 hotel night need a receipt?",
-        "Does a $300 cash gift need the charity's letter?",
-        "Does the $75 receipt rule apply to business meals?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00960.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Ask when the cause happened, not when the news arrived.**\n\nAll four events happened between June 30 and October 20. What separates them is the date of the underlying condition:\n\n| Event | Cause before June 30? | Result |\n|---|---|---|\n| Court award for a May injury | Yes: the injury | Recognized: adjust the liability |\n| Bond sale, flood, aid cut | No: each began after June 30 | Nonrecognized: disclose if significant |\n\nThe trap is the August date on the court award. It looks like one more post-year-end event, but the award only measures a claim that already existed at year-end. The flood is the mirror image: a real loss, but to a bridge that was intact on June 30.",
-      "followups": [
-        "Which date is disclosed for subsequent events?",
-        "Does a nonrecognized event ever change the statements?",
-        "Would a government combination after year-end be recognized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

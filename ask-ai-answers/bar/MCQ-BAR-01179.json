@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01179.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the transaction. If you can point to a buyer and a seller, neither of them the government, the tax is derived. If the charge lands on someone simply for owning property or breaking a rule, it is imposed.\n\n| Charge | Lands on | Class |\n|---|---|---|\n| Sales tax | A sale between a retailer and a customer | Derived |\n| Traffic fine | The driver | Imposed |\n\nGrants are a separate family: government-mandated if the state requires the program, voluntary if the city applied.\n\nThe trap is the word \"imposed.\" Every tax, a sales tax included, is imposed by a government, so sorting by who sets the charge puts the sales tax in the wrong class. The test is what the charge falls on.",
-      "followups": [
-        "Is a hotel occupancy tax derived or imposed?",
-        "Are forfeitures of seized property imposed revenue?",
-        "When does each class become revenue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

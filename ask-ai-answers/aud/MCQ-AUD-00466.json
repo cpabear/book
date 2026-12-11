@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00466.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a game of telephone. If a message passed through someone else before it reached you, the only way to know it did not change is to ask the person who said it first.\n\n- **Testing within the company's records** (the subledger, the fair value math, a representation) is asking the last person in line again.\n- **Going back to the pricing service** is asking the original speaker.\n\nThe trap is the subledger choice. It feels like corroboration because two records agree, but both sit downstream of the same download.",
-      "followups": [
-        "Is a bank statement from the client the same kind of case?",
-        "Could the auditor test controls instead of the prices?",
-        "Why doesn't recomputing fair value test the prices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

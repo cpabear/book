@@ -5,4 +5,14 @@
 // the aid, so a reviewer can check it. Add a question here only with its
 // saved answer to the suggested question (ask-ai-answers/), which teaches
 // the aid.
-export const MEMORY_AIDS: Record<string, string> = {};
+export const MEMORY_AIDS: Record<string, string> = {
+  "MCQ-AUD-00542": "NOIR: the four levels of measurement in order, Nominal (labels), Ordinal (ranked categories), Interval (equal gaps, no true zero), and Ratio (equal gaps and a true zero)",
+  "MCQ-FAR-00068": "PUFI: the items of other comprehensive income are Pension adjustments, Unrealized gains and losses on AFS debt securities (and cash flow hedges), Foreign currency translation adjustments, and Instrument-specific credit risk; everything else goes to net income",
+  "MCQ-FAR-00081": "PUFI: the I is Instrument-specific credit risk, the part of the change in fair value of a liability under the fair value option caused by the entity's own credit risk, which goes to OCI (Pension adjustments, Unrealized AFS gains and losses, Foreign currency translation, Instrument-specific credit risk)",
+  "MCQ-FAR-00548": "OWNES: a lease is a finance lease if any one test is met: Ownership transfers, Written purchase option reasonably certain to be exercised, Net present value of payments at least substantially all (90%) of fair value, Economic life mostly used (75%), Specialized asset with no alternative use to the lessor",
+  "MCQ-FAR-00778": "GRaSPP, SE, CIPPOE: governmental funds (General, special Revenue, debt Service, capital Projects, Permanent) use the current financial resources focus and modified accrual; proprietary funds (internal Service, Enterprise) and fiduciary funds (Custodial, Investment trust, Private-purpose trust, Pension and Other Employee benefit trust) use the economic resources focus and accrual",
+  "MCQ-FAR-00887": "DEALER: Dividends, Expenses, and Assets carry debit balances; Liabilities, Equity, and Revenues carry credit balances (a contra account takes the opposite balance of the account it reduces)",
+  "MCQ-FAR-01037": "PUFI: the items of other comprehensive income are Pension adjustments, Unrealized gains and losses on AFS debt securities (and cash flow hedges), Foreign currency translation adjustments, and Instrument-specific credit risk; an entity with none of them, or a not-for-profit, need not report comprehensive income",
+  "MCQ-FAR-01281": "OWNES: a lease is a finance lease if any one test is met: Ownership transfers, Written purchase option reasonably certain to be exercised, Net present value of payments at least substantially all (90%) of fair value, Economic life mostly used (75%), Specialized asset with no alternative use to the lessor",
+  "MCQ-ISC-00452": "STRIDE: the six threat categories are Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, and Elevation of privilege",
+};

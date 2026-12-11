@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00523.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask: **could Panda grade the test itself?**\n\n| Who can tell the product passes | Revenue |\n|---|---|\n| The seller, before shipping (objective specifications) | On delivery: acceptance is a formality |\n| Only the customer, after use in its own environment | On acceptance |\n\nTwo more cases never transfer on delivery: a **trial**, which waits for acceptance or the end of the trial period, and a **consignment**, which waits for the dealer's resale.\n\nA short hook: if the seller holds the answer key, acceptance is a formality.\n\nThe trap is the word \"acceptance\" itself. None of the four machines had formal acceptance at year-end, which makes it tempting to defer them all. Only the machine whose passing Panda already knew from its own tests had transferred control.",
-      "followups": [
-        "How long does a trial machine stay in Panda's inventory?",
-        "What makes a dealer arrangement a consignment?",
-        "Does a right to payment help show control transferred?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

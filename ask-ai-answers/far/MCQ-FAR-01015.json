@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01015.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two anchors: **probable**, and **one year after issuance**.\n\n| Likelihood of being unable to pay | Result |\n|---|---|\n| Probable (likely to occur) | Substantial doubt exists |\n| Below probable, such as reasonably possible | No substantial doubt, however large the debts due |\n\nKodiak's inability to pay is only reasonably possible, so it does not reach probable. There is no substantial doubt, even though a $3,000,000 loan falls due within the one-year window.",
-      "followups": [
-        "What if management concluded an inability to pay was probable?",
-        "Must a plan be approved to alleviate substantial doubt?",
-        "How does going concern justify reporting assets at cost?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

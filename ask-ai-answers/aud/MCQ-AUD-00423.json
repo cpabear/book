@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00423.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Start from the shipments, end at the invoices.\n\nA one-line check for any completeness question: could the procedure ever select the missing item? If it starts from invoices, balances, or the ledger, the missing shipment is not there to select.\n\nThe confirmation is the tempting choice, a strong receivables procedure that feels comprehensive. It tests what was recorded, and customers rarely volunteer that they were billed too little.",
-      "followups": [
-        "Which procedure would test the occurrence of Bear Co.'s sales?",
-        "Why must the WMS data be tested first?",
-        "What did C5's lapse do to Bear Co.'s revenue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

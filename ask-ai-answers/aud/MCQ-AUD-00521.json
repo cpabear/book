@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00521.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**Find the cause, then fence it in.** If the cause draws a line around the affected items, count everything inside the fence rather than guessing from a sample.\n\nA quick contrast between the two ideas this question sets against each other:\n\n- **Anomaly:** \"It happened once and could not happen elsewhere.\" Needs a high degree of certainty, and is extremely rare.\n- **Systematic error:** \"It happened every time the condition applied.\" The opposite of an anomaly, and the reason to measure the whole affected group.\n\nThe trap is the small count. Four errors in a sample can feel like a fluke, but a setting applied to every sale since August 1 means every one of those sales carries the error.",
-      "followups": [
-        "Is an anomaly ever ignored entirely in the evaluation?",
-        "When does the auditor rely on projection alone?",
-        "What makes a misstatement systematic rather than isolated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

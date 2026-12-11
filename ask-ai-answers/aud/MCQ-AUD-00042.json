@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00042.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Confirmation bias has a two-handed signature: one hand lifts up the evidence that agrees, and the other waves away the evidence that does not. Here the senior highlights the 37 and explains away the 3.\n\nWatch for a belief formed early, then evidence sorted to fit it. That pattern is confirmation bias even when the auditor performed every planned procedure.\n\nThe trap is overconfidence, which also involves a confident senior. The difference is that overconfidence skips the work, while confirmation bias does the work and then discounts what it found.",
-      "followups": [
-        "Is calling exceptions \"timing\" ever acceptable without evidence?",
-        "How does a devil's advocate counter confirmation bias?",
-        "What does automation bias look like in practice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

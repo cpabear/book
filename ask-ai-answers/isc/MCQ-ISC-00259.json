@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00259.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a union as pasting one spreadsheet under another by column letter, not by header. Column A goes under column A, whatever the headers say.\n\n| | Column 1 | Column 2 |\n|---|---|---|\n| First query | InvoiceID | Amount |\n| Second query | Amount | InvoiceID |\n\nSo the archived amounts sit under the InvoiceID heading.\n\nThe trap is expecting an error. The database checks only how many columns there are and whether their types fit, and two numbers fit two numbers. A silent mix-up is worse than an error, because the Amount total now includes invoice numbers.",
-      "followups": [
-        "Would a text column under InvoiceID cause an error?",
-        "Why does the result keep the first query's names?",
-        "How can I spot this in a query review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

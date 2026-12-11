@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00019.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the facts to the governance question by its signal words:\n\n| Signal in the facts | Governance question |\n|---|---|\n| Price increase, outage, provider failure, hard to leave | Provider and concentration risk |\n| Where the data is stored, a law such as HIPAA or the GDPR | Data location and compliance |\n| A department signed up on its own | Unauthorized use (shadow IT) |\n| Reviewing SOC reports and service levels | Ongoing monitoring |\n\nBear's facts are a price increase and an 18-month exit: provider risk.\n\nThe trap is the stem's other details, U.S. data centers and a clean SOC 2 report. They touch the other questions' subjects only to show that those are not the problem.",
-      "followups": [
-        "What contract terms should a cloud agreement cover?",
-        "Does a clean SOC 2 report rule out provider risk?",
-        "How do proprietary services create vendor lock-in?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01105.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read, request, no report.\n\n- **Read:** the auditor reads the MD&A and the rest of the 10-Q against the reviewed statements.\n- **Request:** when the MD&A is wrong, it asks management to correct it.\n- **No report:** the review report covers only the interim statements and says nothing about the MD&A.\n\nThe trap is treating the MD&A as part of the review, either by reviewing it or by excepting it in the conclusion. The review report's conclusion speaks only to the interim financial information.",
-      "followups": [
-        "Is an exception ever about other information?",
-        "Does the auditor gather evidence about MD&A claims?",
-        "What if the interim statements were the ones that were wrong?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

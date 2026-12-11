@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00277.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each matter through two gates: is it Polar's act, and is it against a law?\n\n- **Polar's act** means the entity itself, or its board, managers, or employees acting for it. A customer's act, or an employee's private life, does not count.\n- **Against a law** means a law or regulation. GAAP is an accounting framework, so breaking it is a misstatement, not noncompliance.\n\nIntent is not a gate. Accidents count.\n\nThe trap is the word \"unintentional.\" It makes the clerk's late filing sound too innocent to be noncompliance, while the director's tax dodge sounds worse. But the director's act is personal and unrelated to Polar's business, and the clerk's mistake was made on Polar's behalf.",
-      "followups": [
-        "Does AS 2405 define illegal acts the same way?",
-        "Why is noncompliance harder to detect than other misstatements?",
-        "Could an employee's personal act ever count against Polar?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

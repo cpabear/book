@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00725.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No one can see a hole by looking at what is there.** Spotting what is missing takes a list made beforehand.\n\nPicture checking a packed suitcase. Staring at what is inside never reveals the forgotten passport; checking it against a packing list does. The vendor list, incident log, and change log are the service auditor's packing list for DC7, DC4, and DC9.\n\nThe trap is the idea of drafting the missing sections. The service auditor finds what is missing but never writes it in; it asks management to correct the description.",
-      "followups": [
-        "Why can't the service auditor write the missing sections?",
-        "Which criteria do the three logs support?",
-        "Does the draft's length change the procedure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

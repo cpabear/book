@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01002.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember \"a is for all, b is for big.\"\n\n- **404(a), all:** management of every public company reports on ICFR.\n- **404(b), big:** the auditor adds an opinion, but only for accelerated and large accelerated filers, and not while a company is an emerging growth company.\n\nThe trap is that the three wrong companies each sound like they should qualify: one trades on a national exchange, one is a newly public company, and one carries heavy bank debt. None of that matters. Ask two questions: is it an accelerated or large accelerated filer, and is it outside the emerging growth exemption? Only a yes to both brings in Section 404(b).",
-      "followups": [
-        "Does a non-accelerated filer's management still report on ICFR?",
-        "Who sets the rules for an auditor's ICFR opinion?",
-        "Can a private company get an opinion on its controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00010.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Self-review means the firm grades its own homework. If the audit team will test a number the firm's own people produced, that is the threat.\n\nFor valuations, the interpretation is an AND, not an OR. It takes both tests to impair independence:\n\n| Test | Panda's valuation |\n|---|---|\n| The result is material | Yes: a material intangible asset |\n| The work involves a significant degree of subjectivity | Yes: a business combination valuation |\n\nBoth are met, so independence is impaired and no safeguard can cure it. Fail either test, as an immaterial valuation or a routine pension actuarial valuation does, and the service can be provided if the general nonattest requirements are met.\n\nThe trap is the fee: fixed and paid, it rules out self-interest, which can make the valuation look harmless.",
-      "followups": [
-        "How does self-review differ from management participation?",
-        "Does preparing depreciation schedules create the same threat?",
-        "What threat comes from testifying for an audit client?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

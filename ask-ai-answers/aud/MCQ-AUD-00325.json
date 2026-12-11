@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00325.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A secret kept out of the books cannot be found in the books. Go to the other side of the deal.\n\n| Where the evidence comes from | Can it reveal a side agreement? |\n|---|---|\n| Bear's management, by inquiry | No, management may have made it |\n| Bear's documents, by vouching or recalculation | No, the agreement is kept out of them |\n| The distributors, by confirmation | Yes, they are party to it |\n\nThe trap is vouching. It is detailed and sounds thorough, but it only proves that the sale matches Bear's own paperwork, and the paperwork is exactly where the side agreement is missing.",
-      "followups": [
-        "Is inquiry of management ever enough for fraud risks?",
-        "What makes confirmations more persuasive than client documents?",
-        "Who besides customers might know about side agreements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

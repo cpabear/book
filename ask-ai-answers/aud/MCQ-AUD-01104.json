@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01104.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Mention it, include it.\n\n- The review itself is always required before the 10-Q is filed.\n- The report goes into the 10-Q only if the 10-Q mentions the review.\n\nThe trap is \"in every 10-Q,\" which collapses those two lines into one. \"Must be reviewed\" and \"must file the report\" sound like the same rule, but the first applies to every 10-Q, and the second turns on what Grizzly chooses to say.",
-      "followups": [
-        "Who performs the 10-Q review for an issuer?",
-        "Does the review cover the 10-Q's MD&A?",
-        "Are 10-Q statements condensed or complete?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

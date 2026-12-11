@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00535.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a car. The dashboard warning lights are ongoing monitoring: built into every drive, always on. The yearly inspection at a garage is a separate evaluation: periodic, done by someone outside the daily routine.\n\nAn annual penetration test by an outside firm is the yearly inspection. Both belong to CC4, monitoring.\n\nOne pairing worth keeping straight:\n\n- Penetration tests: CC4.1, separate evaluation.\n- Vulnerability scans: CC7.1, detecting vulnerabilities.\n\nThe trap is \"ongoing.\" The test happens every year, which sounds continuous, but recurring is not the same as built into daily operations.",
-      "followups": [
-        "What else does CC4 cover besides evaluations?",
-        "Why do vulnerability scans fall under CC7?",
-        "What does CC3 cover that CC4 does not?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

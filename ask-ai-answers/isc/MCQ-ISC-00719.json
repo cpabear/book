@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00719.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**DC2 is the promise; DC4 is the broken promise.**\n\n| | DC2 | DC4 |\n|---|---|---|\n| Asks | What did Polar promise? | When did Polar significantly fail to deliver? |\n| Polar's March outage | Nothing changes: 99.95% is still the promise | Disclose the outage and the 98.79% |\n\nA broken promise does not make the promise misstated. It makes the incident disclosure necessary.\n\nThe trap is reaching for DC2 because that is where the 99.95% appears. The number on the page is right; the news about March goes under DC4.",
-      "followups": [
-        "Does the outage also affect the opinions on the controls?",
-        "What details must a DC4 disclosure include?",
-        "Was the outage a security incident?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

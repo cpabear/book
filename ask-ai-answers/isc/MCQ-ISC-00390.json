@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00390.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A sentence for the five steps in order: **\"Some Good Cooks Always Improvise.\"**\n\n- **S**cope\n- **G**ather\n- **C**reate\n- **A**nalyze the gaps and plan\n- **I**mplement and update\n\nTo place a stem, find the last thing the person has finished. Panda's CISO has recorded both current practices and target outcomes, so \"Create\" is done and \"Analyze\" is next.\n\nThe trap is that the stem describes the first three steps in detail, which can make one of them look like the answer. Look for what is still missing: nobody has compared the two Profiles yet.",
-      "followups": [
-        "What is in a Target Profile?",
-        "Can scoping limit a Profile to a set of systems?",
-        "What tools record the action plan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

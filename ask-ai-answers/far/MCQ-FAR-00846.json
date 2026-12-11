@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00846.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep the two measures apart by their form:\n\n| Measure | Form | Same change to both sides |\n|---|---|---|\n| Working capital | Difference: CA - CL | No effect |\n| Current ratio | Quotient: CA ÷ CL | Moves the ratio |\n\nFor the direction, remember \"paying spreads, borrowing squeezes.\" Paying a current liability with cash pushes the ratio away from 1.0: above 1.0 it rises (1.50 to 1.625 here), and below 1.0 it falls. Borrowing short-term cash pulls the ratio toward 1.0.\n\nThe trap is \"No effect; no effect.\" Equal dollar changes cancel in a difference, never in a ratio.",
-      "followups": [
-        "Does buying inventory on credit move the current ratio?",
-        "What happens if the current ratio starts below 1.0?",
-        "Does the same rule work for the quick ratio?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

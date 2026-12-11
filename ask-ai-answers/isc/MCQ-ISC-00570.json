@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00570.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort these privacy criteria by **who is talking to whom**:\n\n- **P1 Notice:** the entity speaks first, telling people its practices.\n- **P5 Access:** people ask to see or correct their data.\n- **P6 Disclosure and notification:** the entity tells others, third parties or the people affected by a breach.\n- **P8 Monitoring and enforcement:** people complain, and the entity must answer.\n\nA complaint with no answer belongs to P8.\n\nThe trap is P1. A complaint form on the website sounds like part of the notice, but the problem here is not what Kingfisher told people. It is that 25 people spoke up and nobody replied.",
-      "followups": [
-        "Does P8 cover privacy inquiries as well as complaints?",
-        "What would make this finding an operating deviation?",
-        "Should the notice tell people how to complain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00169.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two dials, each set by one fact:\n\n- **Peer review type: what is the firm's highest level of service?** Any audit or examination means a system review. Nothing above reviews, compilations, or agreed-upon procedures means an engagement review.\n- **PCAOB frequency: how many issuers does it audit?** Over 100, every year. 100 or fewer, at least every three years.\n\nThe trap is the mixed practice. The firm's reviews and compilations pull toward an engagement review, and its PCAOB inspections tempt \"no peer review.\" Neither works: the highest level of service sets the type, and inspection comes on top of peer review.",
-      "followups": [
-        "Is an examination treated like an audit for peer review?",
-        "Does a compilation-only firm still need a peer review?",
-        "What else does the PCAOB require of registered firms?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

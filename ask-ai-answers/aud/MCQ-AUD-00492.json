@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00492.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A review has to pass two gates:\n\n1. **Did it run?** Evidence that the reviewer investigated what the procedure says to investigate.\n2. **Would it catch?** A threshold low enough, measured against materiality, that a material misstatement triggers a look.\n\nPolar's review clears the first gate and stops at the second. The question sets two traps on the way. The clean test results invite stopping at gate one. The 7.5% figure invites measuring the threshold against $40,000,000 of revenue. Always hold the threshold up to materiality, here $1,500,000, not to the account.",
-      "followups": [
-        "What happens after the auditor finds the review imprecise?",
-        "Does the report the CFO reviews need testing too?",
-        "Why isn't a sign-off on the report enough evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

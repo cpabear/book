@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00069.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The DOL widens the AICPA's lens three ways. Think of them as three \"alsos\":\n\n- **Also the past:** the period covered by the financial statements, not just the engagement.\n- **Also the sponsor:** not just the plan.\n- **Also bookkeeping:** maintaining the plan's records is out.\n\nUrsa's partner trips the first two at once: stock in the sponsor, during the year under audit.\n\nThe trap is the sale date. Selling before the engagement began feels like a clean break, and under the AICPA Code it might be. Under the DOL's look-back, it is too late, and the new auditor exception helps only with publicly traded stock.",
-      "followups": [
-        "Do the DOL rules reach every partner of the firm?",
-        "What if Ursa's stock were publicly traded?",
-        "Can the firm audit Ursa itself and its plan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

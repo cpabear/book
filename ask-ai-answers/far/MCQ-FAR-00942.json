@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00942.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask which column each error touches:\n\n| Touches | Errors |\n|---|---|\n| Cost only | Additions recorded in one record only |\n| Accumulated depreciation only | Depreciation and, at Grizzly, impairment |\n| Both, equally | Retiring a fully depreciated asset |\n\nA hook: zero book value, zero net effect. A fully depreciated asset's cost and accumulated depreciation cancel, so it can sit in one record and not the other without changing net book value.\n\nThe trap is treating equal net book values as proof that the records agree. Reconcile cost and accumulated depreciation separately, and an error like this shows up in both columns at once.",
-      "followups": [
-        "Which errors would change net book value instead?",
-        "What source document supports an asset retirement?",
-        "Does an unrecorded retirement affect depreciation expense?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

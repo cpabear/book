@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01037.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Same board alone is not enough; same board plus is.**\n\n| Same governing body, and... | Result |\n|---|---|\n| County management runs it, or a benefit or burden | Blended |\n| Its own managers, and no benefit or burden | Discretely presented |\n\nA memory aid: same faces on the board and same staff in the office means blended.\n\nThe trap is the pair of facts that usually point to discrete presentation: the authority serves the public and repays its own debt. Those facts only mean it fails two of the other blending criteria. One criterion is enough, and the same-board-plus-link test is met here.",
-      "followups": [
-        "What if the county also guaranteed the bonds?",
-        "Is a blended unit still a separate legal entity?",
-        "How many blending criteria must be met?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

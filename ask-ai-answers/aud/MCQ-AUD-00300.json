@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00300.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Place each component on a timeline around the risk:\n\n| When | Component | Question it asks |\n|---|---|---|\n| Before | Risk assessment | What could go wrong? |\n| During | Control activities | What stops or catches it? |\n| After | Monitoring | Are the controls still working? |\n\nPanda's meeting happens before the app launches and asks what could go wrong, so it is risk assessment.\n\nThe trap is the phrase \"whether the company's existing revenue controls will still work,\" which sounds like monitoring. But monitoring checks controls as they operate. Asking whether they will work after a change is Principle 9, assessing changes.",
-      "followups": [
-        "Is considering fraud part of risk assessment too?",
-        "What is an ongoing evaluation in monitoring?",
-        "Does the app's billing system belong to information and communication?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00476.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each ITGC area a one-word question:\n\n- **Access:** Who?\n- **Change management:** Changed?\n- **Operations:** Ran?\n- **Development:** New?\n\nAn interface that stops partway with no one checking fails \"Ran?\", so it is IT operations.\n\nThe trap is access controls, the area most people think of first. The stem says outright that access is limited, which is the clue to look past it. When the story is about a job that runs on a schedule and no one watches it finish, think operations.",
-      "followups": [
-        "Is a failed backup also an IT operations deficiency?",
-        "What would make this a change management problem?",
-        "Why don't access controls help with interface failures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

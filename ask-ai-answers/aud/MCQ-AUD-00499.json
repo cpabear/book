@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00499.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Catch the control in the act, and it acts only once.\n\nA year-end count's controls are like a fire drill held on one day: there is nothing to test in March or June, only the drill itself. So the test happens during the count.\n\nThe trap is the receiving and shipping controls in the stem. They run all year, which makes a quarterly sample or an interim test with a roll-forward sound right. Those methods fit controls that operate over a period, not one that exists only on December 31. Reading the count instructions beforehand is the other trap: it checks the design, not the drill.",
-      "followups": [
-        "Why isn't reading the count instructions a test of operation?",
-        "What would count as a deviation in the count controls?",
-        "Could the count test be combined with a test of details?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

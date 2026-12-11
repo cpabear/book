@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00938.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two hats, two vocabularies. Wearing its employer hat, Bear City's general fund spends: an **expenditure**. Wearing its trustee hat, the pension trust fund receives money that belongs to members: an **addition**.\n\n| Fund type | Inflow word | Outflow word |\n|---|---|---|\n| Governmental | Revenue | Expenditure |\n| Fiduciary | Addition | Deduction |\n\nThe trap is mixing hats within one answer. \"Revenue\" borrows the governmental word for the plan's side, and \"pension expense\" borrows the government-wide measure for the general fund's side. \"Transfer\" treats the payment as a shift between the city's own resources, but it pays the city's cost as employer.",
-      "followups": [
-        "What are a pension plan's typical deductions?",
-        "Where does pension expense appear for Bear City?",
-        "What basis does the general fund use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

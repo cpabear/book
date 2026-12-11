@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00579.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To find what is missing, ask a question with no answer printed on it.\n\n- **Blank request:** \"How much does Bear owe you?\" The supplier answers from its own books, so a missing liability surfaces.\n- **Every other form:** \"Do you agree with what Bear recorded?\" An unrecorded liability is not on the page, and silence or a quick signature hides it.\n\nThe trap is the list of recorded invoices. It works for customers with voucher systems, so it feels thorough here too, but it covers only the invoices Bear recorded, and completeness is about the ones it did not.",
-      "followups": [
-        "Do blank requests get more or fewer replies?",
-        "Is completeness the main risk for receivables too?",
-        "How does the auditor cover suppliers that never reply?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

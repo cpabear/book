@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00941.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four L's let negative requests stand alone:\n\n- **Low** risk, with controls tested and effective\n- **Lots** of small, similar balances\n- **Little** expected exception rate (very low)\n- **Listening** recipients, with no reason to think they will ignore the request\n\nMiss one and the approach fails. The trap is that the three \"good\" facts make the plan feel safe, so the 10% figure can slip by as a minor detail. It is not minor: 10% is far from a very low exception rate, and the \"Little\" condition fails.",
-      "followups": [
-        "What are the PCAOB's rules on negative requests?",
-        "What does the auditor do with each reported exception?",
-        "Why must all four conditions hold at once?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00182.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tasks travel down the team; responsibility stays put.\n\n| Person | What they do with the revenue work | Responsible for the evidence? |\n|---|---|---|\n| Senior | Designs and performs it | No |\n| Manager | Reviews it | No |\n| Engagement quality reviewer | Evaluates the significant judgments, from outside the team | No |\n| Engagement partner | Assigns it and stays involved throughout | Yes |\n\nThe trap is the engagement quality reviewer. Because the review comes last and looks at the biggest judgments, the reviewer can seem like the final authority. But the review is an objective check on the team, not a handoff of responsibility.",
-      "followups": [
-        "Does an issuer audit change who is responsible?",
-        "What happens if the reviewer disagrees with the partner?",
-        "Who makes sure the team has enough competence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

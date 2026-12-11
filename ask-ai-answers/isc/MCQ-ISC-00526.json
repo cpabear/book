@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00526.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "CC6 guards the data for its whole life at the entity, right up to the trash can.\n\nMost people picture access controls as the front door: passwords, badges, firewalls. But CC6 also covers the last day of a device's life. Until the data on a laptop or drive can no longer be read or recovered, its protection cannot end. That is CC6.5.\n\nThe traps pull two ways. CC5 sounds right because a disposal rule is a policy, but CC5 speaks in general terms and CC6 names disposal specifically. CC7 sounds right because leaked data feels like an incident, but CC7 is about detecting and responding, not protecting data at disposal.",
-      "followups": [
-        "Would shredding the drives satisfy CC6.5?",
-        "Which CC6 criterion covers laptops without anti-malware?",
-        "How does CC7 differ from CC6 in one sentence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

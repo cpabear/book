@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00098.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a two-part question like this one, settle each half with its own test:\n\n- **Which standards?** Ask what the subject is. Not historical financial statements, so the SSAEs.\n- **What report?** Ask who chose the procedures. The parties did, so the CPA reports procedures and findings, and the users judge.\n\nA hook: in agreed-upon procedures, the parties pick, the CPA performs, the parties conclude.\n\nThe trap is the word \"opinion.\" A royalty dispute seems to call for someone to say whether the calculation is right, and two choices offer that. But only an examination or an audit gives an opinion, and the parties asked for neither.",
-      "followups": [
-        "Is an agreed-upon procedures report limited assurance?",
-        "Could Grizzly instead request an examination of the royalties?",
-        "Which standards cover a review of financial statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

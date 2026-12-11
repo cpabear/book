@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00018.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Outsource the servers, never the accountability.** That one line is COSO's central message on cloud computing.\n\nTwo numbers keep COSO's frameworks apart:\n\n| COSO framework | Components | Principles | Used by the cloud guidance? |\n|---|---|---|---|\n| Enterprise risk management (2017) | 5 | 20 | Yes |\n| Internal control | 5 | 17 | No |\n\nThe trap is the first choice, which states the very misconception the guidance corrects: that when the provider runs a layer, the provider owns its risks. Polar's board and management stay accountable for the risks of Polar's cloud use, whatever layers the provider runs.",
-      "followups": [
-        "Which ERM component covers board oversight of cloud use?",
-        "What contract terms should Polar insist on?",
-        "What risks does a provider's failure create for Polar?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

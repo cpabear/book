@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00653.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four words: **Polar tells; customers report.**\n\n- **Tells** is Polar's job, done through its subscription agreement and support site. It is tested.\n- **Report** is the customers' job, a CUEC. It is listed in the description, not tested.\n\nA quick test for any control in a SOC description: whose people have to act for it to work? If the service organization's, it is in the examination. If the user entity's, it is a CUEC.\n\nThe trap is \"both.\" Since the two halves only work together, it feels as if both must be tested, but the examination covers Polar's system, not its customers' operations.",
-      "followups": [
-        "Do customers need a separate communication line too?",
-        "What if a customer never reports a compromised credential?",
-        "Which criterion covers the agreement's reporting procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

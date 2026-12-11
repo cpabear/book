@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01094.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A review stays inside the walls. Every core procedure uses something the entity already has or knows:\n\n- **Ask** management.\n- **Compare** the numbers with prior periods, budgets, and expected relationships.\n- **Read** the minutes.\n- **Agree** the information to the records.\n- **Obtain** written representations.\n\nA confirmation goes outside the walls to a customer, which makes it audit evidence.\n\nThe trap is the \"least likely\" wording. Three choices are things a review does, so you are hunting for the one that does not belong, not the one that sounds most useful.",
-      "followups": [
-        "Is observation of inventory ever part of a review?",
-        "Does the review use budgets in its analytics?",
-        "What topics do the inquiries of management cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

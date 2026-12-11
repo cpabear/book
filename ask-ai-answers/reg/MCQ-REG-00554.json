@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00554.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each adjustment: \"Does it ever come back?\"\n\n- **Exclusion items never come back.** The AMT refuses them every year: the standard deduction, state and local taxes, and private activity bond interest. The extra AMT is gone for good.\n- **Deferral items come back.** They only move income between years: the ISO bargain element (counted at exercise, then a smaller AMT gain at sale) and depreciation (smaller AMT deductions now, larger later). Because the income comes back, so does the AMT, as the minimum tax credit.\n\nThe trap is that all four choices raise AMTI in the year they arise, so they look alike. Sort them by what happens in later years, not this one.",
-      "followups": [
-        "Is mortgage interest an AMT adjustment at all?",
-        "Can the credit reduce tax below the tentative minimum tax?",
-        "Does the minimum tax credit ever expire?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

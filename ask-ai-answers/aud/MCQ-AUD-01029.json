@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01029.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A conversation needs two speakers. The auditor talks to the committee, and the committee has to talk back. When it will not, the auditor treats the silence as an evidence problem:\n\n- **What it affects:** the risk assessment, and whether sufficient appropriate evidence is available.\n- **Where it can lead:** a modified opinion for a scope limitation, or withdrawal.\n- **Where it cannot lead:** an adverse opinion, which is for misstated statements.\n\nThe trap is management's helpfulness. Prompt answers from management do not substitute for the body that oversees management.",
-      "followups": [
-        "Why can't management's answers replace the committee's?",
-        "What kinds of action can the auditor take?",
-        "Does management's cooperation lower the risk assessment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

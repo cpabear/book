@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01099.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the fund as \"receipts plus currency equals the fixed amount.\" At year-end, whatever is no longer currency must become expense, or the books are wrong twice.\n\n| | Replenished at year-end | Not replenished |\n|---|---|---|\n| Cash reported | Right: currency back to $500, bank down $360 | Overstated by $360 |\n| Year 2 expenses | Include $355 of receipts and the $5 shortage | Understated by $360 |\n\nContrast the imprest rule, \"no entry when the custodian pays a bill,\" with the year-end rule, \"replenish so expenses land in the right year.\" The first saves entries during the year; the second makes sure they are made before the year closes. Here both misstatements are $360 because the missing entry debits expenses and credits cash for the same amount.",
-      "followups": [
-        "How is a cash overage recorded at replenishment?",
-        "Does replenishing change the Petty Cash account balance?",
-        "What if Bear reduced the fund to $300 instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

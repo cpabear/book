@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00381.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Match the paper to the data.**\n\n- **PHI** handled for a covered entity: business associate agreement.\n- **A limited data set** given to a researcher: data use agreement.\n- **Personal data** processed for a GDPR controller: Article 28 contract.\n- **Card data** handled for a merchant: written agreement under Requirement 12.8.\n\nUrsa handles PHI and card data for Grizzly Health, so it needs the first and the last.\n\nThe trap is the Attestation of Compliance. **An AOC is a report card, not a contract.** It shows Ursa met PCI DSS when it was assessed, and Grizzly Health checks it each year, but the agreement in which Ursa accepts responsibility is a separate requirement.",
-      "followups": [
-        "How often must Grizzly Health check Ursa's compliance?",
-        "What is a limited data set?",
-        "Must Ursa acknowledge responsibility in writing under Requirement 12.9?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

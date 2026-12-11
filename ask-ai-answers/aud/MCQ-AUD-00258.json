@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00258.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of each factor: is it a why, a how, or an excuse?\n\n- **Why** (incentive or pressure): the bonus target, the failing industry\n- **How** (opportunity): the dominant executive with no effective board oversight\n- **Excuse** (attitude or rationalization): the running disputes with the auditor\n\nOnly a \"how\" is an opportunity.\n\nThe trap is the bonus. It is the most familiar fraud risk factor, so it feels like the answer to any fraud question. But a bonus explains why someone would commit fraud, not how they could get away with it.",
-      "followups": [
-        "Why can't controls eliminate pressure?",
-        "Is poor segregation of duties an opportunity factor?",
-        "What does a rationalization sound like in practice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

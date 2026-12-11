@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00105.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Borrow the predecessor's map, but walk the road yourself.\n\n- **The map (allowed):** use the predecessor's documentation to decide how much, when, and what kind of testing to do on opening balances.\n- **The walk (yours alone):** the procedures performed and the conclusions drawn.\n- **The postcard (not allowed):** no mention of the predecessor's work as a basis for the opinion.\n\nThe trap runs in both directions. Two choices give the predecessor too much weight, by sharing responsibility or citing its work in the report. One gives it too little, by forbidding the review to change the plan. The answer keeps the influence and the responsibility separate.",
-      "followups": [
-        "Can the successor do less testing because of the review?",
-        "Is the predecessor's file a substitute for evidence?",
-        "What can the predecessor's work on contingencies tell the successor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

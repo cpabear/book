@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00394.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask \"whose problem?\" Privacy risk is the people's problem first; the company's costs come second.\n\n| | Cybersecurity risk | Privacy risk |\n|---|---|---|\n| Starts from | A threat to the system or data | Data processing, even as designed |\n| Measured as | Likelihood and impact of a breach of confidentiality, integrity, or availability | Likelihood and impact of problems for individuals |\n\nThe trap is the stem's emphasis on strong, never-breached security. It invites the threat-and-weakness answer. But that is the cybersecurity definition, and the Privacy Framework's point is that privacy risk survives good security.",
-      "followups": [
-        "Can a secure app have high privacy risk?",
-        "What are data actions in the Privacy Framework?",
-        "Is a fine against Kodiak part of privacy risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

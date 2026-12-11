@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00164.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of management's plan as needing a **yes, yes, and a signature**:\n\n1. Yes, it is probable it will be carried out within the year.\n2. Yes, it is probable it will fix the problem.\n3. A signature: generally, it is approved before the statements are issued.\n\n| Plan passes all three | Plan fails any one |\n|---|---|\n| Disclose conditions and the plans that alleviated the doubt | Add a statement that substantial doubt exists |\n\nBoth columns stay on the going concern basis. The trap in this question is the word \"intends.\" Grizzly's warehouse sale has no board approval and no buyer, so it fails the test, and the notes must state that substantial doubt exists.",
-      "followups": [
-        "Do both outcomes describe management's plans?",
-        "Does substantial doubt require the liquidation basis?",
-        "Is board approval alone enough to alleviate the doubt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

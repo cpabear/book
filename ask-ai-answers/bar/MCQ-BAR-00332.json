@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00332.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Severity needs both dimensions, so treat it like a product, not a maximum. A \"high\" on one side is pulled down by a \"low\" on the other:\n\n- High and low = monitor, whichever side is high.\n- Medium and medium = monitor.\n- Medium and high = significant.\n- High and high = critical.\n\nThe trap is the flood. \"High impact\" sounds like the worst outcome, and a flood at the main plant is the most dramatic event on the list. But its low likelihood drops it to the same band as the supplier strike. Look for the risk that is at least medium on both dimensions and high on one: the recall.",
-      "followups": [
-        "Which comes first, assessing severity or prioritizing?",
-        "What criteria break ties between equally severe risks?",
-        "How are responses chosen once the heat map is done?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

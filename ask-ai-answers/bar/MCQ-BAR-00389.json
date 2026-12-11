@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00389.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the five Cs into the one about wanting to pay and the ones about being able to:\n\n- **Character** asks \"will they?\" It looks backward, at the payment record.\n- **Capacity** asks \"can they?\" It looks at the cash the business is producing now.\n- **Capital, collateral, and conditions** are the cushions and the weather: equity to fall back on, assets pledged as security, and the economy and industry around the customer.\n\nThe trap is a long, clean payment history. It feels like the strongest evidence in the stem, but it proves only character. When operating cash flow is negative and the customer borrows to make payroll, willingness cannot make up for missing cash, and capacity is the problem.",
-      "followups": [
-        "Which C does a weakening economy affect?",
-        "Would a big equity cushion offset negative cash flow?",
-        "What should Grizzly do about the limit request?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

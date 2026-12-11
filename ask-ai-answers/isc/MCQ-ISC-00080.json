@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00080.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two rules for a two-part objective question:\n\n1. **Grade each objective with its own evidence.** The RTO is graded by how long recovery takes; the RPO by how often data is copied.\n2. **Trust the test over the label.** \"Warm site\" predicts hours to days; a test that measured 24 hours is the fact.\n\n| Objective | Evidence | Panda | Result |\n|---|---|---|---|\n| RTO, 36 hours | Tested recovery time | 24 hours | Met |\n| RPO, 4 hours | Time between backups | 24 hours | Not met |\n\nThe trap is letting the warm site's reputation answer the RTO part, and letting the off-site copy of the backups answer the RPO part. Where backups go does not change how often they run.",
-      "followups": [
-        "What would a 30-minute RPO call for?",
-        "Does a warm site ever meet a short RTO?",
-        "How should Panda keep testing the warm site?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

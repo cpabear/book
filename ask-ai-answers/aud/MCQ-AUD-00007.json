@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00007.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rule first, framework second. The framework is a gap-filler: it only works where the rules leave a hole.\n\n| Situation | What decides it |\n|---|---|\n| A specific rule or interpretation addresses it | The rule. Safeguards cannot fix a prohibited relationship. |\n| No rule addresses it | The conceptual framework: threats, significance, safeguards |\n\nAnd for direct interests, size never matters: a direct interest held by a covered member or immediate family impairs at any amount.\n\nThe trap here is double. \"Immaterial\" invites the indirect-interest test, and \"second-partner review\" invites the framework. A spouse's directly owned shares are covered by a rule, so neither applies.",
-      "followups": [
-        "Does a brother's immaterial holding also impair independence?",
-        "Which financial interests are judged by materiality?",
-        "What are the four steps of the conceptual framework?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

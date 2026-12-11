@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00370.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the estimate as a recipe.\n\n- **The method is the recipe card:** the steps, such as \"multiply each category by its rate.\"\n- **The data are the ingredients from the pantry:** they are measured, not chosen, like balances and invoice dates.\n- **The assumptions are the cook's judgment calls:** \"season to taste.\" How much to adjust for a slowdown is a matter of taste, and taste can lean whichever way management prefers.\n\nA quick test: could two careful people disagree about it? If so, it is an assumption.\n\nThe trap is the invoice dates. They \"determine\" each balance's age, which sounds like a decision, but the system sorts by date with no judgment at all.",
-      "followups": [
-        "Which input does agreeing the aging to the ledger control?",
-        "Is the choice of spreadsheet model a judgment too?",
-        "Who should review management's assumptions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

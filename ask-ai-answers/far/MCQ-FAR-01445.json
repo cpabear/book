@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01445.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **a variance is a signpost, not a verdict.**\n\n| Label | What it means | What it does not mean |\n|---|---|---|\n| Favorable | Income higher than planned | Good management |\n| Unfavorable | Income lower than planned | Bad management |\n| Zero in total | Variances offset | Nothing happened |\n\nWhen the total is zero, look at the lines. Here Panda's $120,000 sales shortfall was offset by $120,000 of cost savings. The savings are favorable only in their effect on income; they may just reflect selling less, or cutting spending the business needed. Each line still needs a reason.",
-      "followups": [
-        "Is an unfavorable variance always bad news?",
-        "How does netting variances hide problems?",
-        "What does a favorable variance actually measure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

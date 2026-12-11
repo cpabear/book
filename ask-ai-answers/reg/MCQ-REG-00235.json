@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00235.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Identification happens when the goods get a name tag.\n\n- **Goods that already exist** have their name tag the moment the contract is made.\n- **Goods still to be made** get it when the seller ships, marks, or sets aside particular units for the buyer, whichever comes first.\n\nThe trap here is June 1. Finishing a production run feels like a milestone, but a pile of 2,000 racks for many customers has no one's name on it. Only when Kodiak tagged 500 for Bear did those racks become Bear's goods to insure.",
-      "followups": [
-        "Can Bear insure racks it does not yet own?",
-        "What if Kodiak had tagged racks but not set them aside?",
-        "When does risk of loss pass to Bear here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00501.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where the data went. Each BYOD response guards a different exit:\n\n- Data leaves because the **phone** is lost: encryption, passcode, remote wipe.\n- Data leaves because the **phone is old** and easy to break into: minimum operating system version.\n- Data leaves because an **app** carries it away: approved apps only.\n\nPolar's documents walked out through an app, so the answer is the app control.\n\nThe trap is encryption. It feels like the universal answer to \"protect the data,\" but it protects data sitting on the phone. Once an app has uploaded a copy to its maker's servers, the phone's encryption is beside the point.",
-      "followups": [
-        "Would remote wipe remove the uploaded documents?",
-        "Is the approved-apps rule part of the acceptable use policy?",
-        "How does containerization help with personal data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

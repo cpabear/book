@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00444.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two cashiers checking the same gift card at the same second. Both see $100 on it, both ring up a $100 sale, and only afterward does either write down the new balance. The card has paid twice.\n\nThat gap between **checking** and **acting** is the race. The fix is to close the gap: let only one cashier hold the card at a time (lock the record), or check and deduct in one move.\n\nThe trap is input validation. A race condition uses perfectly valid requests, like four ordinary $500 claims under the $1,000 limit, so there is nothing wrong with any single one. The problem only appears when they arrive together.",
-      "followups": [
-        "How much did Kodiak overpay in this case?",
-        "Does reconciliation prevent or detect race conditions?",
-        "How is a race condition different from a replay attack?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

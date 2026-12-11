@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00665.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read only the two book-date columns and ask one question: did the money arrive in the books before it left?\n\n- **In before year-end, out after:** counted twice, so cash is overstated. That is kiting.\n- **Out before year-end, in after:** counted nowhere, so cash is understated. A cutoff error, not kiting.\n\nA kite needs the cash to look present in two places on December 31, and only an early receipt with a late disbursement does that.\n\nThe trap is the clearing columns. Nearly every transfer near year-end shows some float between the books and the banks, as Transfer 1 does, and that alone is not a warning sign.",
-      "followups": [
-        "Is Transfer 2 still a problem the auditor raises?",
-        "How does lapping differ from kiting?",
-        "Why does kiting need two different banks?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

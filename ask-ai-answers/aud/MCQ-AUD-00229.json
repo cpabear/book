@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00229.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the hindsight test: \"If we had known this at planning, would we have picked a different number?\"\n\n- Pretax income far below the estimate after a division sale: yes, 5% of a much smaller figure. Revise.\n- The CFO wants a bigger number: no, users' needs have not changed.\n- Control deviations: no, they change how much testing is needed, not what users would consider material.\n- A small corrected misstatement: no, it is evaluated with the others, but the starting amount was right.\n\nThe trap is the control deviations. They feel like a reason to adjust \"materiality,\" but they move the risk assessment and the procedures. Materiality moves only when the facts behind the benchmark move.",
-      "followups": [
-        "Would a major acquisition also trigger a revision?",
-        "Can a revision ever raise materiality?",
-        "Which procedures change after materiality is lowered?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

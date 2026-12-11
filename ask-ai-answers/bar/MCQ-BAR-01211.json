@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01211.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions: does the government have a **say** in the program, or a **stake** in it?\n\n- **Say** is administrative involvement: choosing who qualifies, monitoring compliance, deciding how money is split.\n- **Stake** is direct financial involvement: paying a match, or being liable for disallowed costs.\n\nEither one makes the grant revenue and expenditures of a governmental fund. No say and no stake means the government is only a cash conduit, so the money goes through a custodial fund as additions and deductions.\n\nThe trap is that the money really does pass through the city's hands, which makes revenue and expenditures look natural. Here state law sets the shares and the city bears no liability, so it has neither a say nor a stake.",
-      "followups": [
-        "Which involvement counts as a say in the program?",
-        "What if the city monitored the districts' compliance?",
-        "Why are custodial fund amounts not called revenue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

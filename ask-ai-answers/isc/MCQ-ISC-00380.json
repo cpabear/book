@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00380.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three doorkeepers, three questions:\n\n- **8 asks who you are.** Unique ID, multi-factor authentication.\n- **7 asks why you are here.** Business need to know.\n- **9 asks how you got into the room.** Physical access.\n\nKodiak's warehouse staff pass the first doorkeeper easily. They fail the second: none of them has a reason to be on that server.\n\nThe trap is multi-factor authentication. It is the strongest-sounding control in the stem, so it is easy to think the access must be fine, or to pick Requirement 8 because the stem talks about user IDs. But a well-identified visitor with no business being there is still a Requirement 7 failure.",
-      "followups": [
-        "What does Requirement 10 add to access control?",
-        "Is access to the server room covered by Requirement 9?",
-        "What if one warehouse job did need the server?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

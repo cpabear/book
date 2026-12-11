@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01238.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **can Panda avoid paying?**\n\n- If not, because redemption is required on a date or a holder has already exercised the right, it is a **liability**.\n- If it can, because a holder only might redeem, it is **equity**: stockholders' equity for a company like Panda, temporary equity for an SEC registrant.\n\nThink of a put right as a closed door. The shares stay in equity until a holder walks through it. Here, holders of 4,000 shares walked through on December 20, so those shares are a liability; the 16,000 behind the closed door stay in stockholders' equity.",
-      "followups": [
-        "How is the SEC rule different for registrants?",
-        "What if Panda could call the shares instead?",
-        "When is redemption on a future event a liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

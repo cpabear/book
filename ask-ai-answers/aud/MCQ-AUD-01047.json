@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01047.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a control as a recipe and the person running it as the cook.\n\n- **Design:** the recipe is missing, or it could not produce the dish even if followed exactly. Kodiak has no credit memo approval at all, so there is no recipe.\n- **Operation:** the recipe is fine, but it was not followed, or the wrong person was in the kitchen. Kodiak's purchase order policy is sound; a clerk without authority signed in the manager's place.\n\nThe second deficiency is the one that misleads. \"Unauthorized approvals\" sounds like a flaw in the system, but nothing is wrong with the policy. Who performed it is an operating question.",
-      "followups": [
-        "Is lack of competence also an operating deficiency?",
-        "Does design or operation decide how severe it is?",
-        "What is a control that wouldn't work even if followed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

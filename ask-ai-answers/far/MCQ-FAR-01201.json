@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01201.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the framework as **two locks on the ledger, P and E.** Probable opens the first lock, estimable the second, and only both together put a loss in the books. Everything else goes to the notes or nowhere.\n\n| Suit | Probable? | Estimable? | Result |\n|---|---|---|---|\n| Range $80,000 to $200,000 | Yes | Yes, a range | Accrue $80,000 |\n| Best estimate $120,000 | No, reasonably possible | Yes | Disclose |\n| No estimate | Yes | No | Disclose |\n| Remote | No | Not needed | Nothing |\n\nThe trap is reading a range as no estimate. A range is estimable; it just points to the minimum when no amount is better.",
-      "followups": [
-        "What if the probable range had a best estimate?",
-        "Does the plaintiff's demand ever set the accrual?",
-        "What is disclosed for a remote guarantee?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

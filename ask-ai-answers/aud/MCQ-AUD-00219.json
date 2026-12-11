@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00219.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Materiality is set for the reasonable crowd, not the pickiest reader.\n\n| Whose view? | Sets materiality? |\n|---|---|\n| Users as a group: investors and lenders with reasonable knowledge of business, reading with reasonable diligence | Yes |\n| One user with an unusually specific need, such as a $5,000 limit on any expense | No |\n| The people who prepare or oversee the statements: management and the audit committee | No |\n\nThe trap is the loan officer. She really is a user, and her request sounds precise and urgent, so it is tempting to let her $5,000 line override the $150,000. But the definition asks what would influence a reasonable user, and one reader's personal rule is not that.",
-      "followups": [
-        "Why is 5% of pretax income a common starting point?",
-        "Does management have to approve the materiality amount?",
-        "Which other users belong to the group?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

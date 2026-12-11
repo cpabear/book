@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00735.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Corporate status is easy to enter and costly to leave.\n\n- **Going in** (a partnership or disregarded entity becomes a C or S corporation): treated as a contribution of assets for stock, generally tax free under §351.\n- **Coming out** (a corporation becomes a partnership or disregarded entity): treated as a complete liquidation, taxed to the corporation and its members.\n\nSo look for the choice where the LLC starts as a corporation. That is the only direction that triggers tax.\n\nThe trap is the Form 2553 choice. It looks like a new kind of change, but Form 2553 also elects corporate classification, so it is going in, and it is generally tax free.",
-      "followups": [
-        "Is an S corporation LLC electing partnership status taxed too?",
-        "Does the 60-month rule apply after going in?",
-        "What does the corporation do in a deemed liquidation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

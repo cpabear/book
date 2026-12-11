@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00740.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Before a backup control can rescue a criterion, it must clear three gates: **on paper, proven, prompt.**\n\n- **On paper:** it is in the description.\n- **Proven:** it was tested and operated effectively.\n- **Prompt:** it addresses the risk in time to meet the commitment.\n\nFail any one and it cannot carry the criterion. Bear's token collection is proven and prompt, but not on paper, so the opinion cannot lean on it.\n\nThe trap is the details that sound disqualifying but are not one of the three gates: HR performing the control, its being physical, and its timing on the last day. Check the gates, not the job title or the type of control.",
-      "followups": [
-        "What if the described backup control also had deviations?",
-        "Does the absence of harm show that CC6.2 was met?",
-        "How does a design deficiency differ from an operating deviation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

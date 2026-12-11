@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00579.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A fire drill, not a memo.\n\n- **Approval** says the plan carries authority.\n- **Distribution** says people have seen it.\n- **A tabletop exercise** shows they can do it.\n\nOnly the drill tests performance. The trap is the line that every team member has read the plan: it sounds like readiness, but reading a plan and carrying it out under pressure are different things. The other trap is waiting for a real incident to show what works, which turns the first test into the emergency itself.",
-      "followups": [
-        "What does a tabletop exercise reveal that reading cannot?",
-        "When must the plan be updated?",
-        "Does an exercise count as preparation under NIST?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

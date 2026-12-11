@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00417.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Find it before you fix it.** Identify-P is the finding step: what personal data do we process, where, how, and what could go wrong for the people it describes.\n\nA quick way to sort the five Functions is by verb:\n\n| Verb | Function |\n|---|---|\n| Understand the risks | Identify-P |\n| Set the rules | Govern-P |\n| Manage the data | Control-P |\n| Explain to people | Communicate-P |\n| Safeguard against breaches | Protect-P |\n\nThe trap is Communicate-P, planted by the notice in the stem. Mapping data actions is research, not communication.",
-      "followups": [
-        "Does Identify-P include assessing likelihood and impact?",
-        "Which Function gives employees a way to delete data?",
-        "How does the Privacy Framework mirror the CSF?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

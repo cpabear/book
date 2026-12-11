@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00797.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "SOC 1® serves audits that are already happening. Its readers are Bear Co., the companies whose payroll it processed during the period, and the auditors auditing those companies' financial statements. A company that has not signed yet has no payroll at Bear Co. and no audit relying on it, so it has no seat.\n\nSOC 2® is the one that opens the door to prospects, along with business partners and regulators.\n\nThe trap is the second choice, which looks complete and reasonable because it is the SOC 2® list. When a question pairs \"SOC 1®\" with \"prospective,\" the answer is that they don't go together.",
-      "followups": [
-        "Who else is on the SOC 2® specified parties list?",
-        "Which SOC report can be posted publicly?",
-        "Does the restriction change for a modified opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

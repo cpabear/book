@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00836.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the guaranteed payment as **a two-sided entry**: a deduction for the partnership on line 10, and income for the partner on line 4a. One side without the other is the error; both sides together are the design.\n\nCompare the draws, which look similar but are one-sided by nature: they are a distribution of profit already taxed, so they never appear as a deduction at all.\n\n| | Page 1 deduction | Schedule K |\n|---|---|---|\n| Guaranteed payment | Yes, line 10 | Yes, line 4a, as the partner's income |\n| Draws | No | Yes, line 19a, as a distribution |\n\nThe trap is reading \"on both page 1 and Schedule K\" as double counting.",
-      "followups": [
-        "Is bonus depreciation in ordinary income also note-only?",
-        "How does a guaranteed payment affect self-employment earnings?",
-        "What if the guaranteed payment were deducted but unreported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00017.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as a **clean break test**: the former employee's link to the firm must be fixed, small, and silent.\n\n- **Fixed:** the payment formula does not change during the payout.\n- **Small:** amounts owed are immaterial to the firm.\n- **Silent:** she takes no part in the firm's business and cannot influence it.\n\nProfit-based payments fail \"fixed,\" because her money would still rise and fall with the firm.\n\nThe trap is the one-year gap. A cooling-off period sounds like the obvious rule, but it comes from SEC rules for issuers. The AICPA Code sets no waiting period for a nonissuer.",
-      "followups": [
-        "Does the familiarity threat remain after a clean break?",
-        "What if the firm owed her a material capital balance?",
-        "Would a board seat at Honey trigger the same test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00992.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of the general fund and the debt service fund as two pockets of the same coat. Moving $600,000 from one pocket to the other is not spending it.\n\n| Report | Follows | The transfer is |\n|---|---|---|\n| Budgetary comparison schedule | The budget as adopted | Wherever the budget put it, here an expenditure |\n| GAAP fund statement | GAAP | An other financing use |\n\nMemory aid: \"The schedule obeys the budget; the statement obeys GAAP.\" For a transfer, GAAP always answers the same way: other financing sources (uses), below the excess of revenues over expenditures.\n\nThe trap here is the phrase \"debt service.\" The money will pay bondholders eventually, so a debt service expenditure sounds right, but that expenditure belongs to the debt service fund when it pays them, not to the general fund that sends the cash.",
-      "followups": [
-        "What makes an item unusual or infrequent under GASB 103?",
-        "Is a loan between funds also a financing use?",
-        "What is the receiving fund's side of a transfer called?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

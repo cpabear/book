@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00944.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: did the asset have book value left?\n\n| Asset scrapped, entry missing | Net PP&E | Net income |\n|---|---|---|\n| Fully depreciated (book value $0) | No effect | No effect |\n| Book value left ($6,000 here) | Overstated | Overstated |\n\nA hook: a missing loss makes income too high. Whatever book value stays in the ledger is the same amount of loss that never reached the income statement, so the two errors are always equal and in the same direction.\n\nThe trap is the forklift pattern from the chapter's exercise, where a fully depreciated asset had no net effect. That shortcut only works when book value is zero.",
-      "followups": [
-        "How would proceeds change the income effect?",
-        "What entry corrects the ledger at year-end?",
-        "Which other errors leave net book value unchanged?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

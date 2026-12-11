@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00723.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Scope follows the client's ledger, not the org chart.**\n\nManagement can call payroll taxes \"a separate service line,\" but the question is where the results land. Tax deposits and filings land in clients' payroll tax liabilities and expense, so the service is in scope, and it needs its own control objective.\n\nQuick test for any omitted service: would a user auditor need to know whether its controls worked to audit the client's financial statements? For payroll taxes, yes.\n\nThe trap is the SOC 2® choice. Moving a financial reporting service to a SOC 2® report sends it to a report built around the trust services categories, not financial reporting.",
-      "followups": [
-        "What happens if Panda refuses to add the objective?",
-        "Would a payroll advisory service also need an objective?",
-        "Does the tax service also need IT general control objectives?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

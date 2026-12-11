@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00271.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same misstatement, different mind. Ask \"did someone mean it?\" before anything else.\n\n- **Meant it, to fool the readers:** fraudulent financial reporting (the delayed loss, the omitted guarantee)\n- **Meant it, to take something:** misappropriation of assets (the clerk's vendor)\n- **Didn't mean it:** error (the misread contract)\n\nThe trap is the misread contract's subject. Premature revenue recognition is on the chapter's list of ways revenue is manipulated, so it sounds like fraud. But the list describes methods, and the same result reached by mistake is an error.",
-      "followups": [
-        "Can a large misstatement still be an error?",
-        "What makes the omitted guarantee fraudulent?",
-        "How does concealment affect the detection of fraud?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01492.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **fix it where it broke.**\n\n| Where the error is | Where the fix goes |\n|---|---|\n| General ledger | Ledger entry |\n| Subledger | Subledger only |\n| Vendor's records, or vendor not yet caught up | Nowhere in Grizzly's books |\n\nThe void broke in the ledger: the subledger recorded it and the ledger did not. So only the void gets a ledger entry. The misposted invoice broke in the subledger, and the check in the mail and the uncredited debit memo are the vendor's timing.\n\nA quick test: if the ledger already matches the source document, it needs no entry.",
-      "followups": [
-        "What if the void appeared only in the ledger?",
-        "How is a cutoff error different from a timing difference?",
-        "Should a debit memo ever be reversed to match a vendor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

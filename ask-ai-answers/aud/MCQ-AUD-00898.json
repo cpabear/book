@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00898.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A disclaimer takes back every claim of a finished audit. Three things change:\n\n1. The report says the auditor was \"engaged to audit\" the statements, not that it audited them.\n2. The statement that the evidence is sufficient and appropriate disappears.\n3. Key audit matters disappear, even when the auditor was engaged to report them.\n\nA way to picture it: the auditor cannot sign any sentence that says the work was done.\n\nThe trap is the KAM section. Grizzly asked for KAMs, so it seems they must appear. But describing individual matters would suggest the auditor obtained more evidence than it did, so a disclaimer leaves them out unless law or regulation requires them.",
-      "followups": [
-        "What changes in an adverse report's wording?",
-        "Does a qualified report still include KAMs?",
-        "Is a PCAOB disclaimer report built the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00046.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The map is old, but the road still gets there.\n\nWhen the process has moved on and still does the control's job, fix the map, not the road. That is out-of-date documentation.\n\nAsk two questions in order:\n\n1. **Is the control's purpose still met?** Here, yes: the receipt is recorded, by a named user, before payment.\n2. **Does the documentation describe how?** Here, no.\n\nYes, then no, means update the narrative.\n\nThe trap is the deviation. The clerk really does not sign the paper report, so it looks like a skipped control. But a deviation means the control was not performed, and this one was, electronically.",
-      "followups": [
-        "What would a missing receiving control look like?",
-        "How is an inefficient step different from stale documentation?",
-        "What should happen to Bear's narrative now?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

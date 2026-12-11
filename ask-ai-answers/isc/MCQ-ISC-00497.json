@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00497.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Look at what sits at each end of the tunnel.\n\n- **Remote access:** a person at one end, the network at the other. One laptop, one tunnel, started by the user.\n- **Site-to-site:** a network at both ends. One tunnel for the whole office, with no one needing to start it.\n\nA branch office is a site, so it gets a site-to-site VPN.\n\nThe trap is the remote access client on every branch computer. Thirty clients would encrypt the traffic too, so it sounds workable, but the stem says employees should not have to start anything, and a remote access VPN is started by each user.",
-      "followups": [
-        "Can one organization use both kinds of VPN?",
-        "What does a guest network protect against?",
-        "Is a site-to-site VPN a technical control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

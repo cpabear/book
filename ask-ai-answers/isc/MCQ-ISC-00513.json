@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00513.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A finding leaves the open-items list through one of two doors:\n\n1. **Fixed**, with evidence that the fix works.\n2. **Formally accepted**, in writing, by management with the authority to do so.\n\nIt never leaves the report, and management's choice never moves its rating. The rating measures the risk; the response records what management decided to do about it.\n\nThe trap is thinking that an unfixed finding must stay open forever, or that declining to act makes a risk smaller. The CIO walked through the second door, so the item closes with the risk, and the medium rating, unchanged.",
-      "followups": [
-        "What evidence closes a finding through the first door?",
-        "Why does the medium rating stay after acceptance?",
-        "Who usually tracks open findings to resolution?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00065.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the second branch of the definition as a formula: recommended by the firm + tax avoidance purpose = aggressive, unless more likely than not. The \"unless\" is the escape hatch, and it is what this question is about.\n\nA listed transaction has no escape hatch. A firm-recommended one does.\n\nThe trap is to stop reading as soon as the stem says \"initially recommended\" and \"significant purpose of tax avoidance.\" Those two facts sound damning, but they are only the setup. Always look for the more-likely-than-not conclusion before calling a transaction aggressive.",
-      "followups": [
-        "How does Rule 3523 differ from Rule 3522?",
-        "What tax services can an issuer's auditor never provide?",
-        "Does Rule 3522 cover opining on the transaction too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

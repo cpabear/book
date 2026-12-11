@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00412.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each of the four IT design factors a question word:\n\n| Question | Design factor |\n|---|---|\n| **Who** supplies our IT? | Sourcing model |\n| **How** do we build and change it? | Implementation methods |\n| **How much** does it matter to the business? | Role of IT |\n| **How fast** do we take up new technology? | Adoption strategy |\n\nPanda's cloud providers and managed service firm answer \"who supplies it,\" so the sourcing model.\n\nThe trap is the second fact in the stem, Panda's wait-and-see habit. It is a genuine design factor, adoption strategy, but it answers \"how fast,\" not \"who.\"",
-      "followups": [
-        "What values can IT implementation methods take?",
-        "Which design factor describes a first mover?",
-        "What sourcing value fits an all-in-house IT shop?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

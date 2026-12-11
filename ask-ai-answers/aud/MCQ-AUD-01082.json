@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01082.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When two clocks disagree, you fix the one that is wrong. You do not reset the right clock to match the broken one.\n\nAn inconsistency between the MD&A and the income statement is two clocks disagreeing. Find out which is wrong, then respond where the error is: a wrong MD&A leads to the Other Information section, and a wrong income statement leads to the opinion.\n\nThe trap is the choice to change the MD&A. It makes the inconsistency disappear, which feels like solving the problem, but it leaves both documents reporting the overstated $52 million.",
-      "followups": [
-        "Who decides which document gets corrected?",
-        "Does a misstated MD&A ever change the opinion?",
-        "Is an emphasis-of-matter paragraph ever used for other information?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

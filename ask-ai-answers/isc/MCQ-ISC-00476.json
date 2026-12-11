@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00476.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "From outside, a scanner sees the doors; signed in, it sees the furniture.\n\n- **Uncredentialed:** knocks on every door (port) and notes who answers. It learns only what the services reveal about themselves.\n- **Credentialed:** walks in with a key and reads the label on everything installed, including programs that never answer the door.\n\nA PDF reader is furniture, not a door. It never listens on the network, so no amount of knocking finds it.\n\nThe trap is the frequency choice. Scanning daily instead of weekly just knocks on the same doors more often.",
-      "followups": [
-        "Why is the scanner's account a privileged account?",
-        "What does an internet-facing scan tell Grizzly?",
-        "Can a credentialed scan check configuration settings too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

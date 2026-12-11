@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00242.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Last in line sees everything.** `ORDER BY` is the final step, so by the time it runs, `SELECT` has already computed the totals and given them the name `Total`. Early clauses see only raw rows.\n\n| Clause | Runs | Can it say `Total`? |\n|---|---|---|\n| `WHERE` | Early, step 2 | No |\n| `ORDER BY` | Last, step 7 | Yes |\n\nThen read the direction: `DESC` means the biggest comes first.\n\nThe trap is the error. It states the right rule for the wrong clause: an alias in `WHERE` fails, but in `ORDER BY` it works, so the first row is customer 102, with $75,000.",
-      "followups": [
-        "What would the last row of this result be?",
-        "What would ORDER BY CustomerID put first?",
-        "Where does DISTINCT run relative to ORDER BY?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

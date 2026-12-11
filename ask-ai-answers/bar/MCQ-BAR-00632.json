@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00632.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "VIE first, votes second. Then look for the party holding both keys.\n\nThink of the primary beneficiary test as a door with two locks. One key is power: directing the activities that most affect the VIE's performance. The other is economics: exposure to losses or benefits that could be significant. Only the party with both keys consolidates.\n\n| Party | Power key | Economics key |\n|---|---|---|\n| Bear (60% of the votes) | No | Yes |\n| Kodiak (no equity) | Yes | Yes |\n\nThe trap is the 60%. In an ordinary company, a majority of the votes would win. Once the stem says the entity is a VIE, set ownership percentages aside and ask who makes the key decisions and who bears the risk.",
-      "followups": [
-        "Can only one party be the primary beneficiary?",
-        "How would Kodiak present Sun Bear's debt?",
-        "How often is Sun Bear's primary beneficiary reassessed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

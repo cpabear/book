@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00280.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A payment is a red flag when it is unusual in form, purpose, or size:\n\n- **Form:** cash, bearer checks, numbered accounts\n- **Purpose:** services nobody describes\n- **Size:** fees above the usual rate or the services received, prices far from market\n\nGrizzly's $90,000 payment trips two of the three: it was in cash, and it has no stated purpose.\n\nThe trap is the $60,000 commission. It is a big number, but \"excessive\" is measured against Grizzly's usual rate and the services received, not in dollars. A commission at the normal 3% to the regular agent is ordinary, however large.",
-      "followups": [
-        "What if the consultant's invoice described real services?",
-        "What should the auditor discuss with management about it?",
-        "Are loans to government employees an indicator too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

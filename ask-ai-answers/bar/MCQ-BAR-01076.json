@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01076.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Capital-related debt has a twin: a capital asset on this government's own statement of net position that the debt paid for. Find the twin, and the debt goes in net investment in capital assets. No twin, and it falls to unrestricted.\n\n- **Subscription liability:** twin is the right-to-use subscription asset. Capital-related.\n- **Judgment notes:** paid a court judgment. No twin.\n- **School bonds:** the twin exists, but on the school district's books, not the city's. No twin here.\n- **Pension bonds:** paid pension contributions. No twin.\n\nThe trap is the school bonds: they built real buildings, so they sound capital-related. A second trap is the word \"subscription,\" which sounds like an operating bill but works like a lease.",
-      "followups": [
-        "Does a lease liability pass the same twin test?",
-        "Is debt behind unspent bond proceeds capital-related?",
-        "How do deficit notes affect unrestricted net position?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

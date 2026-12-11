@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00757.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Shown in the tests, silent in the opinion.**\n\nThink of a research paper: the methods section says which assistant ran which tests, but only the author signs the conclusions.\n\n- **Description of tests:** names internal audit's work and what the service auditor did with it.\n- **Opinion:** one signature, the service auditor's, with no mention of internal audit.\n\nThe trap is the opinion paragraph. Using someone's work can feel like it deserves credit there, but internal auditors are employees of the service organization, so the service auditor cannot divide responsibility with them.",
-      "followups": [
-        "Must the auditor reperform some of internal audit's work?",
-        "Can internal audit's work be used for high-risk tests?",
-        "Who evaluates the internal audit function's competence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

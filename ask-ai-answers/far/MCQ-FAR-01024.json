@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01024.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Separate, sold or for sale, strategic.\"**\n\n1. **Separate:** a component with its own clearly distinguishable operations and cash flows.\n2. **Sold or for sale:** disposed of, or classified as held for sale.\n3. **Strategic:** a strategic shift with a major effect on operations and financial results.\n\nContrast with what does not matter: whether the sale is finished, whether the unit is a reportable segment, and whether the sale makes a gain. Bear's division is already separate and is being disposed of, so the strategic shift is the requirement that decides it.",
-      "followups": [
-        "Would selling a single headquarters building qualify?",
-        "What if the criteria are met after the balance sheet date?",
-        "Can a major equity method investment be a discontinued operation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

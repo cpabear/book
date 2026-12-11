@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00344.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Only two parties can **demand** PHI under the Privacy Rule: the person the record is about, and the regulator that enforces the rule. Call them **\"me and HHS.\"**\n\nEveryone else can only **ask**, and the covered entity **may** say yes without authorization when the request fits a permitted purpose: treatment, payment, operations, family involvement after a chance to object, and the rest.\n\nThe trap is importance. A specialist treating the patient feels like the most urgent request, so it is tempting to call it required. But the rule sorts disclosures by who is asking and why, not by how much the request matters. Treatment is permitted; HHS's investigation is required.",
-      "followups": [
-        "Can Panda refuse to send records to the specialist?",
-        "Does HIPAA use the word \"consent\" or \"authorization\"?",
-        "What does the acronym TPO stand for?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

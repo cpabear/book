@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01092.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The notes answer **\"who and how,\"** not \"how much later\" or \"how much earned.\"\n\n| The notes explain | The notes do not give |\n|---|---|\n| Who commits and by what formal action | Forecasts of future fund balance |\n| Who may assign, under what policy | Ten-year trends (statistical section) |\n| The spending order | Earnings by classification |\n| Stabilization arrangements, encumbrances, major special revenue fund purposes | |\n\nA quick check for any choice: does it describe a rule for classifying fund balance today? If it describes the future, the past decade, or income, it is not a GASB 54 note disclosure.\n\nThe trap is the ten-year history. It sounds like useful information, and it is, but it lives in the statistical section of the annual comprehensive financial report, not in the notes.",
-      "followups": [
-        "Could the finance director commit amounts instead?",
-        "Is the spending order disclosed if the city follows the default?",
-        "Can the council change a commitment by a different kind of action?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

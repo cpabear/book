@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00869.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Draw a line through current assets:\n\n| Quick side | Nonquick side |\n|---|---|\n| Cash, marketable securities, net receivables | Inventory, prepaid expenses |\n\nThen use two rules:\n\n- **Current ratio:** moves only when total current assets or current liabilities change. Swapping one current asset for another leaves it alone.\n- **Quick ratio:** also moves when value crosses the line.\n\nTo raise the quick ratio and leave the current ratio alone, move value across the line toward the quick side with no change in the total: sell inventory for exactly what it cost.\n\nThe trap is collecting receivables, which feels like it creates cash but stays on the quick side, so nothing moves. Paying payables is the other trap: it touches liabilities, so the current ratio moves too.",
-      "followups": [
-        "What moves value from the quick side to the nonquick side?",
-        "Does buying marketable securities with cash change either ratio?",
-        "How can I tell which way a ratio will move?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

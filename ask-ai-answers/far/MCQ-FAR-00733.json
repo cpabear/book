@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00733.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who holds the power to send the money elsewhere:\n\n| Power to redirect held by | Result |\n|---|---|\n| The recipient, granted by the donor | The recipient's contribution (variance power) |\n| The donor, kept for itself | Not a contribution: the recipient records a liability |\n\nMemory aid: \"Given away or kept back?\" Power given to the recipient means the gift has left the donor. Power kept back means the donor still has the claim.\n\nThe trap is the interrelationship. The foundation and hospital are interrelated, which pulls you toward the interest-in-net-assets answers. But that rule only decides how a contribution is reported, and Panda's retained right means there is no contribution yet.",
-      "followups": [
-        "Does the hospital report anything once Panda gives up the right?",
-        "What makes variance power explicit?",
-        "Who records an asset for the $200,000 now?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

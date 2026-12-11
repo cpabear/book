@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00805.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture one line at $250,000, with interest imputed on both sides of it:\n\n| Price | Section | Interest imputed? |\n|---|---|---|\n| More than $250,000 | §1274 (OID) | Yes |\n| $250,000 or less | §483 | Yes |\n\nThe line picks the section; it never decides whether interest is imputed. A hook: §483 is the smaller number, so it handles the smaller sales.\n\nKeep §7872 in its own box: it recasts below-market loans of money, not notes received for property.\n\nThe trap here is reading \"not over $250,000\" as an exemption. The chapter warns about a related mix-up: the $10,000 de minimis rule for loans under §7872 is a real exemption for small loans, while the $250,000 figure is only the dividing line between §483 and §1274.",
-      "followups": [
-        "When does §483 not reach a deferred payment?",
-        "How does §1274 change the buyer's basis?",
-        "What does the $10,000 de minimis rule cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

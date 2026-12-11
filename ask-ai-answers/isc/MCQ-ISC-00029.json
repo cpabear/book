@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00029.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Old number, new request. When someone asks to change where money goes, verify through a channel that existed before the request arrived.\n\nEverything that comes with the request (the phone number, the letterhead, the signature, the email address) belongs to the requester. If the requester is a fraudster, checking those details only lets the fraudster vouch for themselves.\n\nThe trap is the phone number in the email. A callback sounds independent, but calling the number the request supplies is like asking a stranger at the door to confirm their own ID. The other near-miss is the monthly change report: a good control, but it finds the change after the money may be gone.",
-      "followups": [
-        "Would a request sent by mail need a callback too?",
-        "What other master data changes invite fraud?",
-        "Can the master data clerk also process payments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

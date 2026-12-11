@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00584.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a sliding scale: the more judgment and risk in the work, the more the external auditor does itself.\n\n- **Little judgment, low risk**, such as counting cash or checking approvals: lean on internal audit, after testing some of its work.\n- **Significant judgment, higher risk**, such as an estimate like the allowance for credit losses: the external auditor does the work itself.\n\nThe trap is that every choice describes work a qualified function really did. The question is not whether internal audit can be used, since it meets every condition, but how much, and that turns on the nature of the work.",
-      "followups": [
-        "Does a strong function ever take over a significant judgment?",
-        "How does a higher risk change the auditor's own work?",
-        "Could internal auditors work on the allowance under direct assistance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

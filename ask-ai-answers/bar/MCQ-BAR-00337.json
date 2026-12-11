@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00337.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the verb to the component:\n\n| Verbs in the question | Component |\n|---|---|\n| Oversee, set the tone, state values | Governance and Culture |\n| Define appetite, choose a strategy | Strategy and Objective-Setting |\n| Identify, assess, rank, respond | Performance |\n| Monitor against targets, revise | Review and Revision |\n| Communicate, report | Information, Communication, and Reporting |\n\nPolar's team estimates, ranks, and decides what to fund: Performance.\n\nThe trap is the ESG label. It can make the work feel like strategy or like a matter for the board. But the COSO and WBCSD guidance runs ESG risks through the same five components as any other risk, so sort the work by what the team is doing, not by the kind of risk.",
-      "followups": [
-        "What responses might Polar choose for its water risk?",
-        "Where does reporting ESG risk to stakeholders belong?",
-        "Is board oversight of ESG risk part of Performance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

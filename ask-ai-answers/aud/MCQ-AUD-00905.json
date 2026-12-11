@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00905.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The basis heading copies the opinion's name: **Basis for ___ Opinion**, with the blank filled by Qualified, Adverse, or Disclaimer of.\n\nSo the real work is picking the opinion, and two quick questions do that: what kind of problem, and how far does it reach? For Panda, a misstatement, confined to accounts that are not a substantial portion of the statements. Qualified.\n\nThe trap is Emphasis of Matter. It also draws attention to something in the statements, but only to a matter that is properly presented. A loss management refuses to record is not.",
-      "followups": [
-        "What does the except-for language actually say?",
-        "When can an emphasis-of-matter paragraph be added?",
-        "What makes an effect pervasive?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

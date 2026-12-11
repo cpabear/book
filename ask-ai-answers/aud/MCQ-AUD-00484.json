@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00484.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Posting date is when it was typed; effective date is when it counts.\"\n\nFor journal entry testing, the auditor wants every entry that counts toward the year, so the filter should follow the effective date. A posting-date filter cuts off the entries typed after the books close, and those are the year-end adjustments.\n\nThe trap is \"management bias.\" Kodiak's staff did choose the filter, which makes bias sound plausible, but a routine filter that misses entries is a completeness problem. Bias needs a sign that someone shaped the data, and nothing here suggests it.",
-      "followups": [
-        "When would a filter problem become a bias concern?",
-        "How does this compare with a filter on entry source?",
-        "Can journal entry testing rely on an incomplete extract?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

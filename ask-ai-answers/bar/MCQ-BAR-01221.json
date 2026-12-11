@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01221.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think **ceiling versus sliding scale**:\n\n- **Fixed budget, a ceiling.** Governmental funds. The appropriation is a legal dollar limit that stays put however busy the year is, and it is recorded in the ledger.\n- **Flexible budget, a sliding scale.** Proprietary funds. The allowed cost slides with activity, such as gallons treated, because demand drives both revenue and cost.\n\nA quick test: do the fund's costs move with what customers buy? If yes, it is a business-type activity, and it needs the sliding scale.\n\nThe trap here is the line-item budget. It sounds detailed and controlled, but a fixed ceiling on each line is still a ceiling, and it cannot follow the volume of water treated.",
-      "followups": [
-        "Do special revenue funds use fixed budgets?",
-        "What are performance and program budgets?",
-        "Is a biennial budget fixed or flexible?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

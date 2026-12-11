@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00377.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the proposal into its price and its risk, and remember that only the price depends on the market.\n\n- **The price follows the yield curve.** Normal curve: short-term debt is cheaper. Inverted curve: it costs more.\n- **The risk follows the calendar.** Debt that must be renewed every 90 days to fund a need that lasts for years carries refinancing risk under any curve.\n\nSo short-term money for permanent needs always raises refinancing risk, and it lowers interest only when the curve is normal.\n\nThe trap is the habit that short-term debt is cheaper. Read the rates in the stem before deciding the cost half.",
-      "followups": [
-        "How does a question signal an inverted yield curve?",
-        "How would a normal yield curve change the cost half?",
-        "Why doesn't shorter debt mean less risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01241.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Declare, record, pay: only the declaration touches equity.**\n\n| Date | Equity | Liabilities |\n|---|---|---|\n| Declaration | Decrease | Increase |\n| Record | No effect | No effect |\n| Payment | No effect | Decrease |\n\nThink of the declaration as signing an IOU to stockholders: that is when retained earnings drops and dividends payable appears. The record date just reads the list of names. The payment hands over cash and tears up the IOU. So Bear's January 10, Year 3, payment leaves equity alone and reduces liabilities by $200,000.",
-      "followups": [
-        "What entry does Bear make on December 1, Year 2?",
-        "Why is no entry made on the record date?",
-        "How does a stock dividend differ at declaration?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

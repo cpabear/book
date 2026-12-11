@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00616.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run an assertion through two filters, one for the report and one for the type:\n\n1. **Which words?** \"Fairly presents\" and \"control objectives\" mean SOC 1®. \"In accordance with the description criteria\" and \"trust services criteria\" mean SOC 2®.\n2. **Which clock?** \"As of\" a date means Type 1, and the assertion stops at design. \"Throughout the period\" means Type 2, and it adds operating effectiveness.\n\nBear Co.'s assertion passes the SOC 2® word filter and the \"as of\" clock filter: SOC 2® Type 1.\n\nThe trap is SOC 2® Type 2. The wording matches perfectly, so it is easy to stop after the first filter. Check the clock too, and count the parts: two, not three.",
-      "followups": [
-        "What would a SOC 1® Type 1 assertion say?",
-        "Which criteria measure a SOC 2® system description?",
-        "Does the opinion use the same time frame as the assertion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

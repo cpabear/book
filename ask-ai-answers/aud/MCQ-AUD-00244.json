@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00244.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a house with a cracked foundation. The control environment is the foundation, and the process controls are the walls built on it. When the foundation is weak, the walls cannot bear weight, so the auditor carries the load itself: at year-end, with substantive procedures, at more of the locations.\n\nThe trap is \"Perform more of the substantive procedures at an interim date.\" Interim work sounds like a sensible way to get ahead of a problem, but it leaves a gap to year-end that only the entity's controls could cover, and those are the very controls in doubt.",
-      "followups": [
-        "Should the auditor still visit the two largest warehouses?",
-        "Is more supervision also part of the response?",
-        "Why does a weak environment call for more locations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

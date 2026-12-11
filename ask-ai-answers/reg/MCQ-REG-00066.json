@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00066.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Penalties punish; interest is rent.\"\n\nA penalty is a fine for doing something wrong, so a good reason (reasonable cause) can cancel it. Interest is rent on the government's money for the days the taxpayer held it. Rent is owed for the time something was used, whatever the reasons, so reasonable cause never cancels interest.\n\nApply it to Casey: she did nothing wrong under the extension rules (95% paid on time, balance with a timely return), so no fine. She still held $5,000 of the government's money from April 15 to October 1, so she pays rent for those days.\n\nThe trap is the two \"no interest\" choices. An extension and a good excuse each sound like they should stop the clock, but interest always runs from the original due date.",
-      "followups": [
-        "Does the extension avoid the failure-to-file penalty?",
-        "Is the underpayment rate fixed for the year?",
-        "Do large corporate underpayments carry a higher rate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

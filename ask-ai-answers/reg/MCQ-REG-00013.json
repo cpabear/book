@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00013.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "The safe harbor has two doors, and getting through either one keeps the adviser out:\n\n- **Door 1:** under $10,000. Always safe.\n- **Door 2:** under $400,000 **and** under 20% of gross income. Both parts must hold.\n\nMiss both doors, and the facts decide whether the portion is substantial, as they do here, where the tax the deduction affects is a large part of the return's tax.\n\nThe choices set two traps. One divides by taxable income instead of gross income, which turns a safe 15% into an alarming 30%. The other treats any big number as substantial, though $300,000 out of $2,000,000 is only 15%.",
-      "followups": [
-        "What if the $120,000 deduction were on a $700,000 return?",
-        "Does preparing a return for free make someone a preparer?",
-        "Is an executor who prepares an estate's return a preparer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

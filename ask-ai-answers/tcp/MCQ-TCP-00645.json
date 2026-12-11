@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00645.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the order of a reverse exchange as \"park, then swap, inside 180.\"\n\n- **Park:** someone independent buys and holds the new building. Not Polar, not its agent, and not a related party such as its own subsidiary.\n- **Swap:** within 45 days, name the property Polar will give up; within 180 days of the parking, sell it and take the parked building.\n\nA reverse exchange is a deferred exchange run backward: the same 45 and 180 days, but the clock starts when the titleholder buys, and the titleholder holds property instead of cash.\n\nTwo traps here. The subsidiary feels like an outsider because it is a separate company, but it is related. And 8 months sounds close to 6, but it runs past 180 days.",
-      "followups": [
-        "Why can't Polar just hold both properties itself?",
-        "What starts the 180-day clock in a reverse exchange?",
-        "How does a qualified intermediary fit into this?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

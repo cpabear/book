@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00260.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No yes, no risk.\n\nIn a sale on approval, the buyer's \"yes\" is what moves the risk. Until Ava approves, the copier is still Polar's problem, whatever the delivery term, whoever holds it, and however much she uses it.\n\nKeep FOB terms in their lane. They decide risk in an ordinary sale. A trial period changes the kind of sale, and the approval rule then takes over.\n\nThe trap is the FOB shipping point term, which in an ordinary sale would put the risk on Ava at the carrier.",
-      "followups": [
-        "How does a sale or return treat the risk?",
-        "Would the answer change if Ava were a consumer?",
-        "What if the copier had been destroyed in transit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00181.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Active acts on its own; passive waits for a person.\n\n- **Active:** built on the system catalog, which the database updates itself whenever the structure changes. It knows DiscountCode exists, and its type.\n- **Passive:** a spreadsheet or document kept by hand. It knows only what someone typed in.\n\nThe trap runs both ways. A spreadsheet updated by hand is never active, however official it looks. And the catalog, though always current, holds only the technical half: it cannot say what a discount code means or who owns it. Change management is what makes the passive half keep up.",
-      "followups": [
-        "Can a passive dictionary ever be fully trusted?",
-        "Who should approve a new field like DiscountCode?",
-        "What does INFORMATION_SCHEMA.COLUMNS show?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

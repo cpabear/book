@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00815.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No paper, use your eyes.\n\nBefore picking a test, ask what the control leaves behind:\n\n- **A record** (sign-offs, logs, reconciliations): inspect it, or reperform from it.\n- **No record** (a guard at a door, a person at a meeting): observe it, on several occasions across the period.\n\nInquiry joins either path but never carries it alone.\n\nThe trap is reperformance. It is often the strongest evidence, so it looks like the best answer, but a badge check that was never written down cannot be redone later.",
-      "followups": [
-        "What must a test performed entry state?",
-        "Can a policy ever support operating effectiveness?",
-        "What makes reperformance stronger than inspection?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

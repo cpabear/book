@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01393.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use a two-gate test: **\"Is it cash-like? Is it free within a year?\"**\n\n1. **Cash-like gate.** Only financial assets enter: cash, receivables, pledges, and investments. Prepaid expenses and property never pass, so they are never subtracted.\n2. **Free gate.** Subtract what donors restrict to a purpose or the long term, what the board designates, and what will not turn into cash within the year.\n\nThe trap is the board designation. It feels unrestricted because it sits in net assets without donor restrictions, but it fails the second gate: the board has set it aside. Bruin's quasi-endowment passes the first gate and fails the second, so it is subtracted, while the 30-day receivables and the March pledge pass both.",
-      "followups": [
-        "Does a donor's time restriction always fail the second gate?",
-        "Where does the board's power to undo designations appear?",
-        "Is an unused line of credit part of the total?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

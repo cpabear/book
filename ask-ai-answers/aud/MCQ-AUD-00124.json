@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00124.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Hold the report date until three things are true: the file is **reviewed**, the statements are **ready** (notes included), and management has taken **responsibility** for them. Three R's, and the report date is the day the last one arrives.\n\nThen keep the two dates apart by their jobs:\n\n- **Report date:** \"We had enough evidence as of today.\" Looks back at the audit.\n- **Release date:** \"You may now use the report.\" Starts the assembly clock.\n\nThe traps sit on either side of the answer: the end of fieldwork comes too early, because review and the notes are still missing, and the release date is a different date with a different job.",
-      "followups": [
-        "Why can't the end of fieldwork be the report date?",
-        "What must the file show if work is added later?",
-        "What if the partner's review had finished on February 27?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

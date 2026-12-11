@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00437.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a grid: two organizations, each with someone who does the work and someone who checks it.\n\n| | Prepares or performs | Examines or uses |\n|---|---|---|\n| Processor (service organization) | Management writes the description | Service auditor gives an opinion on it |\n| Bear (user entity) | Management performs the CUECs | User auditor evaluates and uses the report |\n\nEverything in the description, including the subservice organizations, comes from the top-left box.\n\nThe trap is the service auditor. It knows the description well and gives an opinion on it, so it seems like the one who should have named the data center. But auditors examine what management prepares; they do not write it, just as Bear's auditor does not write Bear's financial statements.",
-      "followups": [
-        "Who decides whether to test the CUECs?",
-        "Which party addresses a gap period?",
-        "What does user entity management monitor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

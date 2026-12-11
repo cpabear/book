@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00963.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No premise, no opinion.**\n\nThink of the four responsibility items (1, 2, 9, and 10) as the floor the audit stands on. The engagement letter lays the floor at the start; the representation letter confirms it is still there at the end. Pull out any board, and there is nothing to stand on: the auditor disclaims or withdraws.\n\nThe trap is proportion. She signed every other item, so refusing one feels small, and a qualified opinion feels like a measured response. But a qualification fixes a problem with a part of the statements. A missing premise is a problem with the whole audit.",
-      "followups": [
-        "Why must representations be in writing?",
-        "Who drafts the representation letter that Bear signs?",
-        "What does item 2 have in common with the engagement letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

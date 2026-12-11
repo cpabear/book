@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00122.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what you would do with the field in a report.\n\n- **Would you `SUM` it?** It is a fact: quantity, amount.\n- **Would you `GROUP BY` it or filter on it?** It is a dimension attribute: region, category, quarter.\n\n\"Total quantity by region by quarter\" puts the measurement in the `SUM` and the descriptions in the `GROUP BY`, and the schema mirrors that sentence: numbers in the middle, descriptions around them.\n\nThe trap is that every choice sounds like it is about the sale. Region, category, and quarter all relate to a sale, but each describes something else: the customer, the product, or the date.",
-      "followups": [
-        "Is the sale amount a fact or a dimension attribute?",
-        "Where would a store's city be stored?",
-        "Why does the fact table hold date_id instead of the quarter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

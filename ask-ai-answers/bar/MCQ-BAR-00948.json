@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00948.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Leave comes and goes; show where it landed.**\n\nGASB 101 gave compensated absences two shortcuts:\n\n| Before GASB 101 | After GASB 101 |\n|---|---|\n| Gross increases and decreases required | Net change allowed, if labeled as net |\n| Funds that liquidate the liability disclosed | No longer required |\n\nWhat did not change: the liability stays in the rollforward, and the amount due within one year is still shown.\n\nThe trap is the word \"must.\" The gross presentation is still allowed, so a choice saying the county must show it is wrong, not because gross is forbidden but because it is no longer required. In disclosure questions, read \"must\" and \"may\" with care.",
-      "followups": [
-        "Where does the $900,000 show on the statement of net position?",
-        "Does the net-change option apply to bonds?",
-        "What other recent GASB statements changed the notes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

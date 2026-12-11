@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00590.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same firm, same team, same rules. If the IT auditor works for Honeycomb, the work is supervised and reviewed like any staff member's.\n\nThe other three choices borrow rules built for people outside the team: evaluating competence and objectivity is for a management's specialist, AU-C 610's evaluation is for the client's internal auditors, and the report refers to no member of the engagement team.\n\nThe trap is the word \"IT,\" which makes the person sound like an outside expert. Technical skill does not move someone off the engagement team.",
-      "followups": [
-        "Who reviews the IT auditor's working papers?",
-        "What independence rules apply to the IT auditor?",
-        "Does using an IT auditor change the opinion's wording?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

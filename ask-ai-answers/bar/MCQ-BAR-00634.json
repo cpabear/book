@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00634.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two phrases carry the rule: \"more than\" and \"control actually rests.\"\n\n- **More than 50%.** Not 50%. Exactly half is a tie, and a tie is not control. On scratch paper, write it as > 50%, not ≥ 50%.\n- **Control actually rests with the owner.** A majority of the votes in a company that is in bankruptcy or legal reorganization does not count.\n\nKeep the neighboring range straight too: 20% to 50% is significant influence and the equity method, and 50% sits at the top of that range, not at the bottom of consolidation.\n\nThe question sets two traps: the round 50% for Grizzly, which looks like a majority, and the big 70% for Kodiak, which looks like the safest choice until you notice the bankruptcy.",
-      "followups": [
-        "Does the VIE analysis come before this test?",
-        "How do protective rights differ from participating rights?",
-        "What if Bear owned 15% of Polar instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

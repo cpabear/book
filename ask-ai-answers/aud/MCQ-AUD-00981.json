@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00981.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Emphasis for every non-GAAP basis; a fence only around private deals.\n\n- **Emphasis-of-matter paragraph:** every special-purpose framework, cash and tax included, because readers must know the statements are not GAAP.\n- **Alert restricting use:** only bases written for particular parties, such as a contractual basis or a regulatory basis not meant for general use.\n\nTax-basis statements can go to anyone, so Polar's report gets the emphasis paragraph and no fence.\n\nThe trap is assuming that \"special-purpose\" means \"restricted.\" The name suggests a narrow audience, but the cash and tax bases are used widely, and only the contractual and regulatory cases need the alert.",
-      "followups": [
-        "What does the emphasis paragraph on the tax basis refer to?",
-        "When else is an emphasis paragraph required?",
-        "Is the restricted-use alert ever part of an emphasis paragraph?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

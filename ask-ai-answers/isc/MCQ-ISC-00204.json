@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00204.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the chain of who knows what: EmployeeID knows DepartmentID, and DepartmentID knows DepartmentName.\n\nDepartmentName hears about the employee secondhand. A field two steps from the key is a transitive dependency, and that is a 3NF problem.\n\nTwo shortcuts rule out the other forms:\n\n- **1NF** fails only when a single field holds a list or the row has repeating columns, not when values repeat down the rows.\n- **2NF** can fail only with a composite key. A single-field key like EmployeeID passes automatically.\n\nThe trap is the foreign-key excuse. DepartmentID may repeat, because it is the link. DepartmentName is not a key at all; it is the department's description, copied onto every employee.",
-      "followups": [
-        "Where should DepartmentName live instead?",
-        "Which fields in Employees depend directly on EmployeeID?",
-        "What makes a foreign key's repetition acceptable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

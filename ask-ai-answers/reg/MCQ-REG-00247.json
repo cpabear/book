@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00247.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture Panda's credit manager saying: \"Put it in writing, put it on my desk, and make it recent.\"\n\n- **In writing:** a phone call does not count.\n- **On my desk:** a statement to the bank does not count.\n- **Recent:** within 3 months before delivery, so January 15 is stale.\n\nEach wrong choice in this question fails exactly one of the three, which is the trap: each looks almost right. Check all three tests against every statement before choosing.",
-      "followups": [
-        "How many days does a seller normally have to reclaim?",
-        "Must Grizzly have been insolvent when it received the lamps?",
-        "What if Grizzly had sold half the lamps already?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00861.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Self-dealing is about who, never about how much.\n\nPicture a fence around the foundation with the insiders standing inside it: substantial contributors, foundation managers, and their families. Any deal between the foundation and someone inside the fence is prohibited, whatever the price. Deals with people outside it, such as a broker's unrelated sellers, an unrelated landlord, or a public charity receiving a grant, are not self-dealing.\n\nThe trap here is \"at full value.\" A fair price feels like it should cure the problem, but the self-dealing rules have no fair-price escape. Marcus's daughter stands inside the fence because her father is the largest contributor.",
-      "followups": [
-        "Would a sale to Marcus's neighbor be self-dealing?",
-        "Would a bargain price for the land change the answer?",
-        "What if the foundation sold land to the daughter instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

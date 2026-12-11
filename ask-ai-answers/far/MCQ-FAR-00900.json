@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00900.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions in order:\n\n1. **Where did the cash go first?** Here, rent expense.\n2. **What should be there at year-end?** Only the part used: nine months, $27,000.\n\nThe adjustment takes out whatever doesn't belong. Expense holds $36,000 but should hold $27,000, so credit rent expense $9,000 and debit prepaid rent $9,000.\n\nA shortcut: when the payment went to expense, the adjustment is for the **unused** part; when it went to the asset, the adjustment is for the **used** part.\n\nThe trap is \"Debit rent expense $27,000; credit prepaid rent $27,000,\" the familiar entry for a payment first recorded as prepaid rent.",
-      "followups": [
-        "What do the adjusted balances show for rent?",
-        "Why isn't the used part moved to the asset?",
-        "What if the payment had covered only six months?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

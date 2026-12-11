@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00556.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Label before you lock.** You cannot decide which drawer needs a lock, or how long to keep what is in it, until you know what each drawer holds.\n\nEvery wrong choice here is a good control in the wrong order:\n\n1. Classify the data: public, internal, confidential, or restricted.\n2. Then set controls by class: encryption, access, DLP rules, retention periods, and deletion.\n\nThe trap is that encryption, DLP, and retention all sound like decisive security steps, and a concrete action is tempting. But a stem that says the entity \"has not yet decided how sensitive each kind of data is\" is pointing straight at classification.",
-      "followups": [
-        "Which level fits employee health information?",
-        "What does a retention schedule have to balance?",
-        "What happens to data at the end of its retention period?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

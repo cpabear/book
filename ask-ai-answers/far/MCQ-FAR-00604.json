@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00604.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whether a transaction caused the change.\n\n| What happened | Treatment |\n|---|---|\n| No new transaction: the same companies are now presented as a different group | Change in reporting entity: restate all periods presented |\n| A transaction: control acquired, or a larger stake bought | Account for it from its date, with no restatement |\n\nA change in reporting entity is a change in **who** the statements describe, so the past is redone to describe the same group. A purchase is a new event, so it starts when it happens.\n\nThe trap in this question is the acquisition. Consolidating Kodiak changes what Grizzly reports, but it results from buying control in Year 2, so it starts on the acquisition date.",
-      "followups": [
-        "Why is adopting the equity method prospective?",
-        "Which other changes are applied retrospectively?",
-        "Is an inventory change at a subsidiary restated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

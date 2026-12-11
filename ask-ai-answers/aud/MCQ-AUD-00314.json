@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00314.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "D and I always; O and E only when needed.\n\n- **Design and implementation (D and I):** every identified control, on every audit, with more than inquiry.\n- **Operating effectiveness (O and E):** only when the auditor relies on the control, when substantive procedures alone are not enough, or in an integrated audit.\n\nA substantive approach removes the O and E, never the D and I.\n\nThe trap is the interview with the controller. Asking her how the review works feels like evaluating it, and it is a start, but inquiry alone never establishes design and implementation. Add observation, inspection, or a walkthrough.",
-      "followups": [
-        "Which procedures can supplement inquiry here?",
-        "Does an integrated audit change what is required?",
-        "What makes a control an identified control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

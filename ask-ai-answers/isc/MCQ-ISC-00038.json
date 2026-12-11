@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00038.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every new database brings a new bridge, and every bridge needs a toll booth that counts what crosses.\n\n- **Suite:** one database, few bridges, fewer controls to run.\n- **Best-of-breed:** better tools, more bridges, and a decision about which side holds the master copy of each customer and product.\n\nSo when a stem says a new system \"will keep its own database,\" think interface first: counts and totals on both sides, an error queue, and a reconciliation.\n\nThe trap is the shiny pricing tools. They explain the decision, but the control question is about the connection, not the features.",
-      "followups": [
-        "What could go wrong with orders crossing the interface?",
-        "Does Panda still need edit checks on orders?",
-        "What is the downside of an integrated suite?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

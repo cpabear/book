@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00604.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Look for a missing item where it leaves a trail, not where it was supposed to be recorded. An omitted payable never appears on the payables listing, but it does appear when Polar pays it.\n\n- **Existence:** start in the books and go to the evidence.\n- **Completeness:** start with the evidence and go to the books.\n\nThe trap is the listing itself. Sampling the year-end payables feels like the natural way to test payables, and it is, for existence. For completeness it can never work, because the item the auditor is looking for is the one that is not there. December's payments are the second trap: they are real outflows, but they settled their debts before year-end.",
-      "followups": [
-        "Why do unmatched vendor invoices help find unrecorded payables?",
-        "Would a larger sample of the listing help at all?",
-        "Is sampling the wrong population a nonsampling risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

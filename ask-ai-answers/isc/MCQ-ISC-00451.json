@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00451.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A password says \"I know the secret.\" A certificate says \"I am who I claim to be.\"\n\nAn evil twin can know the secret, because a shared password leaks: 300 employees, one former employee, and the attacker has it. What the twin cannot do is prove it is Polar's network, so the fix is to make laptops demand that proof before they connect.\n\nKeep the two network defenses straight:\n\n- **Certificate-based sign-in:** keeps laptops from joining the twin.\n- **Always-on VPN:** protects the traffic if a laptop joins anyway.\n\nThe question asks what keeps laptops from connecting, so the certificate wins.",
-      "followups": [
-        "Would a VPN alone have been enough here?",
-        "Why doesn't hiding the network name stop a twin?",
-        "What is 802.1X authentication?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

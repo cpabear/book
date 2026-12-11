@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00013.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "For a client the firm keeps, the engagement has **no intermission**. The curtain does not come down when one year's report is issued and go back up with the next engagement letter. Until someone announces that the show is over, the period of the professional engagement is running, and a covered member or immediate family member may not hold a direct interest in the client.\n\nContrast a new client. There, the period starts when the firm signs the first engagement letter or begins the attest work, so stock sold before that point does not impair independence, even if it was held during the year being audited.\n\nThe traps: the March report and September letter look like an off-season, and \"immaterial\" invites the indirect-interest test. A direct interest has no size threshold.",
-      "followups": [
-        "How does a client give notice that the relationship is over?",
-        "What counts as immediate family under the Code?",
-        "When does an indirect interest impair independence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

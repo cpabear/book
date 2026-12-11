@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01014.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **would every holder get the same price?**\n\n| Answer | System | Examples |\n|---|---|---|\n| Yes, the price is the same for every holder | Exit price: remeasure each period | Traded securities, commodities |\n| No, the exit price is unique to the entity | Entry price: cost, then allocate | Equipment used with other assets, inventory |\n\nBear's labeling machine fits only Bear's line, so its price on its own says little about its worth to Bear. That points to the entry price system: cost less accumulated depreciation.",
-      "followups": [
-        "What premise do both measurement systems share?",
-        "Where does net realizable value fit in these systems?",
-        "How does the entry price system handle bonds payable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

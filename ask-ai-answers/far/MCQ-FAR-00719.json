@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00719.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the NFP did with the shares:\n\n| Donated securities | Proceeds are |\n|---|---|\n| Sold right away, as if the donor gave cash | Operating, or financing if restricted to a long-term purpose |\n| Kept as an investment, sold later | Investing |\n\nMemory aid: \"Flip it, it's a gift; keep it, it's an investment.\"\n\nThe trap is the word \"donor.\" Because the shares came as a gift, it is tempting to treat their proceeds as contribution cash, operating or financing. That classification belongs only to a sale made nearly immediately. Polar's investment committee held the shares for more than eight months, so the November sale is an ordinary sale of investments.",
-      "followups": [
-        "What if Polar had sold the shares the week they arrived?",
-        "How do the $80,000 and $6,000 affect the indirect method?",
-        "Are proceeds from selling endowment investments investing too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00973.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each of the five sections one question:\n\n1. **Overview:** How do the statements work?\n2. **Financial summary:** What are the numbers, this year and last?\n3. **Detailed analyses:** Why did they change?\n4. **Capital and long-term financing:** What did we build and borrow?\n5. **Currently known facts:** What do we already know that will change next year?\n\nA tax increase adopted this year but effective next year answers question 5. The trap is that every choice is a proper MD&A item, so \"Does it belong in MD&A?\" is not enough. Ask which question it answers.",
-      "followups": [
-        "Is a newly signed labor contract a Section 5 item?",
-        "Where do budget variance explanations go now?",
-        "What does the overview section explain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

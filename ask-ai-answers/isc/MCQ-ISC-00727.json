@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00727.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Three opinions, three questions, three answers.** Read each as if the other two were on separate pages.\n\n- Description: is the story told right? Yes.\n- Design: would the controls work if performed? Yes.\n- Operation: did they work all period? All but one access control.\n\nThe only time they move together is when one is adverse, which pulls the others to adverse with it. Qualified opinions stay put.\n\nThe trap is \"The controls all worked\": reading a clean description opinion as a clean bill of health for the controls. It is a clean bill of health for the description only.",
-      "followups": [
-        "What if the operating opinion had been adverse instead?",
-        "What does an unmodified description opinion actually promise?",
-        "What does a qualified operating opinion say about the period?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

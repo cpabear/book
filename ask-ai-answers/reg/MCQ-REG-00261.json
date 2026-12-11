@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00261.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two gates, both must open:\n\n1. **The right seller:** a merchant who deals in that kind of goods.\n2. **The right failure:** the goods fail at their ordinary job or fall below fair average quality.\n\nThe van fails the first gate. The paint and the drill fail the second: one was used for a job it was never meant to do, and the other is average, which is all the warranty promises.\n\nThe trap is the drill. \"Not the best\" sounds like a complaint, but merchantability is a promise of average, not excellence.",
-      "followups": [
-        "Which warranty covers a buyer's special purpose?",
-        "Is a merchant in one line of goods a merchant for all?",
-        "What if the drill broke in its first week of normal use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

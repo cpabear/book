@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01476.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Perpetual sees it, periodic swallows it.\"**\n\nA perpetual system keeps a running balance, so the count exposes the missing goods as a gap that needs its own entry. A periodic system has no running balance: cost of goods sold is whatever the count leaves over, so it swallows the missing goods without anyone writing an entry.\n\nThat gives Kodiak \"Yes\" and Panda \"No.\" Panda's $6,000 gross profit gap does not change that: the estimate is a test that sizes the loss for investigation, not an amount to book.",
-      "followups": [
-        "Does Kodiak debit cost of goods sold for shrinkage?",
-        "When could a gross profit gap point to a count error?",
-        "How is shrinkage traced to item-level count differences?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

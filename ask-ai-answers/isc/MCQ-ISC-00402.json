@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00402.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Scanner versus burglar.** A vulnerability scanner checks every door and window against a list of known weak locks and reports which need replacing: Control 7. A hired burglar actually tries to break in: Control 18.\n\nTwo clues in a stem point to Control 7: a **schedule** (monthly, weekly, continuous) and **remediation** (ranked findings, deadlines, patches). Two clues point to Control 18: **attacker's methods** and an attempt to **exploit**.\n\nThe trap here is the outside firm's annual test. It is in the stem, but the question asks about the monthly scans.",
-      "followups": [
-        "Does Grizzly need both Control 7 and Control 18?",
-        "Is a missing patch a configuration problem or a vulnerability?",
-        "What fixes a weakness Control 7 finds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00580.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Counsel decides whether to speak and by when; communications decides how to say it.\n\n| Question | Role |\n|---|---|\n| Must we notify, whom, and by when? How do we keep evidence usable in court? | Legal counsel |\n| What do the notice letters and press statements say? | Communications |\n| What exactly did the attacker take? | Forensic specialists |\n\nThe trap is communications, because the stem is about notifying customers and regulators, which sounds like a messaging job. But the commander is asking what the law requires, and that answer has to come before anyone drafts a message.",
-      "followups": [
-        "Do forensic firms preserve evidence on their own?",
-        "Who tells the cyber insurer about a serious incident?",
-        "What does the chain of custody prove?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

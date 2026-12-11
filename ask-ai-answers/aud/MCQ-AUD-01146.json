@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01146.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**SOC 1 is for the ledger; SOC 2 is for trust.**\n\n- **SOC 1:** controls that matter to user entities' financial reporting, so the users' financial statement auditors want it.\n- **SOC 2:** controls measured against the trust services criteria (security, availability, processing integrity, confidentiality, privacy).\n\nThen the ladder: wanting an opinion means an examination, and internal control can never be reviewed.\n\nThe trap is SOC 2, which is also an examination with an opinion and sounds thorough. But payroll for employers is about their financial statements, and the auditors of those statements need SOC 1.",
-      "followups": [
-        "Does a SOC 2 report end in an opinion too?",
-        "What if the auditors only wanted findings?",
-        "Is a SOC 1 engagement an attestation examination?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00139.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A lie can cost money; an honest misstatement only undoes the deal.\n\n| If the speaker... | Bear may... |\n|---|---|\n| Knew it was false (fraud in the inducement) | Rescind, or recover damages |\n| Honestly believed it (innocent misrepresentation) | Rescind only |\n\nThe trap is the president's honest belief, which makes \"no remedy\" sound fair. Honesty takes damages off the table, but it does not make Bear keep a building bought on a false fact. Both kinds of misrepresentation make the contract voidable.",
-      "followups": [
-        "Which defense makes a contract void instead of voidable?",
-        "What if Bear had not relied on the statement?",
-        "Does undue influence also allow rescission?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

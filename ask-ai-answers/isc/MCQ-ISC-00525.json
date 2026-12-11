@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00525.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Freeze the clock at the deadline.\n\nOn day 30, May 1, take a snapshot of the finding and ask one question: fixed or formally accepted? If neither, it is a deviation, and nothing that happens after the snapshot changes it.\n\nIt works like a filing deadline. A tax return filed late is still late, even though it was filed. A risk acceptance signed 19 days after the deadline is still late, even though it was signed.\n\nThe trap is the signed acceptance. It looks like a valid resolution, and from May 20 on it is one, but it cannot reach back to May 1.",
-      "followups": [
-        "Is an open finding a deviation before its deadline?",
-        "What if the finding had been fixed on May 10?",
-        "Would the CISO's acceptance close the finding going forward?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

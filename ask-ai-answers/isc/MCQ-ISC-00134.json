@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00134.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Consistency asks the two systems. Accuracy asks the real world.**\n\n- If the systems disagree with each other, it is consistency, and at least one of them is wrong.\n- If a system disagrees with reality, such as an approved document, it is accuracy.\n\nFixing consistency means finding the right answer first, not just copying one system over the other. The two could even agree and still both be wrong.\n\nThe trap is the completeness choice, \"fill in the missing statuses\". Nothing is missing. When every field is filled, every value allowed, and nothing duplicated, the disagreement itself is the problem.",
-      "followups": [
-        "What would a uniqueness failure look like here?",
-        "Who should decide which status is correct?",
-        "What would a timeliness failure look like for customer status?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

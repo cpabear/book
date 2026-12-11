@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00799.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"An unsupported claim is a misstatement, not a missing document.\"\n\nSort the problem before sizing it:\n\n- **What kind?** GAAP allows the arm's-length sentence only with support. Without support it does not belong in the notes, so leaving it in misstates them. That points to a qualified or adverse opinion, never a disclaimer.\n- **How big?** Material but not pervasive: qualified.\n\nThe trap is the disclaimer. \"Management cannot provide evidence\" sounds like a scope limitation, but the evidence problem concerns a sentence GAAP forbids without support, not the amounts. The fault is the sentence itself.",
-      "followups": [
-        "Can management fix this by deleting the sentence?",
-        "Which opinions follow a related party scope limitation?",
-        "Why are arm's-length claims restricted at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

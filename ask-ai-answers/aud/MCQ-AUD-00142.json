@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00142.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For most findings, the first question is \"how much?\" For fraud by senior management, the auditor skips that question entirely: the indicator applies **whether or not material**.\n\nA way to hold it: a small theft by a clerk is mostly a question of amount, but a small fraud by the CFO is a signal about the whole control environment. The amount measures the damage done; the person measures the control environment.\n\nThe trap is the pair of size words in the stem, \"clearly trivial\" and \"$300,000 materiality.\" They invite a comparison the indicator does not make. Ask who did it before asking how much it was.",
-      "followups": [
-        "Would a $500 fraud by the CFO count too?",
-        "What does ineffective oversight by the board indicate?",
-        "Does a restatement always indicate a material weakness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

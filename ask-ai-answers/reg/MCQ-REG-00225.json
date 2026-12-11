@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00225.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: what is the buyer really paying for? The answer takes the whole contract, with one exception on the services side.\n\n| Bigger part of the deal | Result |\n|---|---|\n| Goods | Article 2 governs everything, installation included |\n| Services | Common law governs, but under the 2022 amendments the goods-related Article 2 rules still reach the goods |\n\nThe trap is the split answer, Article 2 for the equipment and common law for the installation. Splitting happens only on the services row. When goods predominate, as Cub's $42,000 of equipment does against $8,000 of one-day labor, Article 2 takes it all.",
-      "followups": [
-        "What is a hybrid transaction under the 2022 amendments?",
-        "Who counts as a merchant under Article 2?",
-        "Does good faith apply to non-merchants too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

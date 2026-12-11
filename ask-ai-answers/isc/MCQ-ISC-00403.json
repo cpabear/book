@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00403.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a hotel. Control 5 makes sure the right guests have key cards and the old ones are deactivated. Control 6 decides which doors each card opens, and whether the card alone is enough or a PIN is needed too.\n\nGrizzly's key cards are fine: inventoried, one per person. But every clerk's card opens both the vendor room and the payment room, and the card alone gets in from home. Those are door problems, so Control 6.\n\nThe trap is that \"accounts\" sounds like the whole story. When the accounts themselves are in order, look at what they can do.",
-      "followups": [
-        "What is least privilege?",
-        "Does Control 6 cover revoking access when someone leaves?",
-        "Would separate vendor and payment roles satisfy Control 6?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00163.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Ninety days for strangers, a year for insiders.** Insiders, such as relatives, officers, and affiliates, get the longer look: they are close enough to the debtor to get themselves repaid well before it files.\n\nThen run the payment through two quick filters:\n\n- **Was it on an old debt?** Cash on delivery is a fresh exchange, not a preference.\n- **Did it give the creditor more than liquidation would?** A fully secured creditor would be paid anyway, so paying it prefers no one.\n\nThe trap is the March 1 bank repayment. It is the same kind of payment as the June 1 repayment, but it goes to an unrelated bank, outside a stranger's 90-day window.",
-      "followups": [
-        "Is a payment to a fully secured insider a preference?",
-        "What is the look-back for fraudulent transfers?",
-        "Must the trustee prove insolvency within 90 days?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

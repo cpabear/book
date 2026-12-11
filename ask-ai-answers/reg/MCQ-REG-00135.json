@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00135.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an accord as a check that has not cleared. Kodiak has agreed to take the van, but the $10,000 debt is only on hold until the van actually arrives. Delivery is the satisfaction, and only that ends the debt. When the van never comes, Kodiak may go back to the original $10,000 or enforce the promise of the van.\n\nA novation is different: the new agreement replaces the old debt the moment it is made.\n\nThe trap is treating the agreement as the end of the debt. Making the deal is the accord; doing it is the satisfaction.",
-      "followups": [
-        "What does a substituted contract do to the old debt?",
-        "Can a debt be discharged by operation of law?",
-        "Which ways of discharge need both parties' agreement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

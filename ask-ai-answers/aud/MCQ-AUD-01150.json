@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01150.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The forecast examination opinion covers two things: **guidelines and grounds.**\n\n- **Guidelines:** the forecast is presented in conformity with the AICPA presentation guidelines.\n- **Grounds:** the assumptions provide a reasonable basis for it.\n\nWhat it never covers: GAAP, which is for historical statements, or a promise that the results will be achieved, since the report warns they usually differ.\n\nThe trap is the restricted-use choice, borrowed from projections. A forecast built on expected conditions, like 6% growth under current markets, is for general use, so it can go in an offering document.",
-      "followups": [
-        "Is the examination report on a projection restricted?",
-        "What does a compiled forecast's report add?",
-        "Who is responsible for the forecast's assumptions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

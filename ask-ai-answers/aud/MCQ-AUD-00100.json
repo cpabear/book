@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00100.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "If the auditor can see the disclaimer coming, it does not start the audit.\n\nContrast the two ways a scope limitation can show up:\n\n- **Imposed by management and known before acceptance, severe enough to expect a disclaimer:** decline, unless law or regulation requires the audit.\n- **Arising during the audit:** respond through the opinion, qualified if the possible effects are material but not pervasive, and a disclaimer or withdrawal if they are worse.\n\nThe trap is \"accept and disclaim,\" which sounds honest: the auditor would tell users it has no opinion. But an audit that is sure to end without an opinion serves no one, and the standards say not to take it on.",
-      "followups": [
-        "Is an expected qualified opinion also a reason to decline?",
-        "Why doesn't writing the limitation into the letter help?",
-        "Why isn't a qualified opinion enough here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00310.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each maximum rate to a picture:\n\n- **28%: the collector's cabinet.** Coins, stamps, art, antiques, collectible NFTs, plus the taxable part of qualified small business stock gain.\n- **25%: the depreciated building.** Unrecaptured §1250 gain.\n- **0/15/20%: everything else long-term,** such as stock and fund shares.\n\nThen put the rule that comes first in front of all three: none of these rates applies until the asset has been held **more than one year**. A collectible has to age before it earns the collectible rate.\n\nThe trap here is the rare coins. They are collectibles, but at 10 months the gain is short-term and taxed at Rosa's ordinary rate, which is higher than 28%.",
-      "followups": [
-        "What exactly is unrecaptured §1250 gain?",
-        "Are short-term gains on collectibles ever taxed at 28%?",
-        "What decides the 0%, 15%, or 20% rate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

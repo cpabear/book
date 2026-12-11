@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00267.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Membership is not a menu. Once the group files consolidated returns, the 80% test decides who is in, and every member is in for every day it is a member.\n\n| Who wants out | Can it get out? |\n|---|---|\n| One member, for a year | No: not by filing separately, paying its own share, or asking the IRS |\n| The whole group, for good | Only with IRS permission, for good cause |\n\nThe trap is the IRS consent choice. IRS permission exists, but it is a door for the group as a whole, not for a single member that would like to keep its own loss.",
-      "followups": [
-        "What counts as good cause to stop consolidating?",
-        "Does the loss offset income of every other member?",
-        "What happens if Bear Co. later sells Sloth Security?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

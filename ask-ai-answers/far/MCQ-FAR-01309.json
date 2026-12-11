@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01309.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: did the company change, or did the picture change?\n\n| Event | What changed | Treatment |\n|---|---|---|\n| Consolidated in place of individual statements | The reporting entity | Restate all periods presented |\n| Acquiring a new subsidiary | What the company owns | From the acquisition date only |\n| Equity method after buying more shares | The investment | Prospectively |\n\nGrizzly owned Kodiak throughout and only changed the statements it presents, so the picture changed: Year 2 is restated.",
-      "followups": [
-        "Why is an acquisition not restated?",
-        "What disclosures does a change in reporting entity need?",
-        "Does changing the consolidated group's subsidiaries count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

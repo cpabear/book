@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00182.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask: would this change if someone edited a customer's row? If yes, it is data. If no, it may be dictionary.\n\n| Item | Changes with the rows? | Where it belongs |\n|---|---|---|\n| Polar's $50,000 limit | Yes | The table (data) |\n| Total credit extended | Yes | A query result |\n| Who changed which limit | Yes, it grows with every edit | A log |\n| Credit limit may not be negative | No | The dictionary |\n\nThe trap is the change history. It sounds like documentation, and the dictionary does name an owner who approves changes. But the entry records who is responsible, not each change made.",
-      "followups": [
-        "Is a field's owner the same as its source?",
-        "Would a sensitivity classification go in the entry?",
-        "How does Bear's schema apply the credit limit rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

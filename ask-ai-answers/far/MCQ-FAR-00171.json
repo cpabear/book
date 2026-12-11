@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00171.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the ladder as **\"probable, book it; possible, mention it; remote, skip it (unless it is a guarantee).\"**\n\n| Remote matter | Disclose? |\n|---|---|\n| Lawsuit, cleanup claim, expropriation | No |\n| Guarantee of another party's debt | Yes |\n\nThe trap in this question is the $300,000 lawsuit. A large claim feels like it must be disclosed, but the likelihood decides, not the amount. When every choice is remote, look for the guarantee.",
-      "followups": [
-        "Does expropriation risk ever need disclosure?",
-        "Does the size of a claim affect disclosure?",
-        "What is disclosed for a reasonably possible loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

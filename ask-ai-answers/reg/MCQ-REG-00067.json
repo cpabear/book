@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00067.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"45 days from whichever is later: the real due date or the day the return came in.\"\n\nTwo words carry the rule:\n\n- **Later.** The 45 days never start before the IRS has the return. If the return came in after the due date, the clock starts when it came in.\n- **Real.** \"Due date\" means the original due date, April 15 for Grizzly. Extensions do not move it.\n\nThen count: September 15 plus 45 days is October 30. The refund on October 25 beat it, so no interest.\n\nThe trap is grabbing a date from the stem and running interest from it. The original due date, the filing date, and the extended due date each appear in a wrong choice. The question is first whether the IRS met the 45-day window at all.",
-      "followups": [
-        "How is interest on an underpayment figured?",
-        "What if the refund had come on October 31?",
-        "Why does an early return's clock start April 15?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

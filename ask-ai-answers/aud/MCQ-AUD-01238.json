@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01238.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions in order:\n\n1. **Is the CPA the financial statement auditor, commenting on accounting terms as a by-product of the audit?** Then AU-C 806, negative assurance.\n2. **Is there a governmental audit requirement over government programs?** Then AU-C 935, an opinion on each major program.\n\nIf neither, compliance stands on its own: **AT-C 315**, either an examination (an opinion) or agreed-upon procedures (findings), and never a review.\n\nA hook for the numbers: 806 rides along with an audit, 935 follows government money, and 315 stands alone.\n\nThe stem plants one fact to knock out each alternative: another firm audits Kodiak (no AU-C 806), Kodiak has no government awards (no AU-C 935), and the department wants an opinion, which a review could never give.",
-      "followups": [
-        "Can a CPA review internal control over compliance?",
-        "What if the department wanted only specific procedures?",
-        "Would it matter if the CPA were Kodiak's auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

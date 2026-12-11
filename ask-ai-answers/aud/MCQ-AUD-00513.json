@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00513.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A misstatement the control should have caught is a witness against the control.\n\nThe control test was the control's alibi: 40 approvals, all signed. Then the substantive test produced a witness: a $180,000 accrual recorded twice, through two entries the controller approved. The auditor cannot ignore the witness. Signed approvals show that someone looked, not that the looking worked.\n\nThe traps are three excuses that ignore the witness: the clean control test, the fact that the auditor caught it, and keeping the two tests in separate boxes. None of them changes what the duplicate shows.",
-      "followups": [
-        "How does this finding change assessed control risk?",
-        "Why doesn't performance materiality matter to this conclusion?",
-        "Should the auditor extend substantive testing of accruals?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

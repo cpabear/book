@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00328.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "If it changes the statements, it is in the population, wherever it was recorded and whatever its size.\n\nThe test's full name is the reminder: \"journal entries **and other adjustments**.\" The first half sounds like the ledger only; the second half is the point.\n\nThe question sets two traps, both ways of shrinking the population:\n\n- **By location:** \"only general ledger entries.\" Spreadsheet, consolidation, and top-side adjustments count.\n- **By size:** \"only the one over $1 million.\" There is no dollar threshold; selection criteria come after the population is complete.\n\nLate, senior, unreviewed spreadsheet adjustments are where override likes to hide.",
-      "followups": [
-        "Are entries posted to statement drafts included too?",
-        "Does the same population rule apply to small audits?",
-        "How are other adjustments selected for testing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

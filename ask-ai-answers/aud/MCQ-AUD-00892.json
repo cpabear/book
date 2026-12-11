@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00892.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Materiality sets the list; judgment sets the verdict; every verdict on the list gets written down.\n\n- Communicated, material, especially challenging judgment: a CAM, documented.\n- Communicated, material, routine judgment: not a CAM, still documented.\n- Communicated, immaterial: never a candidate, nothing to document.\n\nA way to hold it: the file records every \"yes\" and every \"no\" among the candidates, and only the candidates.\n\nThe trap is tying documentation to the outcome, which is what the two one-sided choices do. Documentation follows candidacy, and materiality sets candidacy, so the count here is 5 - 2 = 3.",
-      "followups": [
-        "What standard language opens the CAM section?",
-        "Do CAMs appear when the opinion is adverse?",
-        "What does the report say if no matter is a CAM?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

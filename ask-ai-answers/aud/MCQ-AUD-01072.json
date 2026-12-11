@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01072.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The paragraph retires when the last old-method year rolls off the page.\n\nFor a prospective change, find the last year on the old method (Year 1, since the change took effect January 1, Year 2), then ask which report still shows it. With three-year income statements, Year 1 appears in the Year 1, Year 2, and Year 3 reports, so the last report that needs the paragraph is Year 3.\n\nA rule of thumb: with N years of income statements, a prospective change effective at the start of a year keeps the paragraph in N - 1 reports, starting with the year of the change. Three years presented gives two reports: Year 2 and Year 3.\n\n\"Year 2 only\" borrows the rule for retrospective changes. A prospective change cannot clear the old columns, so it has to wait them out.",
-      "followups": [
-        "Would two-year statements shorten the paragraph's life?",
-        "Does the balance sheet presentation matter here?",
-        "Is this paragraph the same as an emphasis-of-matter paragraph?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

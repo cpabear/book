@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01004.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"inside before outside.\" Grizzly stays inside authoritative GAAP as long as it can, borrowing the Codification's treatment of similar transactions, before it steps outside to nonauthoritative sources.\n\n| Order | Where to look | Status |\n|---|---|---|\n| First | Codification guidance on similar transactions | Authoritative |\n| Then | Concepts Statements, industry practice, textbooks | Nonauthoritative |\n\nThe common confusion is to treat the Concepts Statements as a kind of super-GAAP because every standard is built on them. They do guide the FASB, but for a preparer like Grizzly they are one nonauthoritative source, and they never become GAAP, even when Grizzly relies on them.",
-      "followups": [
-        "Does widely followed industry practice ever become GAAP?",
-        "Why are the Concepts Statements not authoritative?",
-        "What sources count as nonauthoritative guidance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

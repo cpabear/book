@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01136.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "The SSAEs won't let a practitioner **PIC** a review:\n\n- **P**rospective financial information\n- **I**nternal control\n- **C**ompliance with specified requirements\n\nFor those three, it is an examination or agreed-upon procedures (and, for prospective statements, a compilation).\n\nThe trap is that pro forma information sounds like it belongs on the list, since both it and a forecast are \"what if\" numbers. The difference is direction. A forecast looks forward, so there is no history to anchor it. Pro forma information looks back: it shows audited or reviewed history as if a transaction had happened earlier. It may be examined or reviewed, but the assurance on it is capped by the assurance on the history underneath.",
-      "followups": [
-        "Can a projection be reviewed if the forecast cannot?",
-        "Who may receive a projection under the SSAEs?",
-        "What engagement fits Panda's covenant compliance best?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

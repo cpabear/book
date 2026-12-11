@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00548.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of each fact: **does it look like an owner chasing a profit, or a hobbyist enjoying a pastime with a tax break?**\n\n- Separate books and cost-cutting changes: an owner chasing a profit. Supports a profit motive.\n- A big salary to shelter: a tax break. Points to a hobby.\n- Fun and family trips: a pastime. Points to a hobby.\n- Losses that grow year after year with nothing changed: not how a profit-seeker runs things. Points to a hobby.\n\nThe trap is the salary. Financial status is one of the nine factors, which makes that choice look relevant, but it cuts the wrong way: a large outside income is what lets someone afford a money-losing pastime.",
-      "followups": [
-        "Does expected appreciation of her dogs count as a factor?",
-        "Is the horse presumption available to dog breeders?",
-        "Which factor looks at success in similar activities?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

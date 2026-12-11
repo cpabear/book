@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00761.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the estimate as a recipe: the method is the instructions, the data are the ingredients, and the assumptions are the seasoning, the part where the cook's taste comes in.\n\n- Instructions: is the recipe allowed and followed the same way each time?\n- Ingredients: are they the right ones, all there, and measured right?\n- Seasoning: would another cook use about the same?\n\nJudging the seasoning means comparing it with what other cooks use, here the outside forecasts.\n\nThe trap is recalculation. It feels like the most thorough check, but it follows the recipe exactly as written, seasoning included, so it can never tell whether the forecast is too rosy.",
-      "followups": [
-        "Which procedure would test Sloth's data?",
-        "Is the unemployment forecast a possible source of bias?",
-        "Does reperforming the model test the method?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

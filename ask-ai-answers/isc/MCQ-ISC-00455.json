@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00455.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Credential stuffing uses keys copied from another building. Longer and stronger keys do nothing when the attacker has a copy of the real one. What stops a copied key is a second lock: multi-factor authentication.\n\nKeep it apart from password spraying:\n\n| | Credential stuffing | Password spraying |\n|---|---|---|\n| Passwords tried | Real pairs leaked from other sites | A few common guesses |\n| Works because | People reuse passwords | Some people pick common passwords |\n\nThe trap is the longer minimum length. A reused 16-character password is as easy to stuff as a 12-character one.",
-      "followups": [
-        "Would screening breached passwords help against stuffing?",
-        "How does a web application firewall protect a portal?",
-        "Can employee accounts face credential stuffing too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

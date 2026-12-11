@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-00999.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember \"five plus notes.\" A complete set is five statements (the balance sheet, income statement, statement of comprehensive income, statement of cash flows, and statement of changes in stockholders' equity) plus the notes.\n\nA simple test for anything else in an annual report: is it one of management's statements or their notes? If not, it is outside the financial statements. The auditor's report is about the statements, and MD&A and the chief executive's letter are written alongside them, so none of the three counts. The notes are the only item on Grizzly's list that belongs to the set.",
-      "followups": [
-        "What question does each of the five statements answer?",
-        "What does the statement of changes in equity show?",
-        "Why are the notes considered part of the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

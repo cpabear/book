@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00385.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a relay race in a swimming pool. Each department and system swims in its own lane, and a hand-off is the moment the baton passes from one lane to the next. Draw the lanes, and every hand-off marks itself.\n\nThen match the form to the job:\n\n- **Simple or judgment-heavy:** narrative\n- **Sequence and decisions:** flowchart\n- **Many departments and systems:** process diagram with lanes\n\nThe trap is the narrative \"in the order it occurs.\" It sounds complete and careful, but a reader has to dig through paragraphs to find each hand-off, which defeats the goal of seeing them at a glance.",
-      "followups": [
-        "Do narratives still have a place in an audit file?",
-        "What gaps does a flowchart make easy to see?",
-        "Is BPMN the same as a lane diagram?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

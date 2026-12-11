@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01065.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Through the client, then around the table.\n\n| Step | Who acts |\n|---|---|\n| 1. Tell the predecessor | Management, at the successor's request |\n| 2. Discuss and try to resolve | Management, predecessor, and successor together |\n| 3. Only if refused or unresolved | Successor weighs the effect on its audit and possible withdrawal |\n\nThe shortcut that tempts is calling the predecessor directly. It feels efficient, but management owns the statements and controls communications about them, so the successor goes through management first.",
-      "followups": [
-        "When might the successor consult legal counsel?",
-        "What information does the successor give the predecessor?",
-        "Does the successor ever report on Year 1 itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

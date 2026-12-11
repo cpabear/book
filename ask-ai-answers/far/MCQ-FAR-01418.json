@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01418.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep the three statements straight as **position, performance, cash**:\n\n- **Position (balance sheet):** compare with the last audited one, at the preceding fiscal year-end.\n- **Performance (income statement):** show the quarter and the year to date, each against the same period last year.\n- **Cash (statement of cash flows):** the year to date only, against the same period last year.\n\nThen count the year to date from the start of the fiscal year, not from January 1. For Panda, whose fiscal year began April 1, September 30 ends the second quarter, so the statements of cash flows cover six months, not nine.",
-      "followups": [
-        "What periods do Panda's income statements cover?",
-        "When is a prior-year quarter-end balance sheet included?",
-        "How does a first-quarter 10-Q differ?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

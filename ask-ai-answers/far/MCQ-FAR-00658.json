@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00658.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of pushdown as the parent **pushing its numbers down** into the subsidiary's books, like a contribution from the owner. Contributions from owners go to **paid-in capital**, never to income.\n\n| Item | Where it goes in Polar's books |\n|---|---|\n| Fair value step-ups and goodwill | Assets, with the offset in additional paid-in capital |\n| Bargain purchase gain | Additional paid-in capital, not earnings |\n\nThree facts to keep with it: the election is the subsidiary's, it is irrevocable once made, and it never changes the consolidated statements.\n\nThe trap is the gain in net income or retained earnings. Polar did nothing to earn the new basis; its owner changed. Anything that comes from an owner, not from operations, is paid-in capital.",
-      "followups": [
-        "Where does the goodwill go without the pushdown election?",
-        "Can Polar elect pushdown again for a later acquirer?",
-        "Is electing pushdown in a later year allowed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00656.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Three currencies, three B's:\n\n- **Books:** the local currency, where the ledger is kept.\n- **Business:** the functional currency, where the cash is mainly made and spent.\n- **Boss:** the reporting currency, the parent's consolidated statements.\n\nThe functional currency is always about the business, never about the bookkeeping or the boss.\n\nThe trap is that the stem names only two currencies, Canadian dollars for the books and U.S. dollars for the report, and gives no indicators. That pushes you to pick one of those two labels. The question asks for the definition instead. The borrowings choice is a different trap: financing is one indicator among six, and none decides alone.",
-      "followups": [
-        "Which indicator wins when the indicators conflict?",
-        "Are the local and functional currencies usually the same?",
-        "How is a change in functional currency reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

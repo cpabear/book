@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00051.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two phrases, two labels:\n\n- \"I already know.\" That is overconfidence: the auditor trusts its own knowledge enough to skip the work.\n- \"I know them.\" That is familiarity: the auditor trusts the client because of the relationship.\n\nBoth come from long association with Ursa, which is why they show up together.\n\nThe trap is the half-right pair. Two choices each get one half correct (automation with familiarity, overconfidence with self-review). On a \"respectively\" question, check each half separately before committing.",
-      "followups": [
-        "When does a self-review threat arise?",
-        "Can overconfidence lead to other skipped procedures?",
-        "Does a long tenure on an engagement create a threat?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

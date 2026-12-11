@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00439.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the paper. Ask who will use what the new business makes.\n\n| If the new business's output goes to... | It is... |\n|---|---|\n| The company itself, as an input | Backward vertical integration |\n| Customers, as a new product | Diversification (related or unrelated) |\n\nBear's new mill makes paper for Bear's own notebooks, so it is integration. \"Backward\" points back toward where the inputs come from.\n\nThe trap is unrelated diversification. Paper making is a different industry from notebook making, so the purchase looks like a move into a new field. But diversification spreads risk across what a company sells, and Bear is not selling the paper. It is securing its supply.",
-      "followups": [
-        "What would make the mill purchase diversification instead?",
-        "Is spreading purchases a form of integration?",
-        "Why isn't the mill purchase related diversification?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

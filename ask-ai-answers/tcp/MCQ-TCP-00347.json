@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00347.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Attach the form when basis decides something on this year's return. Four events do that: **Loss** claimed, **Distribution** not reported as a dividend, **Disposition** of stock, and **Repayment** of a loan. Think \"LDDR\": each one either uses basis or takes something out of the corporation.\n\nIncome does neither. Ordinary income, interest, and tax-exempt interest all add to basis, so none of them triggers the form, though the shareholder still keeps the basis record.\n\nThe trap is Pat's guarantee, which sounds like it should touch debt basis. It creates none until Pat actually pays, and even then the form is needed only when one of the four events happens.",
-      "followups": [
-        "Why must Kim still track her basis?",
-        "What if Pat pays the bank under her guarantee?",
-        "Does a dividend out of AE&P require the form?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

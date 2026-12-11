@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00486.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Errors scatter; bias leans.\"\n\nHonest mistakes and honest corrections point in every direction. When nearly every change points the same way, toward a smaller liability, and one person signs off on all of them, the data are leaning, and leaning is bias.\n\nThe trap is accuracy. Each override changes a term, so it is natural to think \"accuracy problem,\" and the auditor will check the terms. But the question asks what the pattern calls into question, and a one-way pattern is about who is steering the data.",
-      "followups": [
-        "Does one approver alone suggest bias?",
-        "How would the auditor follow up with the manager?",
-        "Is bias always intentional?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

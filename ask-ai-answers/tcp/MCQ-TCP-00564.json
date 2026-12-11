@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00564.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the §382 limitation as a pipe whose width was fixed on the day of the ownership change: the stock's value that day times the rate that day. Nothing that happens later widens it, except gain that had already built up before that day.\n\n| Raises Polar's 2027 cap? | Why |\n|---|---|\n| Yes: recognizing built-in gain within 5 years | The gain belongs to the period before the change |\n| No: more income, a lower rate, a later value | Income moves only the 80% limit; value and rate are fixed at the change |\n\nThe trap is extra income. It feels like more room for NOLs, but the $140,000 §382 cap binds long before the 80% limit does.",
-      "followups": [
-        "What is Polar's 2027 NOL deduction without the land sale?",
-        "Would a 4% tax-exempt rate have raised the cap?",
-        "When does Polar's 5-year recognition window end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

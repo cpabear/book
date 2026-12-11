@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00082.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of a live copy as a twin and a backup as a photograph. The twin does everything the original does, instantly, including catching the infection. The photograph is frozen at one moment, so it shows the system before the damage, but only as of when it was taken.\n\n- **Twin (mirroring, replication):** current to the minute, so it meets a tight recovery point objective, and copies every error.\n- **Photograph (immutable backup):** clean after an attack, but as old as the last snapshot.\n\nThe trap is looking for one technique that does both. Each single-technique choice fails one test, and the hourly backups on the production server fail both: too seldom, and within the ransomware's reach.",
-      "followups": [
-        "Does RAID protect against ransomware?",
-        "Why can't mirroring recover a deleted table?",
-        "How long should backups be retained?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00430.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When a control at the service organization fails, the fix happens at home.\n\n| Problem | What changes |\n|---|---|\n| A relevant control at the service organization failed, but evidence is available at the user entity | The audit plan: more work at the user entity |\n| Sufficient appropriate evidence cannot be obtained at all | The opinion: qualified or disclaimed, for a scope limitation |\n\nA failed control removes one source of evidence, not all of them. Grizzly still has its own records and its own controls over pay rates, so the auditor goes there.\n\nThe trap is the word \"qualified.\" The service auditor qualified its opinion on a control objective, which tempts the thought that Grizzly's auditor must qualify too. The two opinions are on different subjects, and only a lack of evidence would modify Grizzly's.",
-      "followups": [
-        "Does the auditor's report ever mention the service auditor's qualification?",
-        "What if Grizzly kept no records of pay rate changes?",
-        "Which of Grizzly's controls over pay rates could be tested?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

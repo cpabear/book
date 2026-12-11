@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00349.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Stayed in the house, went no further: no breach.**\n\nWork a breach question in this order:\n\n1. **Exception?** A good-faith slip inside the organization, a mix-up between two authorized people at the same entity, or a recipient who could not have kept the information. If one fits, stop: no breach.\n2. **If not, presumed breach.** Only a risk assessment showing a low probability of compromise rebuts it.\n\nThe trap is the risk assessment choice. It sounds careful and procedural, so it feels safe. But it skips step 1. When an exception applies, there is no presumption to rebut, so no assessment is needed to reach \"not a breach.\"",
-      "followups": [
-        "Who counts as authorized to access PHI?",
-        "What if the pharmacist worked for a different covered entity?",
-        "Does a one-patient breach need notice to HHS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

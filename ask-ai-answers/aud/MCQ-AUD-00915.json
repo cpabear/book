@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00915.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One word carries the whole meaning: **\"possible\" means \"we couldn't look.\"**\n\n- \"except for the **effects**\": the auditor found a problem.\n- \"except for the **possible** effects\": the auditor couldn't find out whether there is one.\n\nThe issuer version uses a different pair of words for the same idea, \"if any\": \"the adjustments, if any, as might have been determined to be necessary.\"\n\nThe trap is the choice that names the scope limitation itself. It sounds honest and precise, but the opinion is about the financial statements, so it qualifies for their possible effects, not for the auditor's missing procedures.",
-      "followups": [
-        "Where else does the report mention the limitation?",
-        "When would lost count sheets lead to a disclaimer?",
-        "Why can't the auditor disclaim on the inventory alone?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

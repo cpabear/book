@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00375.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Used property gets bonus depreciation only if it is \"new to you\" and \"not from family.\"\n\n- **New to you:** the buyer never used it before.\n- **Not from family:** it was not bought from a related party, such as a corporation that owns 90% of the buyer.\n\nPolar's forklift is new to Polar but comes from family, so it gets no bonus at any rate. The draft is right.\n\nThe trap is the urge to make the message go away by changing something. When the schedule is right as reported, the fix is a workpaper note, not a new number and not a class-wide election out.",
-      "followups": [
-        "What bonus rate do qualifying used assets get?",
-        "Which other Kodiak message was right as reported?",
-        "Does an election out cover the whole 7-year class?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00528.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a forward or a call option, the seller controls the buyback, so there is never a sale. Then compare prices:\n\n| Buyback price vs. selling price | What it really is |\n|---|---|\n| Lower: the seller pays back less | Lease: the customer paid to use the asset |\n| Same or higher: the seller pays back as much or more | Financing: the customer lent the seller money |\n\nA hook: **buy back higher, it's a loan**. The extra $40,000 Polar pays is the interest.\n\nThe trap is the $450,000 expected market value. It looks as if it should matter, but market value enters only when the customer holds a put option. With a call option, compare only the repurchase price with the original selling price.",
-      "followups": [
-        "What does the put option table look like?",
-        "What if Polar were obligated to repurchase instead?",
-        "Where does Polar report the machine during the two years?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

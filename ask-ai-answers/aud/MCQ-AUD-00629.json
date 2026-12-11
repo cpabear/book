@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00629.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Without an upper rate, the plan is the yardstick. A nonstatistical sample is judged against the expected rate it was planned on, not against the tolerable rate.\n\n- **Statistical:** upper deviation rate compared with the tolerable rate.\n- **Nonstatistical:** sample deviation rate compared with the expected rate.\n\nThe trap is 4% against 6%. The sample rate sits under the tolerable rate, so reliance looks safe. But the sample was planned for 1%, and finding four times the expected rate leaves no assurance of the cushion for sampling risk the plan built in.",
-      "followups": [
-        "Does the nature of the deviations still matter here?",
-        "Could the auditor extend the sample instead?",
-        "Why isn't the sample rate compared with the tolerable rate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

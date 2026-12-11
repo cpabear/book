@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00785.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, in order:\n\n1. **Is evidence missing?** A blocked lawyer means yes. Management's representation and an emphasis paragraph never fill that gap.\n2. **How big could the effect be?** Material only: qualify. Material and pervasive: disclaim, or withdraw when practicable for a limitation management imposed.\n\nThe trap is the qualified opinion, which has the right reason, a scope limitation imposed by management, and the wrong size. Damages larger than total equity are the stem's signal for pervasive.",
-      "followups": [
-        "Does a lawyer's refusal lead to the same opinions?",
-        "Why can't management's representation fill the gap?",
-        "How does an emphasis paragraph differ from a modified opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

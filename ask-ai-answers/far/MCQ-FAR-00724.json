@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00724.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two doors, and a service needs only one:\n\n| Door | Test |\n|---|---|\n| Asset door | Creates or enhances a nonfinancial asset |\n| Skill door | Specialized skill, the provider has it, and the NFP would otherwise buy it |\n\nMemory aid: \"Build it or bill it.\" A service that builds or improves an asset counts, and so does a skilled service the NFP would otherwise be billed for.\n\nThe trap is the attorney. She has specialized skills and a high billing rate, but answering phones does not use them, so the skill door stays shut. Judge the service, not the person. General volunteers, such as students feeding animals or board members at meetings, get through neither door.",
-      "followups": [
-        "Would the attorney's work count if she reviewed contracts?",
-        "What if a volunteer carpenter built new kennels?",
-        "Where can Bear Haven describe its unrecorded volunteers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00980.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The overview is the map legend. Before you read a map, the legend tells you what the symbols mean; before you read a government's statements, the overview tells you what each set of statements measures and why their totals differ.\n\nA quick sort for MD&A content:\n\n- Explains **how the statements work**: overview.\n- Shows **numbers**: financial summary.\n- Explains **why numbers changed**: detailed analyses.\n\nPanda City's sentence explains how the statements work. The trap is the detailed analyses, which also explain things, but they explain this year's changes, not the statements' design.",
-      "followups": [
-        "What does the detailed analyses section explain?",
-        "Is the overview required in every MD&A?",
-        "Which MD&A section covers credit rating changes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

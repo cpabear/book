@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00183.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what each step does to the data:\n\n- **Collecting** gets it.\n- **Cleaning** tidies it: duplicates out, known errors fixed, formats made consistent.\n- **Scrubbing** tests it: does each value obey the business rules?\n- **Structuring** shapes it: one layout, one date format.\n- **Enriching** adds to it from outside: CPI, industry benchmarks.\n\nThe cue for scrubbing is a rule a value can break, such as \"a quantity cannot be negative\" or \"an order cannot ship before it is placed,\" followed by flagging and resolving the exceptions.\n\nThe trap is cleaning, the step most like it. Cleaning fixes what is known to be wrong, such as duplicate invoices. Scrubbing hunts for values that cannot be right and gets them resolved.",
-      "followups": [
-        "What is an example of structuring?",
-        "Which step would add CPI data to the orders?",
-        "Does scrubbing come before or after collecting?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00671.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Try to write the test. For each statement, ask what evidence the service auditor would gather:\n\n- Encryption at rest: inspect the encryption settings and key management.\n- Five-attempt lockout: inspect the setting, try six bad passwords.\n- Billing outside the boundaries: compare with the system's components.\n- \"Most secure in the industry\": no test exists.\n\nIf no test can be written, the sentence does not belong in the description. Advertising claims are one of the three things DC section 200 names as keeping a description out of accordance, alongside components that do not exist and controls that are not performed.\n\nThe trap is reading \"by its nature\" loosely. The other three statements might be false, but only the claim fails before anyone looks at evidence.",
-      "followups": [
-        "Would \"we use strong encryption\" pass the test?",
-        "What if a stated component does not exist?",
-        "How does DC5 say a control should be described?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

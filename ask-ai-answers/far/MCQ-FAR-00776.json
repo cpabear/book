@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00776.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **\"Two pockets, one coat.\"** Moving money between the two classes changes the pockets, not the coat.\n\n| | Without donor restrictions | Total net assets |\n|---|---|---|\n| Move the gift to the restricted class | Down $50,000 | No change |\n| Release the $20,000 spent | Up $20,000 | No change |\n\nThe trap is to fix only one of the two errors. A misclassified restricted gift that has been partly spent needs both entries: reclassify the whole gift, then release what was spent. Together they leave the unspent $30,000 restricted, and the total untouched.",
-      "followups": [
-        "What if none of the gift had been spent?",
-        "Would a fair value adjustment change the total?",
-        "What entry records the release?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

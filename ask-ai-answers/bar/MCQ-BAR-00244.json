@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00244.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Risk per dollar\" is the whole formula: risk on top, dollars on the bottom.\n\nCV = standard deviation (risk) ÷ expected NPV (dollars)\n\nRead it like a price per unit: the smaller the number, the less risk each dollar of expected NPV carries.\n\n| Trap | Where it leads |\n|---|---|\n| Comparing standard deviations | South, which is only smaller |\n| Flipping the ratio | 1.25 and 0.83, where lower means riskier |\n\nPut risk on top and North's 0.80 beats South's 1.20.",
-      "followups": [
-        "Is a higher expected NPV enough to prefer North?",
-        "What does it mean when the CV is above 1.0?",
-        "How did the chapter compare Bear Co.'s two projects?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

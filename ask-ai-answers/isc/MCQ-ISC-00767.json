@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00767.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Direction tells you what you are testing.**\n\n- **From an independent source into the list:** is anything missing? That is completeness.\n- **From the list out to its support:** is each listed item real and right? That checks what is on the list, not what is left off.\n\nHere the auditor starts in payroll and traces into the HR list, so the procedure is hunting for terminations the list left out.\n\nThe trap is \"whether each user's access was disabled within 24 hours.\" That is the reason for the whole exercise, but it comes later, on the sample. This procedure only makes sure the sample will be drawn from every termination.",
-      "followups": [
-        "Why is payroll a good independent source here?",
-        "What if the HR list had 205 terminations and payroll 210?",
-        "Does the sample size depend on the 210 terminations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01219.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of issue costs as **a discount paid in cash**. A discount means Grizzly received less than face, and so do issue costs. Both get the same treatment:\n\n| | Discount | Debt issue costs |\n|---|---|---|\n| Presented as | Deduction from the debt | Deduction from the debt |\n| Amortized to | Interest expense | Interest expense |\n| Effective rate | Above the coupon rate | Raised further |\n\nSo Grizzly shows $975,000 net, not $1,000,000 of bonds plus a $25,000 asset, and its effective rate rises above the coupon rate. Issue costs are part of the price of the money, so they follow the money into interest expense.",
-      "followups": [
-        "How do issue costs affect the gain or loss on retirement?",
-        "Does a premium offset the effect of issue costs?",
-        "What is the net carrying amount after the fees?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

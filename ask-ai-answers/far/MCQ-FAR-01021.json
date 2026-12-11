@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01021.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short way to keep it straight: **\"Investments out, PP&E in.\"**\n\n| Item | In operating income? |\n|---|---|\n| Gain or loss on selling property, plant, and equipment | Yes |\n| Impairment loss on an asset held for use | Yes |\n| Selling and administrative expenses, including freight-out | Yes |\n| Interest, dividends, and gains and losses on investments | No, below it |\n\nThe trap is thinking every gain or loss is nonoperating. Gains and losses on the assets a company uses to run its business stay in operating income; only items such as interest, dividends, and investment gains and losses drop below it. Kodiak's gain on equity securities is the only investment item, so it is the one reported below operating income.",
-      "followups": [
-        "Is a gain on selling a delivery truck operating?",
-        "Where does dividend revenue go for a manufacturer?",
-        "What subtotals appear in a single-step income statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

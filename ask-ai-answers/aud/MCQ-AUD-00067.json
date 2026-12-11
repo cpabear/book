@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00067.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Under GAGAS, someone at the client must own the work. Before the auditor touches a nonaudit service, it pins down who at the city takes responsibility and who will oversee it, and puts that in writing.\n\nContrast the issuer world: there, the audit committee preapproves services and the de minimis test uses 5% of fees. Neither exists in GAGAS.\n\nThe trap is \"significant threat.\" It sounds like a stop sign, but under GAGAS a significant threat means \"document it and apply safeguards,\" not \"never.\"",
-      "followups": [
-        "Which services impair GAGAS independence regardless of safeguards?",
-        "Is preparing statements from the trial balance banned for issuers?",
-        "Must the overseeing official be an accountant?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

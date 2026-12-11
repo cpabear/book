@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00794.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the General Fund's balance sheet as a **wallet**: it holds what can be spent soon and the bills coming due soon. A police station does not fit in a wallet, and neither does a 20-year bond.\n\n| Statement | Focus | Shows stations and bonds? |\n|---|---|---|\n| Governmental funds (GRaSPP) | Current financial resources | No |\n| Government-wide statements | Economic resources | Yes |\n\nThe traps in this question are the choices that blame a rule that does not exist. Governments do capitalize buildings, and long-term items are not pushed to the notes. They simply live in the other view, the government-wide statements, while the governmental funds report what is spendable now.",
-      "followups": [
-        "Does the General Fund report depreciation?",
-        "Does a debt service fund use the same wallet view?",
-        "How is a bond premium reported in a governmental fund?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

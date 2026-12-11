@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00096.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No patch still needs a plan. Remember the exception as **DACE**:\n\n- **Document** the vulnerability and why it cannot be patched.\n- **Approve** the exception, by the business owner, for a limited time.\n- **Compensate** with isolation, blocked services, limited access, and monitoring.\n- **Expire** the exception on a date tied to the fix or replacement, then review it.\n\nThe trap is the two extremes. \"Leave it, there is nothing to deploy\" treats the process as finished when the risk is not, and \"shut it down\" treats every risk as intolerable. The right answer manages the risk in between.",
-      "followups": [
-        "Who should own the risk while the exception runs?",
-        "Is an unofficial patch ever acceptable?",
-        "How did Grizzly handle its unsupported warehouse scanners?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

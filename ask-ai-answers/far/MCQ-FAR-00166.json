@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00166.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the review as **\"tie, match, find, and classify\":**\n\n1. **Tie** note totals to the statements, including next year's debt maturities to the current portion.\n2. **Match** the accounting to the policies in Note 1.\n3. **Find** omissions, such as a probable loss disclosed but not accrued.\n4. **Classify** debt consistently with what the notes say about it.\n\nThe trap in this question is that three choices describe items that are disclosed but not recorded, or not mentioned at all, and that sounds like an error. Each follows the contingency rules exactly: reasonably possible is disclosed only, gains wait for realization, and remote is left out. The debt figures are the only pair that should be equal and are not.",
-      "followups": [
-        "Which remote contingencies must still be disclosed?",
-        "Is a missing use-of-estimates statement an error?",
-        "When is callable debt still reported as noncurrent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

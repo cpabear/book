@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00364.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Accounts first, processes second. The auditor reads the financial statements, picks out the significant lines, and follows each one back to the process that feeds it. A process that feeds no significant line, like Ursa's training program, never gets a page in the file.\n\nTwo shortcuts sound reasonable and both are wrong:\n\n- **\"Document everything\"** is effort without a target.\n- **\"Document only what we will test\"** mixes up risk assessment with reliance. The understanding comes first, in every audit.\n\nThe trap is the phrase \"so that no possible source of misstatement is missed.\" Thoroughness is the instinct, but scoping by significance is the rule.",
-      "followups": [
-        "Which process is significant in every audit?",
-        "Is the understanding required in a fully substantive audit?",
-        "How does a significant account lead to an IT application?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

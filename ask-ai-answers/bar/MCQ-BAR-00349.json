@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00349.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Inherent risk comes **in** with the activity itself. Residual risk is the **residue** left after the cleanup.\n\n- 10% with one supplier: inherent.\n- Qualifying a second supplier: the response.\n- 3% left over: residual.\n\nKeep two families apart. Inherent and residual risk measure how exposed Polar is. Tolerance and appetite are lines Polar has drawn. The question asks about an exposure, so only the first family fits.\n\nThe trap is the CFO's five-day limit, placed right after the 3% so the two blur together. That limit is the tolerance the 3% is judged against, not the 3% itself.",
-      "followups": [
-        "Can residual risk ever equal inherent risk?",
-        "Is qualifying a second supplier an avoid response?",
-        "Where does risk capacity fit with appetite and tolerance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

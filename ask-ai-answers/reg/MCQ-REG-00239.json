@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00239.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Facts bind, opinions don't, and \"as is\" erases only what the law implied, never what the seller said.\n\nRun each statement through two questions:\n\n1. **Is it a fact about these goods, or an opinion?** \"New battery installed this year\" can be checked; \"the best on our lot\" cannot.\n2. **Did the seller say it, or does the law imply it?** \"As is\" can wipe out what the law implies, merchantability and fitness, but not what the seller put into words.\n\nThe trap is reading \"as is\" as a blanket shield. It is a shield against implied warranties only.",
-      "followups": [
-        "Which warranties does \"as is\" disclaim?",
-        "Does the buyer need to prove reliance on the description?",
-        "Would the battery claim survive a \"no warranties\" clause?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

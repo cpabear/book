@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00002.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "AFSP rights stop at the examination door. Relationship rights follow the case.\n\n| | AFSP participant | Family member or employee under §10.7 |\n|---|---|---|\n| Source of the right | Prepared and signed the return | Relationship to the taxpayer |\n| How far it reaches | The examination only | Beyond the examination, including Appeals |\n\nThe trap is that the two people with tax backgrounds, the retired revenue agent and the AFSP preparer, look the most qualified, and neither may go to Appeals. The daughter has no tax credential at all, but she is family. And watch whose relationship it is: Bear's employee is tied to Bear, not to Marcus.",
-      "followups": [
-        "Who may represent a partnership under these rules?",
-        "What proof does a family representative have to present?",
-        "Can a grandparent represent a grandchild before the IRS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

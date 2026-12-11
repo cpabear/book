@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00624.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "New control, new population. When the way a control works changes, the test changes with it:\n\n- **Before the change** (a supervisor signs): manual, so sample the signed vouchers.\n- **After the change** (the system holds unapproved payments): automated, so test one or a few instances and lean on effective IT general controls.\n\nTwo traps sit in the choices. One treats the year as a single population because the disbursements look alike. The other treats \"automated\" as \"untested\": an automated control needs less testing, not none.",
-      "followups": [
-        "Can one attribute sample ever cover both controls?",
-        "What if the change happened on December 1?",
-        "How is a control with no documents tested?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

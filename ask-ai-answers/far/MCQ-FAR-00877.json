@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-00877.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of any financing transaction: did assets change, and did equity change?\n\n| Ratio | Denominator | Borrowing to buy back stock on December 31 |\n|---|---|---|\n| ROA | Average total assets | Unchanged: cash in, cash out |\n| ROE | Average total equity | $100,000 lower (half the $200,000 year-end drop), so ROE rises |\n\nA short phrase to hold onto: \"ROA sees the assets, ROE sees the owners.\" Shifting financing from owners to lenders changes only what the owners have in, so only ROE moves.\n\nThe trap is counting just one side of the cash. The borrowing alone would raise assets, and the buyback alone would lower them; together they cancel. With net income unchanged, since no interest accrued on the last day of the year, only the equity denominator falls.",
-      "followups": [
-        "What if the buyback were paid from cash on hand?",
-        "Why is Polar's Year 2 net income unchanged?",
-        "Would the debt-to-assets ratio change?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

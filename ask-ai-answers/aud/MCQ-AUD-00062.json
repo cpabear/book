@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00062.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rotation travels with the SEC. Ask \"Is the client an issuer?\" before counting a single year. If not, there is no rotation rule to count against.\n\n- Issuer: 5 on and 5 off for the lead and the reviewing partner; 7 on and 2 off for other audit partners.\n- Nonissuer: no rotation requirement; the firm's quality management addresses long association.\n\nThe trap is \"both audits.\" Identical service on two clients feels like it should produce identical results, but the rule belongs to the regulator, not to the partner's tenure.",
-      "followups": [
-        "Is the concurring partner the same as the reviewing partner?",
-        "Could the firm choose to rotate the partner off Panda anyway?",
-        "What cooling-off rule applies if the partner joins Kodiak?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

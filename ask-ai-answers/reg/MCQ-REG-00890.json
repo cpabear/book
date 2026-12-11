@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00890.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a pipe and a wall.\n\nA partnership is a pipe: whatever the business earns flows straight through to every owner, with its character intact. A C corporation is a wall: the business income stops at the corporation, and owners receive only dividends or gains on their stock.\n\nMost owners like the pipe. Two kinds of investor do not: a tax-exempt investor, for whom piped-in business income is unrelated business income, and a foreign investor, for whom it is income effectively connected with a U.S. business. When those investors arrive wanting preferred stock, build a wall. The S corporation is out too, since it can take neither a foreign shareholder nor preferred stock.\n\nThe trap is the expected early losses. They make the pipe look attractive, but the investors' needs decide the structure.",
-      "followups": [
-        "Do C corporation dividends count as unrelated business income?",
-        "Why can't an S corporation issue preferred stock?",
-        "Why are venture funds themselves usually partnerships?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

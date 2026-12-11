@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00979.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Explanations sit beside their schedules. GASB 103 moved two discussions out of MD&A, and both landed in the notes to RSI, next to the schedules they explain:\n\n- **Budget variances**, beside the budgetary comparison schedules.\n- **Modified approach infrastructure**, beside the condition and preservation cost schedules.\n\nThe trap is MD&A's capital asset section, which still sounds like the natural home for anything about roads. It covers capital asset additions and disposals; the condition discussion now lives with the condition data.",
-      "followups": [
-        "Which RSI schedules come after the notes?",
-        "Is the statistical section's operating information RSI?",
-        "Which section of the ACFR holds the RSI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00292.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the marker as a word:\n\n- **X** is \"exactly one\": one path, picked by its condition.\n- **+** is \"plus all of them\": every path, no conditions.\n- **O** is \"one or more\": every path whose condition is true.\n\nThen remember that a merge waits for what its split started. A parallel or inclusive merge holds the flow until every started path arrives; only an exclusive merge lets each arrival pass straight through.\n\nThe trap here is the merge. The split is easy to get right, two true conditions and two paths, but \"activating after either is done\" would let Panda activate the vendor before one of its own checks finishes.",
-      "followups": [
-        "What would an X gateway mean before two approvals?",
-        "Would a foreign vendor with no bank account need a callback?",
-        "How long do parallel activities take together?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

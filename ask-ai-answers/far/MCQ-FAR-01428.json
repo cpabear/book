@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01428.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the face of the income statement as having two reserved seats: **continuing operations and net income**. Basic and diluted EPS for those two lines must sit there. Discontinued operations may sit on the face or in the notes.\n\nThen remember the notes as **reconcile and reveal**:\n\n- **Reconcile** the numerators and denominators of basic and diluted EPS.\n- **Reveal** the potentially dilutive securities left out because they were antidilutive.\n\nFor Grizzly: the reconciliation is required (yes), and the face is not required for discontinued operations (no). Yes; no.",
-      "followups": [
-        "Must Grizzly present basic and diluted EPS with equal prominence?",
-        "Where can Grizzly show EPS for discontinued operations?",
-        "What disclosure covers options excluded as antidilutive?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

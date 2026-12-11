@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00712.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The shortcut method wants a twin born on the same day as the debt:\n\n- **Same size:** notional amount equals principal.\n- **Same birthday:** fair value of zero at inception, which in practice means entered into when the hedge begins.\n- **Same life:** expires when the note matures, in a fair value hedge.\n- **Same habits:** the same settlement formula every time, and no prepayment option on the note.\n\nThe trap is reading the mirrored terms in the choices as problems. Matching notional and matching maturity are the conditions themselves, and quarterly SOFR resets are allowed. A $15,000 value at designation shows the swap was born before the hedge, so it is no twin, and Kodiak must test effectiveness instead of assuming it.",
-      "followups": [
-        "What does assuming perfect effectiveness mean for the entries?",
-        "Is a swap entered into months earlier ever eligible?",
-        "How often must effectiveness be assessed without the shortcut?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

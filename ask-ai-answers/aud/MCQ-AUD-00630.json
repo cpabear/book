@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00630.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A failed control leaves two jobs: fix the audit, and report on the control.\n\n- **Fix the audit:** assess control risk higher, expand substantive work, look for other controls.\n- **Report on the control:** evaluate the deviations as a control deficiency, and communicate it to management and those charged with governance if its severity calls for that.\n\nThe trap is the adjusting entry. A deviation sounds like an error, but it means only that the control was skipped; finding the dollars is the substantive work's job. The other trap, disregarding the deviations, treats fixing the audit as if it also dealt with the control.",
-      "followups": [
-        "How does losing reliance change the substantive sample?",
-        "Should the auditor look for another control to test?",
-        "What if the deviations pointed to fraud?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

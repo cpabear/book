@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00116.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When the client stops the audit to bury bad news, the auditor's moves are leave, tell, and check:\n\n- **Leave:** withdraw, where law or regulation permits.\n- **Tell:** communicate the circumstances to those charged with governance.\n- **Check:** determine whether any legal, contractual, or other obligation requires reporting to others.\n\nThe sequence that leads here is worth knowing as a pattern: a problem is found, a request to downgrade follows, the auditor refuses, and management will not let the audit continue.\n\nThe trap is the disclaimer. A disclaimer answers missing evidence within an audit that is still running. Ursa's management has ended the audit, so there is no audit report to issue.",
-      "followups": [
-        "Is the timing of the request a sign it is unjustified?",
-        "Would a compilation ever be acceptable after fictitious sales?",
-        "Must the firm explain the withdrawal to those charged with governance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

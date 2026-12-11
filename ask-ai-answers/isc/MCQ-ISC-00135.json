@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00135.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Widen the neck; don't add another bottle.**\n\nA bottleneck is too much work through one point. The fixes make that point wider (add capacity, such as a delegate), faster (automate), or let routine items go around it (route by rules). Anything that adds another stop, like a second approval, only makes the line longer.\n\nThen check the fix against segregation of duties. Letting buyers approve their own orders removes the bottleneck and the control together.\n\nThe trap is reading the phone orders as a control problem to fix with more approval. They are a symptom of the wait.",
-      "followups": [
-        "What other findings does a process model often show?",
-        "Why can't buyers approve the requisitions they order?",
-        "How does rule-based routing keep control over larger purchases?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01164.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order, and stop at the first \"no\":\n\n1. **Has something already happened that binds the company?** A past event must create a present obligation it cannot avoid.\n2. **Will settling it take an economic benefit?** Cash, goods, or services.\n\nThe common confusion is to look at the payment instead of the obligation: when it will be paid, in what form, or what comes back in exchange. None of those decides whether a liability exists. Bear's donation fails the first question. A vote no one outside the company knows about, which the board can reverse, is an intention, like an approved plan or a decision to self-insure. Intentions are not liabilities.",
-      "followups": [
-        "What would make the donation a liability?",
-        "Is a signed purchase order a liability?",
-        "Are dividends in arrears a liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00177.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Mix is the recipe; yield is the bowl.\n\n- **Mix** asks: did the blend change? Favorable here, because oats replaced some honey.\n- **Yield** asks: how much went into the bowl for the granola that came out? Unfavorable here, because the new blend needed more.\n\nAdd them before judging: $3,000 F + $4,500 U = $1,500 U, the materials quantity variance.\n\nTwo traps sit in the choices. One stops at the mix variance and calls the switch a $3,000 saving. The other reads the yield variance as waste on a blend that \"matched the recipe,\" but a favorable mix variance itself says the recipe changed. And neither variance says anything about prices paid; those live in the price variance.",
-      "followups": [
-        "What does an unfavorable labor mix variance mean?",
-        "How is the standard input allowed found?",
-        "Which variance shows paying more per pound?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

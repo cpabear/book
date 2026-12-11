@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00156.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A surrogate key is a coat-check ticket. Hand in the same coat twice and you get two tickets, both perfectly valid; the ticket numbers cannot tell that it is one coat. To catch the second coat, someone has to look at the coat itself, and a vendor's coat is its TIN.\n\nSo:\n\n- **VendorID** (surrogate) answers \"which record?\"\n- **TIN** (natural, `UNIQUE`) answers \"which supplier?\"\n\nThe trap is trusting the primary key to stop duplicates. It stops two records with the same ID, which system-assigned numbers never produce anyway. It cannot stop the same supplier under two IDs. That takes uniqueness on something the supplier owns.",
-      "followups": [
-        "What does entity integrity guarantee with surrogate keys?",
-        "What should Grizzly do with the two existing records?",
-        "Can a placeholder TIN get past a UNIQUE constraint?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

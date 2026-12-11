@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00909.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before writing off a small residual, it must pass three checks besides the dollar limit:\n\n1. **Not cash.** An unexplained cash difference may be theft.\n2. **Not recurring or growing.** That means a process is failing.\n3. **Not a net of bigger errors.** Each item-level difference must be explained.\n\nA short way to hold it: small, single, and not cash. Only a residual that is all three, and has been investigated, goes to a supervisor for approval.\n\nThe trap is choosing by size. Every difference here is under $500, and the smallest, the $90 inventory net, is the one hiding the largest errors.",
-      "followups": [
-        "Why can a small net difference be misleading?",
-        "What makes a recurring difference a control deficiency?",
-        "Is a stale outstanding check like a recurring difference?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

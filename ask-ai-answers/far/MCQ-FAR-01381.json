@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01381.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every limit on net assets: **who imposed it?**\n\n| Who set the limit | Class | Can the board undo it? |\n|---|---|---|\n| A donor (purpose, time, perpetual) | With donor restrictions | No |\n| The board (reserve, quasi-endowment) | Without donor restrictions, may be labeled board-designated | Yes, by a vote |\n\nA memory aid: **\"Donors restrict, boards designate.\"** And two classes, never three: the old permanently restricted class now lives inside net assets with donor restrictions. For Bruin, the endowment is with donor restrictions, and the repair reserve is without donor restrictions, labeled board-designated if Bruin chooses.",
-      "followups": [
-        "What happened to the old temporarily restricted class?",
-        "Can a board designation be shown only in the notes?",
-        "How is endowment cash shown before it is invested?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

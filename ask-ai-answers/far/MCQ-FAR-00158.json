@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00158.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort each item with three quick tests:\n\n| Item | Test | Disclose as related party? |\n|---|---|---|\n| Officers' pay | Ordinary compensation is excluded | No |\n| Sales to a consolidated subsidiary | Eliminated in consolidation | No |\n| Big unrelated supplier | Volume is not a relationship | No (maybe a concentration) |\n| Common control that could steer business | Control could change results | Yes, even with no transactions |\n\nA short way to say it: **related party disclosure follows control, not volume or paychecks.**\n\nThe trap in this question is the phrase \"had no transactions.\" Most related party disclosures describe transactions, so it seems there is nothing to report. Common control that could shift Kodiak's results is the one case disclosed without any.",
-      "followups": [
-        "Are officers' travel allowances related party disclosures?",
-        "Is a 40% supplier ever a related party?",
-        "What makes common control worth disclosing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

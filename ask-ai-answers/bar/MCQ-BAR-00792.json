@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00792.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One segment is still a segment.** The number of segments decides how many columns the note has, not which disclosures it holds.\n\nA single-segment public entity gives the full list: its profit measure, significant segment expenses, other segment items, the CODM's title and position, and how the CODM uses the measure, both annually and in interim periods.\n\nThe trap is the word \"single,\" which tempts toward an exemption or a shortcut to entity-wide disclosures only. ASU 2023-07 closes both doors.",
-      "followups": [
-        "Do interim reports include significant segment expenses?",
-        "What profit measure would a single-segment company report?",
-        "Are entity-wide disclosures still required too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

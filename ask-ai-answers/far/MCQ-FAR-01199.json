@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01199.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **losses are recognized when probable, gains only when realized.**\n\n| Likelihood | Loss contingency | Gain contingency |\n|---|---|---|\n| Probable and estimable | Accrue | Disclose only |\n| Reasonably possible | Disclose | Disclose only |\n| Remote | Generally nothing | Nothing |\n\nA gain booked early shows up in the wrong year and is missing from the right one. That is why Panda's Year 1 income is overstated and its Year 2 income understated: the $300,000 belonged to May, Year 2, when the award became final.",
-      "followups": [
-        "What counts as a final judgment?",
-        "Does a counterclaim offset a probable loss?",
-        "Can a probable gain be described in the notes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

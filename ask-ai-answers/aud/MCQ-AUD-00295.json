@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00295.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One verb per party:\n\n| Party | Verb |\n|---|---|\n| Management | Owns: designs, implements, maintains |\n| Board and audit committee | Oversees |\n| Internal audit | Evaluates |\n| Other personnel | Performs |\n| External auditor | Stays outside |\n\nThe trap is the audit committee. It sits above management and has authority over it, so it sounds like the party in charge of controls. But being in charge of oversight is not the same as building and running the system.",
-      "followups": [
-        "Why isn't the external auditor part of internal control?",
-        "What does internal audit do with the deficiencies it finds?",
-        "Does the CEO lead management's internal control role?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00839.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember \"3 Qs and a K\": three 10-Qs a year, then the 10-K takes the fourth quarter along with the full year.\n\nFor deadlines, the bigger the filer, the faster it files:\n\n| Filer | 10-K | 10-Q |\n|---|---|---|\n| Large accelerated | 60 | 40 |\n| Accelerated | 75 | 40 |\n| Non-accelerated | 90 | 45 |\n\nThe 10-K steps by 15 days (60, 75, 90). The 10-Q gives both accelerated categories 40 days and non-accelerated filers 45.\n\nThe trap in this question is the 10-Q choice. 40 days is a real deadline for Polar, which makes it tempting, but no 10-Q exists for the fourth quarter.",
-      "followups": [
-        "Which three 10-K items does FAR focus on?",
-        "When is Polar's public float measured?",
-        "When would Polar file a Form 8-K instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

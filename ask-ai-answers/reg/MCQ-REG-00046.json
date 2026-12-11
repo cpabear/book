@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00046.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Lose the license, lose the letters and the reports. Keep the ledger.\"\n\nRevocation puts Rowan in the same spot as someone who never held a license:\n\n| Work | Licensed CPA | Rowan after revocation |\n|---|---|---|\n| The CPA title | Yes | No |\n| Audit, review, and compilation reports | Yes | No |\n| Bookkeeping, tax returns, consulting | Yes | Yes |\n\nThe question sets traps in both directions. Two understate revocation, as if the board's reach ended with the license or the title survived on tax returns. One overstates it, as if revocation banned all accounting work. The answer sits in between: the reserved things go, and the open work stays.",
-      "followups": [
-        "What can a board do if Rowan keeps using the title?",
-        "Could Rowan use mobility to practice in another state?",
-        "How does revocation differ from a suspension?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

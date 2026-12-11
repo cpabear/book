@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00171.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Scope follows the rulebook, not the assurance. Ask which standards the engagement is performed under:\n\n| Engagement | SQMS 1 applies? |\n|---|---|\n| Under the SASs, SSARSs, or SSAEs, including a compilation | Yes |\n| Under none of them, such as tax return preparation alone | No |\n\nThen remember that \"applies\" does not mean \"the same for everyone.\" Risk-based means a small firm's system is small.\n\nThe trap is \"exempt, because a compilation provides no assurance.\" It sounds logical, since quality management is so often discussed in terms of audits, but SQMS 1 is drawn around the SSARSs too, and compilations sit inside them.",
-      "followups": [
-        "Does SQMS 1 cover attestation engagements too?",
-        "Why did the AICPA move to a risk-based approach?",
-        "Would PCAOB registration replace SQMS 1 for this firm?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

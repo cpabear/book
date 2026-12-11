@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00442.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a concert ticket with a barcode. Photocopying it does not require reading it, and the copy scans just as well, unless the scanner marks each barcode as used. A replay attack is the photocopy; a timestamp or one-time token is the scanner that remembers.\n\nThat is why encryption is the trap. An encrypted login message is like a ticket in a sealed envelope: the attacker never opens the envelope, just hands it over again. The defense has to make the message expire, not make it harder to read.\n\nThe other techniques in the choices need other fixes: a race condition needs the check and the update done as one step, and a covert channel is about data leaving, not an attacker getting in.",
-      "followups": [
-        "Does a sequence number work like a timestamp here?",
-        "Why doesn't the attacker need the password?",
-        "Which techniques does input validation stop?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

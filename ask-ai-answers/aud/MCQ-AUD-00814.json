@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00814.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The report date is the evidence date: the first day the auditor has it all, including complete statements that management has approved and owns.\n\nA quick filter for the four dates:\n\n- **Done working?** Not enough. Fieldwork ending on February 26 left the notes unfinished.\n- **Done with evidence, and management owns the statements?** That is the report date, March 4.\n- **Handing the report over?** That is release, March 8.\n- **Panda mailing the statements?** That is issuance, March 15, Panda's event.\n\nThe trap is the fieldwork date, which feels like the natural end of an audit. Without finished notes and management's sign-off, the auditor has no complete statements to date a report on.",
-      "followups": [
-        "Why does the report date end the search for events?",
-        "What if management approved the statements on March 6?",
-        "Which date decides how a later-found fact is handled?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

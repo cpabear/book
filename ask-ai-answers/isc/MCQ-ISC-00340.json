@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00340.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the three covered entities as the people who **pay**, **translate**, and **treat-and-transmit**:\n\n- **Pay:** health plans, which pay for care.\n- **Translate:** clearinghouses, which turn nonstandard health data into standard formats.\n- **Treat-and-transmit:** providers, but only those that send health information electronically in standard transactions.\n\nEveryone else is either a business associate (working for one of the three, with PHI) or outside HIPAA.\n\nThe question sets two traps. The cloud company sounds covered because it holds patient records, but it works for a hospital, so it is a business associate. The fitness app sounds covered because its data is about health, but HIPAA asks who holds the data, not what the data is about.",
-      "followups": [
-        "Is a pharmacy that bills insurers electronically covered?",
-        "What makes a vendor a business associate rather than outside HIPAA?",
-        "Does HIPAA cover a repricing company?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

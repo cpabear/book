@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01080.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **eliminated means excused, but only where it is eliminated.**\n\n| Statements | What happens to the $600,000 | Related party disclosure |\n|---|---|---|\n| Panda's consolidated | Eliminated | Not required |\n| Grizzly's separate | Reported as purchases | Required |\n\nThe elimination is a consolidation entry, so the excuse travels only with the consolidated statements. Grizzly's own statements stand alone, and there the sales are dealings with the parent that controls it. Normal prices never excuse a disclosure.",
-      "followups": [
-        "Does a 40% materials supplier count as a related party?",
-        "Are officers' bonuses disclosed under ASC 850?",
-        "What is disclosed when two companies share a controlling owner?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

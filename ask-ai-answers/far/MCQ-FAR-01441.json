@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01441.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember P/E as **price per dollar of earnings**: the price on top, earnings below.\n\n- **High P/E:** investors pay a lot for today's earnings, so they expect growth. The dividend yield tends to be low.\n- **Low P/E:** investors pay little for today's earnings, often for a mature company. The yield tends to be higher.\n\nTo keep the three market ratios apart, ask what each puts over what:\n\n| Ratio | Top | Bottom |\n|---|---|---|\n| P/E | Price | EPS |\n| Payout | Dividend | EPS |\n| Yield | Dividend | Price |\n\nOnly P/E and yield involve price, so the payout ratio can never explain a difference in stock prices. Here, the same EPS and dividend give both companies a 30% payout, and Bear's P/E of 25.0 against Polar's 10.0 points to growth expectations.",
-      "followups": [
-        "Is a high P/E always a good sign?",
-        "Which ratio uses dividends and earnings but no price?",
-        "What does a P/E of 10.0 mean in dollars?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

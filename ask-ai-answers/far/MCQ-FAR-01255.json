@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01255.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **old value, old partners, old ratio.** A revaluation before admission captures value that built up before the new partner arrived, so it goes only to the existing partners, in the ratio they already use for gains and losses.\n\n| Ratio | When it is used |\n|---|---|\n| Profit-and-loss ratio | Revaluations, bonuses, goodwill, realization gains and losses |\n| Capital balances | Paying out cash at the end of a liquidation |\n| Equal shares | Only when the agreement is silent |\n\nHere that means Bear $24,000 and Polar $16,000 of the $40,000 write-up, and nothing to Cub.",
-      "followups": [
-        "Are realization losses in a liquidation shared the same way?",
-        "What ratio splits a bonus to a withdrawing partner?",
-        "When does an equal split apply?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

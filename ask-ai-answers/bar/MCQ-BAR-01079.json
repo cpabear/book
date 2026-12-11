@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01079.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The general fund sees this year's spending power. The government-wide statements see every promise the city has made.\n\n| | General fund | Government-wide |\n|---|---|---|\n| Measurement focus | Current financial resources | Economic resources |\n| Net pension liability | Left out | Reported, and it lands in unrestricted |\n\nMemory aid: \"Long promise, no asset, unrestricted takes the hit.\" A long-term liability with nothing to net against reduces the residual.\n\nThe trap is depreciation. It sounds like a drain on the government, but it reduces net investment in capital assets, the component holding the roads and buildings, not unrestricted. The bond proceeds and the restricted grant are traps too: each sits in a component with its own offset or purpose, away from unrestricted.",
-      "followups": [
-        "Do OPEB liabilities work the same way?",
-        "Which component holds the unspent courthouse bond cash?",
-        "How do compensated absences affect this picture?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

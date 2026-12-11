@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01001.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep one line in mind: RSI problems change the RSI section, never the opinion.\n\n| If the problem is in... | The opinion | Where it is reported |\n|---|---|---|\n| The basic financial statements | May be qualified or adverse | The opinion itself |\n| RSI (omitted or departing from GASB) | Stays unmodified | The RSI section |\n\nGASB requires RSI, so omitting it is a GAAP departure. But the auditor never opines on RSI, so it cannot change the opinion.\n\nThis question sets two traps. The word \"required\" pulls toward a qualified or adverse opinion. The opposite pull is to assume that, since RSI is not audited, the auditor can stay silent about it. The RSI section must mention the omission.",
-      "followups": [
-        "Does the same rule apply to MD&A?",
-        "What does the auditor do with the statistical section?",
-        "Can omitted RSI ever lead to a qualified opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

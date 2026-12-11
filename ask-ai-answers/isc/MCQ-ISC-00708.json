@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00708.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The baton rule.** In a relay race, a runner is responsible for the baton until it is in the next runner's hand, not until the moment it leaves the starting line.\n\n- Panda creates the file: Panda holds the baton.\n- Panda sends the file: still Panda's baton, in the air.\n- The bank receives the file: the baton has changed hands.\n\nThe two wrong boundaries each miss the handoff. Stopping at creation drops the baton mid-pass, leaving the transmission, when account numbers are on the move, outside. Running on through the bank's processing claims the next runner's leg.\n\nThe trap is \"the bank pays the employees.\" It is true, but the question is what Panda's system does, and Panda's system ends at the handoff.",
-      "followups": [
-        "Would encrypting the file be a Panda control?",
-        "What makes a vendor a subservice organization?",
-        "Is the bank's processing ever inside Panda's system?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

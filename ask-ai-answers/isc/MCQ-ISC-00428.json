@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00428.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, asked in order, sort the hats:\n\n1. **Did the owner say yes?** If so, white hat. Nobody else gets that color.\n2. **If not, was the aim harm or gain?** Yes means black hat; no means gray hat.\n\nGray is what comes from mixing the white hat's good intentions with the black hat's lack of permission.\n\nThe trap in this question is the helpful report. It makes the researcher look like a white hat, but permission has to come before the testing; it cannot be earned by a thank-you note afterward. Hacktivist is a separate label about cause, and she promoted none.",
-      "followups": [
-        "Can a white-hat hacker test without the owner's permission?",
-        "Which hacker type does a penetration tester represent?",
-        "Which threat actors are motivated by ideology?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

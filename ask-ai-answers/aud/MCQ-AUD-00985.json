@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00985.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Limited procedures are three verbs: **ask, match, sign.**\n\n- **Ask** management how it prepared the RSI, whether the methods changed, and what assumptions it used.\n- **Match** the RSI against those answers, the basic statements, and what the audit taught.\n- Have management **sign** written representations on the same matters.\n\nAnything that tests the numbers themselves, such as recomputing, vouching, or testing controls, is audit work, and the auditor does not audit RSI.\n\nThe trap is the pension schedule. Actuarial amounts look like they need checking, but RSI gets no assurance, so the auditor does not recompute them.",
-      "followups": [
-        "What do the inquiries about RSI cover?",
-        "What does the report say after the limited procedures?",
-        "Do issuers' auditors apply the same limited procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00774.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three statements as **Back, Both, Cumulative**:\n\n- **Balance sheet: Back.** It looks back to the end of the last fiscal year, December 31, Year 1.\n- **Income statement: Both.** It shows both the quarter and the year to date, each beside the same period a year earlier.\n- **Cash flows: Cumulative.** It shows only the running total since January 1, beside the same span a year earlier.\n\nThe trap is to copy the income statement's \"three and six months\" onto the statement of cash flows. Cash flows never get a quarter-only column.",
-      "followups": [
-        "What comparative balance sheet does a 10-Q use?",
-        "Can interim statements be condensed to major captions?",
-        "What would the first-quarter 10-Q's cash flow periods be?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

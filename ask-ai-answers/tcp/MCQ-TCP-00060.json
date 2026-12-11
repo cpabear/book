@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00060.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Delay the bill, not the check.** A cash-method taxpayer controls timing only until payment is available.\n\n| Before payment is available | After payment is available |\n|---|---|\n| Quinn still controls the year | The year is set |\n| Billing in January moves the income to 2027 | Holding a check, refusing an offer, or routing it to an agent leaves the income in 2026 |\n\nThe trap is that all four choices look like delaying. The three wrong ones act after the money is already Quinn's to take: in hand, on offer, or with Quinn's agent. Only not sending the invoice keeps the money from being available in December.",
-      "followups": [
-        "What if a customer's check arrives on January 2?",
-        "Does a December credit card charge count as paid?",
-        "How does constructive receipt treat a bonus offered in December?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

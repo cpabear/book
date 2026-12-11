@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00706.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Reading the report is the start of the control, not the control.** A lab result left unread in an inbox protects no one: someone has to read the flagged values and act on them. Monitoring works the same way.\n\n| Response to Kingfisher's deviations | Monitoring? |\n|---|---|\n| File the report | No: nothing is learned or done |\n| Delete the CSOC | No: the assumption still holds |\n| Hand them to the service auditor | No: not Bear Co.'s control |\n| Assess the effect and follow up | Yes |\n\nThe trap is \"carved out.\" It sounds like Kingfisher is someone else's problem. Carving out only keeps Kingfisher's controls out of the service auditor's tests; Bear Co. still has to watch them.",
-      "followups": [
-        "Who at Bear Co. should perform the review?",
-        "Does the review also cover Kingfisher's CUECs?",
-        "Would the inclusive method change Bear Co.'s monitoring?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

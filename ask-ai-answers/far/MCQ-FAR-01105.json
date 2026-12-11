@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01105.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"put it back, then collect it.\"\n\n| Entry | Gross receivables | Allowance | Net receivables | Cash | Income |\n|---|---|---|---|---|---|\n| Reinstate | +$2,500 | +$2,500 | No change | No change | None |\n| Collect | -$2,500 | No change | -$2,500 | +$2,500 | None |\n| Together | No change | +$2,500 | -$2,500 | +$2,500 | None |\n\nThe contrast to remember: under the allowance method, write-offs and recoveries are balance sheet events, and the income statement hears about credit losses only through the year-end adjustment. So Bear's recovery lowers net receivables, raises cash, and leaves net income alone.",
-      "followups": [
-        "What does a write-off do to net receivables?",
-        "How does a recovery change the year-end adjustment?",
-        "Why is the recovery credited to the allowance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

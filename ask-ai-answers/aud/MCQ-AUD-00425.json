@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00425.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who starts the transaction.\n\n- **Polar starts it** (approves the hours, the invoices, the return): high interaction. Polar can check the result, so its own controls carry much of the load.\n- **The provider starts it** (trades at its own discretion): low interaction. Polar sees the result only after the fact, so the controls that matter sit at the provider.\n\nPut another way, it is instructions versus discretion. A provider following Polar's instructions is checked by Polar; a provider using its own discretion is checked mainly by its own controls.\n\nThe trap: all four providers handle something for Polar, so all four can look like they need a SOC report. The word \"discretion\" marks the one where Polar has little practical ability to control the processing.",
-      "followups": [
-        "Is a payroll processor ever a low-interaction case?",
-        "Which SOC report would the investment manager provide?",
-        "Does high interaction mean the auditor can ignore the provider?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

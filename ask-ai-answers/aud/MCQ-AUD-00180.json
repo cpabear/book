@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00180.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short rule: tell governance what worries you, not where you will look.\n\nThe significant risks are the \"what worries you\": they explain why the audit is shaped the way it is. The surprise count locations, the journal entries picked for fraud testing, and the accounts picked for confirmation are the \"where you will look,\" and announcing them lets anyone who wants to hide something step around them.\n\nThe trap is the audience. An audit committee sounds like a safe, independent group, so it is tempting to share everything. But two of these members are Polar executives, and the overview stays general for exactly that reason.",
-      "followups": [
-        "Which other procedures should stay unannounced?",
-        "How does this overview differ from the audit plan itself?",
-        "Why does the committee need to know the significant risks?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

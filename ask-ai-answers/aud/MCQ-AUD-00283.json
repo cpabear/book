@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00283.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Outside reporting needs a rule, not a reason.\n\nThis question is full of reasons to want to tell someone: the board will not repay, a donor is asking, management acted on purpose. None of them lifts confidentiality. Only a rule does, and the rules come from law, regulation, or the type of engagement:\n\n- A successor auditor's inquiries, answered with the client's permission\n- A subpoena or legal proceedings\n- GAGAS and single audits\n- Section 10A, for issuers only\n\nThe trap is the board's refusal. For an issuer, a failure to take remedial action is what moves Section 10A toward the SEC, so it sounds like the moment to escalate. Bruin is not an issuer. What opens the door here is the engagement itself: a single audit.",
-      "followups": [
-        "Why does confidentiality outweigh a donor's interest?",
-        "Is a predecessor's answer to a successor a breach?",
-        "What does management's intent change about the communication?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

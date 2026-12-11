@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00085.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Must\" is a wall; \"should\" is a narrow gate.\n\nThe gate opens only when all three are true:\n\n1. The circumstances are rare.\n2. Another route reaches the requirement's intent.\n3. The file says why, and how the other route got there.\n\nNothing about the gate touches the auditor's report: a justified departure is not a scope limitation.\n\nThe trap here is reading the gate wrong in both directions. One wrong choice treats \"should\" as optional and walks away; another treats it as \"must\" and does an ineffective procedure. A third sends the departure to the report, where it does not belong.",
-      "followups": [
-        "How does a departure differ from a scope limitation?",
-        "Which requirements use the word \"must\"?",
-        "What must the departure documentation explain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

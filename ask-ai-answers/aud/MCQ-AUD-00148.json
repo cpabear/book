@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00148.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Fixing the numbers does not fix the controls.**\n\nBear's adjustments repaired the financial statements, so that opinion is clean. They did nothing for the controls that let the errors through, so the internal control opinion is adverse.\n\nAnd for internal control, a material weakness is not a partial problem: it means control is not effective, so the opinion is adverse, not \"except for.\"\n\nThe trap is the \"private\" choice. It is the right answer for a nonissuer without an integrated audit, which is why it looks familiar, but an accelerated filer's material weakness goes public.",
-      "followups": [
-        "What happens to a nonissuer's material weakness?",
-        "Must the audit committee also get a written communication?",
-        "Could the internal control opinion ever be unmodified here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

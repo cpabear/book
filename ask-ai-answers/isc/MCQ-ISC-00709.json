@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00709.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One move, two holes.** When a vendor is replaced midway through a Type 2 period, check two places every time:\n\n1. **The changes:** something about the system changed, so the description gives the details.\n2. **The vendors:** a new subservice organization arrived, so it must be presented, and the old one still covers the months before.\n\nThink of a house sold in the middle of the year: the tax records need the sale (a change) and both owners (each for their months).\n\nThe trap is the change log. It is management's own record, so its silence feels authoritative. But the minutes show the move: a record kept for another purpose can reveal what the log missed.",
-      "followups": [
-        "Would a Type 1 description mention Kingfisher at all?",
-        "Does a SOC 1® description present subservice organizations' controls?",
-        "What makes a hosting provider a subservice organization?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

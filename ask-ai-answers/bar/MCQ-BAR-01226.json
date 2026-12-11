@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01226.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Draw a **fence around each department**, because the department is Grizzly's legal level of control:\n\n- Moving money **inside a fence** (police line to police line) is management's call.\n- Moving money **over a fence** (fire to police) changes what the board enacted, so the board must approve it.\n\nThe fence moves with the legal level. If control were by fund, every one of these moves would stay inside; if control were by object of expenditure, every one would cross.\n\nThe trap is that all four choices leave total appropriations unchanged. That makes them look alike, but the test is not the total; it is whether any department's own total changes.",
-      "followups": [
-        "How is an approved move between departments recorded?",
-        "What if control were set at the fund level?",
-        "Do both departments' final budgets reflect the transfer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00289.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the model to the direction the team is looking.\n\n| Looking at | Start from |\n|---|---|\n| Today: does the documentation match what people do? | A physical DFD or a flowchart, compared with a walkthrough |\n| Tomorrow: what must the new process do? | A logical DFD |\n\nA memory line: the physical DFD is a photograph of the current process; the logical DFD is the job description. A redesign writes the job description first and only then picks the people and tools.\n\nThe trap is that three of the four choices are perfectly good models of billing. What rules them out is that each describes the way billing works today, its clerks, forms, departments, or software, and would carry them into the new design.",
-      "followups": [
-        "Can a logical DFD show who approves invoices?",
-        "What does a system flowchart show?",
-        "Which model fits a walkthrough comparison best?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

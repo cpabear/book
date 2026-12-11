@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01045.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a classification error, the total is right and the line is wrong, so ask who reads that line.\n\n- **Nobody's decision changes:** the amount can exceed materiality and still be immaterial. Accrued wages sitting in accounts payable stays a current liability, so no subtotal or ratio moves.\n- **A ratio or covenant changes:** the amount can be below materiality and still be material. A current note hidden in long-term debt lifts the current ratio from about 1.19 to 1.30, over the lender's 1.25 line.\n\nLining both items up against $300,000 and letting size decide gives \"Material; immaterial\", exactly backward.",
-      "followups": [
-        "Does a misclassification ever change pretax income?",
-        "How does a covenant make a small amount material?",
-        "Should the auditor compute the ratio both ways?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

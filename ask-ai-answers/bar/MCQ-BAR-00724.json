@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00724.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where the number comes from: **inside Polar or outside it?**\n\n- **Inside:** Polar's own operations or activities, such as EBITDA, net income, sales, a regulatory approval, or a product milestone. Excluded, if the contract is not exchange-traded.\n- **Outside:** a market rate, price, or index, such as SOFR or copper. A derivative.\n\nThe trap is the bond Polar holds. It is Polar's own asset, so it feels like an inside number, but its price is set in the market. The exception says so outright: an underlying based on the price or performance of a party's financial asset or liability is not covered. Owning something does not make its price an operation.",
-      "followups": [
-        "Is a payment tied to regulatory approval excluded too?",
-        "What if the bond were one Polar issued?",
-        "Which exception covers fixed-price raw materials contracts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

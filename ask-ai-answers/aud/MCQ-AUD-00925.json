@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00925.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the nonissuer report as a short story: **the verdict, the reasons, the parties.**\n\n- **Verdict:** Opinion.\n- **Reasons:** Basis for Opinion.\n- **Parties:** management's responsibilities, then the auditor's.\n\nManagement comes before the auditor, just as management prepares the statements before the auditor audits them.\n\nThe trap is the auditor's responsibilities section. The Basis for Opinion paragraph refers to it by name, so it can feel like the next section. It is actually the last one before the signature.",
-      "followups": [
-        "Is the issuer report's order the same?",
-        "Which section carries the independence statement?",
-        "What does the auditor's responsibilities section cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

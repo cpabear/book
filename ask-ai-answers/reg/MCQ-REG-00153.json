@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00153.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Inventory needs a heads-up; equipment gets a grace period.\n\n| PMSI in | What the PMSI holder must do to jump ahead |\n|---|---|\n| Inventory | Perfect by the time the debtor receives the goods, and notify the earlier lender |\n| Equipment | Perfect within 20 days after the debtor receives the goods |\n\nCount the days from delivery, not from the sale or the earlier lender's filing: May 1 to May 15 is 14 days, inside the window.\n\nThe trap here is the missing notice. It would sink a PMSI in inventory, but this machine is equipment.",
-      "followups": [
-        "What if Kodiak had never filed at all?",
-        "Is a PMSI in consumer goods perfected on attachment?",
-        "What if Panda had received the machine on April 20?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

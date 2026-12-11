@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00971.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Required emphasis-of-matter paragraphs come from just two AU-C sections and cover three situations. Remember \"two Cs and an S\":\n\n- **C**hange in accounting principle with a material effect (AU-C 708)\n- **C**orrection of a material misstatement in previously issued statements (AU-C 708)\n- **S**pecial-purpose framework, such as the cash or tax basis (AU-C 800)\n\nEverything else that may be emphasized, such as litigation, a catastrophe, related parties, or a major subsequent event, is the auditor's choice.\n\nThe trap is going concern. Older materials list it as a required emphasis paragraph, but under the current AU-C 570, substantial doubt has its own section. A reviewed prior year is the second trap: a paragraph is required, but it is an other-matter paragraph.",
-      "followups": [
-        "Does a restatement need an emphasis paragraph too?",
-        "What heading does the going concern section use?",
-        "When is an other-matter paragraph required?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

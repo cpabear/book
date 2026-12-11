@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00787.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three short reminders cover every 10% test question:\n\n- **One yes is enough.** A segment meeting any single test is reportable.\n- **Either sign counts.** A loss is compared at its absolute amount, so East's $150,000 loss qualifies.\n- **Bigger side, never net.** The profit or loss base is the greater of total profits or total losses, not profits minus losses.\n\nThis question sets a trap for each reminder: \"North only\" breaks the first, \"North and South\" the second, and adding West breaks the third, since West's $110,000 clears a net-based $103,000 but not the true $121,000.",
-      "followups": [
-        "What is the base for the assets test?",
-        "What happens to West and Central now?",
-        "Does the revenue test include intersegment sales?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

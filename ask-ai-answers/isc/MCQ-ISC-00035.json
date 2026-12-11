@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00035.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Noticing something missing takes a list from the other side. Bear cannot count an order it never received, so the check has to set Bear's count against the customer's.\n\nA handy contrast: controls that look at what arrived (validity checks, edit checks, logs) can tell whether an order is good. Only controls that look at what was sent (counts compared with the sender, acknowledgments) can tell whether an order is gone.\n\nThe trap is the validity check against the master file and price list. It is a real EDI control and sounds thorough, but it inspects only orders that made it, so a lost order slips past untouched.",
-      "followups": [
-        "Do count comparisons also reveal duplicate orders?",
-        "Would a log of documents received reveal a lost order?",
-        "Which control would stop an impostor's orders?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00240.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Find the factor by asking one question of each:\n\n| Ask | If yes |\n|---|---|\n| Is it hard to calculate? | Complexity |\n| Does it take judgment? | Subjectivity |\n| Is it new? | Change |\n| Is the amount imprecise by nature? | Uncertainty |\n| Is there pressure or opportunity to shade it or take it? | Susceptibility to bias or fraud |\n\nPanda's three facts all answer \"Is it new?\" with yes.\n\nThe trap is the acquisition. Business combinations sound complex, so complexity tempts. But the stem says the transactions are routine and fixed-price. What the acquisition, the standard, and the system have in common is that they are new.",
-      "followups": [
-        "Would a new regulation also count as change?",
-        "Can routine transactions still carry high inherent risk?",
-        "Which factor do earnings-based bonuses raise?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

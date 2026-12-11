@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00306.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Context means surroundings. A context diagram draws payroll as one closed process and spends the whole page on what surrounds it: the employees, the bank, the tax authorities, and the flows to and from each.\n\n| Want | Use |\n|---|---|\n| Only what crosses the boundary | Context diagram |\n| The boundary plus the processes and stores inside | Level 0 DFD |\n\nThe trap is BPMN. Its message flows really do show what crosses the boundary, so it looks like a fit. But it brings every internal activity along in the lanes, and the auditor asked for none of them. \"One page\" and \"without any of the internal steps\" point to the context diagram.",
-      "followups": [
-        "When would the auditor want the level 0 diagram instead?",
-        "How do BPMN message flows show the same boundary?",
-        "Why is the single process numbered 0?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

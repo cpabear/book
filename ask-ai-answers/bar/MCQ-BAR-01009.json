@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01009.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the note explains: a schedule, or the liability?\n\n- **Notes to RSI explain the schedules.** The ADC lives in the schedule of employer contributions, so how it was calculated goes beside that schedule. So do the factors behind the trends.\n- **Notes to the financial statements explain the liability.** The plan description, the discount rate, and the 1-point sensitivity analysis all support the net pension liability reported in the statements.\n\nA shortcut: the ADC and the RSI travel together, because both belong to the contribution schedule.\n\nThe trap is that every choice sounds like actuarial detail. The discount rate and the sensitivity analysis feel just as technical as the ADC, but they measure the liability in the statements, so they go in the regular notes.",
-      "followups": [
-        "Where would new mortality assumptions be described?",
-        "Is the plan description ever part of RSI?",
-        "What does a cost-sharing employer's contribution schedule compare?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

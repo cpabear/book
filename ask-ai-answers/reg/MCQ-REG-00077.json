@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00077.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the frivolous return penalty as a ticket for the return itself, not a tax on the underpayment.\n\nThe §6702 penalty is a flat $5,000 for filing a return based on a frivolous position. It does not depend on how much tax was understated, on fraud, or on whether the position was disclosed. Writing \"I believe wages are not income\" on Form 8275 just puts the frivolous position in writing.\n\nContrast it with what disclosure can do: it lowers the bar from substantial authority to reasonable basis for the accuracy-related penalty. Derek's position clears neither bar.\n\nThe trap is the attached Form 8275. It looks like the responsible step, and for a debatable position it would be. For a frivolous one, it changes nothing.",
-      "followups": [
-        "Does §6702 also reach submissions meant to delay?",
-        "Does disclosure protect a reasonable-basis position?",
-        "When does the 75% civil fraud penalty apply?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00608.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a calendar with every 7th day circled: all the circles sit in one column. Whatever column the random start picks, the auditor sees only that weekday.\n\n| Method | Picks | Built-in weakness |\n|---|---|---|\n| Systematic | Every nth item after a random start | An interval that matches a cycle in the population |\n| Monetary unit | Every nth dollar | Larger items are picked more often, on purpose |\n\nThe trap is the Monday detail. It invites the monetary unit idea that the busy days are favored. Systematic selection does not favor them: it lands either on Mondays every time or on them never.",
-      "followups": [
-        "Why does monetary unit selection favor larger items?",
-        "Is random selection always safer than systematic?",
-        "What other patterns could line up with an interval?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01456.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a correcting entry as the gap between two entries:\n\n| | Debit | Credit |\n|---|---|---|\n| What was recorded | Accounts receivable | Cash |\n| What should have been recorded | Accounts payable | Cash |\n| Correcting entry | Accounts payable | Accounts receivable |\n\nThe parts that match, here the credit to cash, drop out. Whatever is left gets fixed: take out the wrong account and put in the right one.\n\nThe contrast to keep straight: an adjusting entry is about timing, always one balance sheet account and one income statement account, never cash. A correcting entry is about mistakes and can pair any accounts, like the two balance sheet accounts here.",
-      "followups": [
-        "What does a correcting entry look like when cash was wrong?",
-        "Can a correcting entry touch two expense accounts?",
-        "Why is the supplies count adjustment not a correction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

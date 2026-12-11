@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00628.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The inclusive method is an invitation, and it works only if the vendor accepts. Accepting means three things: letting the service auditor test its controls, giving its own written assertion, and allowing the service auditor access.\n\nWho accepts? Usually family: an affiliate in the same corporate group. Who declines? Usually the giants: large cloud hosts, which point users to their own SOC reports instead.\n\nThe trap is the large cloud host with its own SOC 2® report. A strong report of its own sounds like a reason to include it, but it works the other way: that separate report is what lets Bear Co. carve the host out and send users there for assurance.",
-      "followups": [
-        "What does the description show under the carve-out method?",
-        "Must the service auditor be independent of the affiliate?",
-        "Can one report include one vendor and carve out another?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

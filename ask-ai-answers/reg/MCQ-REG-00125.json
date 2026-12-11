@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00125.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the license checks: skill or money.\n\n- **Skill** (an exam, experience, a bond): regulatory. No license, no recovery at all.\n- **Money** (anyone who pays the fee gets it): revenue-raising. The contract stands, and the person may owe the fee and a penalty.\n\nThe trap in this question is fairness. The work met the code and was worth $75,000, so letting Polar pay nothing feels wrong, and the quasi-contract choice offers a way out. But a regulatory statute protects the public only if unlicensed work cannot be collected on, so courts refuse even the reasonable value.",
-      "followups": [
-        "Is a real estate broker's license regulatory?",
-        "How do noncompete agreements run into public policy?",
-        "Which contracts are void because they are illegal?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

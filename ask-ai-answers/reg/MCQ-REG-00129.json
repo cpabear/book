@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00129.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"boots on the ground.\" The part performance exception counts what Bear did on the lot itself, with Polar's consent: taking possession, plus either paying part of the price or making substantial improvements. Moving in and paving fits.\n\nEach wrong choice leaves out the ground:\n\n- The deposit is money in Polar's hands, and a court can order it refunded.\n- The architect's fee was paid to someone else, off the land.\n- The witnesses offer words, and the Statute of Frauds wants a signed writing.\n\nThe trap is the deposit. Paying part of the price sounds like part performance, but without possession it is not enough.",
-      "followups": [
-        "Would a deposit plus possession be enough?",
-        "What is the main purpose rule?",
-        "Which letter of MY LEGS covers land contracts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

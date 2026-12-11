@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00019.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Verifiability is the \"could someone else get the same answer?\" test: knowledgeable, independent people check the work and broadly agree.\n\nIt is most often confused with confirmatory value:\n\n| Verifiability | Confirmatory value |\n|---|---|\n| Others reproduce a current amount | A new result is checked against an earlier expectation |\n| An enhancing characteristic | Part of relevance, a fundamental characteristic |\n\nThe trap is the idea of confirmation. Independent estimates that back up Grizzly's number sound like confirmatory value, but confirmatory value is feedback on earlier evaluations, like actual sales compared with a forecast.",
-      "followups": [
-        "What would give this estimate confirmatory value?",
-        "What does understandability require?",
-        "Why does comparability need at least two items?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

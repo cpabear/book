@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00316.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember CAT: **C**ase, **A**ctivity, **T**ime.\n\n- **Case:** which transaction?\n- **Activity:** what happened to it?\n- **Time:** in what order, and how long between steps?\n\nLose any one and the process falls apart: no case, and the events are a pile with no owners; no activity, and the steps have no names; no time, and they have no order.\n\nThe trap is the user ID. It appears in two wrong choices because most logs carry it and it is genuinely useful, but it says who, and the three core fields say which, what, and when.",
-      "followups": [
-        "What does the user ID let mining detect?",
-        "How would a missing timestamp affect conformance checking?",
-        "Does mining replace the walkthrough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

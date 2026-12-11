@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01461.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"When, then where.\"** First find when the difference appeared by comparing past reconciliations; then look where differences are born, in the manual entries to the control account for that period.\n\n| Clue | Suggests |\n|---|---|\n| Equals one transaction | Posted in one record only |\n| Twice an item | Sign error |\n| Divisible by 9 | Transposition |\n| Same amount since one month | One posting that month |\n\nPanda's $2,400 appeared in April and never moved, so April's manual entries to the control account come first.",
-      "followups": [
-        "How would a growing difference change the approach?",
-        "What does a transposition look like in a difference?",
-        "Why check that both reports used the same date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

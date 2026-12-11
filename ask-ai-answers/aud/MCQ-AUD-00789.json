@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00789.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"No lawyer, no lawyer trail.\"\n\nTwo of the procedures, the letters of audit inquiry and the legal invoices, follow lawyers. When the stem says management handled the dispute itself, cross those off and look for where the matter actually lives: here, the tax department's notice.\n\nA quick map of where matters turn up:\n\n- Matters a lawyer handled: inquiry letters and legal invoices.\n- Disputes with regulators and tax authorities: their correspondence.\n- Guarantees: contracts, loan agreements, and bank confirmations.\n\nThe trap is the letter of audit inquiry, the auditor's primary evidence about legal matters. It is only as good as the list of lawyers it goes to.",
-      "followups": [
-        "Would broad inquiries of management have caught it?",
-        "What does the auditor do once it finds the notice?",
-        "Which procedure finds a law firm missing from the list?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

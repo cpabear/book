@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01077.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two 5% tests live in the income tax note. Keep their bases apart:\n\n| Disclosure | Who | 5% of what |\n|---|---|---|\n| Taxes paid by jurisdiction | All entities | Total income taxes paid, net of refunds |\n| Rate reconciliation items | Public business entities | Pretax income × statutory rate |\n\nA memory aid: **\"paid tests paid.\"** The taxes-paid breakdown is measured against taxes paid, net of refunds on both sides of the comparison. For Bear, 5% × $500,000 = $25,000, which picks out State A ($40,000) and Country X ($70,000). Using the rate reconciliation base ($19,950) or State B's gross payments would wrongly add jurisdictions.",
-      "followups": [
-        "Is the federal amount always shown separately?",
-        "How do refunds affect the taxes-paid disclosure?",
-        "What does a private company give instead of the reconciliation table?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

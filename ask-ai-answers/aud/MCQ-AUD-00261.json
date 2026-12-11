@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00261.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the money to where it lands. A fictitious employee looks real everywhere inside the payroll system: the pay rate, the computed pay, the processor's file. It gives itself away only at the exit, where several \"employees\" are paid into the same bank account or share an address.\n\nThe trap is \"Confirming year-end accrued wages with the payroll processing company.\" A confirmation sounds strong because it comes from an outside party, but the processor knows only what Polar's payroll file tells it. Outside evidence is only as good as what the outside party can know on its own.",
-      "followups": [
-        "Why wouldn't recomputing pay reveal a fictitious employee?",
-        "What other duplicates would a payroll search look for?",
-        "How do fake vendor schemes compare with fictitious employees?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

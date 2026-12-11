@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01125.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A difference is not a departure.\n\n| What the statements do | What it is | Effect on the opinion |\n|---|---|---|\n| Differ from GAAP, as the framework allows | A difference, described in the note | None |\n| Differ from their own framework | A departure, which is a misstatement | Qualified or adverse if material |\n\nThe trap is the phrase \"would be material in accrual-basis statements.\" It makes the missing receivables and payables look like a material misstatement, but these statements are on the cash basis, where leaving them out is correct.",
-      "followups": [
-        "What if the statements had recorded the $90,000 of receivables?",
-        "Can an emphasis-of-matter paragraph ever modify the opinion?",
-        "Does the report quantify the differences from GAAP?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

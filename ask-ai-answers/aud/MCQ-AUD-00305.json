@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00305.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the timing words in each choice:\n\n- **Before words,** such as blocks, approves before, must sign: preventive. They stand guard at the door.\n- **After words,** such as reviews last month's, reconciles, compares: detective. They search the house afterward.\n\nPanda's controller reviews payments already made, which is searching afterward.\n\nThe trap is that the approval and the dual signatures also involve people looking at payments, which can sound detective. A review is detective only when it looks at what already happened. An approval before the check goes out still prevents.",
-      "followups": [
-        "Is a monthly bank reconciliation detective?",
-        "Why isn't a preventive control enough by itself?",
-        "Is comparing a physical count to the records detective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

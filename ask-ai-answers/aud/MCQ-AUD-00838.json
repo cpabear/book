@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00838.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When suppliers stop trusting, auditors start doubting.\n\nSuppliers extend credit only to customers they expect to pay. A switch to cash on delivery is their verdict on Polar's ability to pay, and it squeezes Polar's cash at the same time.\n\nA quick contrast to keep the dividend choice straight:\n\n| Dividend fact | Signal? |\n|---|---|\n| Dividends in arrears (cumulative preferred dividends passed over) | Yes, a sign of financial difficulty |\n| Dividend paid in stock | No, it creates no obligation |\n\nThe trap is the postponed project. \"To save cash\" sounds like distress, but trimming discretionary spending is something management does to manage cash, and it can be part of the cure.",
-      "followups": [
-        "What are the four groups of going concern conditions?",
-        "Is losing a major supplier also a warning sign?",
-        "Does the auditor weigh each condition alone?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

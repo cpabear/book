@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00030.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a compilation, the ban needs **two strikes**: third parties will use the statements, **and** the report is silent about the firm's lack of independence.\n\n- Both strikes: covered, just like an audit client.\n- One strike or none: not covered.\n\nCub has one strike (the bank), but its report speaks up, so a savings-based fee is fine. The tax return ban still applies to Cub, as it does to every client.\n\nThe trap is stopping at the first strike. \"A bank will use the statements\" sounds decisive, but the disclosure in the report takes Cub out of the ban.",
-      "followups": [
-        "Is a review client ever outside the contingent fee ban?",
-        "What does a contingent fee for a refund claim violate?",
-        "How long does the ban last for a covered client?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

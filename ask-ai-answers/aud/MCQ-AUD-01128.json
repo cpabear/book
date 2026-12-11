@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01128.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No choice, no line. The sentence about determining that the framework is acceptable appears only when management could have picked something else.\n\nA quick test for each engagement: who picked the basis?\n\n- A regulator or a law (statutory accounting, a basis state law prescribes): no line.\n- An agreement with another party (a loan agreement's provisions): no line.\n- Management itself (a cash, tax, or other basis that nothing requires): the line appears.\n\nThe trap is linking the line to the more elaborate frameworks, regulatory and contractual. It goes with freedom of choice, which those frameworks take away.",
-      "followups": [
-        "What else does the report say about management's responsibilities?",
-        "Could a tax-basis engagement also need this line?",
-        "Does management's choice change the opinion's wording?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

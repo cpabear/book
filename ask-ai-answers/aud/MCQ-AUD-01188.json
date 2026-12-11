@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01188.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two rules travel together: **agreed** and **announced**.\n\n- **Agreed:** only a threshold the engaging party agreed to can keep exceptions out of the report. The practitioner cannot pick one.\n- **Announced:** once a threshold is used, the report must say what it is.\n\nWith no agreed threshold, every exception goes in.\n\nThe trap is listing the $1,400 and $2,900 differences without mentioning the threshold. It applies the agreement correctly but leaves readers thinking two differences were all the procedure found. Leaving out the small ones is allowed only if the report tells readers it did so.",
-      "followups": [
-        "Would both sample invoices be listed under a $2,000 threshold?",
-        "Can the firm drop exceptions it considers trivial?",
-        "Is the agreed threshold the same as audit materiality?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

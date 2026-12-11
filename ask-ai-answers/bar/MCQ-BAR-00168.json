@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00168.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One cause, four signals, and only the first one looks like good news.\n\nCheaper lumber in, then:\n\n1. Materials price: favorable.\n2. Materials quantity: unfavorable (more scrap).\n3. Labor efficiency: unfavorable (more cutting and rework).\n4. Variable overhead efficiency: unfavorable, since overhead follows labor hours.\n\nThe saving appears once, at purchase. The costs appear everywhere the material goes next.\n\nThe trap is the all-unfavorable pattern, which treats a bad decision as an unfavorable price variance. The price variance only compares the price paid with standard; Cub paid less, so it is favorable, whatever the switch cost overall. The opposite trap assumes poorer lumber is worked just as efficiently, which it rarely is.",
-      "followups": [
-        "Should purchasing earn a bonus for the favorable price variance?",
-        "How do I weigh linked variances in dollars?",
-        "What chain does a cheaper labor crew start?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

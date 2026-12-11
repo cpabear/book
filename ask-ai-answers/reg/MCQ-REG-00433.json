@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00433.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the age test as two cutoffs and an exception:\n\n- **Under 19** at year-end: anyone.\n- **Under 24** at year-end: full-time students only.\n- **Any age:** permanently and totally disabled.\n\nThen add the residency test's escape hatch: time away at school is a temporary absence, so a student in a dorm still lives at home.\n\nThe trap pairs these two rules. The daughter, 23, looks too old and looks as if she lives elsewhere, yet she passes both tests. The brother, 25, is a full-time student who lives with Ken all year, yet he fails, because the student rule stops before 24.",
-      "followups": [
-        "Which relatives count as close relatives?",
-        "Would Ken's son pass if he enrolled full time?",
-        "How does the qualifying child support test work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

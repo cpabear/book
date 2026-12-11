@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01413.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **follow the return, but show everything.**\n\n- **Follow the return** for timing and measurement: tax depreciation, credit losses when written off, warranty costs when paid. Because the books match the return, nothing is left to defer, so there are no deferred taxes.\n- **Show everything** for transactions the return leaves out: tax-exempt interest and nondeductible fines stay in the statements, often on separate lines or in the notes.\n\nThe trap is to think \"income tax basis\" means \"only what is on the return.\" That would drop Panda's municipal bond interest, the one item here the statements must report.",
-      "followups": [
-        "Are nondeductible fines still shown as expenses?",
-        "Does Panda report income tax expense at all?",
-        "How does advance rent fit this rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

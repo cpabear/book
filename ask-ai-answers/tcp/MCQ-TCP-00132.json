@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00132.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a gate with three locks. An owner gets the allowance only by opening all three:\n\n1. **Stake:** at least 10% of the property by value.\n2. **Say:** bona fide management decisions, such as approving tenants or setting rent.\n3. **Status:** not a limited partner, and not a separate filer who lived with the spouse during the year.\n\nThe trap is the limited partner. Owning 20% and approving tenants looks like stake and say together, so the partner seems to pass. But the statute treats a limited partner as never actively participating, so the third lock stays shut whatever the partner does.",
-      "followups": [
-        "Would a general partner with 20% get the allowance?",
-        "What if the separate filer lived apart all year?",
-        "Does hiring a property manager cost the allowance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

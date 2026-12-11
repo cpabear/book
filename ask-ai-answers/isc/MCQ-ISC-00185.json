@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00185.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every phrase earns one clause, and no clause comes without a phrase.\n\n- \"Required\" earns `NOT NULL`.\n- \"Foreign key to Customers; must exist in Customers\" earns `REFERENCES Customers`.\n- Nothing in the entry earns `UNIQUE` or a `CHECK`.\n\nThe two traps sit on either side of the answer. One declaration drops `NOT NULL`, forgetting that a foreign key lets a NULL through. The other adds `UNIQUE`, which looks like extra safety but would allow each customer only one invoice, because a foreign key on the many side repeats by design.",
-      "followups": [
-        "Could a CHECK ever replace REFERENCES?",
-        "Why does CustomerID repeat in Invoices?",
-        "What finding results from a missing NOT NULL?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

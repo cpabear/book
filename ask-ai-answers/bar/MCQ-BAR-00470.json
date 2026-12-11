@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00470.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the license's indefinite life standing on one leg: cheap, routine renewal. The new fee kicks that leg, so two questions come up at once:\n\n| Question | Answer in August |\n|---|---|\n| Is it impaired? | Test now: a costlier renewal is an indicator |\n| Is it still indefinite? | Reassess: renewals count only if cheap and without material changes |\n\nIf the life turns finite, the order is \"test, then amortize\": the impairment test always comes before the first amortization.\n\nThe trap is the annual test date. Indefinite-lived means tested at least annually, not only annually, so an indicator in August means a test in August. Writing the license off overshoots the other way: an indicator calls for a test, not a write-off.",
-      "followups": [
-        "Does the same interim-test rule apply to goodwill?",
-        "What other asset-specific indicators should Polar watch for?",
-        "What if Polar decided to stop using the license?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

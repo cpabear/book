@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00702.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort by where the number comes from:\n\n- **Level 1, the exact thing:** a quoted price for this security, in an active market, unadjusted.\n- **Level 2, a lookalike or market data:** similar items, inactive markets, yields, credit spreads.\n- **Level 3, the entity's own guess:** its forecasts and assumptions.\n- **No level, NAV:** a fund measured at NAV per share as a practical expedient sits outside the hierarchy.\n\nThe trap is the hedge fund. NAV sounds like an observable price, so it is tempting to call it Level 2, but an investment measured at NAV as a practical expedient is not classified in the hierarchy at all.",
-      "followups": [
-        "Is an interest rate swap on the SOFR curve Level 2?",
-        "Where do private equity funds at NAV go?",
-        "Can a DCF model be a Level 2 measurement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

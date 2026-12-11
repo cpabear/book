@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00089.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture beginning work in process as last month's leftovers on the counter.\n\n- **Weighted average stirs them into the pot.** Their June cost and June work are mixed with July's, so every equivalent unit carries a blended cost.\n- **FIFO keeps them on their own plate.** They keep their June cost, July pays only to finish them, and July's cost per equivalent unit is July's alone.\n\nSo \"includes June's costs\" is the weighted average mark, and \"only July's work\" or \"excludes June's costs\" is the FIFO mark.\n\nThe trap is the statement about units completed. Both methods count the beginning gallons as completed in July. Physical units never differ between the methods; only the treatment of beginning inventory's cost and work does.",
-      "followups": [
-        "What if there were no beginning work in process?",
-        "Which method do managers prefer for budget comparisons?",
-        "How do the two methods value ending work in process?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

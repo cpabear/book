@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00425.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the release as a door with three locks. All three must open:\n\n1. **All:** the entire interest, not part of it.\n2. **Taxable:** a fully taxable sale, not a gift.\n3. **Stranger:** an unrelated buyer, not family.\n\nEach wrong choice jams at least one lock: the half sale fails \"all\", the brother fails \"stranger\", and the gift to the daughter fails \"taxable\" as well as \"stranger\".\n\nThe trap is to think a gain is what frees the losses. Here every transaction produces no gain, and the sale to the unrelated buyer still frees all $30,000. What matters is that Marcus is fully and finally out of the activity, at arm's length.",
-      "followups": [
-        "Who is a related party for this rule?",
-        "What if Marcus sold all of his shares at a loss?",
-        "Does a sale also free losses suspended under the basis limit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

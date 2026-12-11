@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00499.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a grid: three types across the top (physical, technical, administrative) and three timings down the side (preventive, detective, corrective). Every control lands in one box.\n\n| | Physical | Technical | Administrative |\n|---|---|---|---|\n| Preventive | Locked door | IPS | Background checks |\n| Detective | | SIEM log analysis | |\n\nThree of the four choices crowd into the preventive row. Only the SIEM sits in the detective row, and it is in the technical column.\n\nThe trap is the IPS: the right column, the wrong row. \"Prevention\" is in its name, and that is its main purpose, even though it detects along the way.",
-      "followups": [
-        "Which physical control would be detective?",
-        "Is a firewall ever detective?",
-        "Where would restoring from backups go in the grid?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

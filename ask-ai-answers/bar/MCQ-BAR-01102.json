@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01102.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The three conditions fit in three words: **shown, saved, swapped**.\n\n- **Shown**: held for public exhibition or research, not for financial gain.\n- **Saved**: protected and preserved.\n- **Swapped**: proceeds from any sale go to buy other collection items.\n\nAll three, and capitalizing is optional (encouraged, not required). Miss one, and the general rule applies: capitalize it.\n\nThen ask a second, separate question: is it exhaustible? An item that lasts indefinitely is never depreciated, capitalized or not.\n\nThe trap is the word \"must.\" Three of the choices say the city must do something, but a collection that meets all three conditions leaves the city a choice.",
-      "followups": [
-        "What does \"inexhaustible\" mean for a capital asset?",
-        "What if the museum sold items to fund operations?",
-        "Does the choice affect the governmental fund's expenditure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

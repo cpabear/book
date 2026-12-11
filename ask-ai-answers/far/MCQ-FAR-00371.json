@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00371.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: \"Was the information available when the statements were prepared?\"\n\n| Answer | Treatment |\n|---|---|\n| No, it is new | Change in estimate, in the period of settlement |\n| Yes, and it was ignored | Error, restate |\n\nMemory aid: \"Estimates change with news; errors ignore what was already known.\"\n\nThe trap is the settlement above the top of the range. A big miss feels like a mistake, but it is still news that arrived after the statements were issued.",
-      "followups": [
-        "Does a settlement below the accrual work the same way?",
-        "Does the size of the difference ever decide it?",
-        "Which year shows the extra $200,000 loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

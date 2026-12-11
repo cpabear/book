@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01050.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **shrinking both terms pushes the ratio away from 1.0, and growing both pulls it toward 1.0.**\n\n| Starting ratio | Pay down both (pay a payable) | Build up both (buy on credit) |\n|---|---|---|\n| Above 1.0 | Increases | Decreases |\n| Below 1.0 | Decreases | Increases |\n| Exactly 1.0 | No effect | No effect |\n\nWorking capital, a difference, ignores all of these. Bear's ratio is 1.50, above 1.0, so paying a supplier raises it to about 1.56. A quick check with small numbers confirms the direction: 3 ÷ 2 = 1.5, and taking 1 off both gives 2 ÷ 1 = 2.0.",
-      "followups": [
-        "What if Bear's ratio started at 0.80?",
-        "Does collecting a receivable ever change the ratio?",
-        "How does declaring a cash dividend affect working capital?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

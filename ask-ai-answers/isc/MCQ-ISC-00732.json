@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00732.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think camera: **a Type 1 report is a photo, a Type 2 report is a video.**\n\nA photo can show that the control is built right and switched on today: inspect the setup, walk one item through it. A video has to show it running the whole time, which is where samples of 25, tolerable rates, and deviations come in.\n\nSo when the stem says \"as of\" a date, reach for design and implementation procedures. When it says \"for the period,\" reach for tests of operation.\n\nThe trap is the choice that tests every termination. It sounds like the most thorough answer, but it is a video in an engagement that only asked for a photo.",
-      "followups": [
-        "Why can't a Type 1 report have operating deviations?",
-        "What would Panda's Type 2 sample size be for this control?",
-        "What evidence does a walkthrough give the service auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

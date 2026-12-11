@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00862.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**Every date on the report needs a representation dated to match.**\n\n- One report date, one letter.\n- Two report dates, the original letter plus a representation sized to the second date: just the matter that date covers.\n\nThe event's own date never sets the letter's date. Panda's lawsuit was filed March 15, but no date in the report says March 15, so nothing is dated March 15.\n\nThe trap is the full March 19 letter. It looks thorough, but it matches a report redated as a whole, not a dual-dated one, where the auditor's work after March 5 covers only Note 11.",
-      "followups": [
-        "What if management refused the March 19 representation?",
-        "Is the original March 5 letter still valid?",
-        "When does a later event call for dual dating?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

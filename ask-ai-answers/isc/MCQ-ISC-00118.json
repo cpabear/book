@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00118.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the two names literally.\n\nA **warehouse** has shelves and labels. Goods are sorted and labeled at the loading dock, before they go in, so anything pulled off a shelf is ready to use.\n\nA **lake** has no shelves. Whatever flows in, logs, scans, recordings, sits there in its native form, and it is shaped only when someone draws some out to use.\n\nSo: warehouse, structure on the way in; lake, structure on the way out. The trap is the choice that names the lake but gives it the warehouse's timing, structure before loading.",
-      "followups": [
-        "Where do data marts fit in this picture?",
-        "Which storage type suits monthly revenue reporting?",
-        "Can a lake hold ordinary structured tables too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

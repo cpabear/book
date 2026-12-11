@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01026.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of each fact: \"Can the city change what the authority does?\" Only a yes counts as imposing will.\n\n| Fact | Can the city change what it does? |\n|---|---|\n| Approves rate changes | Yes: it controls the authority's revenues |\n| Removes members for cause | No: only for misconduct |\n| Receives audited statements | No: it only reads them |\n| Authority serves city residents | No: that is the public |\n\nFor the five powers, remember a short list: **remove** (at will), **budget**, **rates**, **veto**, **managers**.\n\nThe trap is the removal power. It sounds like control, but \"for cause\" is the giveaway. Only removal at will counts, so watch for those two words on the exam.",
-      "followups": [
-        "Is hiring the authority's manager also imposing will?",
-        "What if the city could remove members at will?",
-        "What financial ties would also make the city accountable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00738.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "\"Disregarded for income, regarded for payroll.\"\n\nPicture Grizzly Freight wearing two hats:\n\n| Tax | Hat | Return |\n|---|---|---|\n| Income tax | A division of Grizzly Inc. | Grizzly Inc.'s Form 1120 |\n| Payroll taxes | Its own employer | Under its own name and employer identification number |\n\nThe trap is reading \"disregarded\" as \"invisible.\" The choice that says Grizzly Freight is ignored for every federal tax takes the income tax rule and spreads it to employment taxes, where a disregarded entity is treated as a separate entity. The opposite trap is the separate Form 1120: having employees and an employer identification number does not make the LLC a corporation for income tax.",
-      "followups": [
-        "Does state law still protect Grizzly Inc. from Freight's debts?",
-        "Why does Grizzly Freight need its own employer identification number?",
-        "Is a disregarded LLC ignored for excise taxes too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

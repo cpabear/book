@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00312.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A compensating control has to be on the SIP list: Same risk, Independent, Precise and frequent enough.\n\nEach wrong choice drops one letter:\n\n- The clerk's initials: not **I**ndependent, since she would not flag herself.\n- Monthly sales against budget: not **P**recise, since one memo vanishes in a month's total.\n- Internal audit every three years: not frequent, the other half of **P**.\n\nThe trap is the internal audit review. \"Internal audit\" sounds like the strongest control in the list, but a review every three years cannot catch a theft hidden this week.",
-      "followups": [
-        "Does the weekly review need its own evidence to rely on?",
-        "Which duties should the clerk's role keep?",
-        "Can a detective control ever replace a preventive one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

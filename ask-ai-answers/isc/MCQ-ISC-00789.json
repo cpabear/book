@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00789.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the outsiders. Bear Co.'s carve-out opinion has one \"if\" for each group whose controls it leans on but does not test:\n\n1. If the customers do their part (CUECs).\n2. If Kingfisher does its part (CSOCs).\n\nTwo outsiders, two conditions. The carve-out method adds the second \"if\"; it never removes the first.\n\nThe trap is thinking the methods swap one condition for another, so that a carve-out opinion is about Kingfisher instead of the customers. CUECs ride along in every opinion whose description lists them, carve-out or not.",
-      "followups": [
-        "What must Bear Co.'s customers do with this report?",
-        "Is Bear Co.'s monitoring of Kingfisher tested?",
-        "How does the scope section describe Kingfisher's controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

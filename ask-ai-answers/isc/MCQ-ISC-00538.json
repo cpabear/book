@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00538.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a wax seal. Only Bear owns the signet ring (its private key), but everyone knows what Bear's seal looks like (its public key). Bear presses the seal; anyone can compare it with Bear's known seal and confirm it is Bear's and unbroken.\n\nSo the rule for signatures is: **sign with your own private key; others verify with your public key.** Everything in a signature belongs to the sender's key pair. The recipient's keys play no part.\n\nThe trap is Polar's keys. Because Polar is the one doing the checking, it is tempting to reach for one of Polar's own keys. But a seal is checked against the sender's known seal, not against anything the reader owns.",
-      "followups": [
-        "What does a valid signature not prove?",
-        "Does Polar need its own key pair to verify?",
-        "Can anyone besides Polar verify Bear's signature?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

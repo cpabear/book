@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00581.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep two ledgers for a refusal: one for the evidence, one for the behavior.\n\n- **Evidence:** Did alternative procedures give sufficient evidence? Here, yes, the January payment. So no scope limitation and no qualified opinion.\n- **Behavior:** Was the reason unreasonable? Here, yes, since confirmations are routine. So the auditor tells those charged with governance and weighs the implications, including fraud risk.\n\nThe trap is letting one ledger close the other. A successful alternative procedure feels like the end of the matter, but it settles only the evidence, not the question of why management tried to block the request.",
-      "followups": [
-        "Can a reasonable refusal still lead to a scope limitation?",
-        "Why is \"it would annoy the customer\" unreasonable?",
-        "What does assessing the implications involve?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01316.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the goodwill formula as a scale, with the price plus the noncontrolling interest on one side and the fair value of the identifiable net assets on the other:\n\n| Heavier side | Result | Where it goes |\n|---|---|---|\n| Price plus noncontrolling interest | Goodwill | An asset, not amortized by a public business entity |\n| Fair value of net assets | Bargain purchase | A gain in earnings, after a reassessment |\n\nA short version: \"Check twice, then book the gain.\" The excess never reduces the acquired assets, never becomes a deferred credit, and never touches additional paid-in capital, because the assets stay at fair value and the gain belongs in earnings on the acquisition date. For Grizzly, the $80,000 excess becomes a gain once the reassessment confirms it.",
-      "followups": [
-        "What does the reassessment usually look for?",
-        "Do private companies have to keep goodwill unamortized?",
-        "How would an unrecorded liability change the gain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

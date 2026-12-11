@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00366.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Risk lives at the seams. A process is a set of pieces stitched together, and it tears where two pieces meet, not in the middle of a piece.\n\n| Where the data are | How risky |\n|---|---|\n| Inside one system, automated | Same every time; lower |\n| Moving between systems, by hand | Depends on a person each time; highest |\n\nThe trap is the warehouse system, because it is where the shipment first appears, and it is natural to think errors start at the start. But origination is one system doing one thing. The danger is the moment the data leave that system and a person carries them to the next one.",
-      "followups": [
-        "Is a nightly automated interface also a seam?",
-        "What makes re-keying riskier than a file upload?",
-        "Which kinds of hand-offs should the auditor map?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

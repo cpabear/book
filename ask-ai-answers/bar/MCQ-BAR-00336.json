@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00336.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think \"cap first, then cost.\"\n\n1. **Cap:** Does the response keep the largest possible loss within tolerance? Any response that fails is out, however cheap.\n2. **Cost:** Among the responses left, take the one with the lowest total expected cost.\n\nThe trap is ranking by expected cost alone. The quality program wins that contest at $250,000, but it only makes the $3,000,000 claim less likely; it does not make it smaller.\n\n| Response | What it changes | Worst case here |\n|---|---|---|\n| Reduce (quality program) | How often a claim happens | Still $3,000,000 |\n| Share (insurance) | How much a claim costs Kodiak | The $250,000 deductible |",
-      "followups": [
-        "What is Kodiak's expected loss if it accepts the risk?",
-        "Why is dropping the product line called avoiding the risk?",
-        "How is risk capacity different from tolerance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

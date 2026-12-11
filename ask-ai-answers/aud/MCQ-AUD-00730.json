@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00730.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the \"paid\" stamp as a ticket punch: a punched ticket cannot get anyone through the gate a second time.\n\n- **Three-way match:** \"Is this bill right?\" It compares the order, the receipt, and the invoice.\n- **Canceling the documents:** \"Has this bill been paid already?\" It marks the package as used once the payment is signed.\n\nThe trap is the three-way match. It is the best-known control in the cycle, so it looks like the answer to every payables question. But a second copy of a paid invoice is just as \"right\" as the first one, so it passes the match. Only a control that remembers the first payment stops the second.",
-      "followups": [
-        "How does a duplicate payment show up on the payables listing?",
-        "What does approving new vendors protect against?",
-        "Which data analytic test finds fictitious vendors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

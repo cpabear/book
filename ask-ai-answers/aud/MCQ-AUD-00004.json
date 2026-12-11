@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00004.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The word that decides it is **CPA**.\n\n- Paid for sending a client to **a CPA**: a referral fee. Allowed for any client, once disclosed.\n- Paid for sending a client to **anyone else's product or service**: a commission. Banned for attest clients, allowed for other clients once disclosed.\n\nEither way, the client is told.\n\nThe trap is that Grizzly is an audit client, which makes \"No, because Grizzly is an audit client\" feel safe. That ban belongs to commissions. Before applying it, check who is being recommended: here it is another CPA firm.",
-      "followups": [
-        "Is there any client for whom referral fees are banned?",
-        "What if Honeycomb referred Grizzly to a law firm?",
-        "Who must be told about a referral fee?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

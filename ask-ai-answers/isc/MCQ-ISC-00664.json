@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00664.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The criteria are a packing list, not a floor plan. They tell management what must be in the box, not which corner each item goes in.\n\n| The criteria decide | Management decides |\n|---|---|\n| What must be disclosed (DC1 to DC9) | The order and the organizing scheme |\n\nThe trap is the numbering. DC1 through DC9 look like chapter numbers, and Bear Co.'s own past descriptions followed them, so a new layout feels like a departure. It is not. A description fails the criteria by leaving something out or getting it wrong, never by putting it in a different place. And whatever the layout, management does the arranging, not the service auditor.",
-      "followups": [
-        "What does each of DC1 through DC9 ask for?",
-        "Who decides what goes in Section III?",
-        "Does a new format change the opinion's wording?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

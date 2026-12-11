@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00016.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask \"material to whom?\" The answer is always \"to this entity, in its circumstances.\"\n\n| Relevance | Materiality |\n|---|---|\n| General: what type of information can make a difference | Entity specific: whether this item, at this size, makes a difference here |\n| A fundamental characteristic | Discussed with relevance, with no set threshold |\n\nThe trap is the 5% choice. Practitioners use percentages like that as starting points, which makes them sound official, but the framework deliberately sets none. Also remember where materiality lives: with relevance, not among the enhancing characteristics.",
-      "followups": [
-        "What are the components of relevance?",
-        "Is materiality a constraint like cost?",
-        "What are the four enhancing characteristics?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

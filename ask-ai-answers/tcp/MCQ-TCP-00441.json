@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00441.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort beneficiaries by when they are paid. The income beneficiary is paid now, from the trust's current income. The remainderman is paid last, from what remains when the trust ends: the remainder is what is left over, and the remainderman takes it.\n\nFor the other two roles, ask who acted before the trust existed and who acts after: the grantor gave the property, and the trustee manages it.\n\nThe trap here is the family tree. Three generations appear, and it is tempting to match roles to ages. Match them to the instrument instead: Dana gets the income for life, so she is the income beneficiary, and Pat waits until Dana's death for the property, so she is the remainderman.",
-      "followups": [
-        "What does the corpus include besides the original stock?",
-        "Can one beneficiary receive both income and corpus?",
-        "Does Pat report any of the trust's income now?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

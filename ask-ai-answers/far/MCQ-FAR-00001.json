@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00001.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie each word to a time frame and a pair of numbers:\n\n| Word | Time frame | Compare |\n|---|---|---|\n| Liquidity | Now: about the next year | Current assets with current liabilities |\n| Solvency | Later: the long run | Debt with equity |\n\nLiquidity asks, \"Can I pay this year's bills?\" Solvency asks, \"Can I carry my debt for years to come?\"\n\nThe trap in this question is the strong current position. Current assets four times current liabilities prove liquidity, and nothing more. Long-term debt due in Years 6 through 10 does not touch liquidity, but it is the heart of solvency.",
-      "followups": [
-        "What ratio measures liquidity?",
-        "What ratio measures solvency?",
-        "Do current liabilities count toward solvency too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

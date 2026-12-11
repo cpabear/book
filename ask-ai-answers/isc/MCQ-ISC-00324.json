@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00324.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the money's address. To redirect payments, a fraudster changes where the money goes, and that address lives in the vendor master file. So the control that stops it must guard the vendor master file.\n\nA quick test for the other steps: would they notice if the invoice were genuine but the bank account were wrong?\n\n- The match: no, it checks quantities and prices.\n- The approval: no, it checks the invoice.\n- The reconciliation: no, both ledgers record the payment.\n\nThe trap is step 5. An approval sounds like the strongest control in the list, but the manager approves what is being paid for, not where the money goes.",
-      "followups": [
-        "Which walkthrough note tests step 1?",
-        "Why can't the subledger reconciliation catch redirected payments?",
-        "Does the vendor's tax ID check stop redirection?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

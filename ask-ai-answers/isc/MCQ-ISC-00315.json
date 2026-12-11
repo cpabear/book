@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00315.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two words, two kinds of evidence: **exists** and **works**.\n\n- **Exists** (implemented): one transaction traced in a walkthrough.\n- **Works** (operated all year): a sample across the period, or tests of an automated control and its IT general controls.\n\nA walkthrough only earns the first word. The trap is the clean result: a perfectly approved $40,000 order makes \"operated effectively all year\" tempting, but one good order out of about 600 is a sighting, not a track record.",
-      "followups": [
-        "Does the walkthrough show the control is well designed?",
-        "Why doesn't the 600-order population change this conclusion?",
-        "How does a found deviation change the next step?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

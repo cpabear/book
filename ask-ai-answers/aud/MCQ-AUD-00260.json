@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00260.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think like the person hiding the shortage. Anything they could predict, they could plan around. So ask of each response: could Panda's management see it coming?\n\n| Response | Could management see it coming? |\n|---|---|\n| More experienced staff at the same four sites | Yes |\n| Twice the test counts at the same four sites | Yes |\n| The same four sites on the usual dates | Yes |\n| New warehouses, no notice | No |\n\nThe trap is \"Doubling the number of test counts made at each of the four large warehouses.\" More work feels like a stronger response, but more of a known procedure at known places is more thorough, not less predictable.",
-      "followups": [
-        "Is more experienced staff still a useful response?",
-        "What other overall responses fit a fraud risk?",
-        "Can changing the timing of procedures add unpredictability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

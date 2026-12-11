@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00475.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "You can't patch what you can't see.\n\nThe cycle runs Discover, Scan, Prioritize, Remediate, Verify, and every step feeds the next. Picture a relay race: if the first runner never receives the baton, it does not matter how fast the other four are.\n\nThe trap is that Bear's process looks excellent. Weekly scans, a 7-day patch deadline, follow-up scans: each detail is there to make a later step look like the failure point, or to show it worked. When every later step is sound and an asset still slipped through, look for the asset that was never on the list.",
-      "followups": [
-        "What does the verify step check?",
-        "Does the cycle ever end?",
-        "Which step uses CVE identifiers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

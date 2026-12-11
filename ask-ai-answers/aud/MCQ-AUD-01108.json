@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01108.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in this order:\n\n1. **Can I finish the review?** If not, stop: there is no report.\n2. **What did I find?** Only a finished review gets this far: a clean conclusion, or an exception for a departure.\n\nPanda fails question 1 because the CFO will not sign the representations, so the impairment never reaches question 2 as a reporting matter. It is still communicated to management and those charged with governance.\n\nThe trap is answering question 2 first. The impairment is the more dramatic problem, so modifying the report for it looks right, but a report cannot rest on an incomplete review.",
-      "followups": [
-        "Why are written representations essential to a review?",
-        "What would the exception paragraph have described?",
-        "Does management's refusal affect trust in other representations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

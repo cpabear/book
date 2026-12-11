@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00820.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the S corporation's test as **\"250 twice\"**: receipts under $250,000 and assets under $250,000.\n\nThe partnership's test is **\"250 and a million, on time, no M-3\"**: receipts under $250,000, assets under $1 million, K-1s on time, and no Schedule M-3.\n\n| | Receipts | Assets |\n|---|---|---|\n| S corporation | Under $250,000 | Under $250,000 |\n| Partnership | Under $250,000 | Under $1 million |\n\nThe receipts test is the same for both, so it never decides a question like this one. Look at assets: $600,000 clears the partnership's bar and fails the S corporation's. The trap is applying one entity's asset limit to both.",
-      "followups": [
-        "What does Schedule M-1 reconcile on Form 1120-S?",
-        "What extra schedule may a small partnership skip?",
-        "What if both entities had $1.2 million of assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

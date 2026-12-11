@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00649.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count, then weigh.**\n\n- Count: 1 deviation in 40 is 2.5%, inside the plan's tolerance.\n- Weigh: whose account, what it could reach, and for how long. Here, an administrator, every customer's confidential data, and 5 weeks.\n\nIn SOC 2®, the weighing can overrule the count. And whatever the weighing shows, the deviation still appears in the test results.\n\nThe trap is the comfort of a passing number. \"Within the tolerable rate\" answers how often the control failed; it does not answer how much the one failure mattered.",
-      "followups": [
-        "How did the chapter's backup review example handle one deviation?",
-        "Why is SOC 2® materiality more qualitative than SOC 1®?",
-        "What does a tolerable rate of deviation measure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

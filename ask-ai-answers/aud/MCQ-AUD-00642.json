@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00642.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a ruler laid along the running total, with a mark at the random start and one every interval after it. Each customer owns the stretch of ruler that ends at its cumulative total. Whoever owns a mark is selected.\n\nThe quick test: for each selected dollar, find the first cumulative total that is at least that dollar. For $3,500, that is B's $6,500, not A's $2,000.\n\nTwo traps sit in this question:\n\n- **Looking back instead of forward.** A cumulative total is the last dollar a customer covers, so the customer whose total comes just before the selected dollar does not contain it.\n- **Forgetting the start.** The marks are $3,500, $13,500, and so on, not round multiples of the interval.",
-      "followups": [
-        "What if the random start were $9,000?",
-        "Is an item larger than the interval always on a mark?",
-        "Why does Customer C get skipped here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

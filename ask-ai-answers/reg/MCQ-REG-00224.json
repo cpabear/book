@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00224.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Clean hands are not enough; the board also needs open eyes.**\n\n- **Clean hands** (no conflict) satisfy the duty of loyalty.\n- **Open eyes** (an informed decision) satisfy the duty of care.\n\nThe business judgment rule needs both, plus good faith. Panda's directors had clean hands, but they sold a division without reading the agreement, valuing it, or asking a question. Their eyes were closed, so the rule does not protect them.\n\nThen follow the money: the harm fell on Panda, so a derivative recovery goes to Panda, not to the shareholder who sued.\n\nThe trap is the no-conflict fact, which sounds like it ends the inquiry. It only rules out a loyalty problem.",
-      "followups": [
-        "What would an informed decision have looked like here?",
-        "Is a loss alone enough to make directors liable?",
-        "Why does the recovery go to the corporation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

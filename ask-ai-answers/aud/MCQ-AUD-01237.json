@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01237.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short rules:\n\n1. **The clock starts at receipt.** The due date is the earlier of receipt plus 30 days and year-end plus nine months. Here, May 20 plus 30 days is June 19, before June 30.\n2. **Lateness has a two-year memory.** Low-risk status looks back at each of the two preceding audit periods, so one late package keeps the county out of low-risk status in each of the next two audits.\n\nThe trap is the report date. May 12 is the date on the reports, but the county did not have them until May 20, and the 30 days count from receipt. The other trap is the reassurance that earlier audits were clean: one late year is enough to fail.",
-      "followups": [
-        "What if the reports had arrived on May 1?",
-        "What sanctions can follow a late submission?",
-        "Where does the county submit the package?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

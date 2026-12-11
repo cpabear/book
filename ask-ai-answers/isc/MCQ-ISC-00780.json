@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00780.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count once, weigh twice.**\n\nA deviation is a fact about the control: it either operated in an instance or it did not. Criteria are where the judgment happens, and a control that serves two criteria brings its record to both.\n\nThink of a single missed train that makes two people late: one missed train, two schedules affected. Nobody would say two trains were missed.\n\nThe trap is counting two deviations. Listing the control under two criteria makes it tempting to double the deviation count, and doubling 1 in 40 overstates the rate the service auditor weighs against what its methodology tolerates.",
-      "followups": [
-        "Does the results section list the deviation twice?",
-        "When is a deviation a design deficiency instead?",
-        "Can one criterion have several controls addressing it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

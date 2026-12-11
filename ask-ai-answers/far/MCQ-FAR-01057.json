@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01057.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **depreciation moves income, not cash.** Recording more of it pushes net income down and the add-back up by the same amount, so operating cash stays put.\n\nContrast it with the belief it is most often confused with:\n\n| Belief | What $15,000 more depreciation would do |\n|---|---|\n| Depreciation is a source of cash | Raise cash from operations by $15,000 |\n| Depreciation is a noncash expense | Lower net income by $15,000 and leave cash unchanged |\n\nOnly the second is right. For Grizzly, that means a $15,000 decrease in net income and no effect on net cash provided by operating activities. The cash for the equipment left when it was bought, as an investing outflow.",
-      "followups": [
-        "Would an unrecorded gain on a sale change operating cash?",
-        "How do the add-backs fit the CLAD memory aid?",
-        "What if Grizzly had missed recording a credit sale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

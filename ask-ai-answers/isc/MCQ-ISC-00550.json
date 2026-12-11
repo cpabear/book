@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00550.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A rule of thumb for DLP: **if you can't read it, don't let it leave.**\n\nDLP is a reader. It finds sensitive data by reading for patterns, so anything sealed against reading, such as a password-protected archive, slips past even the best rules. The fix is a rule about the seal, not about the contents.\n\nKeep the two encryption gaps apart:\n\n- Encrypted by the **connection**, as in an HTTPS upload: TLS inspection.\n- Encrypted by the **user**, as in a locked ZIP file: block or quarantine files DLP cannot open.\n\nThe trap is TLS inspection, which is the right answer to the other version of the problem.",
-      "followups": [
-        "What is the encrypted-connection version of this gap?",
-        "Who should approve exceptions for locked files?",
-        "Which DLP step failed here: inspection, context, or enforcement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

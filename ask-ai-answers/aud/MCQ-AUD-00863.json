@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00863.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the refused representation into one of two bins before choosing an opinion.\n\n- **Responsibility bin** (prepared the statements, provided everything, recorded everything): disclaim or withdraw, with no judgment about degree.\n- **Everything else** (related parties, litigation, estimates, subsequent events, and so on): weigh its importance; a qualified opinion or a disclaimer.\n\nA quick test: does the representation describe management's basic duties to the auditor, or a specific matter in the statements? Related parties is a specific matter.\n\nThe trap is treating every refusal the same, in either direction: as an automatic disclaimer, or as harmless because the auditor's own procedures came up clean.",
-      "followups": [
-        "Is the related party representation limited by materiality?",
-        "What if management refused the litigation representation instead?",
-        "Why doesn't an emphasis paragraph solve a refusal?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

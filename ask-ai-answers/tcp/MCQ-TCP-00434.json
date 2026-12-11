@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00434.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whose property made the gain.\n\n- **Polar's own property:** selling equipment, selling investment stock, even handing appreciated land to Alex. Polar computes the gain, and it rides the K-1.\n- **Alex's own dealings with Polar:** contributing mortgaged property (§357(c)), taking out more than his stock basis, getting a reduced-basis loan repaid. Only Alex knows his basis, so he computes the gain.\n\nThe trap is the land distribution. It feels like Alex's gain because the land ends up with him, but the §311(b) gain is Polar's, measured from Polar's basis, and it reaches Alex through the K-1. The loan repayment works the other way: the K-1 shows the money repaid, not the gain.",
-      "followups": [
-        "Does a partner have gains off the K-1 too?",
-        "When does a distribution produce gain off the K-1?",
-        "Which part of Form 7203 tracks debt basis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

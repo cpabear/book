@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01142.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of held-to-maturity as a commitment: \"I will not sell.\" The only acceptable excuse is that **the bond changed**, not that **Panda changed its mind**.\n\n| Reason for selling | What changed? | Taints the portfolio? |\n|---|---|---|\n| Issuer's credit deteriorates significantly | The bond | No |\n| Need for cash | Panda's plans | Yes |\n| Interest rates move | Panda's view of the market | Yes |\n| Better yield elsewhere | Panda's view of the market | Yes |\n\nIn this question, only the decline in the issuer's creditworthiness is about the bond itself, so only that sale leaves the other held-to-maturity bonds untouched.",
-      "followups": [
-        "What does tainting the portfolio do to the other bonds?",
-        "Why can't stock be classified as held-to-maturity?",
-        "How does a transfer to available-for-sale work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

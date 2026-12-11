@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00175.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the foreign key as a lock that opens only for codes on ChartOfAccounts' list. Whoever can add rows to that list can make the lock open for any account they like. Giving accounts payable clerks that right hands them a key-cutting machine: create an account, then post to it.\n\nThe trap is the choice about the table definition. Adding a row is a data change, not a schema change, which is the whole appeal of a lookup table. The risk is not structural; it is access. Only the controller's staff should add accounts, with every addition logged and reviewed.",
-      "followups": [
-        "Do other lookup tables carry the same risk?",
-        "How should new accounts be reviewed?",
-        "Where should the right to add accounts sit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

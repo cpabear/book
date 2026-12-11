@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00125.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Group first, then count. Grouping is a step that comes before the material participation tests, not one of them.\n\nPicture one time card for the grouped activity. Every hour Shea logs in either bakery goes on the same card: 420 + 95 = 515, past the 500 line.\n\nThe trap is answering as if the bakeries were still two activities on two cards, where neither card reaches 500 and the 95-hour card is too short even to be a significant participation activity. The employees' hours are a second trap: they matter only for the tests that compare the owner with others, never for test 1.",
-      "followups": [
-        "What factors make two businesses one economic unit?",
-        "Does a new grouping have to be disclosed?",
-        "Can a rental be grouped with a trade or business?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00299.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Accountability is the carrot and the stick: reward people when their controls work, and hold them to account when they skip their duties. Panda has both, a bonus tied to control ratings and discipline for neglect.\n\nTo keep accountability apart from its neighbors:\n\n- **Integrity** sets the rules of conduct.\n- **Competence** makes sure people can do the job.\n- **Accountability** makes sure doing the job matters to them.\n\nThe trap is competence. Performance reviews sound like a human resources matter, which suggests hiring and training. But Panda's review measures how controls operated and ties pay to it, which is accountability.",
-      "followups": [
-        "Which principle covers training accounting staff?",
-        "Does a code of conduct support integrity or accountability?",
-        "How does the board's oversight fit with accountability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

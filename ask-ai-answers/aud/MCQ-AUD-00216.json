@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00216.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rates and values sit on a seesaw: when the discount rate goes up, present value goes down.\n\nChain it in three links:\n\n1. Market yields up, so the right discount rate is up.\n2. Grizzly's rate stayed down at 8%, so its present value stayed up.\n3. Fair value too high means the impairment is too low.\n\nThe trap is the direction. \"The discount rate is too low\" sounds like it should make things worse, so \"impairment overstated\" feels natural. Ride the seesaw instead: a low rate lifts the value, and a lifted value shrinks the impairment.",
-      "followups": [
-        "Is a discount rate an accounting estimate?",
-        "Why doesn't Grizzly's fixed-rate interest change?",
-        "Could rising yields signal other risks for Grizzly?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

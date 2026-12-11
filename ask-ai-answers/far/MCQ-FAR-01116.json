@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01116.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember \"when prices rise, LIFO means lowest,\" then flip it when prices fall: FIFO becomes the lowest.\n\nA quicker check: FIFO's ending inventory is always priced at the newest costs, so ask which way the newest costs went.\n\n| Prices | Newest costs are | FIFO ending inventory | FIFO net income |\n|---|---|---|---|\n| Rising | Highest | Highest | Highest |\n| Falling | Lowest | Lowest | Lowest |\n\nWith the same goods available, inventory and net income move together, because a dollar left in ending inventory is a dollar kept out of cost of goods sold. Polar's costs fell, so FIFO gives lower inventory and lower income: Lower; lower.",
-      "followups": [
-        "Where does weighted average fall when prices are falling?",
-        "What is the LIFO conformity rule?",
-        "Does the comparison change under a perpetual system?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

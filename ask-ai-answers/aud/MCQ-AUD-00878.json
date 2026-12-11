@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00878.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Lead by the weight of the work, not by years or by title. The lead auditor must audit enough of what matters, measured by the importance and risks of its portion against everyone else's.\n\n| Factor | Shows whether the firm's share is enough? |\n|---|---|\n| Importance and risks of its portion versus the others' | Yes |\n| Years as auditor, audit committee approval, other firms' registration | No |\n\nThe trap is that each wrong choice is a real feature of an issuer audit. None of them measures the firm's own share of the work.",
-      "followups": [
-        "Why must the lead auditor do enough of the work?",
-        "Does the share of assets alone decide the question?",
-        "Which PCAOB standard sets the lead auditor determination?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

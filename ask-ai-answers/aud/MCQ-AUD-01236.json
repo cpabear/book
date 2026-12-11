@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01236.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The county grades its own homework; the auditor checks the grade.**\n\n- The county writes the summary schedule of prior audit findings (fixed, partly fixed, not fixed) and the corrective action plans.\n- The auditor follows up, and a materially wrong grade becomes a **new finding this year**.\n\nThe trap is to think the auditor should quietly correct the record, by revising the schedule or by writing the plan. Both are management's documents, so the auditor reports instead. And a letter to management is too quiet for a material misrepresentation.",
-      "followups": [
-        "Does the original cash management problem repeat as a finding?",
-        "Who prepares the corrective action plan for the new finding?",
-        "When is the reporting package due?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

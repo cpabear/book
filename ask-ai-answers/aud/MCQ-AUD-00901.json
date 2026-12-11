@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00901.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think **preview, not veto**.\n\n- **Preview:** before the report is issued, those charged with governance learn why the opinion will be modified and how the modification will read.\n- **Not veto:** they can respond, add information, or push management to fix the problem, but the opinion stays the auditor's.\n\nEach wrong choice gets one half wrong. Saying nothing skips the preview, giving only the amount shrinks it, and asking for approval turns it into a veto.\n\nThe same idea holds for issuers: AS 1301 requires the auditor to tell the audit committee the reasons for the modification and the wording of the report.",
-      "followups": [
-        "When must this communication take place?",
-        "Who counts as those charged with governance here?",
-        "Does the auditor share a draft of the basis section?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

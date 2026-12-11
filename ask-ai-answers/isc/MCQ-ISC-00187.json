@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00187.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Month-first text is a calendar that reads the year last. The database compares from the left, so it sees the month first: every 01 comes before every 12, whatever year follows.\n\nThe same mistake shows up with amounts stored as text: in a largest-first sort, \"900\" comes before \"4500\" because 9 beats 4. Different field, same cause: the database orders characters, not quantities or time.\n\nThe trap is the error choice. Nothing fails. The query runs and quietly returns January shipments on the wrong side of year-end.",
-      "followups": [
-        "Does the problem affect more than cutoff tests?",
-        "How would a DATE field change the cutoff query?",
-        "Why are routing numbers stored as text, unlike dates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

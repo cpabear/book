@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00226.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the control test as a club that only property transferors can join, with three rules at the door:\n\n1. **Bring property.** Services do not get in.\n2. **Bring enough.** A token amount, under 10% of the stock the transferor already owns, does not count when its purpose is to qualify someone else.\n3. **Come at the same time.** A transfer a year later is a different party.\n\nOnce inside, members count all their shares, old and new, toward the 80%.\n\nThe trap is that every one of Riley's transfers gets her new shares, so each looks like it helps. Only the $50,000 of land, 12.5% of her $400,000 of stock, made at the same time as Morgan's transfer, gets her through the door.",
-      "followups": [
-        "What is the smallest property transfer that would work?",
-        "Do Morgan's old 60 shares count toward the 80%?",
-        "Would Riley have income from a services transfer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

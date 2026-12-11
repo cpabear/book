@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00778.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Marking is not removing.** A review that marks access and leaves it active has left the door open with a note on it.\n\nSort the problem by asking whether the removal step exists:\n\n| The control as described | Marked access left active is |\n|---|---|\n| Includes removal within a set time | An operating deviation |\n| Stops at marking, no removal step | A design deficiency |\n\nBear's control has the 10-business-day step, so it is the first row.\n\nThe trap is the job changes. The accounts belong to staff who moved within Bear, which tempts you toward the control for departing users. But this access was found by the review, so its removal belongs to the review control.",
-      "followups": [
-        "What makes the review list \"complete\" for testing purposes?",
-        "Is a review signed late also a deviation?",
-        "Why is a periodic access review called detective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

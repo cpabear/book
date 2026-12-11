@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01182.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the verb to the thing the opinion is about:\n\n- The **schedule** \"is presented in accordance with the criteria.\"\n- Management's **assertion** \"is fairly stated.\"\n\nBoth sentences start with \"In our opinion\" and end with \"in all material respects,\" because both come from an examination.\n\nThe trap is the review sentence. \"Not aware of any material modifications\" sounds cautious and correct, but it gives negative assurance, which belongs to a review. An examination never borrows it, whether it reports on the schedule or on the assertion.",
-      "followups": [
-        "When can the firm no longer report on the assertion?",
-        "Is an opinion on the assertion weaker than one on the schedule?",
-        "What does the inherent limitations paragraph add?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

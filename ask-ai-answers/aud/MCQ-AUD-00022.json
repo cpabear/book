@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00022.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a courtroom and ask:\n\n1. **Are Polar and Honeycomb at opposite tables?** Co-defendants share a table, and a suit against another firm leaves Honeycomb out of the room.\n2. **Is the fight about the audit?** A small dispute over a nonattest bill ordinarily does not impair independence.\n\nOpposite tables, over the audit: impaired.\n\nThe trap is thinking a suit must already be filed. Once present management says it intends to sue over the audit and the firm concludes a claim is probable, independence is impaired, before anything reaches a court.",
-      "followups": [
-        "Does a firm's own suit against the client count?",
-        "What makes litigation an adverse interest threat?",
-        "Who must start the suit for independence to be impaired?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

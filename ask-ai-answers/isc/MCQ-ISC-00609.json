@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00609.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two rulers, two jobs: one measures the story, the other measures the controls.\n\n- **The story** (management's description of the program): the description criteria for a cybersecurity risk management program.\n- **The controls** (were they effective?): the framework management picks, such as NIST, ISO/IEC 27001, or the Trust Services Criteria.\n\nThe trap is that management picked NIST, so NIST feels like the yardstick for the whole engagement. Management's choice applies only to the controls. A second trap is DC section 200, the SOC 2® description criteria: those describe a service organization's system, and Grizzly has no user entities.",
-      "followups": [
-        "What does management assert about the description?",
-        "What topics do the cybersecurity description criteria cover?",
-        "Does SOC for Cybersecurity require a service organization?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00512.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a weed. Cutting it at the ground clears the garden today, and it grows back. Pulling the root ends it.\n\nThe condition is the visible weed: six unapproved changes. The cause is the root: engineers can change rules freely, and approval relies on memory.\n\nA quick test for any recommendation: if it were carried out, could the same finding turn up at the next test?\n\n- Approve the six changes afterward: yes.\n- Remind the engineers: yes.\n- Raise the rating: yes.\n- Require approval in a workflow before any change applies: no.\n\nThe trap is the after-the-fact approval, which feels like a fix because it deals with the changes the CPA actually found.",
-      "followups": [
-        "Why is a system-enforced step better than a reminder?",
-        "Does fixing the cause also fix the condition?",
-        "What would a repeat finding next year suggest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

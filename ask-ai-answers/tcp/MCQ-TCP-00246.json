@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00246.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the CFC test as two gates in order: **ten to count, more than half to control.**\n\n1. **Ten to count.** A U.S. person is a U.S. shareholder only at 10% or more. Anyone below 10% drops out, however many such owners there are.\n2. **More than half to control.** Add up only the U.S. shareholders. The total must exceed 50%; exactly 50% fails.\n\nRun the four corporations through the gates: 30% + 25% = 55%, a CFC; 50%, exactly half, not a CFC; 44%, because the 8% owners drop out; and 0%, because all six 9% owners drop out.\n\nThe trap is adding every U.S. owner before applying the 10% gate. Six owners at 9% look like 54% U.S. control, but none of them counts.",
-      "followups": [
-        "How is a CFC's tested income taxed to Bear Co.?",
-        "Is a 10% owner of a non-CFC taxed currently?",
-        "What changes if one 9% owner buys 1% more?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

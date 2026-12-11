@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00752.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Write it like a lab report, not a press release.**\n\nA lab report gives the count, the sample, and what was observed. A press release softens (\"minor\"), reassures (\"not significant,\" \"did not affect CC8.1\"), and announces fixes (\"management has since\"). Each wrong choice slips into press release mode in one of those ways.\n\nQuick test for any results entry: could every word in it be checked against the service auditor's workpapers? \"2 of the 25 changes sampled\" can. \"Not significant\" and \"has since configured\" cannot.\n\nThe trap is that CC8.1 was met. That makes \"No exceptions noted\" feel fair, but whether a deviation is reported never depends on the opinion.",
-      "followups": [
-        "Does the auditor's voice matter in the results?",
-        "What if management wants its fix in the results?",
-        "Is \"No exceptions noted\" ever used with deviations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

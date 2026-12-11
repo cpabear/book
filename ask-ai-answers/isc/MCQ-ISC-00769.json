@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00769.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Write the results like a lab report: what was tested, what was found. Leave the verdict and the press release to others.\n\n| In the results | Elsewhere |\n|---|---|\n| What was tested: the sample of 25 and all 14 terminations in the window | Whether it matters (\"not significant\"): the opinion |\n| What was found: 3 late in the sample, 14 late in the window, 3 to 9 days late, and the cause | What management did about it: management's response |\n\nThe trap is \"nothing further.\" The sample did disclose an exception, so the entry feels complete. But once a systematic cause sends the service auditor to test every affected item, that extra testing is part of the extent of testing, and its count belongs in the results too.",
-      "followups": [
-        "What does \"No exceptions noted\" tell a user?",
-        "What if internal audit had found these late removals instead?",
-        "Should every results entry state the cause of deviations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

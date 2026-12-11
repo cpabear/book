@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00790.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"The lawyer's letter is a photograph, not a live camera.\"\n\nIt shows Bear's lawsuits as of February 1 and nothing after. The report is dated March 25, so the auditor needs a new picture taken close to that date: an updated response.\n\nThe trap is \"no changes.\" It sounds as though the matter is settled, but it describes only the period up to February 1. Nearly two months of developments are uncovered, and management's representations cannot stand in for the lawyer on them.",
-      "followups": [
-        "What date goes on the auditor's report?",
-        "What if a suit had settled on March 10?",
-        "How long a gap calls for an update?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

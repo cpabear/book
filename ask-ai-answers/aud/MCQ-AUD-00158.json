@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00158.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fixed numbers come from the issuer world; the AICPA gives a principle.\n\n| Rule | Where it comes from | Applies to Bear? |\n|---|---|---|\n| Two-year cooling-off | PCAOB AS 1220 | No, issuer audits |\n| Five-year time-out | SEC partner rotation rules | No, issuer audits |\n| Policies that address the threat to objectivity | AICPA SQMS 2 | Yes |\n\nThe trap is that a fixed period looks like the safe, specific answer. When the stem says \"nonissuer\" and asks what the AICPA requires, a number of years signals the wrong rulebook. A firm may still choose a cooling-off period of its own, but the standard requires only that its policies deal with the threat.",
-      "followups": [
-        "Who decides how long the firm's own cooling-off period is?",
-        "What kind of threat does a former engagement partner create?",
-        "When does the SEC's five-year rotation rule apply?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

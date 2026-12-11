@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00871.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Add up the months the contract allows, compare with 12, and ignore the forecast.\n\n| Maximum possible term, options included | Treatment in the fund |\n|---|---|\n| 12 months or less | Short-term: expenditures as payments come due |\n| More than 12 months | Capital outlay and other financing source at commencement |\n\nA phrase to hold it: **\"Count what the contract could do, not what the city will do.\"**\n\nThe trap is the city's expectations. They are written into the stem to pull you toward the backhoe, which the city expects to extend, and away from the tent, which it does not. The short-term test never asks what the government expects. A second trap is the boundary: exactly 12 months is still short-term.",
-      "followups": [
-        "Is a lease with a 13-month maximum term short-term?",
-        "What does commencement recording look like for the tent?",
-        "Are short-term lease payments ever capital outlay?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00034.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"The top service picks the review.\"\n\nLook only at the most demanding work the firm does:\n\n- **Audits or examinations:** system review, covering the whole quality system.\n- **Reviews or compilations:** engagement review, covering a sample of engagements.\n- **Tax and consulting only:** no peer review.\n\nWhatever the type, the AICPA's program comes around once every three years.\n\nThe traps split the right answer in half. \"No peer review\" assumes only auditors are covered, but reviews and compilations count. \"Every year\" keeps the right type with the wrong timing, and \"system review\" keeps the right timing with the wrong type. Kodiak's tax work is noise.",
-      "followups": [
-        "What happens if a firm skips its peer review?",
-        "What does a system review evaluate?",
-        "Which firms need a permit from the board?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

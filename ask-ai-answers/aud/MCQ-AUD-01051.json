@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01051.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Release, then sixty\": find the report release date, then add 60 days.\n\n| Date in the stem | Role |\n|---|---|\n| March 1, report date | Not used for this deadline |\n| March 15, report release date | The best time to communicate, and the starting point for the count |\n| May 14, 60 days later | The latest date for a nonissuer |\n\nThe trap is April 30, which counts from the report date because it is the first date in the stem. Look for the words \"permission to use the report\": that is the release date, and the count starts there. And keep \"before the report is issued\" for issuers.",
-      "followups": [
-        "What makes the report release date different from the report date?",
-        "Is the communication to management due at the same time?",
-        "What deadline applies to an issuer's auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

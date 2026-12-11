@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00388.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each control: has the transaction reached the books yet?\n\n| If the control acts... | It is... | Grizzly examples |\n|---|---|---|\n| Before the transaction is recorded | Preventive | Requisition approval, duplicate-invoice check, vendor master access |\n| After it is recorded, comparing the records with something else | Detective | Vendor statement reconciliation |\n\nA quick tell: \"reconcile\" almost always means detective, because only what is already on the books can be reconciled.\n\nWhat misleads is that the other three controls all sound like checking (rejecting, approving, restricting), and checking sounds detective. But each one checks before anything is recorded, so each one prevents.",
-      "followups": [
-        "What would the vendor statement reconciliation reveal?",
-        "Is a locked receiving area preventive or detective?",
-        "Why are reconciliations usually detective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00425.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A nonresident alien spouse touches two doors, and they work differently:\n\n| Door | Effect of a nonresident alien spouse |\n|---|---|\n| Joint return | Locked, unless the couple elects to treat the spouse as a resident |\n| Head of household | The spouse is ignored, but a qualifying person is still required |\n\nHiro is still married, so the single door never opens. With the joint door locked and no qualifying person for head of household, married filing separately is the only status left.\n\nThe trap is the cost of the home. Paying all of it meets one head of household test, but without a qualifying person living there, it qualifies Hiro for nothing.",
-      "followups": [
-        "What if Yuki became a U.S. resident during the year?",
-        "When is a married taxpayer considered unmarried?",
-        "How do the five filing statuses rank?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

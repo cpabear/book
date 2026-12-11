@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01057.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Climb the ladder, and the paper starts at the second rung.\n\n| Rung | Test | Form |\n|---|---|---|\n| Material weakness | Reasonable possibility of a material misstatement | Written |\n| Significant deficiency | Merits governance's attention | Written |\n| Deficiency | Neither of the above | Orally or in writing, to management |\n\nTwo facts in the stem place Panda on the middle rung: the controller's review keeps it off the top, and \"important enough to merit the attention of those charged with governance\" is the definition of the middle. Once a deficiency is significant or worse, it goes in writing. The closest wrong choice, \"Significant deficiency; orally or in writing,\" gets the rung right and the form wrong.",
-      "followups": [
-        "What if the controller's review were not performed?",
-        "Who decides whether governance's attention is merited?",
-        "Do issuers' auditors communicate on the same ladder?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

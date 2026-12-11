@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00271.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "NULL is a blank on the form, not a zero. Ask \"Is $80,000 more than a blank?\" and the only honest answer is \"unknown.\" `HAVING` keeps only \"true,\" so Sun Bear Sporting drops out.\n\n| Credit limit | Means | Is $80,000 over the limit? |\n|---|---|---|\n| $0 | No credit allowed | True, so reported |\n| NULL | Nothing on file | Unknown, so not reported |\n\nThe trap is reading NULL as zero, which would put Sun Bear on the report. The fix is to ask about the blank directly: `OR c.CreditLimit IS NULL`.",
-      "followups": [
-        "How would IS NULL be added to this query?",
-        "What if Sun Bear's limit were $0 instead?",
-        "Does WHERE treat NULL comparisons the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

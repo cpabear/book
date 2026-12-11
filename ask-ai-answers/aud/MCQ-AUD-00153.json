@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00153.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No opinion on controls, no public word on controls.** A material weakness shows up in a public report only where the auditor gives a public opinion on internal control, which means an integrated audit.\n\nHold the two settings side by side: an accelerated filer's material weakness goes both to the audit committee and into an adverse opinion on internal control; Kodiak's goes only into the private letter, with its restricted-use alert.\n\nThe trap is the bank's request. A lender is exactly the kind of reader the restricted-use alert leaves out, so the answer to \"where can we read about it?\" is, for a nonissuer like Kodiak, nowhere it is entitled to see.",
-      "followups": [
-        "What if Kodiak were an accelerated filer?",
-        "Can Kodiak pass the letter on to its bank?",
-        "Must the letter say the audit wasn't designed to find deficiencies?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

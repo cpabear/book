@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00786.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use one question: **must the fees pay for the facility?** If so, the activity must be an enterprise fund. Each criterion is a way of saying yes:\n\n- **Bonds:** the debt is secured only by the activity's fees.\n- **Law:** a law or regulation requires fees to recover costs, capital costs included.\n- **Price:** the pricing policy sets fees to recover costs, capital costs included.\n\nContrast \"may\" with \"must.\" Any activity that charges the public **may** use an enterprise fund; only these three **must**.\n\nThe traps in this question are the two partial matches. The golf course covers costs, but only operating costs, so the capital-cost part of the pricing test fails. The print shop charges fees, but to city departments, which makes it an internal service fund.",
-      "followups": [
-        "What does SE stand for in the fund mnemonic?",
-        "What if the pool's fees covered all its costs, capital included?",
-        "What if the garage's bonds were general obligation bonds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

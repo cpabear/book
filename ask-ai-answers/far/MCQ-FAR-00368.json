@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00368.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Date the event first, then use every piece of evidence that arrives before issuance.\n\n| When did the event happen? | Effect on the year-end statements |\n|---|---|\n| Before year-end | Later evidence measures it: accrue if probable and estimable |\n| After year-end | Never accrued; disclose if needed |\n\nThink of the balance sheet date as a door: events on the far side of it cannot be pulled back through, but information about events already inside can still come in until the statements are issued.\n\nThe trap is the suit over the January accident. Counsel expects Cub to lose it, so it sounds probable, but the condition did not exist at year-end.",
-      "followups": [
-        "Does a claim filed in January about a December accident count?",
-        "What ends the window for using new evidence?",
-        "Are unexecuted commitments ever recorded?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

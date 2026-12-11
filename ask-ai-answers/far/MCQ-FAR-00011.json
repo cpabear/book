@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00011.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A quick sort for any fact in a question like this:\n\n- **Does it change an amount the entity has already recorded correctly?** Then it is a measurement question, answered on the face of the statements.\n- **Does it only change what a reader should know about the future?** Then it is a disclosure question, answered in the notes.\n\nA dependence on one customer is a risk, not a transaction, so it belongs in the notes. Contrast it with a liability, which needs a present obligation. \"Reasonably possible that the retailer will cancel\" describes a future event, so there is nothing to accrue, only something to tell.",
-      "followups": [
-        "What's the difference between measurement and disclosure?",
-        "Is this treated like a loss contingency?",
-        "Which other risks belong in the notes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

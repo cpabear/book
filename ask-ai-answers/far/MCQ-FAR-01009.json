@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01009.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Comparability is the goal; consistency is the tool.** A change in method breaks the tool for the periods presented, so the fix is to restate the earlier periods with the new method, which puts every period back on one basis.\n\n| Approach | Result |\n|---|---|\n| Never change methods | Not required: a preferable principle may be adopted |\n| Use FIFO from Year 2 on only | The two columns use different methods |\n| Restate Year 1 to FIFO | Both columns comparable: the general rule |\n\nFor Polar, that means FIFO in both the Year 1 and the Year 2 columns.",
-      "followups": [
-        "Is comparability a fundamental or an enhancing characteristic?",
-        "Why can comparability never apply to a single item?",
-        "How is comparability different from uniformity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

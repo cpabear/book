@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00665.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Gains like exchanges; losses need a clean sale.\n\nA clean sale has three features:\n\n1. It is for cash, not property.\n2. The replacement is bought in a separate transaction, not through a qualified intermediary.\n3. The buyer is outside the related party rules, so not a shareholder owning more than 50% of Bear.\n\nAnything that looks like an exchange, direct or through a QI, falls under §1031, which is automatic and defers losses too. A sale to a related buyer dodges §1031 but runs into §267.\n\nThe trap is the QI route: it involves a sale for cash, but it is still an exchange.",
-      "followups": [
-        "How would Bear's basis look after a direct exchange?",
-        "What happens to a deferred loss later on?",
-        "What if Bear held the land as inventory instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

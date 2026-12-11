@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01207.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Some services are a matter of degree; management responsibilities are a matter of kind.\n\nFor an ordinary nonaudit service, ask \"how big is the threat, and can safeguards shrink it?\" For a management responsibility, there is no second question: the answer is no. Keeping the client's assets, setting its policies, directing its people, choosing which recommendations to adopt, and owning its internal control all fall in that group.\n\nThe trap is the qualified official. Designating one is a real GAGAS requirement, so the choice sounds compliant, but that requirement applies only to services an auditor may perform in the first place.",
-      "followups": [
-        "Can the city designate someone to own the custody service?",
-        "Why can't safeguards reduce this threat?",
-        "What must the firm determine before any permitted nonaudit service?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

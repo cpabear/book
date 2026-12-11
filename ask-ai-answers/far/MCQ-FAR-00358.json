@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00358.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Accrual needs two yeses: \"Is a loss probable?\" and \"Can it be reasonably estimated?\" Disclosure needs only that the loss be at least reasonably possible.\n\n| Missing piece | Result |\n|---|---|\n| No estimate, but probable | Disclose, saying no estimate can be made |\n| Not probable, but reasonably possible | Disclose, with an estimate or range |\n\nSo \"cannot be estimated\" never means silence; it only means no journal entry.\n\nThe trap is the plaintiff's $3,000,000 demand. It looks like a ready-made estimate, but a demand is the plaintiff's opening position, not counsel's estimate of the loss.",
-      "followups": [
-        "How is a probable gain treated by comparison?",
-        "Is a remote loss ever disclosed?",
-        "Does the note have to mention the amount claimed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

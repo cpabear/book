@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00450.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the phone through three quick questions:\n\n1. **Whose phone is it?** Personal points to BYOD; company-owned rules it out.\n2. **Is it patched?** If not, outdated software.\n3. **Has its lock been picked?** If the user removed the manufacturer's restrictions, jailbreaking or rooting.\n\nThe phone in this question is company-owned and updated automatically, so the first two questions turn up nothing. The lock-picking, done to install a game from outside the official store, is the risk.\n\nMemory hook: jailbreaking breaks the phone out of the jail the manufacturer built to keep bad apps away from the data on it.",
-      "followups": [
-        "What does rooting mean on an Android phone?",
-        "How can MDM block jailbroken phones from company email?",
-        "Is the game itself a malicious app risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

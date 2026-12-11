@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01311.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask \"open or closed?\"\n\n| When found | Retained earnings | Entry |\n|---|---|---|\n| During Year 2, books open | Still wrong | Prior period adjustment plus a fix to Year 2 accounts |\n| After Year 2 closes | Already right | None; restate comparatives only |\n\nThen take the direction from Year 1: revenue left out means Year 1 income was too low, so retained earnings gets the credit. Bear found its error in November with the books open, so it debits interest revenue and credits retained earnings.",
-      "followups": [
-        "Why does the error correct itself after closing?",
-        "Is unrecorded depreciation a counterbalancing error?",
-        "What if Bear had missed an accrued expense instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

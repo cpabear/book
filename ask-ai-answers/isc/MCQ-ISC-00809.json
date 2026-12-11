@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00809.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An unmodified carve-out report comes with homework, two assignments:\n\n1. **Look inward:** does Grizzly perform the CUECs the opinion assumes?\n2. **Look outward:** what assurance does Grizzly have about the carved-out host, usually from the host's own SOC report?\n\nSkip either and the clean opinion does not carry over to the user.\n\nThe trap is reading \"unmodified\" as \"complete.\" The opinion is conditioned on both sets of complementary controls, and conditions are things the user has to check, not things the service auditor already checked.",
-      "followups": [
-        "Do all of Polar's customers have the same homework?",
-        "What does a user auditor do about CUECs?",
-        "Why is the carve-out method the more common one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

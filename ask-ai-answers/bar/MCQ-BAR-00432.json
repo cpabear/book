@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00432.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Late cash, big swing.\" Anything that pushes a bond's cash later makes its price swing more when rates change:\n\n- **Longer maturity:** the principal comes later.\n- **Lower coupon:** less cash comes early.\n- **Lower yield:** distant cash flows weigh more.\n\nA zero-coupon bond is the extreme case, with every dollar at the end, so its duration equals its maturity. The longest zero on the list is therefore the riskiest.\n\nThe trap is thinking a bigger coupon means more exposure, because it pays more interest. It works the other way: a bigger coupon hands back cash sooner and shortens duration. The other trap is picking any zero; the 5-year zero's duration is only 5 years.",
-      "followups": [
-        "Which of the four bonds is least sensitive to rates?",
-        "Does a lower yield make duration longer or shorter?",
-        "How does duration turn into a price change?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

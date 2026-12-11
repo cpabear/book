@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00170.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two guards, each with one job:\n\n- `CHECK` guards the **range**: \"If there is a value, is it allowed?\"\n- `NOT NULL` guards the **presence**: \"Is there a value at all?\"\n\nA `CHECK` says no only when its condition is definitely false. NULL is not false, it is unknown, so the range guard lets it through. \"Required, and between 0 and 90\" takes both guards, never one.\n\nThe trap is the 120-day vendor. It is the obvious rule-breaker, so it feels like the answer, but the `CHECK` catches it. The question asks what slips past, and the only thing that can is the value the `CHECK` cannot judge: no value at all.",
-      "followups": [
-        "Would a default value close the gap instead?",
-        "Does a blank text value pass NOT NULL?",
-        "Which query lists vendors with no payment term?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

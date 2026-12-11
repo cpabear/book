@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00258.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the expensive mistake, then pick the measure that counts it.\n\n| If the costly error is... | Favor | Because it counts |\n|---|---|---|\n| A miss (a defaulter not flagged) | Recall | How many real cases the model catches |\n| A false alarm (a good customer flagged) | Precision | How many flags are real |\n\nCub's expensive mistake is a miss: $40,000, against $300 for a false alarm. So recall wins.\n\nThe trap is accuracy. When only 5% of customers default, \"flag nobody\" scores 95% and catches no one. A rare event can make even a useless model look accurate.",
-      "followups": [
-        "Why does a rare event make accuracy misleading?",
-        "Could a model have high recall but still be useless?",
-        "What is the difference between a false positive and a false negative?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

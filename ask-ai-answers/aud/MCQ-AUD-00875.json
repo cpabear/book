@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00875.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three \"nots\" open the door to a separate opinion on one element after an adverse opinion or a disclaimer:\n\n- **Not prohibited** by any law or regulation.\n- **Not published** together with the adverse or disclaimer report.\n- **Not a major portion** of the complete set.\n\nAnd one door never opens: a whole statement, such as the balance sheet, is always a major portion.\n\nThe trap is the pair of near-miss choices. A balance sheet in a separate report fails the third condition, and receivables in the existing report become a piecemeal opinion.",
-      "followups": [
-        "Could the receivables have been a major portion?",
-        "Can the separate report go to anyone besides the lender?",
-        "What counts as a specific element, account, or item?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

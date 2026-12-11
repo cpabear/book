@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00519.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the months left in the calendar after the fiscal year ends. Three or fewer passes; four or more fails.\n\n| Year-end | Months left (to December 31) | Result |\n|---|---|---|\n| August 31 | Sep, Oct, Nov, Dec = 4 | Fails |\n| October 31 | Nov, Dec = 2 | Passes |\n\nSo only three year-ends pass: September 30, October 31, and November 30.\n\nThe trap is reading the year-end itself as the deferral. January 31 sounds like \"one month\" past December, but for a calendar-year partner it holds back 11 months of income, not one. Measure from the fiscal year-end forward to December 31, never backward.",
-      "followups": [
-        "Why do calendar-year partners want a fiscal-year partnership?",
-        "Who sets a partnership's required tax year?",
-        "Does a §444 year change when guaranteed payments are reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

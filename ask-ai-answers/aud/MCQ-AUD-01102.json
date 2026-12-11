@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01102.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Can't finish, can't report.\n\n| Scope limitation in... | Result |\n|---|---|\n| An audit | A modified opinion: qualified or a disclaimer |\n| A review | No report at all |\n\nA finished review ends in a conclusion, clean or with an exception for a departure from the framework. An unfinished review ends with no report.\n\nThe trap is the qualified conclusion, which borrows the audit's answer to a scope limitation. In a review there is nothing to borrow it into.",
-      "followups": [
-        "Is a review report ever disclaimed?",
-        "What counts as a key inquiry management might refuse?",
-        "What does the refusal suggest about management's other representations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

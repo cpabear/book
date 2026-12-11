@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00206.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the stretch as going to beneficiaries who are **close or in need**:\n\n- **Close by marriage:** the surviving spouse.\n- **Close in age:** anyone not more than 10 years younger than the owner.\n- **The owner's own young child:** under 21, and only until 21.\n- **In need:** a disabled or chronically ill beneficiary.\n\nEveryone else empties the account within 10 years.\n\nThe main trap is the grandson. He is the youngest beneficiary and seems most like a \"minor child,\" but the exception is for the owner's own child; a grandchild gets the 10-year rule however young. The second trap is the friend: the age test turns on the gap alone, so a brother 7 years younger qualifies and a friend 15 years younger does not.",
-      "followups": [
-        "Which beneficiaries must also take annual distributions?",
-        "Can a sibling older than the owner stretch payments?",
-        "When does Kim's son have to finish emptying his account?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

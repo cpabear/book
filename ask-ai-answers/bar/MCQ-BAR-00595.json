@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00595.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One number, for every income statement presented.** That is the whole ASC 730 disclosure: the total R&D charged to expense, for each period presented.\n\nA quick way to reject the other choices is to ask whether the number could even exist:\n\n- Capitalized R&D? Under ASC 730 it is all expensed, so there is nothing to report.\n- Forecast revenue? Too uncertain to measure, which is why R&D is expensed in the first place.\n- Research and development separately? They are accounted for the same way, so one total covers both.\n\nThe trap is assuming a disclosure must be detailed to be useful. Here, the single total is the point.",
-      "followups": [
-        "Does the total include contract services from outside labs?",
-        "Is software coding before technological feasibility in the total?",
-        "How many years of R&D expense must Panda show?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

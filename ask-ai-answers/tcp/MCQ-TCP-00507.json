@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00507.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the S election clock as starting on New Year's Day of the year the election covers, not on tax day.\n\n| Deadline | Measured from |\n|---|---|\n| S election for the current year | The first day of that year: 2 months and 15 days later, March 15 for a calendar year |\n| Panda's corporate return | The end of the year it reports: April 15, or October 15 extended |\n\nThe two have nothing to do with each other, so an extension of the return never buys time for the election.\n\nThe trap is the April 15 and October 15 dates the stem hands you. They are real deadlines, but for a different filing.",
-      "followups": [
-        "What happens to an election filed on March 20, 2027?",
-        "What if a shareholder were a nonresident alien?",
-        "Can an LLC file Form 2553 without Form 8832?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

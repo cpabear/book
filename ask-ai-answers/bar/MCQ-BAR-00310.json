@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00310.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Each measure asks a different question of a new project:\n\n- **ROI:** \"Does it beat what my division already earns?\"\n- **EVA:** \"Does it beat what the capital costs?\"\n\nPicture three rates on a line: the WACC at 10%, the project at 13%, the division at 15%. A project landing between the WACC and the division's ROI is good for the company but bad for an ROI-judged manager. That gap is where goal congruence breaks.\n\nThe trap is the phrase \"in her own interest.\" The company's answer is accept; the manager's answer, with her bonus tied to ROI, is reject.",
-      "followups": [
-        "What return would make both measures agree to accept?",
-        "Does a low-ROI division face the same problem?",
-        "How is EVA's capital charge computed for the project?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

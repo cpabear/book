@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01015.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "ICFR conclusions work like a light switch, not a dimmer: effective or not effective, nothing in between. That holds for both sides of the report:\n\n- **Management:** no \"effective, except for.\"\n- **Auditor:** no qualified opinion.\n\nThe trap is the fairly presented financial statements. They feel like proof that things are fine, but they address a different question. Bear's numbers came out right because the auditor did extra substantive work, not because the inventory controls worked.",
-      "followups": [
-        "Can management describe the weakness and still say effective?",
-        "How does the auditor respond to a material weakness?",
-        "What does management's report say about the auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00880.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sufficiency counts; appropriateness weighs. Sufficiency is how much evidence there is. Appropriateness is how good it is, made up of relevance (does it address the assertion?) and reliability (can it be trusted?).\n\nAsk what changed in the stem:\n\n- **The number of items?** Sufficiency.\n- **The assertion tested?** Relevance.\n- **The source of the evidence?** Reliability, and so appropriateness.\n\nHere only the source changed, from Panda's printouts to replies straight from customers. The trap is letting \"more reliable\" sound like \"more evidence.\"",
-      "followups": [
-        "Which matters more, sufficiency or appropriateness?",
-        "Where does evidence fit in the SEJEC memory aid?",
-        "What makes evidence relevant to an assertion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

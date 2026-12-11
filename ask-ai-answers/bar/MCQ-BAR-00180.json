@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00180.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The volume variance has one job: **output against the denominator.** Not sales, not spending.\n\n| The variance compares | It does not compare |\n|---|---|\n| Units produced with the 12,000-unit denominator | Units produced with units sold |\n| Fixed overhead applied with fixed overhead budgeted | Fixed overhead spent with fixed overhead budgeted |\n\nSo a favorable volume variance can sit right beside a warehouse filling with unsold goods. When the manager's bonus rides on absorption costing income, that pairing is the red flag: producing for inventory parks fixed overhead on the balance sheet and lifts income.\n\nThe trap is reading \"favorable\" as \"good use of capacity.\" Ask what happened to the extra units. Here, 3,000 went unsold.",
-      "followups": [
-        "Which variance compares fixed overhead spent with budget?",
-        "Why does an inventory buildup raise absorption costing income?",
-        "When is a favorable volume variance genuinely good news?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

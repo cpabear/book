@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00254.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two keys open this lock: good faith and value. Dan holds only one.\n\nA gift is the classic missing key. Whatever the giver had, the recipient gets exactly that and no more. Ben had voidable title, so Dan has voidable title, and Grizzly can still avoid it.\n\nThe trap is Dan's innocence. He did nothing wrong and knew nothing of the fraud, which makes him sympathetic. But the rule protects innocent purchasers who paid, not innocent recipients of gifts.",
-      "followups": [
-        "Could the entrusting rule ever protect Dan?",
-        "Who wins if Ben sold the forklift to a good-faith buyer?",
-        "What does it mean to avoid voidable title?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

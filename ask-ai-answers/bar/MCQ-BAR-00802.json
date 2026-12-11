@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00802.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture **an anchor and optional passengers**. When the CODM uses several profit measures, the one most consistent with GAAP is the anchor: it must be reported. The others may ride along, but they never sail alone.\n\n| Measure | Status |\n|---|---|\n| Most consistent with GAAP (segment operating income) | Must |\n| Other measures the CODM uses (adjusted EBITDA) | May |\n\nThe trap is in the verbs. \"May report either alone\" lets the anchor go, and \"must report both\" turns a passenger into a requirement. Read \"must\" and \"may\" in each choice before anything else.",
-      "followups": [
-        "Is segment net income ever required under these rules?",
-        "Must Panda disclose its CODM's title and position?",
-        "Must Panda explain how the CODM uses each measure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00016.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as \"**big and big**\": a variance worth investigating is big in dollars and big relative to its budget. Under an \"and\" rule, one big is not enough.\n\n| Kind of variance | Example here | Investigate? |\n|---|---|---|\n| Big dollars, small percentage | Sales, $30,000 at 0.75% | No |\n| Small dollars, big percentage | Office supplies, $6,000 at 50% | No |\n| Big dollars, big percentage | Marketing, $35,000 at 11.7% | Yes |\n\nThe trap is grabbing whichever line looks most dramatic: the largest dollar miss (sales) or the largest percentage (office supplies). Check each line against both thresholds before you choose.",
-      "followups": [
-        "How do I compute a variance as a percentage of budget?",
-        "Is a cost overrun always an unfavorable variance?",
-        "What should a variance explanation include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

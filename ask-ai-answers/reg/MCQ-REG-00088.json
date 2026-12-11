@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00088.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run every §7525 question through a three-letter check, **A-C-F**:\n\n- **A**dvice, not return preparation\n- **C**ivil, not criminal\n- **F**ederal, not state\n\nA communication is protected only if it passes all three. Here the choices each fail one test, except the answer:\n\n| Choice | Fails |\n|---|---|\n| Letter, IRS civil examination | Nothing: protected |\n| Letter, criminal prosecutors | Civil |\n| Letter, state audit | Federal |\n| Return workpapers, IRS civil examination | Advice |\n\nThe trap is the letter itself. It is good tax advice in all three of its versions, so it is easy to think it is always protected. Where it is requested matters as much as what it says.",
-      "followups": [
-        "Would an enrolled agent's advice be protected too?",
-        "What happens to §7525 if the IRS opens a criminal case?",
-        "Why isn't return preparation treated as tax advice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

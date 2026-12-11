@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01198.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the engagement is about, then ask whether the AICPA writes rules for it:\n\n- **Statements?** Financial audit, so GAAS plus GAGAS.\n- **A subject matter against criteria?** Attestation, so SSAEs plus GAGAS.\n- **A program's efficiency, effectiveness, or economy?** Performance audit, and the AICPA has nothing to offer, so GAGAS only.\n\nThe trap is \"Performance audit; GAAS plus GAGAS.\" It gets the engagement right and then reaches for GAAS out of habit. Performance audits are the one GAGAS engagement with no AICPA base underneath.",
-      "followups": [
-        "How would an attestation on performance measures differ?",
-        "Do the audit office's staff need GAGAS CPE?",
-        "Are performance audits tested heavily on the exam?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

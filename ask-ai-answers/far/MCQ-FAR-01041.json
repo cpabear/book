@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01041.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"the longer yardstick wins.\"** Measure forward from the balance sheet date and use one year or the operating cycle, whichever is longer. A short cycle never shrinks the year; a long cycle stretches it.\n\nKeep it apart from the cash equivalent test, which it is often confused with:\n\n| Test | Clock starts | Limit |\n|---|---|---|\n| Current asset | Balance sheet date | One year, or the cycle if longer |\n| Cash equivalent | Date bought | Three months |\n\nPanda's certificate has 11 months left (current) but had 20 months when bought (not a cash equivalent), so it is a current asset reported with short-term investments.",
-      "followups": [
-        "What if the certificate matured in March, Year 4?",
-        "Is a money market fund a cash equivalent?",
-        "When does a company use its operating cycle instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

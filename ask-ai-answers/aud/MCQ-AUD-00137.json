@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00137.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**What the committee was shown, it must be told when it changes.** The committee saw a plan that relied on inventory controls; that plan is gone, so the committee hears what changed and why.\n\nThen sort the parties by role:\n\n- **Audit committee:** informed of significant changes and the reasons.\n- **Management (the CFO):** may agree or not; its view does not replace the committee communication.\n- **The auditor:** owns the strategy and makes the change without asking anyone's approval.\n- **The public report:** silent on strategy changes.\n\nThe trap is the CFO's agreement. It feels like the change has been \"cleared,\" but the CFO was never the party the strategy was communicated to.",
-      "followups": [
-        "Would rescheduling the inventory count need to be communicated?",
-        "Does the committee get the new sample sizes?",
-        "Why must the reasons for the change be given?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

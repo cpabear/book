@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00285.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An affiliated group is a chain, and every link must be a corporation that can be included. A link that cannot be included, like an S corporation, breaks the chain at that point, but a new chain can start below it.\n\n- **Above the break:** Polar is out.\n- **Below the break:** Den Builders owns Cub Supply, so a new chain starts with Den Builders as parent.\n- **Beside it:** Honey Supply hangs from Polar alone, so it has no includible parent and stands by itself.\n\nThe trap is treating Polar's ownership as the glue. Common ownership by a corporation that cannot be included works no better than common ownership by an individual: it makes sister corporations, not a group.",
-      "followups": [
-        "Could Polar file a consolidated return with anyone?",
-        "What if Den Builders owned 85% of Honey Supply?",
-        "Is a tax-exempt parent treated the same as Polar?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

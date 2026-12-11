@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00115.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions decide an extraction method: does it fit the window, and does it see every change?\n\n- **Full:** sees everything, but too slow here (9 hours for a 3-hour window).\n- **Timestamp incremental:** fast, but sees only changes that set the timestamp.\n- **Change data capture:** fast, and sees every change, because it reads the database's own diary of changes.\n\nA timestamp is a note left on the row; the change log is what the database itself writes down. A script that skips the note still shows up in the log.\n\nThe trap is the timestamp option. It fits the window and catches \"most changes\", which sounds good enough, but the pricing script makes it incomplete.",
-      "followups": [
-        "Could the pricing script be fixed to update LastModified?",
-        "How often should Panda run a full extraction as a check?",
-        "Does change data capture work on a vendor's cloud application?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

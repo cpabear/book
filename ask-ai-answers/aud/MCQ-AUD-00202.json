@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00202.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, asked in order:\n\n1. **Whose price changed?** The entity's own price calls for price elasticity. Another product's price calls for cross-price elasticity.\n2. **What does the sign say?** Partners share a fate: complements (printer and ink) have a negative cross-price elasticity, so a pricier printer means fewer cartridges sold. Rivals trade places: substitutes have a positive one, so a pricier rival means more sales for the entity.\n\nThen multiply the elasticity by the price change, sign included.\n\nThe trap is the 1.2 price elasticity. It sits right there in the stem and gives a tidy 12%, but Polar never changed its price. The printer maker did.",
-      "followups": [
-        "What would a 10% printer price cut do to cartridge demand?",
-        "Does the sign matter when computing income elasticity too?",
-        "Which audit risks follow from falling demand?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

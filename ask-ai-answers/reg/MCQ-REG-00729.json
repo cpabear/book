@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00729.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Count members, then follow the owner.\n\n| Step | Question | Cub |\n|---|---|---|\n| 1 | How many members? | One, so disregarded (two or more would mean Form 1065) |\n| 2 | What return does the owner file? | Bear files Form 1120, so Cub's income goes there |\n\nA disregarded LLC is like a branch office: it reports wherever its parent reports. An individual's branch shows up on Schedule C, E, or F; a corporation's branch shows up on the corporation's own Form 1120.\n\nThe trap is letting the owner's identity decide the classification. A corporate member does not make the LLC a corporation with a Form 1120 of its own. Only an election on Form 8832 could do that.",
-      "followups": [
-        "Where does a disregarded LLC report if a partnership owns it?",
-        "When does a single-member LLC become a partnership?",
-        "Can a single-member LLC owned by an individual elect S status?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

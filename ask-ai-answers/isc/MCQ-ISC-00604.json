@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00604.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count two ways:\n\n- **Total people affected** decides HHS: 500 or more, tell HHS with the individuals; fewer than 500, use the year-end log.\n- **Residents of any one state** decides the media: more than 500 in a state, tell that state's media.\n\nPolar's breach is big by the first count (800) and small by the second (no state over 400). So HHS was due with the patients, and the media were not due at all.\n\nThe trap is that the year-end log looks like proper HHS notice because it arrived on time for a small breach. This breach was never small.",
-      "followups": [
-        "Is 500 exactly enough to require HHS notice with individuals?",
-        "What does an operating deviation mean in plan testing?",
-        "How does the GDPR decide whom to notify?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

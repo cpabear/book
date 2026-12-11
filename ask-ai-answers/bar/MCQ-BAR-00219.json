@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00219.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run down the four things that set operating income and cross off each one the stem fixes:\n\n- Units: on budget (8,000 tents), so no quantity variance.\n- Prices: on budget, so no price variance.\n- Costs: on budget, so no spending variances.\n- Mix: not mentioned. That is the one left.\n\nMemory aid: \"Right count, wrong blend.\" When total units hit the plan but profit misses, the blend of products changed.\n\nThe trap here is the sales quantity variance. It sounds like the volume answer, but it measures how many units were sold in total, at the budgeted mix. Moon Bear's total was exactly as planned, so the whole $84,000 sits in the mix variance.",
-      "followups": [
-        "When does a sales quantity variance arise?",
-        "Why does selling more Scouts lower income?",
-        "Is the mix variance part of the sales volume variance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

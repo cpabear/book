@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00338.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Trust the comparison, not the courier.\n\nThe payment file leaves the ERP as one thing and reaches the bank after a stop in a shared folder. The only way to know it arrived unchanged is to compare the two ends: count and total at the bank against count and total in the ERP.\n\nThe trap is choosing more people instead of a comparison. A second uploader and a second approver add hands, but neither looks at what changed. And remember the one blind spot: a changed account number with the same amount slips past count and total, which is why the case also wants the folder locked down or the file sent directly.",
-      "followups": [
-        "What is a control total?",
-        "Does the bank's second-user rule help here?",
-        "Where else in AP would a count and total check help?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

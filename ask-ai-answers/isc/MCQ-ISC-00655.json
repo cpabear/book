@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00655.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**Fraud widens the lens.** A mistake is about one control; a forger is about a person, and a person can reach more than one control.\n\n| Cause of the deviation | Next step |\n|---|---|\n| Isolated mistake | Extend the sample for that control |\n| Fraud by personnel | Reassess the risks, including for every control the person could reach |\n\nFor telling users, remember **management first**: the service auditor checks that management has told the affected user entities, and steps in only if management has not and will not.\n\nThe trap is the dismissal. Firing the clerk feels like the end of the story, but it fixes the future, not the period the report covers, and it says nothing about the other controls the clerk could reach.",
-      "followups": [
-        "When is extending the sample the right response?",
-        "What actions can the service auditor take if management stays silent?",
-        "Does remediation ever remove a deviation from the results?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

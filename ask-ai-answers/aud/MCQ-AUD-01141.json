@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01141.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the two statements a compiled forecast's report adds as **no promise, no update**:\n\n- **No promise:** the forecasted results may not be achieved.\n- **No update:** the accountant assumes no responsibility to update the report for later events.\n\nThen check the other choices against the assurance ladder. \"Reasonable basis\" for the assumptions is examination language, and \"not aware of any material modifications\" is review language, which prospective information never gets.\n\nThe trap is the update choice, which turns the second statement into its opposite.",
-      "followups": [
-        "Can a CPA who is not independent compile the forecast?",
-        "What does the report say about the assumptions, if anything?",
-        "Which standard now governs compiling a forecast?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

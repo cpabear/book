@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00232.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of usage of trade as the trade's dictionary. Every contract in the trade is written in that language, so the dictionary always comes in, even with a \"complete and exclusive\" clause.\n\nWhat the clause shuts out is side deals:\n\n- A side deal that **contradicts** the writing (a different price or quantity) never comes in.\n- A side deal that **adds** a consistent term (free delivery) comes in only if the writing was not meant to be complete.\n\nThe trap is the writing's statement that it is complete and exclusive. It tempts you to exclude everything, but it shuts out only side deals, never the trade's meaning of the words.",
-      "followups": [
-        "Does course of dealing get the same treatment as trade usage?",
-        "What makes a writing complete and exclusive?",
-        "Why does the free-delivery term fail here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

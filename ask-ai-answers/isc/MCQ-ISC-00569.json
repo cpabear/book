@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00569.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the privacy criteria as checkpoints on the data's journey. P3 is the **front gate**: before data comes in, ask whether a stated purpose needs it. If not, it should never come through.\n\n- **Front gate (P3):** should we take this at all?\n- **Inside (P4):** are we using it only as stated, and keeping it only as long as needed?\n\nBear's extra fields fail at the gate. The trap is that the later safeguards, encryption and limited retention, look responsible. They protect data that should never have come through the gate.",
-      "followups": [
-        "Would adding the fields to the notice fix anything?",
-        "How does data classification fit in at collection?",
-        "Which criterion covers keeping data accurate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

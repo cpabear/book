@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00031.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the two pathways as a trade: fewer classroom hours, more working years.\n\n- **150 semester hours** of education goes with about **1 year** of experience.\n- A **bachelor's degree** with an accounting concentration goes with **2 years**.\n\nThe exam is the same on both. So when a candidate stops at 120 hours, the missing education turns into a missing year of work.\n\nThe trap is the \"Nothing\" choice: passing all four sections feels like the finish line, but it is only one of the three Es. The CPE choice is the other trap. CPE is what a CPA does after licensure to keep the license, not a step toward getting it.",
-      "followups": [
-        "What if Morgan had 150 semester hours?",
-        "How many CPE hours does a typical board require?",
-        "Is passing the exam ever enough to use the CPA title?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

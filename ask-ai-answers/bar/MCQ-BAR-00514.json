@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00514.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For work done in the seller's own plant, think **\"custom and covered.\"**\n\n- **Custom:** the asset has no alternative use to the seller.\n- **Covered:** the seller has an enforceable right to be paid for its work to date if the customer cancels.\n\nBoth, and revenue is recognized over time. Either one missing, and revenue waits for control to pass, usually at delivery.\n\nThe trap is the second custom machine. \"Custom\" alone sounds like enough, but a seller paid only on delivery has nothing it can collect for partial work, so control has not passed bit by bit. Read the payment terms before deciding.",
-      "followups": [
-        "What are the other two over-time criteria?",
-        "Can standard products ever be recognized over time?",
-        "Does customer acceptance matter for point-in-time sales?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

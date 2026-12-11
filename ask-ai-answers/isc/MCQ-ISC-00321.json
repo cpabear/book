@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00321.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Payback is a sprint; net benefit is a race to the three-year line.\n\n| Measure | Question it asks | Favors |\n|---|---|---|\n| Payback | How fast does the one-time cost come back? | Cheap changes |\n| 3-year net benefit | How much is left after three years? | Big annual savings |\n\nThe bot sprints off fast, back in 3 months, but the module, with $30,000 more saving each year, passes it well before the line.\n\nThe trap is assuming one option must win both. Read \"respectively\" and work each measure separately.",
-      "followups": [
-        "How is payback computed in months?",
-        "When does the module's total pass the bot's?",
-        "Would a bigger one-time cost ever win on payback?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

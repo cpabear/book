@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00968.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the audience to the severity: **the board hears about the serious ones; management hears about everything worth fixing.**\n\n- Material weakness or significant deficiency: written, to management and those charged with governance.\n- Lesser deficiency that merits attention: to management, oral or written.\n\nA handy way to see it: the definition of a significant deficiency is a deficiency important enough to merit the attention of those charged with governance. If the auditor has decided it does not merit the board's attention, it is not significant, and it goes to management alone.\n\nThe trap is \"not at all\": lesser deficiencies still get reported, just more informally.",
-      "followups": [
-        "What deadline applies to the written letter?",
-        "Can the auditor put lesser deficiencies in the written letter?",
-        "Does management's response change how a deficiency is classified?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

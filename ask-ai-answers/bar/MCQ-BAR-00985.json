@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00985.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The general fund gets in free. Every other fund needs a three-part ticket, and it must hold all three parts:\n\n1. It is a special revenue fund.\n2. It is major.\n3. It has a legally adopted annual budget.\n\nThe trap is that the question offers one fund that fails each part. The Grants Fund is major but has no budget. The Parks Fund has a budget but is nonmajor. The Debt Service Fund is the sneakiest: it is major and budgeted, passing two parts, but it is the wrong kind of fund.",
-      "followups": [
-        "What if the Parks Fund became major next year?",
-        "Does the schedule use GAAP or budgetary amounts?",
-        "Can the general fund ever skip a comparison?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

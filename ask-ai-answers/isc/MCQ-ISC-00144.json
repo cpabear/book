@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00144.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Translate the formal words into a spreadsheet you already know:\n\n- **Relation** is the whole sheet: the table.\n- **Tuple** is a line across it: a record, or row.\n- **Attribute** is a heading down it: a field, or column.\n\nA hook for the odd one: a tuple is a set of values in order, as in \"double,\" \"triple,\" \"quadruple,\" so it runs across the sheet, one value per column. An attribute describes the thing, the way \"tall\" or \"blue\" describes a person, so it names a column.\n\nThe trap is that the request names an attribute, TaxID, so a choice about fields sounds right. But the attribute is only the filter. What the auditor wants back is tuples: whole vendor records whose TaxID is NULL.",
-      "followups": [
-        "Does \"file\" also mean a table on the exam?",
-        "What does NULL mean in a field?",
-        "Why must every record have the same fields?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

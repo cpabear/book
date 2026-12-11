@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00576.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the money, and follow it from outside. The best substitute for a missing reply is the customer's own cash, applied to the year-end invoices.\n\nSort the evidence by who produced it:\n\n- **The customer:** its payment and remittance advice, matched to the year-end invoices. The strongest alternative.\n- **The client:** its invoices, aged trial balance, and ledger. These show what the client recorded, not what the customer owes.\n\nThe trap is the credit manager's phone call. It sounds like a quick confirmation, but the client controls it, and an oral reply is not an external confirmation.",
-      "followups": [
-        "What if the January payment covers a later invoice?",
-        "Do shipping documents help when the customer has not paid?",
-        "When can alternative procedures not replace a reply?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

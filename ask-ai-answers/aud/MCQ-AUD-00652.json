@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00652.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use a traffic light, but project first.\n\n- **Green:** projection well below tolerable misstatement. Accept.\n- **Yellow:** projection close to tolerable misstatement. Do more work: test more, or have the client investigate and correct the population.\n- **Red:** projection above tolerable misstatement. The sample does not support the balance.\n\nPolar's light is yellow: $92,000 against $100,000.\n\nThe light reads only the projection, $11,500 ÷ $500,000 × $4,000,000 = $92,000, so two choices fail before they reach it: one reads the $11,500 found, and the other adds the $11,500 on top of the $92,000, counting it twice. The trap among the remaining choices is treating yellow as green. A nonstatistical sample cannot measure the sampling risk in an $8,000 margin.",
-      "followups": [
-        "What if the projection were exactly $100,000?",
-        "Does a statistical sample need a yellow zone?",
-        "Can the client's corrections turn yellow into green?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

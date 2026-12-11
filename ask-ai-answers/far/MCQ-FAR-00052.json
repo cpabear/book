@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00052.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Classify at year-end; disclose what came after.**\n\n| Held-for-sale criteria first met | Year 2 statements |\n|---|---|\n| By December 31, Year 2 | Discontinued operations, net of tax |\n| After December 31, before issuance | Continuing operations, planned sale in the notes |\n\nThe trap is the issuance date. The board decided before March 15, so the Year 2 statements know about the plan, but knowing about it earns only a note. The reclassification waits for the Year 3 statements, which will also move the division's Year 2 results into discontinued operations.",
-      "followups": [
-        "What if the division was sold before March 15?",
-        "Does the division's Year 2 loss ever move?",
-        "Are the division's assets written down in Year 2?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

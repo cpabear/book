@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00071.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"More than half is yours.\"\n\nFor the FBAR, a person who owns more than half of a corporation (by vote or value) or of a partnership (by profits or capital) treats its foreign accounts as the person's own. At half or less, they do not count, unless the person can sign on them.\n\n| Owner | Share | Account counts as the owner's? |\n|---|---|---|\n| Jordan | 60% | Yes |\n| Kai | 40% | No |\n\nThen two quick exclusions: a spouse's separate account is not the other spouse's to report, and a foreign account holding only virtual currency is not reportable under FinCEN's current position.\n\nThe trap is thinking Jordan needs signature authority. Ownership over 50% is a complete route to filing on its own.",
-      "followups": [
-        "What if Jordan owned exactly 50%?",
-        "Does an indirect ownership interest count?",
-        "What if Lee's wife gave him signing authority?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

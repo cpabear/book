@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01082.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **customers and foreign operations are \"always possible.\"** For these two, ASC 275 answers the likelihood question for you; you only ask whether the hit would be severe.\n\n| Concentration | Likelihood of near-term loss or disruption | Question left |\n|---|---|---|\n| Large customer | Always at least reasonably possible | Severe impact? |\n| Operations abroad | Always at least reasonably possible | Severe impact? |\n| Single supplier, region, or union | Judged case by case | Both questions |\n\nPolar's retailer takes 40% of its output, and losing it would be severe, so the disclosure is required, whatever management thinks of the 20-year relationship.",
-      "followups": [
-        "What does Polar disclose for operations located abroad?",
-        "Does a supplier with many substitutes need disclosure?",
-        "How is a concentration of credit risk disclosed instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00518.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A surprise is a message about the plan, not just about the number.\n\nRead \"did not expect\" in a stem as a signal: the risk assessment that justified early testing may be wrong, so revisit the risk and the remaining-period procedures. Correcting the amount found deals with October; it does nothing for November and December.\n\nThe tempting shortcut is the size comparison: $120,000 is under the $200,000 performance materiality, so carry on. That treats the misstatement as the whole problem, when it may be a preview of a larger one by year-end.",
-      "followups": [
-        "Do the interim results still count after reevaluation?",
-        "What if the unexpected misstatements had totaled only $5,000?",
-        "Could tests of payables controls help cover the remaining period?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00464.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Protect the data where it sits.\n\n- Data **stored on the phone**: encryption and remote wipe.\n- Data **in transit**: VPN.\n- Data **on the network**: segmentation.\n\nA phone in a taxi is all \"stored\": nothing is traveling, and the phone is nowhere near Kodiak's network. So the controls that help are the one already on the phone, encryption, and the one that reaches it from afar, remote wipe.\n\nThe trap is the always-on VPN, which Kodiak already trusts on laptops. It guards the road, not the parked car.",
-      "followups": [
-        "What does mobile device management control besides wiping?",
-        "How does jailbreaking weaken a phone's protections?",
-        "Which mobile risk comes from unsecured Wi-Fi?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

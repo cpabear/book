@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01120.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each fund: **does it measure spendable money, or everything it owns?**\n\n| Measures | Funds | Capital assets in the fund? |\n|---|---|---|\n| Spendable money (current financial resources) | Governmental funds | Never |\n| Everything it owns (economic resources) | Proprietary and fiduciary funds | Yes, with depreciation |\n\nA building cannot be spent, so a governmental fund has nowhere to put it: buying one is an expenditure. Every other fund type reports its buildings.\n\nThe trap here is the pension trust fund. Fiduciary funds are easy to think of as holding only investments, but a building the fund uses to run the plan is a capital asset in its own statements, depreciated like any other.",
-      "followups": [
-        "Do custodial funds ever report capital assets?",
-        "What about an internal service fund's equipment?",
-        "Does the General Fund ever report depreciation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

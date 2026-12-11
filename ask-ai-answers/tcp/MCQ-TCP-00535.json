@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00535.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the three exits from a C corporation as three doors:\n\n| Door | What happens at the door |\n|---|---|\n| Become a partnership or LLC | Pay full fare now: taxed as a liquidation, twice |\n| Liquidate and start over | Pay full fare now: the same liquidation |\n| Elect S status | Walk through free, but the 5-year built-in gains tax follows you in |\n\nOnly the S election defers the corporate tax, and only waiting out the 5 years eliminates it.\n\nThe trap is the third-year sale. It uses the right door, so it looks right, but it sells inside the 5-year period, and the built-in gains tax catches the appreciation that came in with the corporation.",
-      "followups": [
-        "Could the owners avoid the tax by selling their stock?",
-        "Why is a C to LLC conversion taxed as a liquidation?",
-        "What if Grizzly had a nonresident alien shareholder?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

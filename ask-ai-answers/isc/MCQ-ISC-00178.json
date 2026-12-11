@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00178.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An index is a map, not a guard. It tells the database where to find each TIN quickly; it does not stop anyone from adding a second vendor at the same spot. Only the word `UNIQUE` posts a guard, whether in `CREATE UNIQUE INDEX` or a `UNIQUE` constraint.\n\n| Schema shows | Faster searches | Refuses duplicates |\n|---|---|---|\n| `CREATE INDEX` | Yes | No |\n| `CREATE UNIQUE INDEX` or `UNIQUE` | Yes | Yes |\n\nThe trap is that an index on TaxID looks like the dictionary's rule written into the schema. Scan for the word, not the field name.",
-      "followups": [
-        "Does a primary key come with its own index?",
-        "Why does a duplicate TIN matter for payments?",
-        "What does NOT NULL add to a unique index?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00327.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The \"delete key\" test: imagine deleting the step tomorrow. What breaks?\n\n- **Nothing, except some saved time:** an inefficiency.\n- **A risk goes uncovered:** the step was a control, so look at gap or deviation.\n\nDelete the AP log and the ERP still holds every invoice, the open-invoice report still lists them, and no one else notices. So it is an inefficiency.\n\nThe trap is the clerk's own words, \"is how we know what came in.\" A step someone relies on is not automatically a control, especially when the system already does its job.",
-      "followups": [
-        "What is the response to an inefficiency?",
-        "Is an unused printed copy of invoices also an inefficiency?",
-        "Why not automate the AP log instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

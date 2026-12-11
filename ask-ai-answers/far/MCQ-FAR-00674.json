@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00674.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the cutoff to the kind of entity:\n\n| Entity | Window closes | Disclose the date? |\n|---|---|---|\n| SEC filer | Issued (filed) | No |\n| Everyone else | Available to be issued | Yes |\n\nA way to hold it: an SEC filing carries its own public date, so no note is needed. Everyone else stops at an internal milestone (complete, GAAP-ready, approved) that readers cannot see, so the statements must state it.\n\nThe trap is the later date. Sending the statements to the bank on March 17 is issuing them, but an entity that is not an SEC filer stops at the earlier available-to-be-issued date, March 3.",
-      "followups": [
-        "Must Cub say which kind of date it disclosed?",
-        "How does the rule change for an SEC filer?",
-        "Does board approval always mark the available-to-be-issued date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

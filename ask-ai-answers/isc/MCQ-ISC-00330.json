@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00330.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Automate a control, and the control becomes a setting. Guard the setting.\n\n- **Manual match:** the risk is the person, so supervise the person.\n- **Automated match:** the risk is the configuration, so put change management over the tolerance and rules.\n\nA quick check for \"which new control does this change require?\": cross out every control the process needed before the change. Whatever is left, and is about the new thing, is the answer. The callback, the approval over $10,000, and the reconciliation all existed before; only change management over the match is new.",
-      "followups": [
-        "What would happen if someone widened the tolerance to 10%?",
-        "Does configuring the ERP need segregated roles too?",
-        "What controls come with outsourcing instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

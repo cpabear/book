@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00628.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the deviations, then read them. The rate says how often a control failed; the nature says why.\n\n| What the auditor looks at | At Panda | What it supports |\n|---|---|---|\n| Rate | 1 in 100, upper rate 4.7% against a 6% tolerable rate | Reliance, on its own |\n| Nature | A forged approval on a payment to the forger's home | Investigation as possible fraud, whatever the rate |\n\nThe trap is the passing rate. A 4.7% upper rate under a 6% limit feels like the end of the analysis, but one deviation that looks intentional changes the question from \"how often?\" to \"who, and why?\"",
-      "followups": [
-        "What does clustering of deviations suggest?",
-        "Where does the 4.7% upper deviation rate come from?",
-        "Would discovery sampling suit payments like these?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

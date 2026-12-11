@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00986.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember **beginning + depreciation - removed = ending**. Accumulated depreciation moves only two ways: up by the year's expense, and down when assets leave. Solve for the one you do not know.\n\n| You know | You find |\n|---|---|\n| Beginning, ending, and depreciation expense | The amount removed on disposals |\n| The amount removed and the asset's cost | Book value, then the gain or loss |\n\nThe trap is a shortcut through a number sitting right in the question. The net change ($30,000) mixes the year's depreciation with the removal, and the year's depreciation ($180,000) covers every asset Polar owns. Neither is the accumulated depreciation on the equipment sold. Only the roll-forward gives it: $960,000 + $180,000 - $990,000 = $150,000.",
-      "followups": [
-        "Does the equipment account roll forward the same way?",
-        "What if Polar also retired a fully depreciated asset?",
-        "How would a $40,000 sale price change the result?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

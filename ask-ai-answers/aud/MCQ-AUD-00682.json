@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00682.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Whoever holds the cash must not hold the eraser. A write-off erases a customer's balance, so the person who can reach customer payments cannot also be the one who decides a balance is gone.\n\nTwo cover-ups, two controls:\n\n- **Lapping** credits a stolen payment late, with someone else's money. Independent customer statements and comparing deposit detail with postings can expose it.\n- **Write-off concealment** erases the paid balance entirely. Only independent approval of write-offs, or keeping the clerk away from the cash, stops it.\n\nThe trap is the customer statement. It works against lapping, because the customer sees a late or missing credit, but here the customer sees a zero balance and stays quiet.",
-      "followups": [
-        "Why is the treasurer's office the usual approver?",
-        "What does general accounting compare the deposit with?",
-        "Would a subsidiary ledger reconciliation ever catch this?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

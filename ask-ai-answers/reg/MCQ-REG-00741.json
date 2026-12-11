@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00741.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the classification, and the paycheck names itself:\n\n| LLC taxed as | A working member's pay is |\n|---|---|\n| Partnership | A guaranteed payment |\n| S or C corporation | W-2 wages |\n\nA partner is never an employee of the partnership, so a partnership LLC pays its working members no wages. A fixed payment for services is a guaranteed payment, deductible by the LLC and generally subject to self-employment tax for the member.\n\nThe trap is \"pays Sarah $50,000 for managing the business full time,\" which sounds like a salary. With two members and no election, Sarah is a partner, not an employee.",
-      "followups": [
-        "What makes a payment to a partner \"guaranteed\"?",
-        "Would the answer change if Sarah owned 90%?",
-        "How does a disregarded LLC's owner get paid?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

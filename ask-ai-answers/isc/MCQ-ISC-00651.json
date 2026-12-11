@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00651.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the move as a **seam** sewn into the middle of Year 2. Seams are where fabric tears, so check both sides of one:\n\n- Before August: did the controls work on the old platform?\n- After August: did they carry over to the new one?\n\nThe three wrong choices each skip a side or skip the checking: testing only after the move, taking management's word, and reusing last year's plan.\n\nThe trap is the phrase \"the controls were the same.\" Management's saying so is the thing to test, not a reason to test less.",
-      "followups": [
-        "Why can't the clean Year 1 report reduce Year 2 testing?",
-        "What other matters raise the service auditor's assessed risk?",
-        "How should the samples be spread across the year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00474.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Stateful\" means the firewall remembers the conversation.\n\n- **Packet filter:** a doorman with no memory. Every visitor is judged on the name tag alone, so a stranger claiming to be a reply gets the same look as a real one.\n- **Stateful:** a doorman with a list of the calls placed from inside. A reply to one of those calls comes in; anyone else is turned away.\n- **Proxy and WAF:** a doorman who also opens the mail.\n\nThe trap is choosing the proxy because it can do the job. The stem asks for the simplest type that meets the need, and reading content is more than Kingfisher asked for.",
-      "followups": [
-        "Why is a proxy firewall slower?",
-        "What header fields does a packet filter check?",
-        "Is a stateful firewall enough to stop SQL injection?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

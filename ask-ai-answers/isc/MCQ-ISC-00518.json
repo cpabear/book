@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00518.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Measure with the policy's ruler, not your own.\n\nFor each observation, ask two things: what exactly does the policy require here, and did it happen?\n\n- Annual assessment: required, done.\n- Assessment before a customer-data system goes live: required, not done. Difference.\n- CIO approval for high risks: required, done.\n- CIO approval for medium risks: not required, so nothing to compare.\n\nThe trap is the medium risk accepted without the CIO. It sounds lax, but Bear's policy draws the line at high. A walkthrough reports differences from the policy as written, not from what seems prudent.",
-      "followups": [
-        "Does every difference lead to the same recommendation?",
-        "Why can an on-time annual assessment still miss risks?",
-        "What else besides new systems should trigger an assessment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

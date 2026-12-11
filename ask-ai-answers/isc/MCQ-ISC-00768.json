@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00768.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Interim is halftime, not the final whistle.** A clean first half is good news, but the score is not final until the second half is played.\n\nSo the sample is split like the season: most of the 25 days from the months before the interim visit, the rest from the months after it, roughly in proportion to the months each part covers. Here, 17 from January through August and about 8 from September through December.\n\nThe trap is \"Conclude now, since a clean sample supports the whole period.\" A clean sample supports the period it was drawn from, and this one was drawn from only eight months.",
-      "followups": [
-        "Could the auditor test all 25 days after year-end instead?",
-        "What if the review changed in October?",
-        "Is the sample size different for interim testing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

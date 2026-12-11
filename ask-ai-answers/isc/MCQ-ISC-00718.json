@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00718.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Whoever holds the door owns the lock.** If the customer's identity provider decides who signs in, the customer owns the authentication controls, and the description must say so as a CUEC.\n\n| Who performs it | Where it goes in a SOC 2® description |\n|---|---|\n| Polar | Its controls, under DC5 |\n| The customer, as Polar's design assumes | A CUEC, under DC6 |\n\nThe trap is \"Polar requires MFA for every customer's users at sign-in.\" It sounds stronger, but Polar skips its own settings for these customers, so it would describe a control that does not run, and it would be Polar's control, not the customer's.",
-      "followups": [
-        "Is the departed-employee CUEC still needed?",
-        "What other CUEC did the Polar case add?",
-        "Why isn't the API key CUEC the answer here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01061.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: net reporting is for **fast money** and **other people's money**.\n\n- **Fast money:** investments, loans receivable, and debt that turn over quickly, in large amounts, with original maturities of three months or less, the same cutoff as cash equivalents.\n- **Other people's money:** cash the entity holds or pays out for its customers, such as a broker's customer accounts or a bank's demand deposits.\n\nEverything else is reported gross, and property, plant, and equipment never qualifies. For Grizzly Securities, the customers' brokerage accounts are other people's money, so they may be one net line. The two-year loans and six-month bills are too slow, and the buildings are never eligible.",
-      "followups": [
-        "Can a line of credit payable on demand be reported net?",
-        "Would 60-day commercial paper issued by Grizzly qualify?",
-        "Does net reporting change the total of a section?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

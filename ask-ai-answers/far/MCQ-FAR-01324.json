@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01324.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think **all or one line**: an investor either brings in all of an investee's assets or none of them.\n\n| Bear's holding | What Bear reports |\n|---|---|\n| More than 50% (control) | 100% of the assets and liabilities, plus a noncontrolling interest in equity |\n| 20% to 50% (significant influence) | One investment line, by the equity method |\n\nThere is no middle step that reports 70% of each asset. Bear controls Polar, so every asset comes in, and the other 30% shows up as the noncontrolling interest. It is an owner's claim, so it sits in equity, never in liabilities.",
-      "followups": [
-        "Why isn't the noncontrolling interest a liability?",
-        "What if Polar's noncontrolling interest becomes negative?",
-        "Does Polar's finance business change anything?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

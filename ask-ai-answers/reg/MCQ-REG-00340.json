@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00340.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Ready, not used.\" An asset is in service the day it can do its job, even if it then sits idle.\n\nWalk the dates in order and stop at the first one on which the oven could bake:\n\n1. Ordered: no.\n2. Paid: no.\n3. Delivered: no, not yet installed.\n4. Installed and tested: yes. Stop here, December 2026.\n\nThe trap is the first-use date, which the draft took. Waiting for actual use feels natural, but the rule never asks for it. And keep placed in service apart from acquired: a contract or order date can decide when property is acquired for the bonus rate, but only readiness starts depreciation.",
-      "followups": [
-        "When is a building placed in service?",
-        "What if Cub never finished installing the oven?",
-        "Why does the acquisition date matter for bonus depreciation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

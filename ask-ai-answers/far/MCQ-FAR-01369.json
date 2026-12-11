@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01369.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a near-immediate sale as **\"stock in, cash out, same as cash.\"** Then classify it as you would a cash gift:\n\n| How the donated securities are handled | Proceeds classified as |\n|---|---|\n| Sold nearly immediately, gift unrestricted or for operations | Operating |\n| Sold nearly immediately, gift restricted to a long-term purpose | Financing |\n| Held as investments and sold later | Investing |\n\nTwo questions settle it: Did the NFP sell right away, with no limits of its own? If so, what did the donor restrict the gift to? Polar sold within two days, and the donor restricted the gift to a building, so the $200,000 is financing.",
-      "followups": [
-        "How would holding the shares for a year change the answer?",
-        "Where is donated land reported with the cash flow statement?",
-        "How is an endowment gift of cash classified?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

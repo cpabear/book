@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00063.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three gates, and a hire impairs independence only if it gets through all three:\n\n1. **Role:** a financial reporting oversight role, such as CFO or controller.\n2. **Timing:** worked on the audit in the one-year period before this year's audit procedures began.\n3. **Hours:** more than 10, unless the person is the lead or concurring partner, who pass this gate at any number of hours.\n\nThe trap is the small number. Six hours looks safely under 10, and for a staff auditor it would be. But the two partners whose judgments shape the audit most never get the hours pass.",
-      "followups": [
-        "Would 12 hours change the staff auditor's result?",
-        "When does the one-year period start?",
-        "Is a chief accounting officer an oversight role?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

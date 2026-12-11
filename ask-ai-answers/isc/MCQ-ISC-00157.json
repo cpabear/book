@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00157.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep the key boring. A primary key is copied into every table that refers to the record, so whatever becomes the key travels everywhere. A good key:\n\n- never changes (it means nothing, so there is nothing to correct),\n- is never missing (the system assigns it when the record is created),\n- is no secret (it can be copied freely).\n\nA system-assigned EmployeeID passes all three; an SSN can fail all three. Store the SSN once, with `UNIQUE`, and let the boring number do the traveling.\n\nThe trap is the `CHECK` on nine digits. It sounds like data quality, but a transposed SSN is still nine digits, and a format check does nothing about how far the key has spread.",
-      "followups": [
-        "How does this apply to a vendor's TIN?",
-        "Why is a format check weak against transposed digits?",
-        "What would UNIQUE on SSN in Payroll break?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00615.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the promise protects, and whose secret it is:\n\n- **A business's secret** (contracts, pricing, unreleased results): confidentiality.\n- **A person's secret** (personal information about individuals): privacy.\n- **Is it there when needed?** Availability.\n- **Did it come out right?** Processing integrity.\n\nKingfisher's backups hold business secrets, and its promises are \"keep them from unauthorized eyes\" and \"destroy them on time.\" Both are confidentiality: C1.1 for keeping, C1.2 for disposing.\n\nThe trap is the word \"backup.\" Backups usually point to availability, because restoring data is an availability matter. Here the promises are about who sees the copies and when they are destroyed, not whether they can be restored.",
-      "followups": [
-        "What does the security category itself protect against?",
-        "Which availability criterion covers backups?",
-        "Can one SOC 2® examination cover several categories?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

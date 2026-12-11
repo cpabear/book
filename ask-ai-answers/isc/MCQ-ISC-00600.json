@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00600.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The commander decides how big; the lead decides how.\n\n- **Incident commander:** the size of the response. Raise the severity? Add people? Call in a forensic firm?\n- **Response team lead:** the method. Which servers to isolate first, and how.\n- **Analysts:** the hands on the keyboard.\n\nThe trap is the analysts. The stem's second person is close to the hands-on work, but \"directs\" is the giveaway: the analysts do the work, and the team lead directs it.",
-      "followups": [
-        "Who decides whether to shut down a business system?",
-        "Does the incident commander notify the insurer?",
-        "When does human resources join the team?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00105.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory aid: ask what the dividend will be paid with.\n\n| Declared dividend | Paid with | Classified as | Working capital |\n|---|---|---|---|\n| Cash dividend | Cash, an asset | Current liability | Decreases |\n| Stock dividend | Shares | Equity | No effect |\n\nA promise to pay cash is a liability; a promise to issue shares is not. And the cash dividend's liability starts on the declaration date, so working capital falls on December 20, not when the cash goes out in January.\n\nThe question sets two traps: waiting for the payment date, and treating \"common stock dividend distributable\" as a payable because of its name. The 1.6 current ratio is a third: working capital is a difference, so the starting ratio does not matter.",
-      "followups": [
-        "What if Grizzly's current ratio had been 0.8 instead?",
-        "Is a declared preferred stock cash dividend also a liability?",
-        "How does a stock dividend change total equity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00460.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "CSRF borrows the browser; hijacking steals the ticket.\n\n- **Session hijacking:** the attacker gets the session token and uses it to act as the user.\n- **Cross-site request forgery:** the attacker never sees the token. The victim's browser, already signed in, is tricked into sending the request itself.\n\nThe \"cross-site\" part is the giveaway: the forged request starts on one site and lands on another.\n\nThe trap is XSS, which also involves hidden code and the words \"cross-site.\" But XSS plants its script inside the target site's own pages; the CSRF code lives elsewhere and just sends a request.",
-      "followups": [
-        "What does a session token do in a web application?",
-        "How did XSS steal session tokens in Polar's forum?",
-        "Which web attacks does input validation prevent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00805.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"If the benefits look back, the assets look back with them.\"\n\nA January 1 benefit date is really last year's year-end. So the plan pulls in last year's net asset statements to sit beside it:\n\n| Benefit date | Extra statements needed |\n|---|---|\n| End of the year (preferred) | None |\n| Beginning of the year | Net assets at that date, and changes in net assets for the prior year |\n\nThe trap here is the claim that the beginning of the year is preferred. It is the reverse: the end of the year is preferred, and the beginning is allowed only with the prior-year statements added. The other trap is the sponsor's funded status, which belongs in Kodiak Corp.'s own statements, not the plan's.",
-      "followups": [
-        "Why must assets and benefits be compared at one date?",
-        "Where may Kodiak present its accumulated plan benefits?",
-        "How is a defined benefit plan's funded status measured?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

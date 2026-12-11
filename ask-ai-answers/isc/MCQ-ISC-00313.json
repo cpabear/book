@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00313.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A compensating control is a spare tire: it gets the car home, but the flat still gets fixed.\n\n| A compensating control does | It does not |\n|---|---|\n| Lower the risk the weakness leaves | Erase the weakness |\n| Make the finding less severe | Close the finding |\n| Change how the gap is judged | Change its classification to a deviation or an update |\n\nThe trap is \"Close the finding.\" An effective review that operated all year makes the gap feel solved, but the clerk can still change pay rates. Report the gap, weigh the review, and remove the access.",
-      "followups": [
-        "Why is this a control gap rather than a deviation?",
-        "How should the clerk's role be changed?",
-        "What if the HR manager could also change pay rates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

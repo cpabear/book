@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00927.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the plan as an investment manager answering to its members. Its RSI reports on what it is responsible for: the net pension liability, whether contributions came in, and how its investments performed. The money-weighted return is its report card on investing.\n\n| The plan's RSI | Not the plan's RSI |\n|---|---|\n| Net pension liability schedules | Pension expense (the employer's) |\n| Contributions compared with actuarially determined amounts | Budgetary comparisons (general fund, major special revenue funds) |\n| Money-weighted rate of return | Investments at cost (fair value is used) |\n\nThe trap is pension expense, which sounds like pension RSI. It is the employer's measure, reported by Bear City, not by the plan.",
-      "followups": [
-        "Who presents the pension expense figure?",
-        "What ratios go with the net pension liability schedule?",
-        "How many years do these RSI schedules cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

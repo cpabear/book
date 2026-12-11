@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00040.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Mobility is a visitor's pass, and nobody needs a visitor's pass at home.\n\nThe privilege works only in states other than the CPA's principal place of business. Once Avery moves her main office to State B, State B is home, and home needs its own license. Reciprocity is the shortcut: State B licenses her on the strength of her State A license, with no new exam.\n\nThe trap is the \"Nothing\" choice. Mobility really does let CPAs practice in State B without a State B license, so it sounds right, but only for CPAs whose principal place of business is somewhere else.",
-      "followups": [
-        "Can Avery still serve clients back in State A?",
-        "What does a board look at for reciprocity?",
-        "What if Avery stayed in State A but served State B clients?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

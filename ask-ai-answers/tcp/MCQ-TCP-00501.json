@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00501.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the facts through three gates, in this order:\n\n1. **Who owns it?** Any nonresident alien, corporation, or partnership closes the S corporation gate.\n2. **Do losses need to flow out, on borrowed money?** That closes the C corporation gate and points to partnership taxation, the only form where entity debt adds to owner basis.\n3. **Does anyone want to be exposed?** No one, so the general partnership gate closes and the LLC stays open.\n\nThe trap is the general partnership. It gets every tax result right, losses through and debt in basis, so it looks like the answer until you reach the last goal in the stem: no investor personally liable for the business's debts.",
-      "followups": [
-        "What is the default classification of a one-member LLC?",
-        "Which situations favor a partnership over an S corporation?",
-        "Can an LLC choose to be taxed as a corporation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

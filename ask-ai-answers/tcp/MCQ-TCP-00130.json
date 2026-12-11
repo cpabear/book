@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00130.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think \"more than 750, and more than half\": the hours must top 750, and they must be the majority of the taxpayer's working time. Then add two rules that block shortcuts:\n\n| Shortcut | Allowed? |\n|---|---|\n| Adding a spouse's hours to qualify | No: one spouse must pass both tests alone |\n| Counting hours worked as an employee | Only for an owner of more than 5% of the employer |\n\nThe trap in this question is the big numbers. The accountant's 900 hours and the leasing agent's 2,000 hours look impressive, but the accountant's real estate is a sideline and the agent's hours do not count at all. The retiree's modest 800 hours win because real estate is all he does.",
-      "followups": [
-        "Can a spouse's hours help with material participation instead?",
-        "Does qualifying make every rental loss nonpassive?",
-        "How does the $25,000 allowance differ from this exception?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

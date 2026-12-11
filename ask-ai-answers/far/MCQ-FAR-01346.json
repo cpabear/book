@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01346.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the Type II note as **what happened, and how much, or why not**:\n\n- What happened: the nature of the event.\n- How much: an estimate of its financial effect.\n- Or why not: a statement that an estimate cannot be made.\n\nContrast it with a Type I event, which changes the numbers because it tells you something about year-end. A flood after year-end tells you nothing about December 31, so the center stays at its $3,000,000 carrying amount, and the uncertain amount only changes the wording of the note. For Kodiak, the note says what happened and that the effect cannot yet be estimated.",
-      "followups": [
-        "Is every nonrecognized event disclosed?",
-        "What if the flood had happened on December 30?",
-        "When does Kodiak record the flood loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

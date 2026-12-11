@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00669.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Evidence about earnings comes from the one who earned them.\n\n| What Bear's auditor needs to support | Where the evidence comes from |\n|---|---|\n| Bear's share of Polar's earnings | Polar's audited financial statements and the report on them |\n| The number of shares Bear owns | A confirmation |\n| What the shares are worth | The quoted market price |\n\nThe trap is the market price. Polar's shares trade on an exchange, so a price is right there and easy to verify, but the equity method does not run on fair value. Under it, the investment moves with Polar's income, and only Polar's statements show that.",
-      "followups": [
-        "What does the auditor do if Polar is unaudited?",
-        "Which standard covers equity method investees for nonissuers?",
-        "Can Bear's auditor rely on another firm's report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

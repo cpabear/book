@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00044.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question about the license: what happens to it?\n\n- It continues, no strings: **reprimand**.\n- It continues, with strings: **probation**.\n- It stops for a set time: **suspension**.\n- It is gone: **revocation**.\n\nEllis keeps practicing with a string attached, review of all his work, so it is probation.\n\nFor the second part, a conviction carries its own weight: a felony, or any crime involving dishonesty or fraud, is a ground by itself. The trap is the phrase \"unrelated to any client,\" which suggests the misconduct must touch professional work. It need not.",
-      "followups": [
-        "Is a fine a separate sanction or an add-on?",
-        "Would a misdemeanor involving fraud also be a ground?",
-        "Could the board have revoked Ellis's license instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01159.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"follow the fees.\" In a hosting arrangement that is a service contract, the implementation costs travel with the hosting fees everywhere:\n\n| Statement | Implementation costs go |\n|---|---|\n| Balance sheet | Same line as prepaid hosting fees |\n| Income statement | Same line as hosting fee expense |\n| Cash flows | Same class as the fees: operating |\n\nContrast a software license, which Grizzly would have only if it could take possession of the software and run it elsewhere. A license is an intangible asset, amortized in amortization expense, and its cost is an investing cash outflow. Grizzly has a service contract, so its $80,000 sits with prepaid hosting fees, and its amortization sits with hosting fee expense.",
-      "followups": [
-        "Why are implementation payments operating cash flows?",
-        "What if Grizzly is reasonably certain to renew?",
-        "How are preliminary project stage costs treated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

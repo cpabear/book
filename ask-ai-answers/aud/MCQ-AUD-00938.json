@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00938.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The letter may promise what the auditor will do, never what the audit will find.\n\n| Kind of sentence | Example | Fits the letter? |\n|---|---|---|\n| A promise of action or a business term | \"We will communicate significant deficiencies in writing.\" \"Our fee will be billed monthly.\" | Yes |\n| A promise of results | \"Our audit will detect any material misstatement caused by fraud.\" | No |\n\nThe trap is that the deficiency sentence also starts with \"We will\", so it can sound like an overpromise. It is not: sending a letter is fully in the auditor's control. Finding every fraud is not, and the letter must say so through its statement of inherent limitations.",
-      "followups": [
-        "Why is the fraud detection risk higher than for error?",
-        "Can the letter limit the auditor's liability?",
-        "When must the terms be agreed with Bear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

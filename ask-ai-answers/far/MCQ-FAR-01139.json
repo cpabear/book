@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01139.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each item: **will it be settled in cash or another financial instrument?**\n\n| Settled in cash or a financial claim | Settled in goods or services |\n|---|---|\n| Receivables, notes payable, bonds | Prepaid insurance, prepaid rent |\n| Shares of another company (an ownership interest) | Inventory, unearned revenue |\n\nPrepaid insurance fails the test: Bear will get insurance coverage, not cash, so it is not a financial instrument. The one item that passes without a right to cash is an ownership interest, such as the shares of Polar, which the definition names on its own.",
-      "followups": [
-        "Is unearned revenue a financial instrument?",
-        "Are accounts payable financial liabilities?",
-        "Why does an ownership interest count without a cash right?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

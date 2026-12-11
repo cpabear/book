@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00073.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Small case, last word.\"\n\nThe small tax case procedure trades the right to appeal for an informal hearing. Think of it as a one-way door: once Taylor elects it for her $35,000 dispute, the Tax Court's decision is the last word.\n\nContrast it with a regular Tax Court case, which goes to the Court of Appeals for the taxpayer's circuit. The other two courts in the choices fail for their own reasons: a district court is a trial court and hears no appeals, and the Federal Circuit takes appeals only from the Court of Federal Claims.\n\nThe trap is the circuit court choice. It is right for a regular Tax Court case, so it feels right here, but the small tax case election closed that route.",
-      "followups": [
-        "What is the dollar limit for a small tax case?",
-        "Can the Supreme Court review a Tax Court case?",
-        "Does a small tax case decision bind the IRS later?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

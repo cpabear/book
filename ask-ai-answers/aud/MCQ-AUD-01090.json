@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01090.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split AS 2710 problems by what the error contradicts:\n\n- **Contradicts the statements** (a material inconsistency): the remedies run through the auditor's report. Explanatory paragraph, withhold the report, or withdraw.\n- **Contradicts the facts** (a material misstatement of fact): the remedies run through letters and lawyers. Notify the company in writing and consult the auditor's own counsel.\n\nThe trap is taking no action because the claim is not inconsistent with the statements. That reads AS 2710 as if it covered only inconsistencies with the statements, so a claim the statements never mention seems out of reach. What the auditor learned in the audit counts too.",
-      "followups": [
-        "Does the auditor verify where Grizzly's products are made?",
-        "Does a misstatement of fact affect the auditor's opinion?",
-        "What if the statements disclosed where products are made?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00045.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the scorecard as weather: the financial perspective is today's temperature, and the other three are the clouds moving in. A warm day tells you little about tomorrow if the sky is darkening.\n\nThe order to remember runs from cause to effect: **people, process, customers, profit.**\n\n- People: learning and growth\n- Process: internal process\n- Customers: customer\n- Profit: financial\n\nWhen the early links weaken and profit still looks good, expect profit to follow them down. The trap is the choice that praises the 12% income growth, or the one that treats cutting training as a win. Both read the last link and ignore the three that come before it.",
-      "followups": [
-        "What does a lagging indicator mean in practice?",
-        "Where does free cash flow fit in the scorecard?",
-        "Which perspective does employee turnover belong to?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

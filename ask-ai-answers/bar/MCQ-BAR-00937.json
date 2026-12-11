@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00937.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The number is **three months**: hold resources that briefly, and the statement of changes may shrink to one line for additions and one for deductions. It never disappears.\n\n| Option | Allowed? |\n|---|---|\n| Statement of changes, additions and deductions in total | Yes, for holding periods of three months or less |\n| No statement of changes at all | No: that was the agency fund |\n\nA memory aid: \"Short stay, short statement.\" Fifteen days is a short stay.\n\nThe trap is the two choices that drop the statement entirely, by reverting to the agency fund format or pushing everything to the notes. GASB 84 gave custodial funds a statement of changes, and a short holding period only trims its detail.",
-      "followups": [
-        "What does a custodial fund report as net position?",
-        "Which basis of accounting do custodial funds use?",
-        "What if collections were held for a full year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

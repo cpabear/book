@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00006.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of middleware as a building's plumbing. It runs between the foundation (the operating system) and the rooms people use (the applications), and it stores and carries what every room needs. It is not the foundation, not a room, and not what is in the room.\n\nTest each component with one question: does it provide a common service that applications use?\n\n- DBMS: stores data for applications. Middleware.\n- Integration software: carries data between applications. Middleware.\n- Linux: runs the hardware. Below middleware.\n- Accounting application: uses the services. Above middleware.\n- Journal entries: the data itself. The top layer.\n\nThe trap is that every wrong choice includes one real piece of middleware, so a half-right pair looks right.",
-      "followups": [
-        "Which layers does the provider run under PaaS?",
-        "Is web server software middleware or an application?",
-        "Why does each layer need its own controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

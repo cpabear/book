@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00852.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as \"stays on, says why.\" A disputed item stays on the summary, and management says why it disagrees.\n\n| Who | Decides |\n|---|---|\n| Management | Whether to add its reasons for disagreeing |\n| Auditor | Whether the item is a misstatement, and whether it counts in the evaluation |\n\nThe trap is the total. Because $120,000 is below $250,000 materiality either way, dropping the $45,000 looks harmless. But the summary lists what the auditor found and management has not corrected, not what management accepts.",
-      "followups": [
-        "What exactly does management represent about the summary?",
-        "Does the auditor tell the audit committee about disputed items?",
-        "Is the $45,000 material on its own?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00914.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions settle any entry for a check recorded at the wrong amount:\n\n1. **Which record is wrong?** If the check cleared at its correct amount, the bank is right, and the books get the entry.\n2. **What did the check pay?** The correction goes to that account, here accounts payable, not to an expense.\n\nThen let the direction follow:\n\n| Books recorded | Book cash is | Entry |\n|---|---|---|\n| Less than the check | Too high | Debit payable, credit cash |\n| More than the check | Too low | Debit cash, credit payable |\n\nThe trap is miscellaneous expense. The $90 is part of an invoice already recorded, so expensing it would leave a paid invoice showing $90 owed.",
-      "followups": [
-        "How would I spot this error from the reconciliation?",
-        "What if the check had been recorded at $1,960?",
-        "What if the check had paid for supplies bought for cash?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

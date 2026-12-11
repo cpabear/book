@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01267.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of equity paid to a customer as **a price cut paid in stock**: it reduces revenue, it is measured under stock compensation, and it follows the **P-E-N** checklist:\n\n- **P**erformance condition: vesting on the customer's purchases\n- **E**stimate forfeitures: no recognizing them as they occur\n- **N**o constraint: the variable consideration limit does not apply\n\nPanda's warrants vest as the customer buys, so they reduce revenue, and Panda estimates the forfeitures. A choice that calls them a selling expense, a service condition, or subject to the constraint breaks one of these rules.",
-      "followups": [
-        "What if Panda received advertising services for the warrants?",
-        "How are cash rebates to customers treated?",
-        "Do employee stock options follow the same forfeiture rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

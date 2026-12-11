@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00089.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the subsections of 404 as a sequence: (a) comes first and belongs to management, (b) adds the auditor.\n\n- **404(a):** management assesses internal control. Non-accelerated filers stop here.\n- **404(b):** the auditor gives its own opinion on internal control, in an integrated audit. Accelerated and large accelerated filers go this far.\n\nOutside SOX, an integrated audit is a choice: a nonissuer can engage its auditor for one under AU-C 940, but no law requires it.\n\nThe trap is that two wrong choices are real requirements, just different ones. The non-accelerated filer really does report on internal control, through management alone. The not-for-profit really does need a special audit, a single audit, which is about federal program compliance, not an internal control opinion.",
-      "followups": [
-        "What two opinions does an integrated audit give?",
-        "Which PCAOB standard covers the integrated audit?",
-        "Is the single audit threshold based on awards received or expended?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

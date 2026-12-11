@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00132.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before the lock, tidy. After the lock, only add.\n\nThen find the lock date. For an issuer it comes fast: 14 days after release, so March 16 here. April 10 is more than three weeks too late.\n\n| Date | Window | Discard a superseded draft? |\n|---|---|---|\n| March 12 | Assembly, still open | Yes |\n| April 10 | Locked since March 16 | No |\n\nThe trap is the 60-day nonissuer window, which would make both discards look fine. The other trap is the \"when, who, and why\" choice: that label makes an addition acceptable after the lock, but no label makes a deletion acceptable.",
-      "followups": [
-        "Is a superseded draft ever required in the final file?",
-        "Does the 14-day window apply to every issuer audit?",
-        "How long after release must Grizzly keep the file?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

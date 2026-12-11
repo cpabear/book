@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00798.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Watch the boardroom, not the stock ledger.\"\n\nDominance is something a person does, so look for decisions bending around that person. The four signs come down to one idea, that nobody checks the related party:\n\n- It vetoes others' significant decisions.\n- Significant deals come to it for the final say.\n- Its proposals pass with little or no debate.\n- Its transactions skip independent review.\n\nThe trap is the bonus. An earnings-based bonus is a genuine fraud risk factor, so it feels like the right kind of answer, but it shows a motive, not that the board defers to the CEO.",
-      "followups": [
-        "Does a 60% stake ever prove dominance by itself?",
-        "How does dominant influence weaken controls?",
-        "What does the auditor read to spot these signs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

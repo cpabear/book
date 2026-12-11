@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00739.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No delivery, no record. If nothing has been received or billed, every test that starts in the books finds nothing, so go to the people and the paper.\n\n| Starting point | Finds commitments? |\n|---|---|\n| Recorded purchases, receiving reports, year-end balances | No |\n| Purchasing staff, contracts, board minutes, open purchase orders | Yes |\n\nThis is the same logic as the search for unrecorded liabilities: what is not in the records must be found from outside them. The trap is the confirmation. It reaches outside parties, so it feels like the outside evidence the question wants, but a request for balances owed asks the wrong question.",
-      "followups": [
-        "Could a confirmation ever be worded to find commitments?",
-        "What does the auditor do after finding a commitment?",
-        "How do board minutes help in the payables audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

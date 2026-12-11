@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00816.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two doors, two different keys:\n\n- **The results door** opens for every deviation. No exception is too small or too well explained to leave out.\n- **The opinion door** opens only for a criterion that was not met, after counting every control aimed at it.\n\nPolar's two unapproved changes walk through the first door. The weekly review that caught them keeps the second one shut.\n\nThe trap is treating these as one decision, either hiding exceptions because the opinion is clean, or modifying the opinion because exceptions exist. They are separate.",
-      "followups": [
-        "Is a Type 2 report with exceptions unusual?",
-        "Does an exception ever disappear from the results?",
-        "Where do management's responses go?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

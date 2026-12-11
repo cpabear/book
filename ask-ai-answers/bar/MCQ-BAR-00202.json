@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00202.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: does the data arrive in fields?\n\n- **Fields and tables:** structured. General ledger, ERP tables, sales databases.\n- **Free text, documents, or feedback:** unstructured. Emails, contracts, customer comments.\n\nA quick image: structured data looks like a spreadsheet; unstructured data looks like an inbox.\n\nThe trap is that every choice needs some work before budgeting, so \"must be transformed\" seems to fit them all. Ledger balances and ERP lines still get cleaned and validated. Only the emails must first be read and turned into fields before any of that can happen.",
-      "followups": [
-        "Is customer feedback structured or unstructured data?",
-        "Which step converts free-text dates to one format?",
-        "What happens if bad data reaches the budget?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

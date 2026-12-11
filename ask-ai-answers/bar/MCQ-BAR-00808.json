@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00808.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the hierarchy as three shelves, with a side table next to them.\n\n- **Level 1, top shelf:** a quoted price anyone can look up, like a mutual fund's daily price.\n- **Level 2, middle shelf:** observable inputs that are not quoted prices for the item itself, like most corporate bond prices.\n- **Level 3, bottom shelf:** unobservable inputs, like a real estate partnership's valuation.\n- **Side table:** NAV as a practical expedient, like a hedge fund or collective trust. It is off the shelves but still in the total.\n\nThe trap is the real estate partnership. \"Unobservable inputs\" sounds like it falls out of the hierarchy, but it only drops to the bottom shelf. The NAV practical expedient is what takes an investment off the shelves.",
-      "followups": [
-        "How does the plan show NAV investments in its disclosures?",
-        "Does the hierarchy apply to participant loans?",
-        "Where do publicly traded stocks fall in the hierarchy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

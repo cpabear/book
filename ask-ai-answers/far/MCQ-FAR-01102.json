@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01102.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of every receivable: \"Who owes it?\" and \"Why?\"\n\n- **A customer, for goods or services:** a trade receivable. Installment terms that are normal for the business keep it current, even past one year.\n- **Anyone else, or for any other reason:** a nontrade receivable, reported apart. Officers, employees, and affiliates always get their own line, and timing alone decides current or noncurrent.\n\nThe common mix-up is applying the one-year test to customer installment accounts. The normal trade practice rule wins for customers, so Bear's 18-month installment account is a current trade receivable, while the loan, the advance, and the tax refund stay out of trade receivables.",
-      "followups": [
-        "What if Bear's usual terms were 30 days?",
-        "Where does a customer's overpayment go?",
-        "When is an affiliate loan noncurrent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00009.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "The clock starts on the last run, not the first. Picture each advertisement pressing a reset button on a 30-day timer: Polar's weekly ad kept pressing it until February 10, so the timer still had time left on March 1.\n\nTwo periods in the same section are easy to mix up:\n\n| Rule | Period |\n|---|---|\n| Adhere to a published fee | At least 30 calendar days after it was last published |\n| Keep a copy of a direct mail or electronic solicitation | At least 36 months after it was last sent or used |\n\nThe trap is January 5, the date that makes \"more than 30 days have passed\" look true, while the rising costs make charging more look fair. Neither changes the count from February 10.",
-      "followups": [
-        "Does a new advertisement with a higher fee change this?",
-        "Must a solicitation say that it is a solicitation?",
-        "What if Marcus had come in on March 20?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

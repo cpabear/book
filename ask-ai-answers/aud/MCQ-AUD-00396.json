@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00396.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Write what was seen, not what was read.\n\n| Source | Goes in the matrix? |\n|---|---|\n| The walkthrough: what the control actually does | Yes |\n| The policy manual: what the control is supposed to do | Only where the two agree |\n\nThe trap is the reasonable-sounding middle path: keep the manual's description and park the findings in a separate memo. It looks tidy, but the matrix is where the design conclusion and any tests are recorded, so a row that overstates the control's reach carries that overstatement into the audit plan. And a control that covers less than the policy says still belongs in the matrix, with its gap.",
-      "followups": [
-        "What else does a walkthrough confirm about a control?",
-        "Could Kodiak's gap be a material weakness?",
-        "Why do review thresholds attract management override?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

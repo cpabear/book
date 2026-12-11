@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00502.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order:\n\n1. **Was it formed as a corporation under state law?** Then it is a corporation for tax, full stop. No form can change that.\n2. **If not, how many owners, and what did it file?**\n\n| Owners | Files nothing | Files Form 8832 | Files Form 2553 |\n|---|---|---|---|\n| Two or more | Partnership | Corporation | S corporation |\n| One | Disregarded | Corporation | S corporation |\n\nA Form 2553 works only when every owner is an eligible shareholder. A short way to hold the defaults: \"Two, no form: partnership. One, no form: invisible.\"\n\nThe trap is the state-law corporation that files Form 8832. The form is the right one for changing classification, which makes the choice look plausible, but only an eligible entity can check a box.",
-      "followups": [
-        "Is a single-member LLC owned by a person a sole proprietorship?",
-        "Can an LLC become an S corporation without Form 8832?",
-        "What makes an entity a per se corporation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00881.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Trace each problem to every statement it touches, then size it.\n\n- Opening inventory touches only the statements of the year's activity, such as the income statement.\n- A revenue and receivables overstatement touches both the income statement and the balance sheet.\n\nThen size each problem: material but not pervasive means qualified, whether the cause is a misstatement or a scope limitation. Adverse and disclaimer both need pervasive.\n\nThe trap is the familiar first-year pattern. Opening inventory questions usually end in \"unmodified; qualified,\" and that answer is tempting here. The second problem is what moves the balance sheet.",
-      "followups": [
-        "What if the receivables error were below materiality?",
-        "Does a first-year audit always qualify the income statement?",
-        "Which opinion answers a pervasive misstatement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

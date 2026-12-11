@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00228.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Say it the way SQL hears it: **\"neither ... nor\" is an AND**.\n\n\"Neither AP nor AR\" means not AP and also not AR. Every correct way of writing the clause has that AND inside it:\n\n- `Source <> 'AP' AND Source <> 'AR'`\n- `NOT (Source = 'AP' OR Source = 'AR')`, where the `NOT` turns the `OR` into an `AND`\n- `Source NOT IN ('AP', 'AR')`\n\nThe trap is everyday English, where \"not AP or not AR\" sounds like the same request. In SQL, every entry is not one or the other, so that clause keeps the whole table. And a `NOT` without parentheses reverses only the condition right next to it.",
-      "followups": [
-        "How would I select only the AP and AR entries?",
-        "What does NOT IN do with a longer list?",
-        "Where does NOT rank against AND and OR?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

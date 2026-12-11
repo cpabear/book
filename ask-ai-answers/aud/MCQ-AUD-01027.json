@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01027.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Run each misstatement through two filters:\n\n1. **Size:** is it above clearly trivial? If not, it was never accumulated, so it goes nowhere. If so, every uncorrected one goes to the committee, material or not.\n2. **Who found it** (corrected misstatements, issuer audits): did the audit catch it, or might Polar's own controls have? Audit-found ones go to the committee; ones the controls caught do not.\n\nThe trap is materiality. \"Only if material\" sounds sensible, and materiality does appear in the nonissuer rule for corrected misstatements. But for uncorrected misstatements, under both sets of standards, the line is clearly trivial. Materiality bears on the opinion, not on whether an uncorrected misstatement reaches the committee.",
-      "followups": [
-        "Why would the committee care about corrected misstatements?",
-        "Must the communication about misstatements be in writing?",
-        "What does the auditor do if management will not correct?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

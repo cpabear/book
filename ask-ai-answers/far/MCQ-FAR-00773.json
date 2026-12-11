@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00773.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **\"Cash gifts and things gifts get separate lines.\"**\n\n| Gift | Line in the statement of activities |\n|---|---|\n| Cash and other financial assets | Contributions |\n| Land, trucks, and other nonfinancial assets | Contributions of nonfinancial assets, at fair value |\n\nThe trap is the idea that because no cash changed hands, the gift is something less than revenue: a gain, or only a note. A gift of an asset is a contribution, recognized at fair value. The only difference from a cash gift is where it is presented.",
-      "followups": [
-        "What amount is the truck recorded at?",
-        "Could a board decision restrict the truck?",
-        "What entry records the truck?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

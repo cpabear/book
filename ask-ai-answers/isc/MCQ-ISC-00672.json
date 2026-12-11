@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00672.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Describe the house that stands, not the one on order. The description shows what existed during the period, not what is planned for next year.\n\nTwo quick contrasts keep the choices apart:\n\n- **A lease is not a building.** Signing for the Denver site does not put servers in it, and a start date does not either.\n- **A deviation needs a control that exists.** Only a control that was implemented can fail to operate. A control that never existed is a description problem.\n\nThe trap is the half-true statement. Bear Co. really is getting a standby site, so the sentence feels like early disclosure. But \"is replicated each night\" describes the present, and in the present nothing is there. Plans can go in other information, outside the description.",
-      "followups": [
-        "Is an advertising claim treated the same way?",
-        "What opinion results if Bear Co. keeps the statement?",
-        "Does this rule apply to a Type 1 description too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

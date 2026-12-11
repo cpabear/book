@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00256.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Between merchants, fine print gets in when it is what the trade expects, and stays out when it takes something away.\n\n- **Trade-standard terms** (customary interest, routine delivery details): in, unless the offeror objects.\n- **Surprise or hardship terms** (a warranty disclaimer, a new arbitration clause): out, unless the offeror expressly agrees.\n\nThe trap is the disclaimer's perfect drafting. It is conspicuous and names merchantability, so it would work as a disclaimer. But being well written does not get a term into the contract. Being unsurprising does.",
-      "followups": [
-        "Does silence from Kodiak count as agreement to the disclaimer?",
-        "Would a delivery-time term become part of the contract?",
-        "Does a material alteration void the whole acceptance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

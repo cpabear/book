@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01026.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Show the committee the menu, not just the order. For an issuer, the committee hears:\n\n- **The menu:** the alternative treatments within GAAP that were discussed.\n- **The prices:** the ramifications of using each.\n- **The auditor's pick:** the treatment the auditor prefers.\n\nThe trap is \"fairly presented, both acceptable, nothing to say.\" That logic decides the opinion, not the communication. The point is oversight of a choice, so the choice itself is what gets reported, whether or not the auditor agrees with it.",
-      "followups": [
-        "Does this apply to items that are not material?",
-        "Which standard does this requirement come from?",
-        "Would the auditor also give the committee a management letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

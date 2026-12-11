@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01277.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie each threat to one feeling:\n\n- **Self-interest:** fear for the fee.\n- **Familiarity:** trust in a friend.\n- **Undue influence:** pressure from the client.\n- **Self-review:** pride in one's own work.\n\nThe Ursa partner's problem is trust in a friend. A college roommate turned CFO is someone whose explanations feel true without proof, which is the familiarity threat's effect on skepticism. Fear for the fee and pressure from the client are ruled out by the facts.",
-      "followups": [
-        "How does familiarity differ from undue influence?",
-        "Which threat fits a client hinting at replacing the firm?",
-        "Why does self-review weaken skepticism?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

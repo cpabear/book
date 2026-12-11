@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00523.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask the question the auditor is worried about, then find the procedure that answers it.\n\n\"Will they pay?\" is valuation, and only the aging and later cash receipts answer it. The other three answer different questions: \"Do they owe it?\" (confirm), \"Did the sale happen?\" (vouch), \"Was every shipment recorded?\" (trace).\n\nThe trap is the confirmation. It goes to the two troubled customers by name, so it feels targeted, but a customer can confirm every dollar it owes and still be unable to pay any of it.",
-      "followups": [
-        "Which direction of testing addresses completeness?",
-        "Which assertion does the search for unrecorded liabilities test?",
-        "What would a large unpaid old balance suggest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

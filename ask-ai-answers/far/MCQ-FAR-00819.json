@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00819.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"scaled, not skipped.\" A smaller reporting company still files every core part of the 10-K, just lighter, with one exception: Item 7A, market risk, may go entirely.\n\n| Item | Small company may... |\n|---|---|\n| MD&A, audited statements, management's internal control report | Scale it, never skip it |\n| Item 7A, market risk | Skip it |\n\nThe trap in this question is the internal control choice. Two different documents share the topic. Management's report is required of every filer after its first 10-K. The auditor's attestation on that report is the one limited to accelerated and large accelerated filers.",
-      "followups": [
-        "How many years of income statements does a small company show?",
-        "Does Cub's 10-K deadline depend on its smaller reporting company status?",
-        "What is in Item 8 of the 10-K?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

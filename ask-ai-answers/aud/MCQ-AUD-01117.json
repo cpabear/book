@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01117.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The memory line: describe the basis, don't quantify it, and title it true.\n\n| Requirement | Sloth Bear's draft |\n|---|---|\n| Describe the basis and how it differs from GAAP | Met by Note 1 |\n| Quantify the differences | Not required |\n| Use titles that show the basis | Not met: \"Balance Sheet\" and \"Income Statement\" are GAAP titles |\n\nThe trap is the pair of choices that would rewrite Note 1, one adding numbers and one removing the description. Both move away from the rule. The only thing out of place is the names at the top of the statements.",
-      "followups": [
-        "Can a modified cash basis report payables?",
-        "Where does the description of the cash basis go?",
-        "Does the opinion describe the statements by their cash-basis titles?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

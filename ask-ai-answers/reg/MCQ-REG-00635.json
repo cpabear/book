@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00635.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Owning goes on E; working goes on C.\"\n\n| Ask | Schedule E | Schedule C |\n|---|---|---|\n| Royalty: who created the work? | Someone else, or a mineral interest the taxpayer owns | The taxpayer, as a writer, artist, or inventor |\n| Rent: what does it pay for? | The space alone | The space plus substantial services, such as meals |\n\nThe trap is the patent. Patent royalties sound like an inventor's business income, but this taxpayer bought the patent from its inventor, so he only owns it. Owning a patent, a well, or a duplex is investing; running a bed and breakfast is working.",
-      "followups": [
-        "Do Schedule E royalties bear self-employment tax?",
-        "What kinds of services make rent business income?",
-        "Where is self-employment tax on Schedule C profit figured?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

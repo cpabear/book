@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00514.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No news is not good news.\n\nA clean substantive result is silence about the controls, and silence is not praise. Misstatements can speak against a control; an empty result says nothing either way. Only a test of the control can speak for it.\n\nTwo traps share the same flaw. \"Effective controls are the usual reason\" and \"tests of details are stronger\" both read a control conclusion into a test that never looked at controls. And the third wrong choice lands on \"inappropriate\" for a false reason: a substantive approach without control tests is perfectly allowed.",
-      "followups": [
-        "Could clean results be due to luck alone?",
-        "How would testing Panda's controls have changed the audit?",
-        "What should the staff accountant have concluded instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00267.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two pictures to keep:\n\n- **Where the `%` sits is where anything goes.** `'4%'` is 4, then anything: begins with 4. `'%4'` is anything, then 4: ends with 4. `_` is a single blank to fill, so `'4_'` is exactly two characters long.\n- **Credits are negative here.** Revenue is recorded with a credit, so revenue lines are `Amount < 0`. `Amount > 0` is the debits: returns and reversals.\n\nThe trap is the sign. `LIKE '4%' AND Amount > 0` looks natural, since revenue feels like a positive number, but in Bear Co.'s system it keeps exactly the lines the auditor does not want.",
-      "followups": [
-        "What would '%4%' match in the chart of accounts?",
-        "Are debits positive in every accounting system?",
-        "Which lines does Amount > 0 keep in revenue accounts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

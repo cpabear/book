@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00783.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Aggregation is **five for five**. Remember the five as the \"five P's\":\n\n- **Products** and services\n- **Processes** of production\n- **Purchasers** (type or class of customer)\n- **Paths** to market (distribution methods)\n- **Policing** (regulatory environment)\n\nPlus similar economics, such as long-term gross margins. Miss one P and aggregation is off.\n\nThe traps are facts that sound important but are not P's: relative size, separate managers, and the 10% tests, which come after aggregation. Do not confuse this with the looser rule for segments below all the thresholds, which needs only a majority of the five.",
-      "followups": [
-        "When are the 10% tests applied relative to aggregation?",
-        "What example of aggregation does the chapter give?",
-        "Can segments of very different sizes be aggregated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

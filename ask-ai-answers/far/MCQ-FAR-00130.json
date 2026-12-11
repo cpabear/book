@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00130.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Indirect hides I and T.** The indirect method starts from net income, where interest and income taxes are buried, so it must dig them out: disclose cash paid for interest and cash paid for income taxes.\n\nEach method makes up for what it does not show:\n\n| Method | Shows | Must add |\n|---|---|---|\n| Direct | Cash receipts and payments | A reconciliation of net income to operating cash flows |\n| Indirect | Net income and adjustments | Interest paid and income taxes paid |\n\nThe trap in this question is the direct method's lines. Cash received from customers and cash paid to suppliers sound like disclosures, but they are what the direct method shows, and an indirect method entity never has to report them.",
-      "followups": [
-        "Must the disclosure appear on the face of the statement?",
-        "Is the cash equivalents policy disclosed under both methods?",
-        "Does the direct method list income taxes paid?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

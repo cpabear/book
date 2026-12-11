@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00126.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the locked file as a one-way door: things can go in, nothing comes out. And everything that goes in wears a tag with three answers: **when** it was added, **who** made and reviewed it, and **why**.\n\nThat rules out the wrong choices in one pass:\n\n- Replacing the schedule takes something out.\n- Leaving the gap treats the door as shut both ways.\n- Backdating the memo puts a false date on the tag.\n\nThe trap is the backdated memo, because it looks like a tidy fix. The tag exists precisely so that a later reader can tell original work from work added afterward.",
-      "followups": [
-        "How is this different from the assembly period?",
-        "Does the same rule apply to an issuer's file?",
-        "What does the file show after a subsequently discovered fact?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

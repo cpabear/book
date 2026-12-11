@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00773.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One line covers it: **a smaller reporting company shows two of everything.**\n\n| Registrant | Balance sheets | Period statements |\n|---|---|---|\n| Most registrants | 2 | 3 |\n| Smaller reporting company | 2 | 2 |\n\nThe relief only shortens the longer list, from three to two, so the two lists end up equal. It never cuts anything below two, because every statement keeps a prior year for comparison.\n\nThe trap is to cut both numbers: \"One; two\" shrinks the balance sheets too, and \"One; one\" drops the comparatives altogether.",
-      "followups": [
-        "Does the two-year relief apply to comprehensive income too?",
-        "Which article of Regulation S-X gives this relief?",
-        "How many balance sheets does a large accelerated filer present?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

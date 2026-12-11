@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01204.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask four questions, in order:\n\n- **Should?** Criteria: the approval requirement.\n- **Is?** Condition: 6 of 40 paid without approval.\n- **Why?** Cause: no backup approver.\n- **So what?** Effect: up to $45,000 that could be improperly charged.\n\n\"Should\" against \"is\" makes the gap; \"why\" explains it; \"so what\" sizes it.\n\nThe trap is the criteria choice. The grant requirement is the first thing the stem states, and it reads like a fact about the grant, but it is the rule, not what the auditor found.",
-      "followups": [
-        "Does every finding need all four elements?",
-        "Is the effect always a dollar amount?",
-        "Can criteria come from a grant agreement rather than a law?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01360.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture disclosure as a staircase that climbs with judgment:\n\n- **Every level:** the fair value and its level.\n- **Level 2 and up:** add the valuation techniques and inputs.\n- **Level 3:** add quantitative information about significant unobservable inputs, and for recurring measurements at public entities, a reconciliation of beginning and ending balances.\n- **Nonrecurring measurements:** add the reason for the measurement.\n\nPanda's swap is recurring and Level 2, so it climbs one step: Panda describes the valuation technique and the inputs used. The unobservable-input details and the reconciliation sit on the Level 3 step, and the reason for the measurement belongs to nonrecurring measurements, such as an impairment write-down.",
-      "followups": [
-        "Which measurements count as nonrecurring?",
-        "What does the Level 3 reconciliation show?",
-        "Why does Level 3 get the most disclosure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

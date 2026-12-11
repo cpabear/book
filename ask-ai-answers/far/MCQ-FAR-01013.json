@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01013.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Gone versus changed.** Derecognize when the right or obligation is gone; remeasure, or simply keep, when only its amount or value has changed.\n\n| Event | What changed? | Result |\n|---|---|---|\n| Truck sold | The right passed to the dealer | Derecognize |\n| Equipment fully depreciated, still used | Its carrying amount | Keep |\n| Land rises in value | Its value | Keep at cost |\n| Patent impaired | Its carrying amount | Keep at the lower amount |\n\nOnly the truck sale ends Bear's present right to an economic benefit.",
-      "followups": [
-        "Why does fully depreciated equipment stay on the books?",
-        "How is recognition different from measurement?",
-        "Does a collected receivable get derecognized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

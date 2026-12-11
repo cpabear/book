@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00704.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Cost looks back; net realizable value looks forward.\n\n- **Cost** looks back to what Grizzly paid: vendor invoices, the costing method, the overhead allocation.\n- **Net realizable value** looks forward to what Grizzly will get: selling prices after year-end, less the costs to complete and sell.\n\nThe trap is vouching unit costs to invoices. It is a valuation procedure, so it sounds right, but it tests only the cost half. A board that sells for half its cost passes a vouching test perfectly. When a question asks whether goods are carried above net realizable value, look for the procedure that looks forward to the sale.",
-      "followups": [
-        "What counts as a cost to complete and sell?",
-        "How do inquiries help find obsolete inventory?",
-        "What if no sales happened after year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

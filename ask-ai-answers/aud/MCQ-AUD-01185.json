@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01185.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The opinion grades the recipe, not the cake.\n\nAn examination of a forecast checks the ingredients (the assumptions) and the method (presentation under the AICPA's guidelines). It never promises how the cake will turn out, and the report says so in its caveat: actual results usually differ, possibly materially.\n\nThe trap is the $2,400,000. A lender wants to hear that Kodiak will earn it, and the stem puts the number right there, but no practitioner gives assurance that forecasted results will be achieved.",
-      "followups": [
-        "Does the report warn that results may differ?",
-        "Can the firm update the opinion if results fall short?",
-        "Why can't a forecast be reviewed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

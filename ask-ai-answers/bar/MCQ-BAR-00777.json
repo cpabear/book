@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00777.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "MD&A has three parts. Remember them as **L-R-C**, \"Let's Review Carefully\":\n\n- **L**iquidity and capital resources\n- **R**esults of operations\n- **C**ritical accounting estimates\n\nAnything else in a choice has a home of its own. Executive compensation is Item 402, usually in the proxy statement. Cybersecurity oversight is Item 106, its own 10-K item. And the five-year selected financial data table, Item 301, is gone.\n\nThe trap is that every wrong choice is a genuine S-K disclosure, or once was, so \"It's in the 10-K\" is not enough. Ask whether it is one of the three MD&A parts.",
-      "followups": [
-        "Which MD&A part covers material cash requirements?",
-        "What does results of operations discuss?",
-        "Is executive compensation ever in Form 10-K itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

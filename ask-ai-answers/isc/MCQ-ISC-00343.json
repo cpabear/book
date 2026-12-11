@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00343.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The minimum necessary standard steps aside for **the doctor, the patient, and the patient's signature** (and for HHS and the law). Everywhere else, it is on duty, above all in the back office.\n\nThe rule it is most often confused with is the TPO rule:\n\n| Rule | What it says about payment |\n|---|---|\n| TPO (no authorization needed) | Panda may disclose for payment without the patient's authorization |\n| Minimum necessary | But only the least data the payment needs |\n\nThe trap is reasoning that payment is one of the everyday TPO uses, so nothing limits it. TPO removes the need for authorization; it does not remove the limit on how much is shared. Treatment is the only part of TPO that escapes the standard, and only for disclosures to a provider.",
-      "followups": [
-        "What counts as health care operations?",
-        "Does the standard apply to disclosures required by law?",
-        "What does an authorization have to cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

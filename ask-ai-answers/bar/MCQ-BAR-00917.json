@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00917.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Earmarked is not entrusted.\" Setting money aside for retirees, even in its own bank account, does not make it fiduciary. Only a qualifying trust moves pension or OPEB assets out of the government's own funds.\n\n| Arrangement | Where it goes |\n|---|---|\n| Qualifying trust: irrevocable, dedicated to benefits, safe from creditors | Pension or OPEB trust fund |\n| Separate account the council can redirect | The government's own funds |\n\nThe trap is the separate bank account. It looks like segregation, but the council can redirect the money and creditors can reach it, so nothing has left the city's hands. The custodial fund choice is a second trap: custodial funds are fiduciary too, so they need assets held for others.",
-      "followups": [
-        "What are the three features of a qualifying trust?",
-        "Is the $5,000,000 in the government-wide statements?",
-        "What if the account were irrevocable but open to creditors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

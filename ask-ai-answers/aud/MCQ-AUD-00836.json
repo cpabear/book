@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00836.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No evaluation, no evidence; no evidence, a scope problem.\n\nThen sort by the kind of problem before you sort by size:\n\n- **Something is wrong in the statements:** qualified or adverse.\n- **The auditor can't tell whether anything is wrong:** qualified or disclaimer.\n\nPanda's case is the second kind, and pervasive, so: disclaimer.\n\nThe trap is the adverse opinion. Management's refusal feels like defiance that deserves the harshest opinion. But adverse means the auditor knows the statements are materially and pervasively misstated. Here the auditor does not know anything is misstated; it simply cannot find out.",
-      "followups": [
-        "Does the auditor tell those charged with governance?",
-        "Is a refusal to extend an evaluation treated the same?",
-        "What's the difference between a disclaimer and an adverse opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

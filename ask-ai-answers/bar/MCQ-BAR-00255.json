@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00255.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask which way the cause could run. If advertising can drive sales and sales also drive advertising, the coefficient mixes the two.\n\nA quick test is how the driver was set. A budget set from the result's own past, such as 3% of last year's sales, means the coefficient likely overstates the effect. A controlled test, changing the driver in some comparable territories and not in others, is how to find the real effect.\n\nThe trap is the p-value. A p of 0.001 says the link is real in the data, not which way it runs. Significant is not the same as causal.",
-      "followups": [
-        "What is the difference between significant and causal?",
-        "Why doesn't extrapolation apply to this proposal?",
-        "Could Bear Co.'s advertising coefficient have the same problem?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

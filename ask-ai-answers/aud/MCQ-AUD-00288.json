@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00288.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Management signs for what it has told the auditor, not for what the world looks like.\n\n| Representation | Required? |\n|---|---|\n| \"We have disclosed all known or suspected noncompliance to you.\" | Yes: a statement of management's own knowledge |\n| \"We have complied with all laws.\" | No: a guarantee no one can give |\n\nThe other two choices fail a simpler test: management can represent only its own knowledge, so it cannot speak for the lawyers or for the auditor.\n\nThe trap is that the compliance guarantee sounds stronger, and stronger sounds better. A representation is useful only if management can make it honestly.",
-      "followups": [
-        "Do those charged with governance sign it too?",
-        "How does the auditor hear from Kodiak's lawyers directly?",
-        "Which laws does the auditor actually test compliance with?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

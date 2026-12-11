@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00851.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Small fraud at the top is still big news.\n\nThe materiality paragraph in a letter is built for amounts. It can cover representations about balances, disclosures, litigation, and subsequent events. It does not cover two things: representations not tied to amounts (management's responsibilities, access to all records), and fraud by management or employees with significant roles in internal control, because that fraud speaks to integrity, not size.\n\nThe trap is the $20,000 floor. It sounds as if it applies to everything in the letter, and three of the four choices really can live under it. Fraud by the people at the top, or by those who run the controls, cannot.",
-      "followups": [
-        "Why may litigation representations be limited to material matters?",
-        "Does the limit apply to the responsibility representations?",
-        "Who decides what material means in the letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

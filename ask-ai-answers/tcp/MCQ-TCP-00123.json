@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00123.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Material participation can be earned in the past. Think of tests 5 and 6 as a track record the business keeps honoring: put in enough years, and the business stays nonpassive after the work stops.\n\n| Test | Remember it as |\n|---|---|\n| 5 | Any 5 of the last 10 years |\n| 6 | Personal service business: any 3 prior years |\n\nThe trap is assuming the owner must put in hours this year. The retired owner works zero hours in 2026 and still qualifies, while the limited partner works 400 hours and does not. Hours this year matter only under the other tests, and their bar is \"more than\": exactly 100 hours, like the third owner's, is not more than 100.",
-      "followups": [
-        "Which tests can a limited partner use?",
-        "When does the retired owner's test 5 run out?",
-        "Is the 500-hour test \"more than\" or \"at least\"?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

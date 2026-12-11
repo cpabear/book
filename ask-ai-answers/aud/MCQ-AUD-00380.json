@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00380.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count it out, count it in. A cashier moving money from one drawer to another counts before and after, and the two counts must agree. A conversion works the same way: the number of invoices and their dollar total from the old system must agree to the new one, with every difference explained.\n\nThe trap is that the other three choices are good go-live practices. Each one looks at the new system: who uses it, how well, and how its screens and reports work. The conversion risk lives in the move, so only a control that compares both sides of the move can catch it.",
-      "followups": [
-        "Is an independent approval of the load also needed?",
-        "What other data move in a typical conversion?",
-        "Would comparing receivables balances before and after be enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

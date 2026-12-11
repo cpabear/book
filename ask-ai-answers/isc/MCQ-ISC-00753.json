@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00753.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fill in a template, and a good test description falls out of it:\n\n**[Procedure] the [evidence] for [all / a sample of N] of the [population].**\n\n\"Inspected the signed report for a sample of 25 of the 365 days.\" Procedure, evidence, scope, count: all there.\n\nThen check the wrong choices against the template. One has no procedure and states a conclusion. One has the wrong procedure. One has the right procedure and no scope or count.\n\nThe trap is \"noted that each was reviewed.\" It sounds factual and close to right, but it never says how many reports were inspected, and readers can't tell a full test from a handful.",
-      "followups": [
-        "Is \"No exceptions noted\" ever placed in the test column?",
-        "How should reperformance be described in a test entry?",
-        "What if the auditor tested all 365 days?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

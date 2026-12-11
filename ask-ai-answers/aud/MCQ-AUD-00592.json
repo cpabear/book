@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00592.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "On the team, off the page. A component auditor is part of the engagement team, so, like any team member, it never appears in the report.\n\nOnly an auditor off the team, a referred-to auditor with its own audit report on the component, can appear on the page, and then only when the group auditor chooses to make reference.\n\nThe trap is that the Canadian firm is a separate firm in another country, so it feels like \"another auditor\" the report should mention. Under SAS 149, what matters is the role, not the letterhead: evaluation, instructions, and review mean it is on the team.",
-      "followups": [
-        "What used to be called \"assuming responsibility\"?",
-        "Could a firm with its own audit report be a referred-to auditor?",
-        "What does the group engagement partner review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

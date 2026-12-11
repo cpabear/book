@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00191.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No shared field, no shortcut. Two tables can be joined only on a field they both hold, so trace the keys like stepping stones:\n\nCustomers (CustomerID) to Invoices (CustomerID, InvoiceID) to InvoiceLines (InvoiceID, ProductID) to Products (ProductID).\n\nEach table in the middle holds two keys, one pointing each way. Invoices alone has a customer but no product; InvoiceLines alone has a product but no customer.\n\nThe trap is stopping one stone short. Each half-chain choice names a table that really does hold one of the keys, so it sounds complete.",
-      "followups": [
-        "Which table resolves the many-to-many relationship?",
-        "Would an inner join drop customers with no invoices?",
-        "What does each row of InvoiceLines represent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

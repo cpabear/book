@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00821.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A defined benefit plan's extra notes follow its promise from start to finish:\n\n1. **How big is it?** Accumulated plan benefits and the actuarial assumptions behind them.\n2. **How is it paid for?** The funding policy.\n3. **What if the money runs short?** The priority order of claims on termination, and what the PBGC guarantees.\n\nIf a disclosure answers one of those three questions, it belongs to a defined benefit plan.\n\nTwo traps sit beside the answer. The 5% investment disclosure is one that older materials still list, but ASU 2015-12 removed it. And forfeitures sound like a general pension idea, but they come from individual accounts, so they belong to defined contribution plans.",
-      "followups": [
-        "What disclosures do all employee benefit plans make?",
-        "Which net appreciation disclosure is no longer required?",
-        "Does a defined contribution plan disclose a funding policy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

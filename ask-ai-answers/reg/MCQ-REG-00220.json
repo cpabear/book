@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00220.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Manage it, owe it.** Fiduciary duties go with the management role, not with ownership.\n\n- **Manager-managed LLC:** the managers owe the duties; members who are not managers do not.\n- **Member-managed LLC:** every member manages, so every member owes them.\n\nHal manages Salmon and diverted its contract: a breach. Ivy only owns part of it: free to compete.\n\nThe trap is assuming every LLC member is a fiduciary, the way every general partner is. That is true only when the members run the business.",
-      "followups": [
-        "Do directors and officers owe these duties too?",
-        "Can the operating agreement change these default rules?",
-        "What counts as taking an entity's business opportunity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

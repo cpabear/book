@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00491.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Test the action, not the autograph.\n\nA review control has two parts: someone looks, then someone acts. Initials prove the looking. Only the follow-up, here a hold on each customer over its limit, proves the acting, and the acting is what protects the receivables.\n\nSo whenever a question offers \"inspect for the reviewer's sign-off,\" look for a choice that traces items the reviewer should have acted on to evidence that they did. The trap is that inspection sounds strong, and it usually is. Here it inspects the wrong evidence.",
-      "followups": [
-        "Does the same idea apply to a controller's variance review?",
-        "Why can't year-end confirmations test this control?",
-        "What should the auditor do if holds were missing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

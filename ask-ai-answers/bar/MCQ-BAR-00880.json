@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00880.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order:\n\n1. **What is the money for?** Paying debt: debt service fund. Building or buying capital assets: capital projects fund. Any other restricted or committed purpose, such as maintaining streets: special revenue fund.\n2. **Who tied its hands?** Someone outside the city (a state law, a grantor, a creditor): restricted. The city council by ordinance: committed.\n\nA short way to hold the second rule: **\"Outsiders restrict; the council commits.\"**\n\nThe trap here is \"Special revenue fund; committed.\" The fund is right, and a law sounds like formal action, but it is another government's formal action, not the city's own. That makes the constraint external, so the balance is restricted.",
-      "followups": [
-        "What if the city council had passed the dedication?",
-        "Does maintenance ever belong in a capital projects fund?",
-        "Which fund type holds a library endowment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

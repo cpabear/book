@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00420.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every audit looks; some audits test. Design and implementation is the floor for every engagement. Operating effectiveness needs a trigger: reliance, substantive procedures that are not enough, or an integrated audit.\n\n| | Polar (integrated) | Panda (fully substantive) |\n|---|---|---|\n| Design and implementation | Yes | Yes |\n| Operating effectiveness | Yes, key controls | No trigger applies |\n\nTwo traps: forgetting that the integrated audit requires tests of operation, and reading the pair in the wrong order. \"Respectively\" puts Polar first and Panda second.",
-      "followups": [
-        "Would paperless sales at Panda change the answer?",
-        "Does Panda's auditor still do a walkthrough?",
-        "Why can't Polar's auditor skip testing controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

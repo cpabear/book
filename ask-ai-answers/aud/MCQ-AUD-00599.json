@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00599.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who wrote the to-do list.\n\n- **Honeycomb wrote it:** direct, supervise, and review. Direct assistance, the firm's IT auditors, component auditors.\n- **Someone else wrote it, for their own purposes:** evaluate before using. Internal audit's own tests, a management's specialist's work.\n- **Another auditor wrote it, for its own audit:** rely on its report. A referred-to auditor.\n\nThe trap is the first choice. Sloth's internal audit staff appear in two choices, but only the work Honeycomb assigned is supervised like staff work. The function's own program is evaluated, not directed.",
-      "followups": [
-        "Do component auditors count as part of Honeycomb's team?",
-        "Can internal audit's own work be reperformed?",
-        "Is a referred-to auditor's work ever reviewed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

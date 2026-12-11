@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00131.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **every column, every share.**\n\n| A statement of retained earnings shows | The required disclosure shows |\n|---|---|\n| One component: retained earnings | Each component of equity: stock, APIC, retained earnings, AOCI, treasury stock (and NCI) |\n| Dollars only | Dollars and the number of shares outstanding |\n\nThe traps run both ways. One says the retained earnings statement is enough; it covers one column out of many. The other says a separate statement is required; the rule requires the disclosure, and it may sit in the notes. AOCI cannot be skipped either: the statement of comprehensive income gives the year's OCI, not the rollforward of the AOCI balance.",
-      "followups": [
-        "What does an AOCI rollforward show?",
-        "Why does buying treasury stock change shares outstanding?",
-        "How does the equity statement tie to the balance sheet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00456.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Access, not allegiance. A person's label depends on whether the organization gave him access, not on whose side he is on.\n\n- The technician's allegiance is now with the gang, but his access came from Bear: **internal**.\n- The gang's allegiance is to itself, and it has no access from Bear: **external**.\n\nRead the \"respectively\" carefully: gang first, technician second. The trap answer \"internal; external\" has the right two labels in the wrong order.",
-      "followups": [
-        "How do I classify an attacker using a stolen password?",
-        "Why can't background checks stop recruited insiders?",
-        "Which groups typically recruit insiders?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

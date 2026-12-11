@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00605.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A report proves the lesson was learned. A dated change proves it was applied.\n\nWhen a requirement has two parts, ask which record proves each:\n\n- Review held on time? The dated lessons-learned report.\n- Changes made? Dated changes to the plan and the SIEM rules.\n\nThe question asks about the second part, \"acted on,\" so the answer is the change records. The trap is the March 28 report: it is real, on time, and specific, which makes it look like the best evidence. But a list of changes to make is a promise, and the CPA is testing whether it was kept.",
-      "followups": [
-        "What if the plan's revision history showed no changes?",
-        "What does a lessons-learned review usually produce?",
-        "Would interviewing the team add anything here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

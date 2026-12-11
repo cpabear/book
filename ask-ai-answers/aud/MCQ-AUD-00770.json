@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00770.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of the retrospective review as a rearview mirror, not a courtroom. The auditor glances back at last year's estimates to steer the current audit, not to put last year's numbers on trial.\n\nWhat the mirror shows is how reliable management's process is and whether its misses lean one way, which feeds the risk assessment for this year's estimates. What it does not do is restate last year, set this year's amount, or reopen last year's opinion.\n\nThe trap is the $60,000 shortfall. A number that turned out wrong invites a fix, and three of the choices are fixes. But an estimate that was reasonable with the information available at the time is not an error, so nothing needs fixing. The shortfall is evidence about the process, nothing more.",
-      "followups": [
-        "Who is responsible for making Bear's warranty estimate?",
-        "Is one short year enough to suggest bias?",
-        "How does the auditor test Bear's current warranty reserve?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

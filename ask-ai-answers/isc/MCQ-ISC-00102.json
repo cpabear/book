@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00102.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An approval is a permission slip, not a receipt. A permission slip signed after the field trip is over permits nothing.\n\nWhen testing authorization, check two things on every ticket: **who** signed, and **when**. The \"when\" is easy to skip because the signature is right there on every ticket, and that is the trap in this question. All 25 tickets look approved until the approval dates are set beside the deployment dates.\n\nThe second trap is the emergency choice. After-the-fact approval belongs only to changes that went through the emergency process, and none of these 6 did.",
-      "followups": [
-        "What would an emergency change's ticket need to show?",
-        "Does testing have to come before approval?",
-        "Can a later approval ever fix an authorization exception?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

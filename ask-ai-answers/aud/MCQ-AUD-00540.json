@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00540.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the process as a recipe:\n\n1. **Plan the meal** (plan the ADA)\n2. **Buy and prep the ingredients** (access and prepare the data)\n3. **Check they are fresh** (consider relevance and reliability)\n4. **Cook** (perform the ADA)\n5. **Taste and decide** (evaluate the results and conclude)\n\nNobody cooks with ingredients they have not checked, however carefully they were chopped.\n\nThe trap is the word \"prepared.\" Once the tables are extracted and transformed, they look ready to use, so running the query feels like the natural next move. But preparing the data is not the same as validating it, and step 3 sits between them for that reason.",
-      "followups": [
-        "Which step decides what counts as a notable item?",
-        "What could make extracted data unreliable?",
-        "How do control totals help check the extraction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

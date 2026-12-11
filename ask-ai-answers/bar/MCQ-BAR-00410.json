@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00410.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A line of credit is a **promise the bank can break**; a revolving credit agreement is a **promise the borrower pays for**. The commitment and the fee travel together: no binding commitment, usually no fee; a binding commitment, a fee on whatever is not borrowed.\n\nKey words in a question point the way. \"Assurance,\" \"even if credit markets tighten,\" and \"over the next three years\" all call for a revolving credit agreement, since an informal line covers the coming year and the bank may decline to lend.\n\nThe trap is splitting the pair: the right arrangement with no fee. No bank stands ready to lend $5,000,000 for three years for free.",
-      "followups": [
-        "Does the commitment fee apply to the amount borrowed?",
-        "What happens to an informal line when credit tightens?",
-        "Which arrangement suits purely seasonal borrowing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

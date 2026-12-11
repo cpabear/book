@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00346.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count it out, count it in.** It works like handing over a cash drawer at a shift change: both people count the cash and agree the total before one walks away. In a conversion, the drawer is the register, and the count is the number of assets and their total cost.\n\nAsk of each choice: **does it compare the new system with the old?**\n\n- Backup: no, it keeps a copy.\n- Vendor certification: no, it vouches for the tool.\n- Training: no, it prepares the people.\n- Agreeing counts and totals: yes.\n\nThe trap is that every choice is good practice for a system change. Only one checks the data that actually moved.",
-      "followups": [
-        "What kinds of errors can a conversion introduce?",
-        "What balances and master data are usually converted?",
-        "Why is a vendor certification not enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

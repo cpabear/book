@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00541.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat a certificate like an ID badge that a security office issued after checking who you are. If a thief takes the badge and can pass for you with it, printing yourself a new badge does not stop the thief. The office has to cancel the old badge and post it at every door. In PKI, the office is the certificate authority and the posted list is the certificate revocation list.\n\n- **New key pair:** protects Bear's future traffic.\n- **Revocation:** stops the old certificate from vouching for the thief.\n\nBear needs both. The trap is thinking the new keys finish the job, or that the old certificate will take care of itself. It will, in 14 months, which is far too long.",
-      "followups": [
-        "Does revocation matter if the certificate expires soon anyway?",
-        "Who revokes a certificate, Bear or the CA?",
-        "What did the attacker need besides the certificate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

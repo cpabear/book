@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00198.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each matter: did Polar decide it, or is it happening to Polar?\n\n- **Happening to Polar:** external. Proposed environmental rules, commodity prices, interest rates, a supply chain disruption.\n- **Decided by Polar:** internal. Its financing plans, its board, its strategy, its own use of AI.\n\nThe trap is the AI model. \"Technology\" appears on the blueprint's list of external factors, so anything involving AI can look external. But the list means technological change in the wider world. When Polar chooses to run its reserve estimates through an AI model, that is Polar's own use of technology, an internal factor.",
-      "followups": [
-        "Is a new tariff on imported equipment external?",
-        "Where do related party relationships fit?",
-        "Is choosing accounting policies an internal factor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

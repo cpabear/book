@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00225.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each fact in the stem to the one CVP assumption it touches:\n\n| If the stem says | It tests |\n|---|---|\n| Must cut the price to sell more | Price is the same at every volume |\n| Needs a second shift or more equipment | Fixed costs stay fixed in the relevant range |\n| Customers shift toward the cheaper model | Sales mix is constant |\n| Builds up or draws down inventory | Production equals sales |\n\nSun Bear's report is about price, so it is the first row.\n\nThe trap here is the capacity fact. \"Up to 12,000 units\" invites the fixed cost answer, but it is there to rule that answer out: the plant handles every volume in question without a step in fixed costs.",
-      "followups": [
-        "What fact pattern breaks the volume-only driver assumption?",
-        "Does the 7,500-unit breakeven still hold?",
-        "Why recompute rather than adjust the old answer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

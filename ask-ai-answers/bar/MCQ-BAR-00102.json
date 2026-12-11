@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00102.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"hours apply, dollars spend.\"**\n\n- Hours drive applied overhead. Every hour worked applies the rate, so **more hours means more applied**, and fewer hours means less.\n- Dollars are actual overhead. **More spending means more actual**, and less spending means less.\n\nThen compare the two: applied above actual is overapplied; actual above applied is underapplied. More hours with spending on budget tips the balance to overapplied.\n\nThe trap is to read \"above the estimate\" as overapplied whatever is above it. Overhead spent above the estimate does the opposite: it makes the balance underapplied, because the extra spending is actual overhead that no extra hours applied.",
-      "followups": [
-        "Which balance does a slow production year usually produce?",
-        "Is underapplied overhead a debit or a credit balance?",
-        "What happens to income when overapplied overhead is closed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

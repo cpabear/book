@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00721.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a limited partner holding three keys, each a fact that can be counted:\n\n- **Hours:** more than 500 this year.\n- **History:** material participation in any 5 of the last 10 years.\n- **Service history:** in a personal service activity, any 3 prior years.\n\nThe softer tests, the ones that compare effort or weigh circumstances (more than 100 hours and as much as anyone, substantially all the work, regular and continuous involvement), are keys a limited partner never gets.\n\nThe trap is comparative effort. 150 hours that beat everyone else, or 90 hours that were substantially all the work, sound like real involvement and could qualify a general partner. For a limited partner with no history in a business that is not a personal service activity, only the hours count, and only above 500.",
-      "followups": [
-        "Does the 5-of-10-years test count years as a general partner?",
-        "What if the top partner had worked 480 hours?",
-        "Can a passive loss ever offset wages?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

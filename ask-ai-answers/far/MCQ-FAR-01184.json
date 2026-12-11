@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01184.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions: **Has something already happened?** and **Is only the outcome unknown?** A contingency needs a yes to both.\n\n| Item | Already happened? | Outcome uncertain? | Result |\n|---|---|---|---|\n| Disputed sales tax assessment | Yes | Yes | Contingency |\n| Vacation pay earned | Yes | No, the obligation exists | Accrued liability |\n| Residual value | Yes, a known cost | No, only its allocation | Estimate |\n| Next year's fire | No | Yes | Business risk |\n\nA short way to hold it: estimates allocate, accruals owe, risks wait, contingencies depend. Here only the assessment depends on a future event about a condition that already exists.",
-      "followups": [
-        "Is a threatened expropriation a loss contingency?",
-        "Are warranty obligations accrued under the same rules?",
-        "What makes utilities billed after year-end an accrual?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

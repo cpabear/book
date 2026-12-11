@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00968.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pair each \"principal\" list with what it measures:\n\n| List | Category | Why |\n|---|---|---|\n| Principal property taxpayers | Revenue capacity | Taxpayers are a source of revenue |\n| Principal employers | Demographic and economic information | Employers describe the local economy |\n\nBoth lists show the current year beside nine years earlier, which is why they are easy to mix up. The memory hook: taxpayers pay the government, so they measure its revenue; employers pay residents, so they describe the economy.",
-      "followups": [
-        "What else goes in demographic and economic information?",
-        "Which category shows capital asset statistics?",
-        "Which statistical schedules relate to debt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

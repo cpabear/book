@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00589.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three tiers, three verbs: record, report, reach out.\n\n- **Every breach:** record it.\n- **Likely risk:** also report it to the authority within 72 hours.\n- **High risk:** also reach out to the individuals.\n\nEach tier adds a duty to the ones before it, so even the lowest-risk breach keeps the first: the record.\n\nThe trap is \"encrypted data falls outside the GDPR.\" Encryption can lower the risk enough to drop the notices, but the data is still personal data and losing it is still a breach. The other trap runs the opposite way: assuming every breach goes to the authority.",
-      "followups": [
-        "Which breach would need all three duties?",
-        "Does a key stored with the data change the tier?",
-        "How do state laws treat lost encrypted data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

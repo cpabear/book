@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00615.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Prove the list before sampling from it. Footing the listing and agreeing it to the general ledger is the proof that the listing adds up to the account it claims to be.\n\n| Step | Required? | What it does |\n|---|---|---|\n| Foot and agree to the ledger | Yes, for information the entity produced | Shows nothing is missing |\n| Stratify | No | Makes a sample from a proven list more efficient |\n\nThe trap is the written representation. It mentions completeness by name, so it looks like the answer. But a representation is management's own assertion, and the auditor needs evidence of its own.",
-      "followups": [
-        "Why is stratifying optional rather than required?",
-        "What counts as information the entity produced?",
-        "Does footing also show each balance is accurate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

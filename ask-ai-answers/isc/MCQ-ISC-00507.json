@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00507.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a course at school:\n\n- The syllabus is the policy and schedule: how the course is meant to run.\n- The textbook is the training materials: what students are taught.\n- The attendance sheet is the completion records: who showed up.\n- Exam scores, term after term, are the simulation results: what students can actually do.\n\nOnly the scores, and their direction over time, tell you whether students are learning. Management asked whether employees are changing how they respond, so the CPA needs the scores and their trend.\n\nThe trap is completion records. Full attendance feels like proof the program works, but people can finish every module and still click.",
-      "followups": [
-        "Is one quarter's low click rate enough evidence?",
-        "What should the CPA do about repeat clickers?",
-        "Can simulation results be misleading if they test old tactics?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01013.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask the ICFR question, \"Do the controls work?\", and allow only three answers:\n\n- **Yes:** unqualified.\n- **No:** adverse, because a material weakness exists.\n- **Can't tell:** disclaimer, or withdrawal, because the scope was restricted.\n\nKodiak is \"can't tell.\" No one found a broken control; the auditor simply was not allowed to look at 40% of the company.\n\nThe trap is financial statement habit. There, a scope limitation often leads to a qualified opinion, so \"excepts the subsidiary\" feels familiar. ICFR has no qualified opinion at all.",
-      "followups": [
-        "What makes a scope limitation different from a material weakness?",
-        "Can management's report say ICFR is effective, except for something?",
-        "Can a financial statement opinion be qualified for a scope limitation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

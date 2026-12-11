@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00943.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Owned or used: never on one line.**\n\n| What the county has | Where it goes in the capital asset note |\n|---|---|\n| Buildings it owns | Buildings class, with accumulated depreciation |\n| A right to use a building (lease) | Lease assets, buildings class, with accumulated amortization |\n\nA hook: depreciation for what is owned, amortization for what is leased. The two kinds of assets carry different words because they sit on different lines.\n\nThe trap is the shared subject. Both are office buildings, so combining them looks natural. GASB 104 asks what the county holds, ownership or a right to use, not what kind of building it is.",
-      "followups": [
-        "Does the lease asset also go in the liabilities note?",
-        "What does GASB 104 say about assets held for sale?",
-        "Are subscription assets combined with lease assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

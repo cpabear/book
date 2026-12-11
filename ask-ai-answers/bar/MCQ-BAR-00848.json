@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00848.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whose money it is. If the government can use it for its own programs, it is in. If the government only holds it for someone else, it is out.\n\n- Fleet vehicles and garage: the city's own, used by its own departments. In.\n- Pension plan assets: the members'. Out.\n- Custodial fund taxes: the school districts'. Out.\n- Investment pool's external share: the school districts'. Out.\n\nThe trap is in the names. \"Internal service\" sounds like something to eliminate, and \"component unit\" sounds like something to include. Here it is the other way round: the internal service fund is folded into an activity column, and the fiduciary component unit is left out with the other fiduciary activities.",
-      "followups": [
-        "Where is a fiduciary component unit reported?",
-        "What does a custodial fund hold?",
-        "Is a permanent fund part of governmental activities?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

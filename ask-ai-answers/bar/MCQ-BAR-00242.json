@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00242.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An expected value is an average, not an outcome. A coin flip that pays $100 on heads and nothing on tails has an expected value of $50, yet no single flip ever pays $50.\n\nSo read every expected NPV in two parts:\n\n| Part | What it says here |\n|---|---|\n| The average | $40,000: the product line creates value on average |\n| The spread | A 30% chance of about -$120,000 |\n\nThe traps sit on either side of the answer. One reads the average as a promise (\"it will create $40,000\"); the other lets the bad case decide alone (\"reject it\"). The right conclusion states both halves and leaves the judgment to management.",
-      "followups": [
-        "What tool measures the spread in one number?",
-        "Why isn't the base case the best estimate?",
-        "How should the recommendation describe the downside?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

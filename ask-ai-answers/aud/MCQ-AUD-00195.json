@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00195.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line up the three dates in the stem and cross out two:\n\n- December 31, Year 1, the year-end: not a starting date.\n- February 20, Year 2, the report date: not a starting date.\n- **February 27, Year 2, the release date: the starting date** for both the assembly and retention clocks.\n\nThen pick the period by the client: an issuer's auditor keeps the file 7 years, a nonissuer's at least 5. Add 7 to Year 2.\n\nThe trap is the report date. It is printed on the report and feels like the official date, so counting from it is natural. But the clocks wait until the auditor actually lets the client use the report.",
-      "followups": [
-        "What happens on the documentation completion date?",
-        "Which documents belong in the permanent file?",
-        "Does the 5-year AICPA period also start at release?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

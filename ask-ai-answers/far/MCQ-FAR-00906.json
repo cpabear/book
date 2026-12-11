@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00906.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One question decides it: is the general ledger wrong at the balance sheet date? If yes, the ledger gets an entry. If no, fix the other record or wait for it to clear.\n\n| Item | Whose record is behind or wrong | Ledger entry? |\n|---|---|---|\n| Deposit in transit | The bank's | No |\n| Duplicate in the subledger | The subledger's | No |\n| Customer's missing credit memo | The customer's | No |\n| December sale recorded in January | Polar's ledger | Yes |\n\nThe trap is that \"timing difference\" sounds like \"no entry.\" That holds only when the ledger's cutoff is right. A deposit in transit is the bank catching up; a sale recorded in the next period is the books catching up, and the books must be fixed.",
-      "followups": [
-        "Is an outstanding check ever a ledger error?",
-        "What if the bank, not Polar, made the error?",
-        "Why do book-side bank items need entries?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

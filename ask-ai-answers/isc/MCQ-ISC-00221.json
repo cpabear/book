@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00221.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A switch can light only the bulbs that are wired in.\n\nEnforcement is the switch, and the schema is the wiring. Polar's schema wires in one rule that matters here, the foreign key from PurchaseOrders to Vendors, so flipping the switch lights that rule alone, and the order to vendor 260 is refused.\n\nThe other three problems have no wiring: no primary key on PurchaseOrders, no `CHECK` on Quantity, no `UNIQUE` on TaxID. The trap is assuming that turning enforcement on turns all the rules on. It turns on the declared ones.",
-      "followups": [
-        "Which of Polar's problems need a new constraint?",
-        "Does turning enforcement on recheck rows already saved?",
-        "Why does PO 7004 fit the profile of a fictitious vendor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

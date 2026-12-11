@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01178.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory aid: **ask what the leave pays for, the past or the future.**\n\n| Sabbatical | Pays for | Recognize the cost |\n|---|---|---|\n| Free time, no duties | Past service | Accrue over the service years |\n| Research or service for the employer | Future work | As the work is done during the leave |\n\nKodiak's scientists spend the leave doing research for Kodiak, so the pay is for future work, like ordinary wages: expense it over the six months of leave. If the leave were free time with no duties, it would be a reward for the seven years, accrued a little each year.",
-      "followups": [
-        "What if Kodiak's scientists had no duties during the leave?",
-        "What liability does Kodiak report before the leave starts?",
-        "How is ordinary vacation pay different from a sabbatical?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

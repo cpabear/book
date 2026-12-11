@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00702.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a bakery:\n\n- **Infrastructure:** the building and the ovens.\n- **Software:** the recipe program that runs the ovens.\n- **People:** the bakers.\n- **Procedures:** the steps for mixing, baking, and boxing.\n- **Data:** the ingredients that go in and the bread that comes out.\n\nThe bread is what the bakery produces, and the registers are what Bear Co.'s system produces. Output is data, just as input is.\n\nThe trap is that the registers are produced by software and posted by a procedure, so they seem to belong to whichever one made or moved them. But a component is classified by what it is, not by what created it.",
-      "followups": [
-        "Are the payroll registers inside the system's boundaries?",
-        "Is the client portal software or infrastructure?",
-        "What components does a SOC 1® description present?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00470.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Judge an entry by how it was made, not by its tag.\"\n\nA filter sees only labels. The system calls the spreadsheet uploads \"Interface,\" but a person made them by hand, so for journal entry testing they are manual. The auditor's job is to read the filter and ask, \"What would this criterion fail to catch?\"\n\nThe trap is the vouching choice. Testing what the report contains feels like thorough work, but a missing entry is never in the sample. Only the criteria can reveal what the report never pulled.",
-      "followups": [
-        "How does this connect to management override?",
-        "Is the $25,000 threshold itself a risk?",
-        "Does this apply to queries the audit team writes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

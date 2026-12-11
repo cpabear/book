@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00255.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One table holds the rule for tests of details on a significant risk:\n\n| Does the auditor rely on controls? | Nonissuer (AICPA) | Issuer (PCAOB) |\n|---|---|---|\n| No, substantive procedures only | Required | Required |\n| Yes | Not specifically required | Still required |\n\nA short hook: for an issuer, the details are never optional.\n\nThe trap is \"Tests of details only if the auditor had chosen not to test controls.\" It is a real rule, just the wrong one here: it is the AICPA rule for nonissuers. \"Issuer\" in the stem switches to the PCAOB rule, under which effective controls never excuse tests of details for a significant risk.",
-      "followups": [
-        "Would substantive analytics alone ever do for a nonissuer?",
-        "Is the fraud risk in revenue always significant?",
-        "What does vouching late sales to shipping records test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

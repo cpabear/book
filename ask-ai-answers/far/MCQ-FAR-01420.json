@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01420.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three reports by their clocks:\n\n| Form | Clock | Covers |\n|---|---|---|\n| 10-K | 60 to 90 days after year-end | The full year |\n| 10-Q | 40 or 45 days after quarter-end | Each of the first three quarters |\n| 8-K | 4 business days after the event | Material events in between |\n\nThe 8-K is the only one started by an event rather than by the calendar. When a question describes something that just happened, such as a non-reliance conclusion, an auditor change, or a significant acquisition, ask whether it is a listed 8-K event. If it is, the answer is a Form 8-K within four business days, as for Polar's audit committee conclusion.",
-      "followups": [
-        "Does a material cybersecurity incident follow the same four-day rule?",
-        "What are the 10-K deadlines for each filer category?",
-        "Is a change in the company's auditor an 8-K event?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

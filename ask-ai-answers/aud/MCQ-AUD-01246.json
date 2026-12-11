@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01246.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One program, one yardstick, one opinion.**\n\n- **One yardstick:** each major program's own materiality. $45,000 is judged against the $600,000 food program, not against all federal awards or the financial statements.\n- **One opinion:** each major program gets its own, so the food program's problem stays with the food program.\n\nThen grade the problem the usual way: material but not pervasive, so qualified.\n\nThe trap is the big denominator. Next to total federal awards or the financial statements, $45,000 looks small, and an auditor thinking at the entity level would call it immaterial. In a compliance audit, materiality is never set at the entity level.",
-      "followups": [
-        "Would a disclaimer on the food program affect housing?",
-        "Does the GAGAS compliance report give an opinion?",
-        "How did the chapter's Grizzly Foundation example come out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

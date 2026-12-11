@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00065.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the sets of parity as spare lives, like in a game. RAID 0 starts with none, so its first failed disk ends the game. RAID 5 starts with one spare, RAID 6 with two. Each failed disk spends a spare, and a rebuild earns it back.\n\nGrizzly's RAID 5 spent its only spare on Monday. It keeps playing, because one lost life is what RAID 5 is built to survive, but it has none left until Thursday's rebuild. One more failed disk before then, and the game is over, data and all.\n\nThe trap is \"it stops.\" A failed disk does not stop a RAID 5 array; that is the point of RAID. The danger is not downtime but exposure: the array runs without a safety margin.",
-      "followups": [
-        "How can Grizzly shorten the time without protection?",
-        "How much more space does RAID 6 cost than RAID 5?",
-        "Why is RAID called a form of mirroring?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00541.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where the query starts:\n\n- **Start in the books, look outside:** are recorded sales real? Occurrence.\n- **Start outside, look in the books:** is every real sale recorded? Completeness.\n\nA short way to hold it: **books first, then occurrence; goods first, then completeness.**\n\nThe trap is cutoff. The stem mentions dates on both sides of year-end, so cutoff feels close. But cutoff needs two matched records and a comparison of their dates. An invoice that matches nothing, even two months later, is a question of whether the sale happened at all.",
-      "followups": [
-        "Which direction did the Grizzly shipping query test?",
-        "How does cutoff differ from occurrence for revenue?",
-        "Does an unmatched invoice prove the sale is fictitious?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00143.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Key it once.** Every time the same data is typed twice, the second typing is a chance to get it wrong, and 3% of Panda's orders show that chance being taken.\n\nSort the fixes by what they do to the double entry:\n\n- **Remove it:** integrate the systems so the CRM passes each order to the ERP.\n- **Watch it:** a supervisor's weekly sample.\n- **Repeat it:** a second clerk, or a monthly spreadsheet.\n\nOnly removing it fixes the cause. The trap is the supervisor's review, which sounds like a control but treats the symptom.",
-      "followups": [
-        "Which integration method carries the most risk of error?",
-        "What other redundant steps might a flowchart reveal?",
-        "How would Panda confirm the integration passes every order?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

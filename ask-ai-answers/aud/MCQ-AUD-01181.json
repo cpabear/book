@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01181.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The letter and the report are twins: born the same day.\n\n| Document | Dated |\n|---|---|\n| Review report | No earlier than the date the accountant has sufficient review evidence |\n| Representation letter | As of the date of the review report |\n\nSo find the report date first, then copy it onto the letter. Here sufficient evidence arrived on March 12, so both carry March 12.\n\nThe trap is March 6. Ending the inquiries and analytical procedures feels like ending the work, but the evidence was not complete until management approved the statements and signed its representations.",
-      "followups": [
-        "Why isn't the report dated when the procedures ended?",
-        "What if the bank received the report in April?",
-        "Must management approve the statements before the report date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

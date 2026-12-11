@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00611.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions name any sampling risk:\n\n1. **What kind of test?** A test of controls uses reliance words (over- or underreliance); a test of details uses acceptance words (incorrect acceptance or rejection).\n2. **Did the sample flatter or slander the population?** Flattery puts the opinion at risk (effectiveness). Slander only costs time (efficiency).\n\nKodiak's test was a test of controls, and the sample flattered the control: overreliance, effectiveness.\n\nThe trap is the choice that names the risk right and the consequence wrong. Relying on a bad control does not just waste time; it cuts the substantive work that would have caught the misstatement.",
-      "followups": [
-        "Which risks does sample size planning focus on?",
-        "What if the sample had made the control look worse?",
-        "How do these risks relate to the confidence level?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

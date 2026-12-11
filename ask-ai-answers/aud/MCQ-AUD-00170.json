@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00170.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions decide the conclusion, in order:\n\n1. **Is a severe deficiency still open at the evaluation date?** No: the system provides reasonable assurance.\n2. **Is it pervasive?** No: \"except for.\" Yes: no reasonable assurance.\n\nIt works like a qualified and an adverse opinion: severe but contained earns an \"except for,\" and severe and widespread means the system does not provide reasonable assurance.\n\nThe trap is \"no conclusion is possible until the deficiency has been remediated.\" This scheme has no disclaimer. The evaluation is as of a point in time, and an open deficiency shapes the conclusion rather than postponing it.",
-      "followups": [
-        "What counts as remediated for the first conclusion?",
-        "Is the managing partner always the one who evaluates?",
-        "How does monitoring feed the annual evaluation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

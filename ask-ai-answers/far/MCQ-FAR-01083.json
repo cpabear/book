@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01083.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **doubt raised means disclose; doubt unresolved means say the words.**\n\n| Step | Grizzly |\n|---|---|\n| Do conditions raise substantial doubt? | Yes, the loan due July 31, Year 3 |\n| Do approved plans alleviate it? | Yes, a binding, funded refinancing |\n| Disclosure | Conditions, evaluation, plans; no doubt statement |\n\nThe words \"substantial doubt about the entity's ability to continue as a going concern\" appear only when the plans fall short. Once the doubt is raised, though, some disclosure always follows, so \"nothing\" is never the answer.",
-      "followups": [
-        "What makes a plan probable of being implemented?",
-        "What if the refinancing were only under negotiation?",
-        "How long is the going concern look-ahead period?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

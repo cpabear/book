@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00248.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "You cannot see a missing row by looking at the rows you have. Look outside the result, not inside it:\n\n| Check | Looks at | Can it find a dropped row? |\n|---|---|---|\n| Scan the result, check its names, or rerun it | The rows the join returned | No |\n| Reconcile the count and total to Invoices | The result against its source | Yes |\n\nThe trap is the phrase \"runs without an error.\" An inner join that drops invoice 5007 runs cleanly every time. A NULL customer name is what a left join would show; an inner join just leaves the row out. Seven rows and $127,500 against eight rows and $131,500 is the clue.",
-      "followups": [
-        "What would a left join show for invoice 5007?",
-        "Is a record count alone ever enough?",
-        "Which other queries in the chapter need reconciling?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

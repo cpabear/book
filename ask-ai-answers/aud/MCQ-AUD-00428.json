@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00428.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the label as two answers to two questions.\n\n- **SOC 1, 2, or 3: what is it about?** SOC 1 is the one for financial reporting; think \"1 is for the ledger.\" SOC 2 and SOC 3 are about the Trust Services Criteria.\n- **Type 1 or 2: how much was tested?** Type 2 answers two questions: were the controls designed well, and did they work throughout a period? Type 1 answers only the first, as of a date.\n\nReliance needs both answers right: SOC 1 for the subject, Type 2 for the tests.\n\nThe trap is the SOC 2 Type 2 report for the full year. It has the right type and a longer period than the SOC 1 report, but the wrong subject. A full year of tests on the wrong controls is worth less than nine months of tests on the right ones.",
-      "followups": [
-        "Does the gap after September 30 weaken the Type 2 report?",
-        "What if the SOC 1 Type 2 report showed deviations?",
-        "Who may use a SOC 1 report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

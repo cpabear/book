@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00607.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the closings. A counterbalancing error needs two year-ends to wash out:\n\n| Discovered | Retained earnings | Entry |\n|---|---|---|\n| In the second year, before closing | Still wrong | Prior period adjustment |\n| After the second year is closed | Already right | None |\n\nBear's error started at the end of Year 1 and was found after Year 2 closed, so the books fixed themselves.\n\nThe trap is to confuse the ledger with the statements. \"No entry\" is about the books. The comparative Year 2 statements are still restated, because Year 2 as reported carried $8,000 too much interest expense.",
-      "followups": [
-        "What would the prior period adjustment have looked like?",
-        "How do Bear's restated Year 2 figures differ?",
-        "Would Bear restate anything if Year 2 weren't presented?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

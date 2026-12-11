@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00801.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The name says it: SOC 2+ is SOC 2® plus, not SOC 2® instead. The Trust Services Criteria stay in full, and the extra framework is added on top, through the description, the assertion, the tests, and the opinion.\n\n| Customers want assurance about | Report |\n|---|---|\n| Controls over their financial reporting | SOC 1® |\n| Security against the Trust Services Criteria, plus another framework | SOC 2+ |\n\nThe trap is the SOC 1® report Panda already has. A familiar report invites the idea of stretching it, but a SOC 1® report's purpose is financial reporting, and these customers are asking about security.",
-      "followups": [
-        "What does management's assertion cover in a SOC 2+ report?",
-        "Does the opinion cover the matrix directly?",
-        "Why not just issue two separate reports?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

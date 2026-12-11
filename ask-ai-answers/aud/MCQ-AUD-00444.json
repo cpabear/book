@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00444.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order.\n\n1. **Did the auditor obtain sufficient appropriate evidence?** If yes, there is no scope limitation, however it got there. If no, the opinion is qualified or disclaimed.\n2. **Were misstatements found?** If none, the opinion is unmodified.\n\nFor Ursa, the evidence came from its own invoices and schedules, and there were no misstatements. So the opinion is unmodified, and a clean report says nothing about the service organization.\n\nThe trap is reading \"no SOC 1 report\" as \"no evidence.\" A SOC report is one route to evidence, not the only one. The disclaimer and qualified choices treat the missing report as a scope limitation, and the other-matter choice treats it as news. It is neither.",
-      "followups": [
-        "What are the other routes to evidence without a SOC report?",
-        "When would the missing report become a scope limitation?",
-        "Does an unmodified opinion ever mention a service auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

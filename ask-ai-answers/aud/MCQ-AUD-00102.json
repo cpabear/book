@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00102.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When the client edits the predecessor's answers, the edit is the answer.\n\nKeep two limits apart:\n\n| Who limits the response | Why | Successor's response |\n|---|---|---|\n| Management | Withholds permission, or restricts topics | Ask why, and weigh it heavily |\n| The predecessor | Unusual circumstances, such as pending litigation | Consider the implications |\n\nEither way, the successor cannot route around the gap: the predecessor needs the client's consent, and a later workpaper review does not stand in for the inquiry.\n\nThe trap is treating the inquiry as a box to tick. A limited conversation is not a completed one, and a limit on the topic of suspected fraud is about the most telling limit a client can set.",
-      "followups": [
-        "Can the predecessor ever limit its own response?",
-        "Why does the client's permission come first?",
-        "Is a workpaper review required before acceptance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

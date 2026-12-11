@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00378.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before deciding a ratio's direction, ask where each half of the transaction lands. For Kodiak, whose current ratio is above 1.0 and quick ratio below it:\n\n| Transaction | Working capital | Current ratio | Quick ratio |\n|---|---|---|---|\n| Pay a payable with cash | No effect | Increase | Decrease |\n| Buy inventory on credit | No effect | Decrease | Decrease |\n| Buy inventory with cash | No effect | No effect | Decrease |\n\nInventory never enters the quick ratio, so an inventory purchase can only hurt it, either by draining cash from the numerator or by adding a payable to the denominator.\n\nThe trap is applying \"equal additions pull a ratio below 1.0 up\" to the quick ratio. That works only when both halves land in the ratio, and inventory does not.",
-      "followups": [
-        "What transaction would raise Kodiak's quick ratio?",
-        "Does selling inventory on credit change the quick ratio?",
-        "Why is inventory left out of the quick ratio?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

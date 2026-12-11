@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00564.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Follow the yardstick.** Ask what measures the award's value:\n\n- Equity itself (units held, or a payout based on the price of equity): Topic 718, share-based payment.\n- An operating metric, such as net income, with no way to be settled in equity: ASC 710, profit sharing or a bonus.\n\nThe name never decides. \"Profits interest\" and \"share of distributions\" make the Class B units sound like profit sharing, but the manager holds equity, so they are share-based. \"Phantom units\" sounds like a stock-based award, but these are measured by net income, so they are profit sharing.\n\nThat is the trap: classify by the yardstick, not the label.",
-      "followups": [
-        "What if the phantom units could be settled in equity?",
-        "Are cash-settled awards ever in Topic 718?",
-        "How is a profit-sharing payout accrued?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

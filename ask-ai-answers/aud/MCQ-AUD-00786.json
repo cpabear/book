@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00786.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Integrated audit: same legal procedures, plus a look at the machinery.\"\n\nThe procedures for finding and corroborating legal matters do not change for an issuer. What an integrated audit adds is a test of the process that produces the litigation numbers: how Polar identifies, evaluates, accrues, and discloses its legal matters.\n\nThe trap is the choice about sending the letter. There is a real difference between the standards there, so it sounds like the extra work, but it runs the other way: under AS 2505 the auditor asks management to send the letter, while under AU-C 501 the auditor sends it.",
-      "followups": [
-        "How does a litigation reserve become a critical audit matter?",
-        "Who receives the lawyer's reply under both standards?",
-        "What deficiencies does the auditor evaluate in those controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

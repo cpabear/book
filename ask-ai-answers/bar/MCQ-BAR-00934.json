@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00934.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of an agency fund as a snapshot and a custodial fund as a short film.\n\n| | Agency fund (before GASB 84) | Custodial fund (now) |\n|---|---|---|\n| What it shows | One picture: assets = liabilities | The picture plus the flows: additions, deductions, net position |\n| Statements | No operating statement | Statement of fiduciary net position and statement of changes in fiduciary net position |\n\nNeither choice about the frame is a change: every fiduciary fund, custodial funds included, uses the accrual basis and stays out of the government-wide statements.\n\nThe trap is the choice that describes the old agency fund. \"Only assets and the liabilities that offset them\" is true of what Grizzly used to report, so it sounds familiar, but the question asks what is new. Read \"now\" in each choice and ask whether it describes the custodial fund.",
-      "followups": [
-        "What makes an amount held a liability under GASB 84?",
-        "What appears as additions in a custodial fund?",
-        "Where are fiduciary component units reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

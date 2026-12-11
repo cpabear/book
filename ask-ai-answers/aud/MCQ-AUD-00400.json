@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00400.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three triggers for testing operating effectiveness: want, need, and integrated.\n\n- **Want:** the auditor chooses to rely on controls.\n- **Need:** substantive procedures alone cannot do the job.\n- **Integrated:** an integrated audit of an issuer.\n\nCub is a \"need\" case: the evidence for millions of paperless sales lives only in the system, so the system's controls must be tested.\n\nThe tempting wrong move is \"increase the sample sizes.\" More of the same evidence does not help when every item depends on the system that produced it. Change the kind of evidence, not the amount.",
-      "followups": [
-        "Does a nonissuer auditor ever have to test controls?",
-        "Which IT controls support automated sales processing?",
-        "Why aren't larger samples of system records enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

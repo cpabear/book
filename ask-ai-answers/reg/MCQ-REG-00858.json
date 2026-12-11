@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00858.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Exempt is about the organization's own tax; deductible is about the donor's. The deductible list is far shorter, so memorize that one:\n\n**Charities, governments, veterans, lodges, cemeteries.**\n\nThat is §501(c)(3) organizations, governmental units for public purposes, veterans' organizations, fraternal lodges for charitable uses, and nonprofit cemetery companies. Gifts to social welfare groups, unions, business leagues, social clubs, and §527 political organizations are not charitable contributions.\n\nThe trap is the section number. A veterans' post sits in §501(c)(19), far from (3), yet gifts to it are deductible.",
-      "followups": [
-        "Are gifts to a labor union deductible?",
-        "Is a gift to a fraternal lodge always deductible?",
-        "Are contributions to a PAC subject to gift tax?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

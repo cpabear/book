@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00711.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep two words apart: **income** and **tax**.\n\n| Provision | Spreads the | Over |\n|---|---|---|\n| §453 installment method | Income (the gain) | The years payments arrive |\n| §1062 farmland election | Tax (the bill) | Four equal annual installments |\n\nA quick test: §1062 leaves the tax return for the year of sale unchanged, with the whole gain reported, and changes only when the check to the IRS is written.\n\nThe trap in this question is the word \"installments.\" The election pays the tax in installments, which sounds like the installment method, but the gain is all recognized in 2027. The 10-year farming covenant is a condition for the election, not a path to an exclusion.",
-      "followups": [
-        "Does §1062 apply to land sold to a developer?",
-        "What if Jordan never made the election?",
-        "Must the seller have farmed the land personally?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

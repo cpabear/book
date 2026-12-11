@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00395.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A blank row is a finding, not an omission.\n\nThe matrix has a row for every relevant assertion, whether or not a control fills it. An empty control cell is not a mistake to tidy away. It is a design deficiency, and it says three things: control risk there is at the maximum, the severity needs evaluating, and substantive procedures must cover the gap.\n\nTwo shortcuts to avoid: deleting the row, which hides the gap, and borrowing a nearby control that does not address the risk, which pretends it is covered. The trap here is the payroll bank reconciliation: it is a payroll control, but it cannot see wages that have not been paid.",
-      "followups": [
-        "Why can't good controls elsewhere lower control risk here?",
-        "How is a design deficiency different from one in operation?",
-        "When must deficiencies be communicated in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00032.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a batch as a bus that leaves once a night. A check keyed at 9 a.m. waits at the stop, and it does not reach the customer's account until the bus runs. Real-time processing is a taxi: each transaction goes straight to the master file when it is entered.\n\nSo in a batch system, ask when the last run happened. That, not when something was keyed, tells what the master file shows.\n\nThe trap is the bank. Clearing in two days sounds like a reason the payment is missing, and the conclusion it leads to is even right. But the AIS does not wait for the bank; it waits for the run.",
-      "followups": [
-        "What does real-time processing use instead of batch totals?",
-        "Is order entry in an ERP system batch or real-time?",
-        "What is the main drawback of batch processing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

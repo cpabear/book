@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00904.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Opposite defaults: **CAMs are on unless an exemption turns them off; KAMs are off unless an engagement turns them on.**\n\n- **CAMs:** required for issuers unless the audit is exempt, as an emerging growth company's is. An exempt audit may still include them.\n- **KAMs:** absent for nonissuers unless the auditor is engaged to report them or law or regulation requires them.\n\nGrizzly is exempt and its auditor did not volunteer. Kodiak never asked. Neither section appears.\n\nThe trap is \"Grizzly's report only.\" Filing with the SEC makes CAMs feel automatic, but the emerging growth company exemption switches them off.",
-      "followups": [
-        "Are broker-dealer audits exempt from CAMs too?",
-        "Why does Grizzly count as an issuer?",
-        "Would a qualified opinion change either answer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

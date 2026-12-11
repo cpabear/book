@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00068.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who wrote it.\n\n- **The government wrote it:** Congress, Treasury, the IRS, or a court. It counts, even when it is weak or was addressed to someone else, like a private letter ruling to another taxpayer or an IRS press release.\n- **A private person wrote it:** a treatise author, a journal writer, or a lawyer giving an opinion. It does not count, however expert the writer.\n\nThe trap is mixing up \"binding\" with \"counts as authority.\" A private letter ruling binds the IRS only for the taxpayer who asked for it, so it feels like it should not help Bear. But substantial authority asks what may be weighed, not what binds, and the regulations put private letter rulings on the scale.",
-      "followups": [
-        "Does an IRS nonacquiescence weaken a court decision?",
-        "Do courts still defer to Treasury regulations?",
-        "How does a temporary regulation rank against a final one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

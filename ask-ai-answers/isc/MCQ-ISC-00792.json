@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00792.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An emphasis paragraph is a spotlight, not a repair. It shines on something that is already in the description and already right.\n\nTwo checks, in order:\n\n1. Is the matter appropriately disclosed? If not, the remedy is a modified opinion, and emphasis is off the table.\n2. Is it fundamental to users' understanding? If so, the service auditor may point to it, and the opinion stays unmodified.\n\nThe trap is assuming that anything important enough to mention must change the opinion. Importance earns a spotlight; only a misstatement, a control failure, or missing evidence earns a modification.",
-      "followups": [
-        "Does an emphasis paragraph add new facts about the change?",
-        "What if the controls had failed after the replacement?",
-        "Is an other-matter paragraph a modification too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

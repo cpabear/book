@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00091.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the case name do the remembering: **A**rthur **Y**oung means the **A**uditor **Y**ields.\n\nWhen the IRS summons an auditor's tax accrual workpapers, the auditor hands them over. No accountant work-product privilege exists to protect them.\n\nPair it with the chapter's other summons case so the two stay distinct:\n\n- ***Arthur Young* (1984):** no work-product privilege for an accountant's tax accrual workpapers.\n- ***Couch* (1973):** the taxpayer's Fifth Amendment privilege is personal and does not follow records given to an accountant.\n\nThe trap is ownership. Working papers do belong to the CPA, which makes \"may refuse\" feel right. But ownership decides who keeps the papers, not whether the IRS can see them.",
-      "followups": [
-        "Can the IRS summon people other than the taxpayer?",
-        "What can Polar still withhold from the IRS?",
-        "Would the CPA's tax advice memos be treated the same?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

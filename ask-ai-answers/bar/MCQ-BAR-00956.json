@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00956.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Major means the face, not the footnotes.**\n\nSince GASB 103, a major discretely presented component unit's numbers go on the face of the government-wide statements, in a column of its own, with combining statements after the fund statements as the only fallback. The notes still describe the unit, but they no longer carry its numbers.\n\nThe trap is the old notes option, condensed statements in a component unit note, which GASB 103 removed. The other two wrong choices mix up categories: blending is for blended units only, and supplementary information after the RSI is outside the basic statements, where a major component unit's information never goes.",
-      "followups": [
-        "Do nonmajor component units share one column?",
-        "What does supplementary information include?",
-        "Does the authority appear in the statement of activities?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

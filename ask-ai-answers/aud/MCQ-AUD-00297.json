@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00297.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "COSO grades pass or fail, with no partial credit: all five components, every relevant principle, all working together.\n\nPicture a chain. Strong links, such as Bear's control activities, do not help if one link is broken, and a major deficiency is a broken link.\n\nThe trap is the word \"strong.\" Well-designed control activities over every significant process sound like enough. But management already weighed them when it judged the gap major, and a major deficiency cannot be bought back with strength elsewhere.",
-      "followups": [
-        "What counts as a separate evaluation in monitoring?",
-        "Which component is called the foundation of internal control?",
-        "Do points of focus decide whether a component functions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

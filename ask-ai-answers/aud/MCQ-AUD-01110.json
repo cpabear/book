@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01110.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Issuer reviews always get a second pair of eyes.\n\n| | Engagement quality review |\n|---|---|\n| PCAOB interim review | Always |\n| AICPA interim review | Only if the firm's policies require it |\n\nEverything else in the choices applies to both reviews, even where the details differ: independence, the word independent in the title, and inquiry and analysis.\n\nThe trap is independence. The rules for issuers are different and stricter-sounding, which makes it feel like an issuer-only requirement, but no review report can be issued without independence under either set of rules.",
-      "followups": [
-        "Who receives the auditor's communications for an issuer?",
-        "Does the report title differ between the two reviews?",
-        "Is the conclusion worded the same in both reports?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

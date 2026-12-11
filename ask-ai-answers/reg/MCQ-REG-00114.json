@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00114.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A secret limit binds the agent, not the world.**\n\nPanda's instruction was real, but only Lee knew about it. So it does two different jobs:\n\n- **Toward Kodiak**, it does nothing. Kodiak saw a store manager doing what store managers do, so Lee had apparent authority, and Panda is bound for all $8,000.\n- **Toward Lee**, it is a binding order. Ignoring it breached his duty of obedience, so he answers to Panda for any loss.\n\nThe trap is picking one relationship and stopping. One choice lets the limit protect Panda from Kodiak; another lets Panda's liability to Kodiak excuse Lee. The answer keeps the outward and inward results separate.",
-      "followups": [
-        "Is a principal ever bound by an agent's own claims?",
-        "How does the chapter's sales manager example compare?",
-        "What if Panda later approved the $8,000 order?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

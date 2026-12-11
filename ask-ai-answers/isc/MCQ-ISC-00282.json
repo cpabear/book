@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00282.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two documents say what should be; only one says what is.\n\n| Comparison | What it proves |\n|---|---|\n| Invoice to purchase order | Polar ordered these goods, at this price |\n| Invoice to receiving record | The goods billed actually arrived |\n\nThe first trap is the opening of the stem: the invoice agrees with the purchase order, so it looks clean. But that is only two of the three documents, and the receiving record shows 450 cartons against 500 billed.\n\nThe second trap is the tolerance. Work out the percentage before deciding: 50 of 500 cartons is 10%, five times the 2% Polar allows. Over tolerance, the match does not pay, short-pay, or close anything. It stops the invoice and hands it to the buyer.",
-      "followups": [
-        "Is the three-way match value-adding or business value-adding?",
-        "Would the match catch a price above the order?",
-        "What happens after the buyer resolves the exception?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

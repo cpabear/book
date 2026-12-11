@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00707.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Silence is safe only where no one would ask.** Run each item through two questions:\n\n1. Is it needed for the service or its commitments? If yes, it is inside, and the description covers it.\n2. If not, would a reader assume it was examined? If yes, say it is outside. If no, say nothing.\n\n| Item | Question 1 | Question 2 | Result |\n|---|---|---|---|\n| SIEM tool | Yes | | Inside |\n| Carved-out data center | Yes | | Inside, by carve-out |\n| Separate migration | No | Yes | Named as outside |\n| Office cleaning | No | No | Silence |\n\nThe trap is the carved-out data center: \"carved out\" sounds like \"outside,\" but carve-out is a method of presenting a vendor inside the system.",
-      "followups": [
-        "Are CSOCs tested by the service auditor?",
-        "Is a customer help desk portal inside the boundaries?",
-        "Who decides where the boundaries lie?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

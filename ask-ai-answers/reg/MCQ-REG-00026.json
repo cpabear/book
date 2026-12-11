@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00026.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Two systems, two bills.\"\n\n- **The Code** bills the preparer: §6694(b) cost Priya $6,000.\n- **Circular 230** disciplines the practitioner: OPR may suspend her and fine her up to the $8,000 gross income from the conduct.\n\nNeither system uses up or caps the other, and within Circular 230, the monetary penalty can ride along with a suspension.\n\nThe trap is the $6,000 choice. Seeing a dollar limit already in the question, it is tempting to reuse it. But OPR's ceiling is never a Code formula; it is the gross income derived from the conduct.",
-      "followups": [
-        "What is OPR's cap if Priya's fee had been $3,000?",
-        "Could Priya be censured and fined instead?",
-        "Does paying the §6694(b) penalty reduce OPR's monetary penalty?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

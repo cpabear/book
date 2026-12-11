@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00950.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Borrowed and repaid still gets said.**\n\nBalances can hide a year's borrowing; the activity schedule cannot. GASB 38 asks for four numbers and a reason:\n\n- Beginning balance\n- Increases\n- Decreases\n- Ending balance\n- Plus the purpose of the borrowing\n\nKeep the debt schedules apart: the long-term liability rollforward is for long-term debt, and the debt service schedule is for future payments on debt still outstanding. Short-term debt gets its own activity schedule.\n\nThe trap is the pair of zero balances. Nothing outstanding at either year-end sounds like nothing to disclose, but that is exactly the case the schedule exists for.",
-      "followups": [
-        "Would bond anticipation notes need this schedule?",
-        "What goes in the debt service requirements schedule?",
-        "Where is the purpose of the borrowing disclosed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

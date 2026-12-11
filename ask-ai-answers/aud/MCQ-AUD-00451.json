@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00451.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the evidence through three yes-or-no gates:\n\n1. Did it come from **outside** the entity?\n2. Did it come **straight to** the auditor?\n3. Is it **in writing**, and an original?\n\nThe more yeses, the more reliable. The bank confirmation scores three. The signed agreement is in writing but comes from Kodiak's files as a copy. The schedule is in writing but internal. The controller's explanation scores none.\n\nThe trap is the signed agreement. A signature makes it feel authoritative, but it is the entity's copy of terms as of the signing date, not evidence of the balance at year-end.",
-      "followups": [
-        "Is a bank statement from the client as good as a confirmation?",
-        "Does reliability matter if evidence is not relevant?",
-        "When would oral evidence be useful anyway?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

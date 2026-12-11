@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00488.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two keys open the \"must test\" door for a nonissuer: **rely** or **no trail**.\n\n- **Rely:** the plan assumes the controls work, so the auditor has to show they did.\n- **No trail:** the evidence lives only inside the system, so substantive procedures alone cannot carry the load.\n\nAn issuer's integrated audit adds a third key, but Panda is a nonissuer. Everything else is a choice.\n\nThe trap is the significant risk. It sounds serious enough to force a control test, but it requires only an evaluation of the controls' design and implementation and a specific substantive response. A well-designed control is the same kind of trap: knowing a control exists is risk assessment, not a reason to test it.",
-      "followups": [
-        "What is the third key in an issuer's integrated audit?",
-        "Does a substantive approach change how inherent risk is assessed?",
-        "When is a substantive approach usually more efficient?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

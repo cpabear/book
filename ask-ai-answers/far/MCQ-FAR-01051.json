@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01051.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use **DRIE**: Determinable amounts owed both ways, a Right to set off, the Intent to use it, and Enforceability at law. Miss any letter and the balances stay gross.\n\nThe usual mix-up is treating intent, or convenient timing, as enough:\n\n| What Panda has | Report |\n|---|---|\n| Intent only, or matching due dates | Gross |\n| A right it will not use | Gross |\n| An enforceable right it will use | Net |\n\nHere only the enforceable right Panda plans to use gives the $40,000 net receivable; in every other case Panda reports $70,000 and $30,000 separately.",
-      "followups": [
-        "Can Panda net Polar's debt against a payable to Grizzly?",
-        "How do bank overdrafts follow the same rule?",
-        "Why does netting hide information from readers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

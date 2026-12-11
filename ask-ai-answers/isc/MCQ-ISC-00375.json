@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00375.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Legitimate interests is \"our good reason, plus a fair scale.\"**\n\n- **Our good reason:** an interest of the controller or a third party, like stopping fraud.\n- **A fair scale:** weigh it against the data subjects' interests and rights. If theirs outweigh it, the basis fails.\n\nThe quick way to reach it is by elimination: no consent asked for, no law requiring it, no public task. What remains is the controller's own interest, tested on the scale.\n\nThe trap is legal obligation. Fraud prevention feels like something a business must do, so it sounds like a legal duty. But the stem says no law requires these checks, and without a law, there is no legal obligation.",
-      "followups": [
-        "Why is consent a weak basis for fraud checks?",
-        "Do Sun Bear's customers have a right to object?",
-        "Which principle limits how long fraud data is kept?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

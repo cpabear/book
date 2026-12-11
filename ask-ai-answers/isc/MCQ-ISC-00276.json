@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00276.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Inside first, outside last: the function closest to the column runs first, and each layer does only its own job.\n\n- Start with the column: `'h-1001 '`.\n- `TRIM` strips the spaces at the ends: `'h-1001'`.\n- `UPPER` raises the letters: `'H-1001'`.\n- `CONCAT` wraps it with the vendor and a dash: `'301-H-1001'`.\n\nBecause no layer does another's job, both dash traps fall away. The dash `CONCAT` adds stays (so not `'301H-1001'`), and the dash inside the invoice number stays too (so not `'301-H1001'`), since only `REPLACE` would remove it.",
-      "followups": [
-        "What does LTRIM do differently from TRIM?",
-        "Would TRIM(UPPER()) give the same key as UPPER(TRIM())?",
-        "Does CONCAT accept a number like 301?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

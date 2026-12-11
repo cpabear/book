@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00432.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three gates stand in front of every dependent, whichever test he or she passes:\n\n1. **Where:** a U.S. citizen, national, or resident, or a resident of one of the two neighbors, Canada or Mexico.\n2. **No joint return:** unless it is filed only to claim a refund.\n3. **No chains:** a dependent cannot have dependents.\n\nThe trap is assuming a dependent must be a U.S. citizen or resident. Ana's father is neither, but living in Mexico opens the first gate. Ivan's niece lives in Brazil, which is not a neighbor, so she stays out.",
-      "followups": [
-        "Does the gross income test apply to Ana's father?",
-        "Can a married child ever be a dependent?",
-        "Does Ana's father qualify her for head of household?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

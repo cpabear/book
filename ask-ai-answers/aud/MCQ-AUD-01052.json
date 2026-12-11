@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01052.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No news is not good news, so the auditor never puts \"no significant deficiencies\" in writing.\n\n- **\"No material weaknesses were identified\":** permitted in some cases, such as when a regulator asks.\n- **\"No significant deficiencies were identified\":** never, because a reader could take it as assurance on controls the audit did not give.\n\nThe restricted-use choice is the tempting one. A use restriction sounds like a fix, since the deficiency letter itself carries one, but here the problem is the statement itself, not who reads it.",
-      "followups": [
-        "Why is \"no material weaknesses\" treated differently?",
-        "Does an audit give any assurance on internal control?",
-        "What alert goes on the auditor's deficiency letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

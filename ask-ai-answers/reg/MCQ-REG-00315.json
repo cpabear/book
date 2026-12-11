@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00315.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as a vote by the rent checks: at least 80 cents of every rent dollar must come from homes (dwelling units), or the whole building is commercial.\n\n| Fact the question gives | Does it decide the class? |\n|---|---|\n| Share of gross rent from dwelling units | Yes: 80% or more is 27.5-year |\n| Share of floor space | No |\n| People sleep there (motel, hotel) | No, if more than half the units are rented to transients |\n\nThe trap is the building whose apartments fill 90% of the space. Space is the number that looks like it should matter, but the test reads only the rent, and 70% of the rent fails.",
-      "followups": [
-        "Which depreciation method applies to the 27.5-year building?",
-        "What if the motel rented mostly to long-term tenants?",
-        "Is the shop's space depreciated separately over 39 years?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

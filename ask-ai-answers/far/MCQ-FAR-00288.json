@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00288.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"pay for the paper, not the idea.\" Panda can capitalize what it pays to get the legal right on paper, the patent's legal and filing fees, but not what it spends creating the idea or the value behind it.\n\n| Cost | Treatment |\n|---|---|\n| Creating the value: R&D, advertising, building a customer list, training, start-up | Expense |\n| Securing the legal right: patent legal and registration fees, a successful defense | Capitalize |\n\nThe trap is the engineers' salaries. Their work led to the patented process, so they feel like part of its cost, but they are R&D and are expensed. A purchased intangible is different: there, the whole purchase price is capitalized.",
-      "followups": [
-        "What if Panda bought the patent instead of developing it?",
-        "Why is R&D expensed even when it succeeds?",
-        "When are customer lists ever recognized as assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

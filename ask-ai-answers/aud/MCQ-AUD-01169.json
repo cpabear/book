@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01169.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No conclusion, nothing to qualify.** A compilation report never expresses a conclusion, so any choice that qualifies a conclusion, or says one is not modified, belongs to a review.\n\nWhat a compilation can do with a departure is describe it: a separate paragraph in the report, or withdrawal if a paragraph would not be enough.\n\nThe trap is the review's going concern section. It is the right home for substantial doubt in a review when the note is adequate. Here the note is missing and the engagement is a compilation, so neither condition holds.",
-      "followups": [
-        "What if management agrees to add the going concern note?",
-        "Which engagement uses the \"Substantial Doubt\" section?",
-        "What makes the missing note a departure here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

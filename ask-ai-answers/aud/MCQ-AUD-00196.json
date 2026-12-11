@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00196.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the sample window before you read the procedure.\n\n- **Sample from across the year:** the test is about whether. Direction decides between occurrence (vouching from the records) and completeness (tracing into them).\n- **Sample hugging year-end, with dates compared:** the test is about when. That is cutoff.\n\nA short version: occurrence asks \"Did it happen?\"; cutoff asks \"Did it land in the right year?\"\n\nThe trap is occurrence, because the test starts from recorded sales and checks them against shipping documents, just as an occurrence test does. What gives it away is that the auditor looks only at a few days on either side of year-end and compares the dates.",
-      "followups": [
-        "Why does a sale recorded too early overstate revenue?",
-        "What does the classification assertion ask?",
-        "What is the difference between vouching and tracing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

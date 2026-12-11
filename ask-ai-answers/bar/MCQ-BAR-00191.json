@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00191.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture where each manager's budget starts:\n\n- **Incremental:** at last year's number, plus a bit. The slack rides along.\n- **Zero-based:** at zero. Every dollar has to earn its way back in.\n\nSo \"justify every expense as if it were new\" signals zero-based, and \"start from last year and adjust\" signals incremental. They are opposites, which is why the stem describes both: the one the CFO is leaving and the one she wants.\n\nThe trap is reaching for approaches that answer other questions. Rolling budgets are about time (always a full horizon ahead), and activity-based budgets are about cost drivers (what causes overhead). Neither says how an expense is justified.",
-      "followups": [
-        "How does a static budget differ from a flexible one?",
-        "What is the drawback of a rolling budget?",
-        "Is zero-based budgeting worth its cost every year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

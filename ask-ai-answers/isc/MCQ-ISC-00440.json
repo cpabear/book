@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00440.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Many keys on one door, or one key on many doors?\n\n- **Many keys, one door:** brute force (every key there is) and dictionary (the popular keys). Lockout catches both, because one door gets tried again and again.\n- **One key, many doors:** password spraying. Each door is tried once or twice, so no door ever locks.\n- **Copied keys, each for its own door:** credential stuffing, using pairs stolen from another site.\n\nIn Bear's logs, every account got the same password once per round. Same key, many doors: spraying.\n\nThe trap is dictionary attack, because spraying does use common passwords. The difference is the shape: a dictionary attack goes deep on one account, spraying goes wide across many.",
-      "followups": [
-        "Why does credential stuffing depend on password reuse?",
-        "Why can't lockout stop an offline attack?",
-        "Which controls work across accounts against spraying?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

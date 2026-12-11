@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00969.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The letter that admits its limits also limits its readers.**\n\nThe internal control letter is the only one of the five that opens by confessing how little it covers: the auditor looked at controls only to plan the audit and did not search for every deficiency. That limited look is why it ends by limiting who may use it.\n\nThe trap is the representation letter, which feels confidential because it is a private exchange between management and the auditor. Private is not the same as restricted: only the internal control letter carries an alert.",
-      "followups": [
-        "Who are the specified parties in Bear's letter?",
-        "Does the engagement letter limit who can use it?",
-        "Does the legal letter carry any restriction on use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

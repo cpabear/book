@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00002.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Virtualization puts several eggs in one basket, and both the basket and the eggs still need protecting:\n\n| Layer | Still needs its own controls? |\n|---|---|\n| Host and hypervisor (the basket) | Yes: tight access control and patching, because it holds every virtual machine |\n| Each virtual machine (each egg) | Yes: its own operating system to patch, harden, and log, and its own access controls |\n\nNothing in the stack gets to skip its controls because another layer exists. The wrong choices in this question each offer a shortcut: no patches for the virtual servers, no access controls because the hypervisor isolates them, or no responsibility because a vendor wrote the hypervisor. Each one removes a control that virtualization does not replace.",
-      "followups": [
-        "Who is responsible for the virtualization layer under IaaS?",
-        "What exactly does a hypervisor do?",
-        "Does each virtual machine need its own logging?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

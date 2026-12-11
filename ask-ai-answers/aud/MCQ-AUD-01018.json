@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01018.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a seesaw. As a control's risk goes up, the auditor's own share of the work goes up, and others' share goes down.\n\n- **High risk:** more evidence, and the auditor does more of it personally.\n- **Low risk:** less evidence, and internal auditors can carry more of it.\n\nThe trap is the glowing description of Polar's internal audit function. Competence and objectivity make its work usable, but they do not move it to the high-risk end of the seesaw.",
-      "followups": [
-        "Why does the auditor keep the high-risk work for itself?",
-        "Then why does internal audit's competence matter at all?",
-        "Does a low-risk control still need some evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

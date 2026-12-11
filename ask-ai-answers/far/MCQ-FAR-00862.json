@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00862.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of DuPont as three questions about where ROE came from:\n\n- **Margin:** Did each sale earn more?\n- **Turnover:** Did each dollar of assets bring in more sales?\n- **Multiplier:** Did each dollar of equity carry more assets, which means more debt?\n\nThe first two make up return on assets, so when ROA is flat and ROE rises, the answer is leverage.\n\nThe trap here is growth. Net income rose 20%, so a higher margin feels right, but sales and assets also rose 20%, which leaves the operating ratios unchanged. Compute the ratios; do not judge from the dollar amounts. Only equity stood still while assets grew, so the equity multiplier rose from 2.00 to 2.40.",
-      "followups": [
-        "How would a stock buyback show up in DuPont terms?",
-        "What if Polar had issued stock to fund its growth?",
-        "Does a higher equity multiplier mean more risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

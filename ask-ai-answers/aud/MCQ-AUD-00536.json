@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00536.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One line for issuers: **at the PCAOB, a significant risk always gets tests of details.** No exception for good controls, and no exception for good data.\n\nThe AICPA asks a follow-up question first: is the response substantive procedures only? The PCAOB never asks.\n\nThe trap is the pile of reassuring facts in the stem: effective controls, reliance on them, tested data, breakdowns by product line and month. Each one sounds like a reason to accept the plan, and none of them matters to this rule. Watch the last choice too. It reaches the right verdict, not acceptable, with a false reason; analytical procedures can be substantive evidence, just not the only evidence for a significant risk at an issuer.",
-      "followups": [
-        "Where else do the AICPA and PCAOB rules differ here?",
-        "Is a substantive analytical procedure ever required?",
-        "Which accounts suit substantive analytics best?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

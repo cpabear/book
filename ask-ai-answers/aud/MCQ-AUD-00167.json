@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00167.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A formula: **QC 1000 = SQMS 1 + Form QC.**\n\nThe design, the eight components, and the annual look at whether the system works are shared. The PCAOB adds a filing: the results of that evaluation go to the regulator.\n\nThe trap is the annual evaluation. Because QC 1000 puts so much weight on it, the evaluation itself can look like the PCAOB's addition. It is not: SQMS 1 also has the individual with ultimate responsibility evaluate the system at least annually. What SQMS 1 lacks is the report to a regulator.",
-      "followups": [
-        "Who performs the annual evaluation under SQMS 1?",
-        "Is QC 1000 tested on the exam yet?",
-        "Which firms must follow QC 1000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

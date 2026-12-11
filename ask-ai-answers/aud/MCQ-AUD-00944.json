@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00944.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The lawyer is asked to make a promise, not a confession.\n\n- **Confession (not asked):** \"Here are the claims nobody has made against you yet.\"\n- **Promise (asked):** \"If I conclude a possible claim may need disclosure, I will tell Bear and consult with it.\"\n\nManagement does the listing; the lawyer confirms the promise to the auditor. The trap is the choice to list every unasserted claim, because that is exactly what the lawyer does for pending litigation, where it says whether management's list is complete. For unasserted claims, that question is never asked, to protect the lawyer's duty of confidentiality.",
-      "followups": [
-        "What disclosure test do unasserted claims have to meet?",
-        "Who signs the audit inquiry letter?",
-        "Why does the lawyer reply directly to the auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

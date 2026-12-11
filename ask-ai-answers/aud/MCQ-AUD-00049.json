@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00049.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a skilled archer with no one telling her where the target is. Judgment is the aim; skepticism picks the target. A great shot at the wrong target still misses.\n\n- Skepticism without judgment: right target, can't hit it.\n- Judgment without skepticism: hits a target, the wrong one.\n\nThe trap is the senior's reputation. Efficient, well-documented procedures make it tempting to call the work sound, or to blame judgment because something went wrong. Neither fits. The missing piece came first: nobody questioned the margin.",
-      "followups": [
-        "Is accepting an explanation without evidence a judgment shortcut?",
-        "What makes a margin increase unusual enough to investigate?",
-        "What would a skeptical auditor ask the controller next?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

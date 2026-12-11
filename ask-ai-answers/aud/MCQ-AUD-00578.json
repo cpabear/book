@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00578.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the PCAOB's receivables rule as a ladder you climb down, never off:\n\n1. Confirm.\n2. If not, directly access the external source.\n3. If neither is feasible, test details that get outside evidence indirectly, such as later cash receipts matched to remittance advices and shipping documents.\n\nThere is no fourth rung marked \"skip it.\" The audit committee communication is a separate rule for significant risks, not a way down.\n\nThe trap is the agencies' refusal. It makes confirmation impossible, which tempts a choice that does nothing, or one that only looks like evidence, such as negative requests to parties that never reply.",
-      "followups": [
-        "Does the same ladder apply to an issuer's cash?",
-        "When must the audit committee hear about skipped confirmations?",
-        "Why are negative requests useless for these agencies?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

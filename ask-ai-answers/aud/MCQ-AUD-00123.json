@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00123.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pair each number with its partner:\n\n- **Issuer: 7 years and 14 days.** Fourteen is twice seven.\n- **Nonissuer: 5 years and 60 days.** Sixty months is five years.\n\nThen remember that both clocks start at the same place, the report release date, when the firm lets the client use the report.\n\nThe trap here is the starting line. The stem gives three dates in Year 2 (the March 3 report date, the March 10 release, and the March 20 completion of assembly), and a wrong choice is built on each of the other two. Count only from the release.",
-      "followups": [
-        "Does the PCAOB still allow 45 days for assembly?",
-        "What happens if the firm moves Polar's file to a new system?",
-        "Is the report date ever used to count these periods?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

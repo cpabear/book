@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00843.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Streets go to the street crew. Infrastructure depreciation stays with the function that builds and maintains the infrastructure, usually public works, or gets its own line. It is never spread around.\n\nContrast it with the case it is most often confused with:\n\n| Asset | Spread among functions? |\n|---|---|\n| Building shared by police and parks | Yes, ratably by use |\n| Streets, sidewalks, storm drains | No: public works, or a separate line |\n\nThe trap is fairness. Every function drives on the streets, so allocating sounds right, and two wrong choices offer allocation in different forms. A third puts it in general government, which is the home for city hall, not for roads.",
-      "followups": [
-        "Where is a fire station's depreciation reported?",
-        "Can a government allocate central administration costs?",
-        "Is bond interest treated like infrastructure depreciation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

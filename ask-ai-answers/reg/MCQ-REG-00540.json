@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00540.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two numbers, two questions:\n\n1. **Residence?** Personal days must top the greater of 14 or 10% of rental days. Repair days do not count.\n2. **Rented 15 days or more?**\n\n| Residence? | Rented 15 or more days? | Result |\n|---|---|---|\n| Yes | No | Rent tax-free, no deductions (Ann) |\n| Yes | Yes | Deductions capped at rent (Di) |\n| No | Does not matter here | Ordinary rental (Ben, Cy) |\n\nTo hold the numbers: 14 is two full weeks of personal use; 15 is the first day past two weeks of renting.\n\nThe trap is Ben. Eighteen personal days looks like a residence, but 10% of 200 rental days is 20, and 18 does not exceed it.",
-      "followups": [
-        "What if Di had rented the home for only 14 days?",
-        "Do days rented below a fair rental count as personal use?",
-        "Is Cy's rental subject to the passive activity rules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

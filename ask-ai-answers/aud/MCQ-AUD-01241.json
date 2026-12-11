@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01241.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the subject matter in two:\n\n- **Compliance itself:** examine it, or run agreed-upon procedures on it, under AT-C 315.\n- **The controls over compliance:** agreed-upon procedures stay in AT-C 315, but an **examination of their effectiveness goes to AT-C 205**.\n\nA hook: AT-C 315 keeps every compliance engagement except two, a review, which is not allowed at all, and an opinion on how well the controls work, which goes to the general examination standard.\n\nThe trap is the \"compliance attestation\" choice. The engagement involves compliance and a regulator, so AT-C 315 sounds right, but the opinion is on the controls' effectiveness, and that is the exception.",
-      "followups": [
-        "Can a CPA review internal control over compliance?",
-        "What would an AUP report on these controls contain?",
-        "Why doesn't AU-C 935 apply to Panda?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

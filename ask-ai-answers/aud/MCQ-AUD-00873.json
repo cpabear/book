@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00873.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No island of clean in a sea of disclaimer. Once a report disclaims or is adverse on the statements as a whole, it cannot also carry an unmodified opinion on any piece of them, whether a statement, an account, or an item.\n\nContrast the allowed case: separate opinions on separate statements, such as unmodified on the balance sheet and a disclaimer on the income statement, where no opinion covers the whole.\n\nThe trap is the other-matter paragraph. Moving the clean opinion to a different paragraph changes where it sits, not what the reader takes from it.",
-      "followups": [
-        "Does the piecemeal rule apply to a qualified opinion?",
-        "Can the balance sheet get its own opinion in a separate report?",
-        "Why may a separate report do what this one cannot?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

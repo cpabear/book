@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00444.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three yes, one no.\n\nQualifying surviving spouse copies the joint return's:\n\n- rate brackets,\n- standard deduction, and\n- net investment income tax threshold ($250,000).\n\nIt does not copy the child tax credit phase-out. That threshold is $400,000 only for a joint return and $200,000 for everyone else, a qualifying surviving spouse included.\n\nThe trap is treating the status as a joint return under another name. It borrows the joint amounts in most places, but it is a separate status, and the child tax credit rule is written for joint returns only.",
-      "followups": [
-        "Why did Ivy file jointly for 2025?",
-        "What if Ivy's MAGI were $250,000?",
-        "Must Ivy's son live with her all year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

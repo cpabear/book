@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00056.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Omitted means hidden. What you show is not omitted.\"\n\nThe 6-year period is aimed at income the IRS could not see on the return. Bear put the settlement in front of the IRS, with its nature and amount, so for this test it is as if nothing was left out.\n\n| What Bear did with the $150,000 | Assessment period |\n|---|---|\n| Left it out and said nothing | 6 years (37.5% is more than 25%) |\n| Left it out but disclosed its nature and amount | 3 years |\n| Hid it fraudulently | No limit |\n\nThe trap is doing the 25% arithmetic before asking whether anything was omitted at all. The 37.5% is correct and beside the point.",
-      "followups": [
-        "Does disclosure protect against penalties too?",
-        "What if Bear's statement left out the amount?",
-        "How long does Bear have to claim a refund?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

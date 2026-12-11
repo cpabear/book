@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00644.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two phrases sum up the duty: **not looking, but listening**, and **check before you broadcast**.\n\n- Not looking: after the report date, the service auditor does not search for new facts.\n- But listening: when facts like the former employee's claim reach it, it must respond.\n- Check before you broadcast: first discuss the matter with management and work out whether the facts are reliable, existed at the report date, and would have changed the report. Telling users comes after that, and only if the report would have changed.\n\nThe question sets a trap at each extreme: doing nothing, and alerting every user before anyone knows whether the claim is true.",
-      "followups": [
-        "What window do subsequent events cover?",
-        "What happens if the facts would not have changed the report?",
-        "How would the fabricated sign-offs affect the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

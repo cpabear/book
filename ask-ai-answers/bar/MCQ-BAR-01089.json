@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01089.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate the two questions, because the fund and the constraint answer to different rules:\n\n| Question | Decided by | Here |\n|---|---|---|\n| Which fund reports it? | Whether restricted or committed revenue will keep providing a substantial portion of inflows | General fund |\n| Which classification? | Who imposed the constraint on the money | Restricted (grantor) |\n\nA short version: **the fund can close, but the strings stay on the money.** Moving resources between funds changes where they are reported, never who controls their use.\n\nThe trap is that two wrong choices each get one question right: one keeps the restriction but also keeps the fund, and the other moves the money to the general fund but drops the restriction.",
-      "followups": [
-        "What is a valid foundation for a special revenue fund?",
-        "Can a grantor's restriction ever become unassigned?",
-        "How does a committed source differ from an assigned one here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

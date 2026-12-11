@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00084.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Judge the audit by how it was done, not by what turned up later.\n\nTwo wrong ideas sit on either side of that rule:\n\n- **\"It missed the fraud, so it failed.\"** No: an auditor is not a guarantor, and well-concealed fraud can beat a good audit.\n- **\"Fraud isn't the auditor's job, so it passed.\"** No: reasonable assurance covers misstatement from error or fraud.\n\nWhat decides the case sits between them: due care in planning and performing the audit.\n\nThe trap in this question is that both wrong ideas sound like answers. Two choices say \"failed\" and one says \"met,\" each with a reason. The right choice refuses to decide from the outcome at all.",
-      "followups": [
-        "Which inherent limitations does collusion exploit?",
-        "Why are estimates an inherent limitation?",
-        "Does reasonable assurance cover misstatements from error too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

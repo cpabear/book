@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01193.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort each matter into one of two boxes before choosing:\n\n- **Wrong in the statements?** It changes the conclusion: qualified if material, adverse if also pervasive.\n- **Right in the statements but worth pointing to?** It adds an emphasis-of-matter paragraph and leaves the conclusion alone.\n\nThe inventory goes in the first box, the disclosed going concern doubt in the second, and the report carries one item from each.\n\nThe trap is picking only one response. Choices that fix one matter correctly and ignore the other look complete because each half is right.",
-      "followups": [
-        "What does an adverse review conclusion state?",
-        "Is adequately disclosed doubt ever a departure from GAAP?",
-        "Can a review report ever disclaim a conclusion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

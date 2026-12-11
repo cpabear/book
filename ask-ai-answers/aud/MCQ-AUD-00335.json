@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00335.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Change the team, not just the test.\n\n- **Financial statement level:** responses that change who does the audit and how it is run: more experienced staff, closer supervision, more unpredictability.\n- **Assertion level:** responses that change one test: a bigger sample, a cutoff test, a recalculation.\n\nThe trap is following the CEO's words to revenue. \"Slow down sales\" points at sales, so the sales procedures look on target. But the auditor has already concluded that the problem is the control environment, and that reaches every account, so the response has to reach every account too.",
-      "followups": [
-        "Why does a weak control environment affect every account?",
-        "Which response adds unpredictability to the audit?",
-        "Does overruling the controller suggest management override?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

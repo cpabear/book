@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00251.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Significance is a ratio, not a size: signal over noise.\n\nt = coefficient (signal) ÷ standard error (noise)\n\nIf the signal is not at least about twice the noise, in either direction, the data cannot tell the driver from no effect at all.\n\nThree things that do not decide it: how big the coefficient is (that depends on units), how big the standard error is on its own, and the sign. Average batch size has a negative coefficient and is significant; overtime has a positive one and is not.\n\nThe trap is judging from one column instead of dividing.",
-      "followups": [
-        "Is a t of -3.0 as strong as a t of 3.0?",
-        "Why does a coefficient's size depend on its units?",
-        "Which driver here has the strongest evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00106.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A pairing to remember: **detour stays on the clock; frolic clocks out.**\n\n- **Detour:** a minor side trip on the job. Still within the scope of employment.\n- **Frolic:** a substantial departure for purely personal reasons. Outside it.\n\nA quick pharmacy stop along the route to a customer is a detour, and she was back on the route anyway.\n\nThe question sets two more traps. Polar's speeding ban does not take the accident out of the scope of employment; an employer cannot instruct its way out of respondeat superior. And the employer's liability is added to the employee's, never swapped for it, so the answer names both.",
-      "followups": [
-        "What if the stop had been a day trip to the beach?",
-        "Does the employee's motive matter for scope of employment?",
-        "Is the pedestrian limited to suing one of them?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

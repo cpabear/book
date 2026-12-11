@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00956.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a repeat nonissuer audit: **reassess, don't necessarily resend.**\n\n- **Every year:** ask whether the terms need revising and whether management needs a reminder.\n- **Only when something changes** (new terms, new senior management): send a new letter.\n\nKeep the issuer rule apart with one phrase: **the PCAOB wants it on the audit committee's desk every year** (AS 1301).\n\nThe trap is that both \"annual\" choices sound diligent. One borrows the issuer rule, and the other turns a sensible practice into a requirement GAAS does not impose.",
-      "followups": [
-        "Is Bear's engagement letter addressed to the audit committee?",
-        "Who acknowledges the engagement letter for Bear?",
-        "Does a change in fee terms call for a new letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

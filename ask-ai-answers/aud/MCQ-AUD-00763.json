@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00763.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A later event is a good witness only if it was there in time and saw the same scene. \"In time\" means it happens before the report date. \"Same scene\" means it reflects conditions at December 31.\n\n- **Pension and five-year warranties:** not in time. The story takes years.\n- **Fair value:** in time, but a different scene. January prices describe January's market.\n- **Discontinued goods sold in January:** in time and the same scene.\n\nThe trap is the listed securities. Their prices are known every day, so evidence after year-end seems plentiful, but fair value is pinned to the measurement date, and later prices measure later conditions.",
-      "followups": [
-        "How does the auditor test the securities' fair value?",
-        "What if the goods had sold only in May, after the report?",
-        "When does a later event call for disclosure only?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

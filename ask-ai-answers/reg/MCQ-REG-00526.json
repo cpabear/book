@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00526.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Run three gates in order, and stop at the first one that answers the question:\n\n1. **Is it a rental?** Then it is passive, unless the owner is a real estate professional. Hours do not matter. (Dov stops here.)\n2. **Is the owner a limited partner?** Then only 500+ hours or prior-year participation counts. (Ben stops here.)\n3. **Count the hours.** Over 500 wins outright; over 100 wins if no one works more. (Cora passes; Ann's 90 fail.)\n\nThe traps are the big numbers. Dov's 600 hours and Ben's 300 look like material participation, but the gate each one stops at ignores the hours. Cora wins with the smallest total of the three who worked over 100, because the third test measures her against the other workers, not against 500.",
-      "followups": [
-        "What is a significant participation activity?",
-        "Can Dov's rental loss offset his engineering salary?",
-        "How does the $25,000 allowance phase out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

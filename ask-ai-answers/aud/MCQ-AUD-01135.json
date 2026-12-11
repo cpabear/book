@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01135.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who held the ruler.\n\n| Who measured the emissions? | Engagement |\n|---|---|\n| Management, which then gives a written assertion | Assertion-based examination (AT-C 205) |\n| The CPA, with no assertion | Direct examination (AT-C 206) |\n\n\"Direct\" means the practitioner goes straight to the subject matter, with no management assertion in between.\n\nThe trap is the choice that says no examination is possible without an assertion. That was the rule before SSAE 21 added direct examinations. Now a missing assertion points to a direct examination, not a declined engagement.",
-      "followups": [
-        "What does the opinion in a direct examination convey?",
-        "What makes the emissions protocol suitable criteria?",
-        "Can a direct examination give only limited assurance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

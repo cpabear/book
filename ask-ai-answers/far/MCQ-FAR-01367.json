@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01367.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three criteria as **PAC**: purpose, audience, content. All three must pass, or the whole cost is fundraising.\n\n| Criterion | Passes when | Fails when |\n|---|---|---|\n| Purpose and content | The piece calls for a mission action (\"spay or neuter your pet\") | The only action asked is to give money |\n| Audience | Chosen because it needs or can act on the message | Chosen mainly for its ability or likelihood to give |\n\nA reply card asking for donations never fails anything by itself; every joint activity has one. In this question, a brochure that asks only for gifts fails purpose and content, so all of its cost is fundraising.",
-      "followups": [
-        "What happens when only the audience criterion fails?",
-        "How is the program share of joint costs determined?",
-        "How does the chapter's literacy brochure split its cost?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

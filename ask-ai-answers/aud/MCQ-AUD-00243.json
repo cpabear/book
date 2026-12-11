@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00243.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the pointing test. Ask: can I point to one account and one assertion this risk threatens?\n\n- **Yes:** assertion level. A complex valuation, a cutoff problem, and an understated reserve each live in one place.\n- **No, it could show up anywhere:** financial statement level. Problems with the people at the top or with the control environment travel to every account.\n\nThe trap is the Level 3 investments. \"Complex,\" \"valuation model,\" and \"overvalued\" sound alarming, and a big risk feels pervasive. But it is still one assertion in one account. Pervasive means wide, not severe.",
-      "followups": [
-        "Does a weak control environment affect year-end timing?",
-        "Can an assertion-level risk also be a significant risk?",
-        "Why could management override reach every account?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

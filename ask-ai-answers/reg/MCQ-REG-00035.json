@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00035.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The title follows the license, not the score report.\n\nPicture three steps: pass the exam, apply, get licensed. Only the third puts \"CPA\" after a name. Until then, a candidate may do any work that is open to everyone, such as preparing tax returns for pay, but may not use the title on a business card, a website, or a signature.\n\nEach trap stops a step short or swaps in the wrong rule:\n\n- \"Passed all four sections\": step one is not the license.\n- \"Once the board receives her application\": step two is not either.\n- \"No attest services\": the title is reserved by itself, whatever work the person does.",
-      "followups": [
-        "Can a CPA licensed elsewhere use the title here?",
-        "Is unlicensed use of the CPA title a crime?",
-        "What experience does Jordan need for her license?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

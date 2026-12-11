@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01098.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of it as climbing stairs, one at a time, and the exits are only at the top.\n\n1. **Management** hears first.\n2. **Those charged with governance** hear next, if management does not respond appropriately within a reasonable time.\n3. **The exits** come last, if governance does not respond either: the auditor considers modifying the report, withdrawing from the review, and resigning as annual auditor.\n\nThe trap is skipping a stair. Management's three weeks of silence feels like a reason to walk out or resign, and the lender feels like someone who deserves to know. But Grizzly's board has not been told yet, and the lender cannot be told without Grizzly's consent.",
-      "followups": [
-        "Is withdrawal ever the first response in a review?",
-        "Can the auditor tell the lender if Grizzly consents?",
-        "Who receives these communications in an issuer's quarterly review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

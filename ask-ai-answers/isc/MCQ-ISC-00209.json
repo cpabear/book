@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00209.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words decide whether redundancy is acceptable: **deliberate, documented, reconciled.** Panda's stored totals are deliberate, for faster statements and agings, so the question is what keeps the two copies honest.\n\nA contrast helps:\n\n| Control | Looks at |\n|---|---|\n| `CHECK` or `UNIQUE` | One row, or one value across rows |\n| Reconciliation | A total against the rows behind it |\n\nOnly something that looks at both copies can tell whether they agree. The trap is reaching for a constraint, because constraints are the usual fix in this chapter. Constraints test values; redundancy needs a comparison.",
-      "followups": [
-        "Does the reconciliation catch invoices with no lines?",
-        "What makes a star schema's redundancy safe?",
-        "Would documenting Amount in the dictionary be enough alone?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

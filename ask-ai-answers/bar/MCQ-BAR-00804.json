@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00804.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as \"two for everyone, two more for a promise.\"\n\nEvery plan presents the same two statements: net assets available for benefits and changes in net assets available for benefits. A plan that promises a benefit adds two more pieces: the actuarial present value of accumulated plan benefits and the changes in it. A 401(k) promises only an account, and an account needs no measuring beyond its balance, so it stops at two.\n\nThe trap here is the sponsor's net periodic pension cost. It is a real defined benefit number, so it feels like the extra item, but it belongs in Bear Co.'s own statements under ASC 715, not the plan's. The plan's extra item is always about the plan's own obligation.",
-      "followups": [
-        "Where can the accumulated plan benefit information appear?",
-        "Does a 401(k) plan ever report a benefit obligation?",
-        "Is a statement of cash flows ever part of the set?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

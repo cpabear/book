@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00467.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of any evidence: **\"Who made it?\"** and **\"Whose hands did it pass through?\"**\n\n- Made by management, handed over by management: test the most.\n- Made outside, handed over by management: test whether it was changed.\n- Made outside, received directly by the auditor: test the least.\n\nOnly the accrued liabilities schedule lands in the first row. The bank, the credit agency, and the exchange are all outside parties, and the auditor got each item directly.\n\nThe trap is thinking \"came from the ERP system\" means machine-made and therefore objective. The system belongs to management, and so does the schedule.",
-      "followups": [
-        "Where does a client-downloaded price file fall?",
-        "Why does the credit report need so little testing?",
-        "Can internal data ever need little testing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

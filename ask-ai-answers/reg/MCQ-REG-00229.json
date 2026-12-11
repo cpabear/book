@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00229.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The note decides.\n\n- **Wrong goods with a note** (\"we're out of blue; here are green as an accommodation\"): a counteroffer. The buyer can take them or send them back, and nobody has breached.\n- **Wrong goods without a note:** an acceptance of the order as written, and a breach of it, in one shipment.\n\nThe trap is thinking the wrong goods cannot accept an order for the right ones. Shipping is acceptance, whatever is in the box. Because Polar sent no note, its shipment accepted the order for blue bins and broke it in the same act.",
-      "followups": [
-        "Is shipment the only way a seller can accept?",
-        "Does acceptance by shipment apply to non-merchant sellers too?",
-        "What if Kodiak's order required a written acceptance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

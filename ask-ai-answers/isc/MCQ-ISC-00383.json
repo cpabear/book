@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00383.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Several frameworks in this chapter come in threes, so tie each trio to its owner:\n\n| Three-part list | Belongs to |\n|---|---|\n| Core, Tiers, Organizational Profiles | NIST CSF 2.0 (the framework's parts) |\n| Functions, Categories, Subcategories | The CSF Core (its levels) |\n| IG1, IG2, IG3 | CIS Controls |\n| Families, controls, enhancements | NIST SP 800-53 |\n\nA quick sentence for the CSF: the Core says **what** to achieve, the Tiers say **how well** you manage risk, and the Profiles say **where you are and where you are headed**.\n\nThe trap is the first choice, which swaps in Implementation Groups. \"Groups\" means CIS; \"Tiers\" means NIST.",
-      "followups": [
-        "How many Tiers does the CSF have?",
-        "Does the Privacy Framework have the same three parts?",
-        "What does an Implementation Group contain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

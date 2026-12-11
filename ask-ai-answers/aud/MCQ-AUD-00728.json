@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00728.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the machine, not the mail.\n\n| Event | Date | Decides the period? |\n|---|---|---|\n| Machine received and put in use | December 28, Year 1 | Yes |\n| Invoice reached Polar | January 6, Year 2 | No |\n\nThe two sides of a purchase travel together: when the asset is missing, so is the payable. Unrecorded means understated, for both.\n\nThe trap is \"equipment understated, payable correct.\" It treats the bill's arrival as the moment Polar owed the money, but the obligation began when the machine came through the door.",
-      "followups": [
-        "Which year should the machine's depreciation start in?",
-        "How is this like an inventory purchases cutoff error?",
-        "Do Polar's 30-day payment terms matter at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

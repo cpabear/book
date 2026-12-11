@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00775.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of a QSST as \"one U.S. person, all the income, now.\" Every part is a test:\n\n- **One** income beneficiary\n- **U.S.** citizen or resident\n- **All the income, now**: distributed currently, not accumulated\n\nA trust that fails any part can get in only as an ESBT, and only if the trustee elects. So when a question says no ESBT election was made, every trust that fails a QSST test is out: here, the accumulation trust for two grandchildren and the trust for a nonresident alien (who may be an ESBT beneficiary since 2018, but never a QSST's).\n\nThe trap is the IRA. Its owner could hold the shares directly, but an IRA is not an eligible shareholder in any form.",
-      "followups": [
-        "What does an ESBT trustee have to elect?",
-        "Who reports a QSST's share of S corporation income?",
-        "Can a §501(c)(3) charity own S stock?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

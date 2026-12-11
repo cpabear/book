@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00632.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Commitments face outward; requirements face inward.\n\n- **Outward (service commitment):** Polar tells customers something, in a contract, a service level agreement, or a published statement. Uptime of 99.95%, encrypted data, breach notice within 72 hours.\n- **Inward (system requirement):** Polar tells its own system how to behave, in policies, procedures, and designs. Replicate every database to a second data center.\n\nThe trap is the encryption statement. Encryption is a technical matter, so it sounds like a system requirement. But it sits in Polar's published security practices, addressed to customers, which makes it a commitment. Ask whom the statement is addressed to, not how technical it sounds.",
-      "followups": [
-        "Where are system requirements usually documented?",
-        "What makes a published statement a service commitment?",
-        "Which SOC report uses service commitments as its objectives?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

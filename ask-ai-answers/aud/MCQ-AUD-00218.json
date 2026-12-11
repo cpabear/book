@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00218.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The decision date sets the risk, not the closing date.\n\nOnce the board approves scrapping the equipment in December, Year 2, the impairment indicator exists at December 31, Year 2, even though nothing physically happens until March. Ask: \"What did Polar know at year-end?\" It knew the equipment was headed for scrap.\n\nThen check the direction: scrap value is low, the carrying amount is $4,000,000, so the risk is that the equipment is overstated.\n\nThe trap is \"no risk for Year 2.\" The closing date in Year 3 makes the problem feel like next year's. But the approved plan was a fact at the balance sheet date, and the statements must reflect what was true then.",
-      "followups": [
-        "Which internal factor does a plant closure fall under?",
-        "Does an impairment indicator always mean an impairment loss?",
-        "Why isn't Year 2 revenue at risk from the closure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

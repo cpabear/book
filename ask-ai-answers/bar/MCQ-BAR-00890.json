@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00890.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as \"one row, two hurdles.\" Pick a single element and ask whether it clears 10% of the enterprise funds and then 5% of everything. Only a row that clears both makes the fund major.\n\nThe trap is mixing rows. Revenues clear the 10% hurdle at 13%, which makes it tempting to call the fund major on revenues. But revenues stumble on the 5% hurdle at about 2.2%. A pass on one row's first hurdle and another row's second hurdle proves nothing.\n\nThe opposite trap is stopping at the first failure. Revenues failing does not make the fund nonmajor; keep checking rows until one passes or all four fail. Here, assets pass at 12% and 5.5%.",
-      "followups": [
-        "Does the 5% test include governmental fund totals?",
-        "Which elements are combined with deferred items?",
-        "Could management call a nonmajor fund major anyway?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

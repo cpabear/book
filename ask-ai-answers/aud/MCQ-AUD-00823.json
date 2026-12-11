@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00823.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "New date for everything means a new letter for everything.\n\nMatch the representations to the shape of the report date:\n\n- **Dual date (narrow):** the later date covers one note, so a representation, if any, covers that one matter.\n- **Single later date (wide):** the later date covers the whole report, so the full representation letter is dated as of it.\n\nThe trap is the bond-only representation. It is exactly right under dual dating, which is why it sounds right here. But the auditor chose to redate the entire report March 22, so its responsibility, and management's representations, widen to everything through that date.",
-      "followups": [
-        "Why are representations dated as of the report date?",
-        "Is a March 19 letter ever enough?",
-        "Does Grizzly adjust Year 1 for the bonds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

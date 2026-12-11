@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00260.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a theater: the stagehands do not make the show, the actor does. Storing, displaying, and buying goods are **stagehand** work, preparatory or auxiliary, so a warehouse, showroom, or purchasing office creates no permanent establishment even though each is a fixed place. An employee who **habitually signs contracts** in Grizzly AG's name is the actor: a dependent agent who closes the sales creates a PE, with or without an office.\n\nSo ask two questions: is there a fixed place or a contract-signing agent, and does it do the core business or only support it?\n\nThe trap is the word \"fixed.\" A fixed place used only for auxiliary work fails, and an agent with no fixed place at all can still create a PE.",
-      "followups": [
-        "What other places count as fixed places of business?",
-        "Is the showroom a PE if contracts are signed there?",
-        "What if Grizzly AG's country had no treaty?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00168.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four questions, in order, each with one job:\n\n1. **Is it a deficiency?** Evaluate the findings.\n2. **How bad, and how widespread?** Assess severity and pervasiveness.\n3. **Why did it happen?** Investigate the root cause.\n4. **What fixes it, and did the fix work?** Remediate, then check.\n\nThe stem has already answered the first question, so the firm is in the middle of the list, not at the end of it.\n\nThe trap is jumping to a verdict. \"Conclude that its system does not provide reasonable assurance\" leaps from one deficiency straight to the most severe conclusion, skipping the severity and pervasiveness that decide it.",
-      "followups": [
-        "Why does the root cause change the fix?",
-        "What if an omitted procedure affects an issued opinion?",
-        "Which firms report their evaluation on Form QC?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

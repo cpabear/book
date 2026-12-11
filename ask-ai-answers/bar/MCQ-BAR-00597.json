@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00597.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the screen test as a gate in front of a door. The gate: if substantially all the fair value is in one asset or a group of similar assets, the analysis stops, and the set is not a business. Only a set that gets past the gate is checked at the door: does it have an input and a substantive process?\n\n| Order | Question | If yes |\n|---|---|---|\n| First | Is substantially all of the fair value in one asset or group of similar assets? | Asset acquisition, stop |\n| Second | Is there an input and a substantive process? | Business combination |\n\nThen tie the asset acquisition rules to one word, \"cost\": the transaction costs go into the cost, and the cost, not fair value, is what the assets carry, so no goodwill is left over.\n\nThe trap is the property management staff. Employees performing processes look like a business, but they are never reached when 97% of the value is one building.",
-      "followups": [
-        "Why are transaction costs capitalized in an asset acquisition?",
-        "What other rules differ in an asset acquisition?",
-        "Does the screen look at gross assets or net assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

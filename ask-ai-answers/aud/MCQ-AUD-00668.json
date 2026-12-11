@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00668.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count every liquid pile in one sitting, so nothing can walk from one pile to the other.\n\n| Where the securities are | Procedure |\n|---|---|\n| With a broker, bank, or trustee | Confirm with the custodian, including pledges and restrictions |\n| In the client's own safe | Inspect, at the same time as the cash count |\n\nThe trap is that the other choices name real audit concerns. Fair value and pledged securities both matter for investments, but neither depends on when the certificates are counted. When a question asks why two counts happen together, the answer is almost always substitution between them.",
-      "followups": [
-        "Which assertion does inspecting certificates mainly support?",
-        "Why confirm with the custodian rather than inspect?",
-        "How does the auditor test the securities' fair value?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

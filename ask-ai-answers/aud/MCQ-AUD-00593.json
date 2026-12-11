@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00593.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To lean on another auditor's report, the report has to be strong enough to lean on. Three checks, each about something being the real thing:\n\n- **A real audit:** under GAAS or PCAOB standards, not a review\n- **A report for general use:** not restricted to one user\n- **The group's own framework:** or adjustments the group auditor has evaluated\n\nPlus the group auditor's own check of the firm's competence and independence.\n\nThe trap is the review report. It is a CPA's report on the right statements, so it looks close enough, but a review gives only limited assurance, and part of an audit opinion cannot rest on it.",
-      "followups": [
-        "Why does a restricted report rule out making reference?",
-        "What does the partner do if making reference is unavailable?",
-        "Is the referred-to auditor named in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

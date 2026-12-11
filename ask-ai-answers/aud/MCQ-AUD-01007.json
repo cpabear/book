@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01007.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, two time frames:\n\n| Question | Time frame | Answer for Bear |\n|---|---|---|\n| Was ICFR effective? | As of December 31, Year 2 | Yes: the new reconciliation was in place and tested |\n| Are the statements fairly presented? | The whole year | Test the months before July substantively |\n\nSo a mid-year failure that is fixed, and tested as fixed, before year-end leaves the ICFR opinion unqualified. The trap is the phrase \"a material weakness existed during Year 2.\" \"During\" is the wrong word for a point-in-time opinion.",
-      "followups": [
-        "What if the fix had not been tested before year-end?",
-        "Is there ever a qualified opinion on ICFR?",
-        "Would a disclaimer fit any part of these facts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

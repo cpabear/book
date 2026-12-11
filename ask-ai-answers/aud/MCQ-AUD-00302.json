@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00302.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Doors and data: physical controls guard doors, logical controls guard data.\n\n- A badge reader opens a door, so it is physical, even though it is electronic.\n- A password opens the data, so it is logical.\n\nA strong door does nothing for data that can be reached without walking through it.\n\nThe trap is the badge reader. Because it is electronic, it can sound like a system control. Classify a control by what it protects, a place or a system, not by whether it runs on electricity.",
-      "followups": [
-        "Is a periodic inventory count a physical control?",
-        "Does encryption count as a logical access control?",
-        "Why does a shared login make it hard to assign blame?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

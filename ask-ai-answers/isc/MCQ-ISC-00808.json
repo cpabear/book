@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00808.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Only SOC 1® gets a standard with its own number, AT-C section 320, and SOC 1® is the report built to support a financial statement audit. Every other SOC examination runs on the general pair, AT-C sections 105 and 205, plus its own guide.\n\nThen rule out the neighbors with one question each:\n\n- Is it an audit of financial statements? No, so not AU-C.\n- Does it end without an opinion? No, so not agreed-upon procedures.\n\nThe trap is Polar's SOC 1® report. It is in the stem to make AT-C section 320 feel relevant, but the question asks about the SOC 2® engagement.",
-      "followups": [
-        "What does AT-C section 105 cover?",
-        "Would a SOC 2® examination of privacy change the standards?",
-        "Is a SOC for Cybersecurity examination performed the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

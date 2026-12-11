@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00692.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Follow the wire, not the box.** The HR system is a box that sits outside Polar Ledger. But one wire runs from that box into the system: the daily file that starts access changes. The boundary takes the wire and leaves the box.\n\n| Treatment | Right? |\n|---|---|\n| All of the HR system inside | No: personnel records do not run the service |\n| All of it outside | No: that cuts the wire a security control depends on |\n| Outside, except the daily file | Yes |\n\nThe trap is the all-or-nothing instinct. Two wrong choices treat the HR system as a single unit, and another calls it a vendor. Boundaries are drawn around what the service needs, even when that is one file out of a whole system.",
-      "followups": [
-        "Is Bear Co.'s office cleaning company inside its boundaries?",
-        "What makes a vendor a subservice organization?",
-        "Why does access removal matter to security commitments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

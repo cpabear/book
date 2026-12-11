@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00113.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three questions sit beside the preconditions, each in plain words:\n\n- **Are they honest?** Management's integrity.\n- **Can we do it?** Competence and resources: people, expertise, and time.\n- **May we do it?** Independence and ethics.\n\nPolar passes the first and third and the preconditions. It fails \"can we do it?\" because no one at the firm knows insurance reserves and no one can be brought in before fieldwork.\n\nThe trap is that the stem lists so many positive facts that it seems there is nothing wrong. When a question clears every other factor explicitly, the one left with a problem is the answer.",
-      "followups": [
-        "Is time pressure part of the competence consideration?",
-        "Which consideration would sanctions against management affect?",
-        "Do the preconditions alone justify accepting a client?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00643.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two clocks start at the transfer, and a third can cut the second one short:\n\n- **Day 45:** name the replacement, in writing.\n- **Day 180:** own the replacement.\n- **The return's due date:** if it comes before day 180, the exchange period ends there.\n\nThink \"the earlier date wins.\" For a calendar-year taxpayer that transfers in late October or later, day 180 lands after April 15, so the unextended return cuts the period short. Filing an extension moves the due date past day 180 and restores the full period.\n\nThe trap is April 18: it is the right count of 180 days, but it loses to April 15.",
-      "followups": [
-        "When does the 180-day date control instead?",
-        "Can an extension ever push the deadline past 180 days?",
-        "Does a reverse exchange use the same two clocks?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

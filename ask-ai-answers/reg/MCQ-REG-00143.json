@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00143.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the name of each guaranty as the thing it promises.\n\n- A guarantor of **payment** promises that the creditor will be **paid**. When the debtor misses a payment, that promise is broken, and the creditor can come straight to the guarantor, just as it could to a surety.\n- A guarantor of **collection** promises that the debt can be **collected**. That promise is broken only after the creditor has tried to collect from the debtor and failed.\n\nThe trap here is treating \"guarantor\" as one category. Kodiak can pay and the bank has not tried to collect, so Panda's promise has not been broken, while Grizzly's has. Notice, which the bank never gave, matters to neither.",
-      "followups": [
-        "Is a co-maker a surety or a guarantor?",
-        "What counts as trying and failing to collect?",
-        "Does a guaranty have to be in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

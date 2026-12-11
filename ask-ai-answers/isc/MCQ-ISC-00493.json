@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00493.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **who decides?**\n\n- **D**AC: the **D**ata owner decides.\n- **R**BAC: the **R**ole decides.\n- **M**AC: the **M**arkings decide, labels and clearances, and nobody can overrule them.\n\nThe chapter's summary puts it the same way: owners decide, roles decide, labels decide.\n\nThe trap is single sign-on, which sits among the choices like a fourth model. It is not one: SSO is about proving who you are (authentication), not about what you may open (authorization).",
-      "followups": [
-        "Can an owner ever override MAC labels?",
-        "What does a clearance compare against?",
-        "Which model would a small design studio likely use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

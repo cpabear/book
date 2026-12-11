@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01044.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Run two questions, in order:\n\n1. **What is wrong?** The statements (a misstatement) or the auditor's evidence (a scope limitation)?\n2. **How far does it reach?** A few accounts, or most of the statements?\n\n| | A few accounts | Most of the statements |\n|---|---|---|\n| Misstatement | Qualified | Adverse |\n| Not enough evidence | Qualified | Disclaimer |\n\nA way to hold it: adverse means \"the statements are wrong throughout,\" a disclaimer means \"we can't tell.\"\n\nThe trap is the loss turned into income. It shows the misstatements are material, but pervasiveness comes from their spread across revenue, receivables, inventory, property, and liabilities. The same swing caused by one item could still lead to a qualified opinion.",
-      "followups": [
-        "Which qualitative factors make a small misstatement material?",
-        "Why can't an emphasis paragraph fix a misstatement?",
-        "Can a misstatement caused by fraud be material at any size?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

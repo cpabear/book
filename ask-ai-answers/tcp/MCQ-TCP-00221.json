@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00221.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of §382 as a 3-year window with a \"more than half\" bar, and three numbers to check:\n\n- **5%:** only 5% shareholders count, and their increases add up.\n- **50:** the total increase must be more than 50 points. Exactly 50 fails.\n- **3:** look only inside the 3-year window, and measure each shareholder from the lowest stake held in it.\n\nThe question sets one trap for each number. The 2021 buyer looks like a 55% owner, but only 25 points fall inside the window. The 50% buyer reaches the line without crossing it. The three 16% buyers add up to only 48. The stock value and tax-exempt rate are a fourth trap: they size the limitation after a change and say nothing about whether one happened.",
-      "followups": [
-        "How is the §382 limitation computed?",
-        "What if two investors each bought 26%?",
-        "Why doesn't the 2021 purchase count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

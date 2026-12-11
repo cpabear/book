@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00516.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Mind the gap: an interim test opens one, and only substantive procedures can close it.\n\n| Way to cover November and December | Enough? |\n|---|---|\n| Substantive procedures alone | Yes |\n| Substantive procedures plus tests of controls | Yes |\n| Tests of controls alone | No |\n| Nothing | No |\n\nThe main trap is the controls-only choice. It sounds reasonable, since good controls over the last two months make a misstatement less likely, but a substantive conclusion has to rest on substantive evidence. The opposite trap, reconfirming everything at year-end, closes the gap by throwing away the interim work.",
-      "followups": [
-        "Could analytical procedures alone cover the last two months?",
-        "Why does higher risk push testing toward year-end?",
-        "Do the October confirmations still count as evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

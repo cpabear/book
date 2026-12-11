@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00132.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Same word, different meaning: check the definition before the data.**\n\nA quick test: when a reconciliation difference equals a clean rate times a clean base, here 6% × $4,000,000 = $240,000, suspect a definition, not a stray error. Random errors rarely land on a product like that.\n\n| Challenge | Changes the amounts here? |\n|---|---|\n| Format (date styles) | No |\n| Timing (both pulled after Year 2 closed) | No |\n| Meaning (order total includes tax) | Yes, by the tax |\n\nThe trap is the duplicate-records choice. Customers in two systems feel like the obvious problem, but they duplicate customer records, not sales.",
-      "followups": [
-        "What would a timing difference look like in the totals?",
-        "Which store field should the analyst use instead?",
-        "How could the analyst spot this before combining the data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00890.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Expenses are the price of doing business; losses come from side events and bad luck.\n\n| Ask | Expense | Loss |\n|---|---|---|\n| Part of the central business? | Yes | No, peripheral or incidental |\n| Given up to earn revenue? | Yes | No |\n| Example for Panda | Cost of furniture sold | Furniture destroyed by flood |\n\nThe trap is that the same asset appears on both sides. Furniture that leaves through a sale earns revenue, so its cost is an expense. Furniture that leaves through a flood earns nothing, so its cost is a loss. Gains and revenues split the same way, which makes the two pairs easy to remember together.",
-      "followups": [
-        "What is a typical gain for a furniture maker?",
-        "Would selling old factory equipment at a loss be an expense?",
-        "Are losses reported net or gross?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

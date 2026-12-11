@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00975.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two facts, two paragraphs:\n\n- **What basis?** The answer is in Kodiak's notes, so the paragraph is emphasis of matter.\n- **Who may use the report?** The answer is about the report itself, so the paragraph is other matter.\n\nOne line to hold on to: emphasis talks about the statements; other matter talks about the audit or the report.\n\nThe trap is bundling. The lender's agreement drives both the contractual basis and the restriction, so it is tempting to tuck the alert into the emphasis paragraph about the basis. They stay apart, and neither one touches the opinion section.",
-      "followups": [
-        "Is a predecessor auditor paragraph emphasis or other matter?",
-        "Does a cash-basis report need a restricted-use alert?",
-        "Which special-purpose frameworks need an emphasis paragraph?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01416.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as **management always, auditor sometimes**.\n\n- **Management's report** has one exemption, tied to time: a newly public company's first 10-K.\n- **The auditor's attestation** has two limits, tied to the company: only accelerated and large accelerated filers need it, and emerging growth companies are exempt.\n\nSo ask two separate questions. Is this the company's first 10-K? If not, management reports. Is the company an accelerated or large accelerated filer that is not an emerging growth company? Only then does the auditor attest.\n\nFor Polar's Year 4 10-K: not the first, so management reports; an emerging growth company, so no auditor's attestation, even though it is an accelerated filer. Yes; no.",
-      "followups": [
-        "Must a non-accelerated filer get an auditor's attestation?",
-        "Which 10-K items does FAR focus on?",
-        "Are the 10-Q financial statements audited or reviewed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

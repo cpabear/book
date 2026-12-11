@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00465.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Spoofing steals a name; elevation steals a power.\n\n- **Spoofing:** \"I'm the administrator,\" said by someone who is not. The lie is about identity.\n- **Elevation of privilege:** \"I'm me, and I can do what the administrator does.\" The identity is true; the rights are not.\n\nThis employee works under his own ID the whole time, so nothing about his identity is false. What is false is his power to create accounts.\n\nThe trap is spoofing, because creating accounts sounds like something only an impostor would do. Check the log: it names the real person.",
-      "followups": [
-        "How should Polar check rights on administrative pages?",
-        "What property does each STRIDE category defeat?",
-        "Is elevation of privilege the same as privilege escalation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

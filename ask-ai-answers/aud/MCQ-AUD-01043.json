@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01043.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the misstatement does, not only how big it is.\n\nA small misstatement turns material when it changes a fact someone relies on. A quick way to spot the factors is to ask whether the error helps someone get past a line:\n\n- **A lender's line:** a covenant is met only because of it.\n- **Management's line:** a bonus target is reached.\n- **The zero line:** a loss becomes a profit.\n- **A segment's line:** small overall, but material to a reportable segment.\n- **The integrity line:** it was intentional, which is fraud.\n\nSorting by size is the mistake the question invites. The three larger items look more serious, but none crosses any line. The $40,000, the smallest on the list, is the one that keeps Kodiak inside its loan agreement.",
-      "followups": [
-        "Would a covenant item be material if it were $5,000?",
-        "Is a misclassification ever material for qualitative reasons?",
-        "How is the effect on the opinion decided?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

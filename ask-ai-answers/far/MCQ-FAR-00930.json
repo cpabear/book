@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00930.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: twice the item means a wrong sign.\n\nWhen the difference is double an amount in the facts, look for something added that should have been subtracted, or the reverse. A credit posted as a debit swings the balance by twice its amount: once to undo the credit that should have been there, and once for the debit that should not.\n\nThen check direction. If the ledger is higher, it has too much debit or too little credit.\n\nThe trap is the $1,700 credit memo, which matches the difference exactly. It runs the wrong way: a credit memo missing from the subledger leaves the ledger lower, not higher.",
-      "followups": [
-        "What does a difference equal to one transaction suggest?",
-        "Does a sign error ever show up on a bank reconciliation?",
-        "How is a transposition different from a sign error?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

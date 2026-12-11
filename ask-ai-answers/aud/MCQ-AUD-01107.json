@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01107.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Two short lines keep this straight:\n\n- **Didn't look for it, still must tell it.** A review is not designed to find control deficiencies, but significant deficiencies and material weaknesses it comes across go to management and those charged with governance.\n- **Deficiencies go to people; departures go in the report.** The review report only changes for a material departure from the framework in the interim information.\n\nThe trap is the first choice, which starts with a true statement about what a review is designed to do and turns it into an excuse to stay silent. Add one more step: whatever the review turns up goes into planning the year-end audit.",
-      "followups": [
-        "Does a review ever include tests of controls?",
-        "What would make the review report carry an exception?",
-        "How does a review differ from an audit in procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00695.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To catch a ghost sale, start where the ghost lives. A fictitious sale exists only in the sales journal, with no order or shipment behind it, so the sample has to come from the journal.\n\n| Risk | Start from | Assertion |\n|---|---|---|\n| Sales that never happened | The sales journal, vouching back | Occurrence |\n| Sales that were never recorded | The shipping file, tracing forward | Completeness |\n\nThe trap is tracing bills of lading. It is a real revenue procedure and it uses December documents, so it sounds on target, but a ghost sale has no bill of lading for the sample to find.",
-      "followups": [
-        "Which direction tests the existence of receivables?",
-        "Does the aging schedule help with fictitious sales?",
-        "Which assertion does a fictitious receivable violate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

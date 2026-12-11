@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00724.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Impairment indicators point down. Ask of each fact: does it suggest the asset is now worth less than the books say?\n\n- Idle line, collapsed demand: yes, so evaluate the test.\n- Land's market value up: no, that points up.\n- New warehouse on budget: no, nothing has declined.\n- Fully depreciated equipment still working: no, and there is nothing left to impair.\n\nThe trap is the fully depreciated equipment. It signals that an estimate was wrong, which can sound like impairment, but it is the opposite problem: depreciation ran too fast, so the books show less than the asset delivers.",
-      "followups": [
-        "Which indicators does the chapter list for impairment?",
-        "What happens after the auditor finds an indicator?",
-        "Would operating losses on one product line count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

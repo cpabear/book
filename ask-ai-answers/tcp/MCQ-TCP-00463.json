@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00463.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line up the three common calendar-year deadlines. In spring they are a month apart; extended, they land two weeks apart:\n\n| Return | Due | Extended to |\n|---|---|---|\n| Partnership or S corporation | March 15 | September 15 |\n| Trust (Form 1041) | April 15 | September 30 |\n| Individual (Form 1040) | April 15 | October 15 |\n\nThe trust is the odd one: it shares the individual's April 15 date but gets only a 5½-month extension, so it lands at the end of September.\n\nFor the second part, remember that the 65-day election moves the payment, not just the deduction. Whatever year the trust deducts it in, Pat reports it in. The trap is to tax Pat in the year the cash arrives.",
-      "followups": [
-        "Which trusts must file Form 1041 at all?",
-        "What does Pat's Schedule K-1 show for 2026?",
-        "Can the $15,000 be counted again for 2027?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00682.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The method changes what the description says about the vendor. It never changes what it says about the service organization itself.\n\n- **About Kingfisher:** inclusive means its controls and components; carve-out means the criteria and CSOCs.\n- **About Bear Co.:** always its monitoring of Kingfisher.\n\nHiring a contractor does not end the owner's duty to check the work, even when a building inspector looks at it too.\n\nThe trap is thinking the inclusive method makes monitoring unnecessary, since the service auditor is already testing Kingfisher. But the service auditor's tests are not Bear Co.'s controls. The description is Bear Co.'s account of what Bear Co. does.",
-      "followups": [
-        "Where do the service auditor's tests appear in the report?",
-        "What would a testable monitoring control look like?",
-        "Does the description need Kingfisher's assertion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

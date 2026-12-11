@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00162.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A `CHECK` wears blinders: it sees one row and nothing else.\n\nSo ask of each change, \"Can the problem be spotted from this row alone?\"\n\n- A buyer whose ManagerID equals her own EmployeeID: yes, both values are in the row. Refused.\n- Two people who manage each other: no, each row looks fine; the problem lives between the rows. Accepted.\n- A NULL ManagerID: the condition is unknown, and a `CHECK` refuses only false. Accepted.\n\nThe trap is the two-person loop, which defeats the very control the constraint was meant to provide. Catching it takes a query that joins the table to itself, not a constraint.",
-      "followups": [
-        "Would NOT NULL on ManagerID be a good idea?",
-        "Which constraint makes each manager a real employee?",
-        "What does a CHECK do when its condition is unknown?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

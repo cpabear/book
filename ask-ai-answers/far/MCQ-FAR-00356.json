@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00356.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a dial running from slight to likely:\n\n- **Remote:** a slight chance.\n- **Reasonably possible:** the wide middle.\n- **Probable:** likely to occur.\n\nReasonably possible is defined by what it is not: more than remote, less than probable. If an event is neither slight nor likely, it lands here, and a loss in this zone is disclosed, never accrued.\n\nThe trap is the choice about a loss that cannot be estimated. That is a measurement problem, not a place on the dial. Keep the two questions apart: \"How likely?\" sorts the event, and \"Can it be estimated?\" matters only once it is probable.",
-      "followups": [
-        "Which category requires an accrual?",
-        "What happens to remote loss contingencies?",
-        "Does a reasonably possible gain get disclosed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

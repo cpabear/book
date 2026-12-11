@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01079.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The auditor holds the other information up to two mirrors:\n\n| Mirror | Example |\n|---|---|\n| The financial statements | MD&A says revenue grew 15%; the income statement shows 8% |\n| What the auditor learned in the audit | The letter says 2,000 employees; payroll testing showed about 900 |\n\nA conflict with either mirror is something to raise with management.\n\nThe trap is the choice that says the auditor has no responsibility, which looks only in the first mirror. Headcount is not in the statements, so it seems out of bounds, but the auditor cannot ignore what its own payroll work told it.",
-      "followups": [
-        "Does the auditor test headcount if payroll work was not done?",
-        "Who decides whether the letter gets corrected?",
-        "Can a misstatement in the letter affect management's credibility?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

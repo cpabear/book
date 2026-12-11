@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00424.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Opposite shifts settle price; matching shifts settle quantity.\n\n- Both curves move the same way (both increase or both decrease): quantity is certain, price is indeterminate.\n- The curves move opposite ways: price is certain, quantity is indeterminate.\n\nPanda's market has supply up and demand down, opposite ways, so price is certain and quantity is not. To find which way price goes, ask what each shift does alone: more supply lowers price, and less demand lowers price. They agree, so price falls.\n\nThe trap is \"Indeterminate; indeterminate.\" Two shifts never leave both variables unknown. One of them always gets a clear answer, because the two shifts must agree on either price or quantity.",
-      "followups": [
-        "Which variable is certain when demand and supply both rise?",
-        "How do I tell a supply shifter from a demand shifter?",
-        "What does \"indeterminate\" mean on the exam?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

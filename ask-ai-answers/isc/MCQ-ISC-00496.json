@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00496.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line the four techniques up by the size of the fence:\n\n1. **Air gap:** no connection at all.\n2. **DMZ:** one fence between the public and the inside.\n3. **VLAN:** a fence around each group.\n4. **Microsegmentation:** a fence around each workload.\n\n\"Micro\" means one workload, one policy. Whenever a stem stresses that even neighbors on the same network must be kept apart, the fence has to go around each one.\n\nThe trap is VLANs. They do segment, and the cloud has virtual networks, but systems inside one VLAN can still reach each other freely.",
-      "followups": [
-        "Why can't cloud workloads be air-gapped?",
-        "Do VLANs need separate physical networks?",
-        "Which technique suits industrial control systems?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00703.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count the red flags.** With no control failure in the stem, DC4 turns on whether an event caused a significant failure of a commitment, and the chapter names four signs that point toward disclosure:\n\n| Red flag | DoS attack | Theft of files | Phishing email | Slowdown |\n|---|---|---|---|---|\n| Disclosure required by law | No | Yes | No | No |\n| Fines | No | Not stated | No | No |\n| Theft of sensitive information | No | Yes | No | No |\n| Public knowledge | No | Not stated | No | No |\n\nThe theft raises two flags; the other three events raise none.\n\nThe trap is assuming that no control failure means nothing to disclose. Controls that work can still be beaten, and a broken confidentiality promise is news users need either way.",
-      "followups": [
-        "Would a fine for the theft also point toward disclosure?",
-        "Is an availability outage ever disclosed without a control failure?",
-        "What makes a failure to meet a commitment significant?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

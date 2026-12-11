@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00078.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "In an AMT year, flip the usual moves: **income in, deductions out.**\n\nThe usual advice assumes this year's rate is the higher one. In an AMT year it often is not: extra income costs only 26% or 28%, and state taxes and the standard deduction save nothing at all.\n\n| Item | AMT year (28%) | Next regular year (32%) |\n|---|---|---|\n| Income | Cheaper here | Costlier |\n| State taxes | Worth nothing | Worth 32% |\n| Gifts | Worth 28% | Worth 32% |\n\nThe trap is prepaying state taxes in December, the classic year-end move. Under the AMT, that payment is simply wasted.",
-      "followups": [
-        "What usually triggers the AMT now?",
-        "Would a Roth conversion suit Bellamy's 2026?",
-        "When does the AMT not reverse the usual moves?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

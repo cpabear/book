@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01201.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the four by how the value reaches the county:\n\n| Item | How it arrives | General fund |\n|---|---|---|\n| Health premiums | Around the county, paying its own workers' costs | Revenue and expenditures |\n| School grant | Through the county, untouched | Custodial fund |\n| Donated land | In kind, not spendable | Nothing |\n| Grant advance | Ahead of the costs | Liability |\n\nMemory aid: \"Around counts; through, in kind, and early do not.\" The county never touches the premiums, yet they count, because they pay for its own workforce.\n\nThe trap is assuming revenue needs cash in the county's hands. The forwarded grant and the advance both reach the county's hands, yet neither is revenue, while the premiums, which never do, are.",
-      "followups": [
-        "Why do on-behalf payments leave fund balance unchanged?",
-        "What role would make the school grant county revenue?",
-        "Where does the donated land appear at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

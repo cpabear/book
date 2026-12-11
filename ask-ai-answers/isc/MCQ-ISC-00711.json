@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00711.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of uncorrected misstatements as pebbles in a shoe. One pebble is easy to ignore; three can make the walk impossible. So nothing goes in the trash until the whole handful has been weighed.\n\nThe sequence: **correct, collect, combine.**\n\n- Correct: ask management to fix each misstatement.\n- Collect: keep every uncorrected one except the clearly trivial.\n- Combine: judge them together for materiality.\n\nThe trap runs both ways. \"Immaterial alone\" tempts you to drop them, and \"management refused\" tempts you to qualify at once. Neither is right until they are weighed together.",
-      "followups": [
-        "Which misstatements can be dropped from the list?",
-        "Does a refusal to correct ever modify the opinion by itself?",
-        "What if only one of the three were material?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00659.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a Type 1 report as a photograph dated June 30.\n\n- If, before the photo is published, someone points out that something in it was not really there that day, the photo is wrong: fix the description, or the opinion has to say so.\n- If something new showed up after the shutter clicked, the photo is still accurate: at most, add a note so viewers are not misled.\n\nKodiak's edit check is the first case. The description pictures it in place on June 30, and it was not switched on until July 10.\n\nThe trap is the July date. The switch-on looks like a new event after June 30, but what it reveals is a gap in the photo itself.",
-      "followups": [
-        "What if Kodiak had added a brand-new control on July 10?",
-        "Does a Type 1 report cover operating effectiveness?",
-        "Is a missing control a design problem or an operating one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

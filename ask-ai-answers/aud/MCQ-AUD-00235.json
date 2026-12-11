@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00235.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a fishing net. Materiality is the size of fish that matters; performance materiality is the mesh. When smaller fish start to matter, the net needs a finer mesh and more hauls, not fewer.\n\nSo a lowered materiality always sets off the same chain:\n\n1. Lower overall materiality.\n2. Reconsider performance materiality.\n3. Check the nature, timing, and extent of procedures, and usually expand them.\n4. Evaluate uncorrected misstatements against the new amount.\n\nThe trap is \"most of the work is already done.\" Work designed around $300,000 was built to catch bigger misstatements than now matter, so being nearly finished is no reason to cut back.",
-      "followups": [
-        "Are misstatements found earlier evaluated against $180,000?",
-        "Would new related party transactions also trigger a revision?",
-        "Does the revision change tolerable misstatement for samples?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

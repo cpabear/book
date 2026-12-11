@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01103.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember CECL's three time frames: **past, present, future.**\n\n| Input | What it means for Bear |\n|---|---|\n| Past | Historical loss experience on similar receivables |\n| Present | Adjustments for current conditions |\n| Future | Reasonable and supportable forecasts |\n\nContrast the methods it rules out. The incurred loss model waited until a loss was probable, and the direct write-off method waits until an account is written off. CECL waits for nothing: it records lifetime expected losses on every receivable from day one. Of the four choices, only loss history adjusted for current conditions and forecasts covers all three time frames.",
-      "followups": [
-        "Which model did CECL replace?",
-        "Does CECL apply to current accounts too?",
-        "What does electing the practical expedient remove?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

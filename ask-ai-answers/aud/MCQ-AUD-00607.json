@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00607.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same evidence, different math. For the same objective, statistical and nonstatistical samples need about the same amount of evidence; only the statistical one puts a number on the sampling risk.\n\nSo when a question gives the size of a well-designed statistical sample and asks about the nonstatistical one, the answer is \"about the same.\"\n\nThe traps run in both directions. A smaller sample, 30 or 60 items, assumes that not measuring risk means accepting more of it. A larger one, 180 items, assumes that using judgment must be paid for with extra items. Neither is the rule.",
-      "followups": [
-        "What does statistical sampling cost the auditor?",
-        "How is sampling risk considered without measuring it?",
-        "Do PCAOB standards allow nonstatistical sampling?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

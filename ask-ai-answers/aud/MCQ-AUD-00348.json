@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00348.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A job that fails silently needs an alarm, not a lock.**\n\nMatch the problem to the IT process that fixes it:\n\n| What went wrong | IT process | Typical control |\n|---|---|---|\n| The wrong person got in | Managing access | Restrict and review access |\n| The program was altered | Managing changes | Test and approve changes |\n| The job didn't run or didn't finish | Managing IT operations | Monitor, alert, rerun |\n\nPanda's problem is in the last row: the program was unchanged and nobody broke in. The job simply failed, three times, and no one heard about it.\n\nThe trap is the backup. It sounds like protection for the ledger, but it faithfully copies a ledger that is missing postings.",
-      "followups": [
-        "Is job scheduling an access control or an operations control?",
-        "When would a backup be the right answer?",
-        "Who should confirm a failed job was rerun?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00355.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"Probable bad news goes on the books; good news waits until it is realized.\"\n\n| | Probable | Reasonably possible |\n|---|---|---|\n| Loss | Accrue, if estimable | Disclose |\n| Gain | Disclose | Disclose |\n\nIn the whole grid, only one cell records anything: a probable, estimable loss. Everything else lives in the notes, and remote matters (other than guarantees of others' debts) usually do not appear at all.\n\nThe trap is symmetry. The question pairs a probable gain with a reasonably possible loss that has a dollar estimate, inviting a receivable because the gain is probable or an accrual because the loss has an amount. Neither qualifies.",
-      "followups": [
-        "Which remote matters still have to be disclosed?",
-        "What if the patent judgment were only reasonably possible?",
-        "What if the loss were probable but not estimable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

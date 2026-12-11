@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00979.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the paragraph as a sticky note on the report with three things written on it:\n\n1. **Its own label:** a separate section headed with \"Emphasis of Matter\"\n2. **Where to look:** the matter and Note 7\n3. **The reassurance:** the opinion is not modified with respect to this matter\n\nWhat the sticky note never carries is new facts. The auditor points to management's disclosure; it does not write it.\n\nThe trap is the choice that adds details Note 7 leaves out. It sounds helpful, but it would make the auditor the source of Bear's information. A gap in a required disclosure calls for a modified opinion, not a longer paragraph.",
-      "followups": [
-        "What heading does an other-matter section use?",
-        "Which emphasis paragraphs are required rather than optional?",
-        "How would an issuer's report emphasize this matter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

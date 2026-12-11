@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01085.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Issuer: a paragraph if needed. Nonissuer: a whole section.\n\n- A nonissuer's report has a standing Other Information section whenever the other information is obtained by the report date, and an uncorrected misstatement is described there.\n- An issuer's report has no such section. An unresolved inconsistency may earn an explanatory paragraph, or the auditor may withhold the report or withdraw.\n\nThe trap is the Other Information section choice. It is exactly right for a nonissuer, so read the stem for \"issuer\" and \"PCAOB\" before you pick a remedy.",
-      "followups": [
-        "Is an explanatory paragraph required or only considered?",
-        "Does the auditor ever qualify the opinion over MD&A?",
-        "Do both standards require reading the other information?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

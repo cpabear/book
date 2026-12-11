@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00779.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count it off as **1, 3, FASB, 0**:\n\n- **1** document: with Inline XBRL, people and software read the same HTML filing.\n- **3** parts tagged: the financial statements, the notes, and the cover page.\n- **FASB**: maintains the U.S. GAAP taxonomy the tags come from.\n- **0** audit coverage: the auditor's opinion does not cover the tags.\n\nThe trap is \"SEC maintains.\" The SEC requires the tagging, but the FASB keeps the dictionary of elements.",
-      "followups": [
-        "What is an extension element?",
-        "What do calculation relationships do in a taxonomy?",
-        "Is a tagged amount's period part of its context?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

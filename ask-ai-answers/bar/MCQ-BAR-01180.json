@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01180.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Contingency or restriction? Ask whether the donor is waiting on the city.\n\n| Term | Is the donor waiting? | Effect |\n|---|---|---|\n| \"Only after the city raises $500,000\" | Yes: the city must act first | Nothing recognized until met |\n| \"Spend it on a library\" | No: it only directs the use | No delay: restricted net position once recognized |\n\nMemory aid: \"A contingency is a gate; a restriction is a label.\" Nothing passes the gate until the city clears it, while a label rides along on revenue already recognized.\n\nThe trap is partial progress. Raising $300,000 of $500,000 does not open the gate partway: this foundation pays nothing until the full amount is raised.",
-      "followups": [
-        "What would a time requirement look like here?",
-        "How is a reimbursement requirement different from a contingency?",
-        "Is cash received before a contingency is met a liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

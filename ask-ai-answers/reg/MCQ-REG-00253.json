@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00253.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Void passes nothing; voidable passes good title to an innocent buyer who pays.\n\n| Ben got the piano by | Ben's title | Cara, who paid in good faith |\n|---|---|---|\n| Stealing it | Void | Loses to Ava |\n| Buying it with a bad check | Voidable | Keeps it |\n\nAva agreed to sell, so Ben's title is only voidable, not void. Once Cara pays in good faith, Ava's chance to undo the sale is gone.\n\nThe trap is the $200 gap between Ben's price and Cara's. Value means any consideration that would support a contract, not the full price.",
-      "followups": [
-        "What if Ben had paid with a forged cashier's check?",
-        "How is voidable title different from entrusting?",
-        "When can an owner still avoid voidable title?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

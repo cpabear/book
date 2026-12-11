@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00240.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each change: does it alter the difference between buying and not buying?\n\n- **Budget assumptions** move operating income whether or not Kodiak buys. The mix is one: backpacks earn less with or without the machine.\n- **Decision assumptions** move the machine's own cash flows or how they are discounted: units, the saving per unit, the required return.\n\nA shortcut: the machine's cash flow is units × saving per unit. A change that touches neither factor, and not the discount rate, cannot move the NPV.\n\nThe trap is the required return. It does change the NPV, but it never touches operating income, the opposite pairing from the one the question asks for.",
-      "followups": [
-        "Would a price cut on tents change the NPV?",
-        "What changes would move both income and NPV?",
-        "Why did Bear Co.'s mix shift leave the NPV unchanged?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

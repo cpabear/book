@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00051.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A validity check asks, \"Does this number exist?\" A check digit asks, \"Was it typed right?\"\n\nMost typos produce a number no customer has, and the validity check catches those. The dangerous typo is the one that lands on another real number, like Bear's transposed account. It exists, so validity waves it through. Only the check digit, which is computed from the digits themselves, notices that they are in the wrong order.\n\nThe trap is the validity check against the master file. It sounds like the natural guard on account numbers, and it would catch most mistakes. Just not this one.",
-      "followups": [
-        "Can a check digit ever miss a transposition?",
-        "How does a duplicate check differ from a validity check?",
-        "Does a completeness check ever catch a wrong number?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

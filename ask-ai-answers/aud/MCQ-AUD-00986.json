@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00986.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Beside, not inside. RSI sits beside the statements, so its problems stay in the RSI paragraph:\n\n| What is missing | Where it lands |\n|---|---|\n| A required note disclosure | Inside the statements: a misstatement, so the opinion is modified |\n| The required MD&A | Beside the statements: the other-matter paragraph on RSI describes it, and the opinion stands |\n\nThe trap is the word \"required.\" Required by the GASB sounds as if it should force a qualification, but the GASB requires RSI to accompany the statements, not to be part of them. An RSI omission is never a reason to qualify.",
-      "followups": [
-        "Does an issuer's report always mention RSI?",
-        "What if management blocks the limited procedures?",
-        "Does the auditor ever give an opinion on RSI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

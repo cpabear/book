@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01224.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the procedure to the question it answers:\n\n- **Allowable costs:** *what* was charged?\n- **Period of performance:** *when* were costs incurred, compared with the grant's dates?\n- **Cash management:** *how long* did the federal cash sit before it was spent?\n\nDrawdown dates set against payment dates measure how long the cash sat, so the procedure tests cash management.\n\nThe trap is period of performance, because both tests use dates. The difference is what each date is compared with: period of performance compares cost dates with the award's start and end dates, while cash management compares the date the money came in with the date it went out.",
-      "followups": [
-        "Which requirement covers who receives the benefits?",
-        "What does special tests and provisions cover?",
-        "How would the auditor test the reporting requirement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

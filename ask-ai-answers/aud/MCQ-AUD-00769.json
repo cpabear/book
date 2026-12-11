@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00769.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Management signs for its own work, not for the outcome or for the auditor. It can vouch for how it made the estimates (the methods, the significant assumptions, the data) because those are its choices. It cannot vouch for the future, and it cannot sign for the auditor's numbers or the auditor's role.\n\nA quick filter for any representation choice: could management know this, and is it management's to say? \"Next year's outcome\" fails the first test; \"the auditor's point estimate\" and \"the auditor selected the assumptions\" fail the second.\n\nThe trap is the \"no material change next year\" promise. It sounds like comfort, but no one can represent how an uncertain estimate will turn out.",
-      "followups": [
-        "Does the representation cover disclosures too?",
-        "What three things does testing management's process cover?",
-        "Can management's amount differ from the auditor's and still be reasonable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

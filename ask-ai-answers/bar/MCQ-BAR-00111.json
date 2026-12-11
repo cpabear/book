@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00111.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "ABC pays for itself where products differ from one another. Ask one question: \"Would a single volume rate get the proportions wrong?\"\n\n| Situation | One volume rate is | ABC worth it? |\n|---|---|---|\n| Diverse products, very different batch sizes, large overhead | Badly wrong | Yes |\n| One product, small overhead, or products that use activities in proportion to volume | About right | No |\n\nThe hook is diversity: same proportions, same answer.\n\nThe trap is the plant whose products use every activity in proportion to volume. It sounds like a busy plant with plenty to track, but proportional use is exactly the case where a volume-based rate already gets ABC's answer.",
-      "followups": [
-        "How do batch sizes create cost distortion?",
-        "Which decisions rely most on accurate product costs?",
-        "Can ABC be used to cost customers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00481.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each AUP section its own question, in the order an employee would ask them:\n\n1. **Scope:** Does this apply to me?\n2. **Permitted use:** What may I do?\n3. **Prohibited activities:** What may I not do?\n4. **Security responsibilities:** What must I do?\n5. **Monitoring:** Will you be watching?\n6. **Consequences:** What happens if I break the rules?\n\nThe employee's complaint is question 5.\n\nThe trap is permitted use. Because the policy allows some personal email, it is tempting to think personal messages are private. Permitted is not the same as private: what she may do is one section, and whether Kodiak may look is another.",
-      "followups": [
-        "Does monitoring notice cover company phones too?",
-        "What does the scope section of an AUP cover?",
-        "Is an AUP an administrative control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

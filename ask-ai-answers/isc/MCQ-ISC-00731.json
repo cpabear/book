@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00731.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A control instance can fail in three ways for a manual control: **not done, done late, or done by the wrong hands**. This question is the third one.\n\nThe contrast to keep straight is with an emergency path:\n\n- An approval path the control itself provides, such as an on-call lead approving an emergency change with later ratification, followed as written: **neither**.\n- Approval by someone the control does not authorize, however senior or well meaning: **operating deviation**.\n\nThe trap is the phrase \"approved before deployment.\" It sounds like the control was met, but the control requires approval by a specific person, and that person did not give it.",
-      "followups": [
-        "What are the ways an automated control can deviate?",
-        "Would a later ratification by the change manager help?",
-        "Does the developer's seniority matter at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

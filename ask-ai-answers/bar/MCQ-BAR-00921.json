@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00921.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow who owns the resources, not the plan's legal form. The retirement system's resources belong to its members, so it goes where every fiduciary activity goes, legally separate or not.\n\n| Component unit | Where reported |\n|---|---|\n| Not fiduciary | Blended or discretely presented |\n| Fiduciary | The fiduciary fund statements only |\n\nMemory aid: \"Fiduciary sits with fiduciary.\" A fiduciary component unit sits beside the city's own fiduciary funds.\n\nThe trap is the phrase \"legally separate,\" which pulls toward discrete presentation or toward the notes. For a fiduciary component unit it changes nothing about where the plan is reported.",
-      "followups": [
-        "What makes the plan's trust a qualifying trust?",
-        "Which two statements present fiduciary activity?",
-        "What does the statement of changes end with?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

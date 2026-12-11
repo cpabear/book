@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00044.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A sequence check is a roll call. It reads the numbers in order, 1001, 1002, 1003, and notes any number that does not answer or answers twice.\n\nThe other checks only inspect whoever walks in: whether the fields are filled (completeness), whether a value is within bounds (limit), whether this entry was already made (duplicate). None of them can notice someone who never showed up.\n\nThe trap is the duplicate check, because Grizzly's report also lists numbers that appear twice. But a duplicate check works one entry at a time and has no way to see a check that was never recorded. Missing numbers need the roll call.",
-      "followups": [
-        "Which control catches the same invoice paid twice?",
-        "Can a sequence check find records out of order?",
-        "Why are blank checks prenumbered in the first place?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

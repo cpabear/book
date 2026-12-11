@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00754.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Not covered does not mean not read.**\n\nThe service auditor's opinion stops at the edge of management's response section. Its reading does not. It reads the section for material inconsistencies with the description and its results, and asks management to fix any it finds.\n\nTwo wrong turns sit on either side:\n\n- Treating the section as the service auditor's responsibility: extending the opinion, or editing the results to match.\n- Treating it as none of the service auditor's business: doing nothing.\n\nThe trap is \"Nothing, since the opinion does not cover other information.\" The premise is true; the conclusion does not follow.",
-      "followups": [
-        "What usually goes in the report's fifth section?",
-        "Who writes management's response to exceptions?",
-        "What if management's response describes a later fix?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

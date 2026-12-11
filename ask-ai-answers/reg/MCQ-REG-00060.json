@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00060.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Right person, whole story, followed through.\"\n\nReliance on advice earns the defense only when all three are true:\n\n- **Right person:** a competent tax professional, not a coworker, friend, or relative.\n- **Whole story:** the adviser had all the relevant facts.\n- **Followed through:** the taxpayer acted on the advice.\n\nCy checks all three. Ava fails the first.\n\nThen remember the outer limit: reasonable cause rescues honest mistakes, never dishonest ones. Knowingly hiding income and proven fraud both rule out good faith, so no story about meaning well can save Ben or Dee.",
-      "followups": [
-        "Is reasonable cause enough without good faith?",
-        "Does a complex issue help the defense?",
-        "Which penalty is 75% of the underpayment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

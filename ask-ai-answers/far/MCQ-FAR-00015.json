@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00015.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep one line: the statements help users estimate the value; they do not report it.\n\n| The balance sheet shows | The share price shows |\n|---|---|\n| Equity: assets minus liabilities, many at cost | Investors' own estimate of what the company is worth |\n\nThe trap in this question is the faithful representation choice. It sounds like a framework answer, but faithful representation means depicting what the statements claim to depict. They never claim to show market value, so even a $5,000,000 gap between equity and market value says nothing about errors.",
-      "followups": [
-        "What does equity include besides owners' investments?",
-        "Why are many assets kept at historical cost?",
-        "What does faithful representation actually require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00548.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Scope follows the **return ticket**. A token is a one-way ticket: holding it gets you nowhere near the card number. A system that can hand a token to the vault and get the card number back holds a return ticket, and that keeps it in scope.\n\n- Order system, customer service screens, analytics warehouse: one-way tickets only, so out of scope once segmented.\n- Dispute application: a return ticket, so in scope with the vault.\n\nThe trap is the analytics warehouse with \"millions of tokens.\" Size sounds like risk, but a million one-way tickets still lead nowhere.",
-      "followups": [
-        "Is the token vault itself in PCI DSS scope?",
-        "How do tokens differ from masked card numbers?",
-        "Who usually runs the token vault?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

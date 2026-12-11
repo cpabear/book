@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00259.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every fraud risk gets a look at its controls; only reliance gets a test.\n\n| Work on the controls | Required for an assessed fraud risk? |\n|---|---|\n| Evaluate design and implementation | Always |\n| Test operating effectiveness | Only if the auditor relies on them, or substantive procedures alone are not enough |\n\nThe trap runs both ways. \"Nothing, because the auditor does not plan to rely on the controls\" treats a substantive approach as a reason to ignore the controls. \"Test their operating effectiveness, because the risk involves fraud\" treats the word \"fraud\" as a reason to test them. The requirement sits in between: evaluate, but do not necessarily test.",
-      "followups": [
-        "Does a fraud risk change the substantive procedures?",
-        "Is identifying a fraud risk a control deficiency?",
-        "Must the auditor ever test controls over a fraud risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

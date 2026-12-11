@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00645.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Control kept: equity only. Control lost: net income.\n\n| Control after the deal | Where the difference goes | Gain or loss? |\n|---|---|---|\n| Kept (70% to 85% here) | Additional paid-in capital | None |\n| Lost | Net income, after remeasuring any retained stake to fair value | Yes |\n\nPicture the purchase as a reshuffling of seats at Polar's own table. Paying more than the carrying amount of a seat costs Polar's shareholders some APIC; it is not an expense of the business.\n\nThe wrong choices line up as three traps: the appraisal pulls you toward fair value, the loss pulls you toward net income, and goodwill pulls you toward treating the purchase as a new acquisition. Only the NCI's carrying amount and APIC belong in the answer.",
-      "followups": [
-        "What if Kodiak issued new shares instead?",
-        "When is fair value used in an ownership change?",
-        "Does buying NCI shares change Kodiak's goodwill?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

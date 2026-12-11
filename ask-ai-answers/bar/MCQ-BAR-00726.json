@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00726.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the hedge after the hedged item, never after the swap:\n\n| Hedged item | What moves with rates | Hedge |\n|---|---|---|\n| Fixed-rate asset or debt | Its fair value | Fair value hedge |\n| Variable-rate asset or debt | Its cash flows | Cash flow hedge |\n\nThen the swap is whatever converts the item. Grizzly's note floats, and a receive-fixed swap turns it into fixed income, so the hedge locks in cash flows.\n\nThe trap is matching on the words \"receive fixed.\" In the chapter's examples, the receive-fixed swap is the fair value hedge of fixed-rate debt, so the phrase points that way. But that is a borrower's pattern. Grizzly is a lender with a floating asset, so the roles flip.",
-      "followups": [
-        "Can a fixed-rate asset be hedged with a pay-fixed swap?",
-        "What do \"matching terms\" add to this hedge?",
-        "Which hedge adjusts the hedged item's carrying amount?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

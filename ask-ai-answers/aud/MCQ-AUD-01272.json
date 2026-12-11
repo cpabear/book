@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01272.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the rule as two doors the auditor must keep open: one for evidence that agrees with management and one for evidence that disagrees. Bias closes one of them.\n\n- **Corroborating bias:** only asking management, or asking it again in writing.\n- **Excluding bias:** dropping information because management disputes it.\n\nAt Kodiak, setting the analyst's report aside closes the second door, and the CFO's written statement only walks through the first one again. Weighing the report and seeking the renewed contract keeps both doors open.",
-      "followups": [
-        "How is this different from confirmation bias?",
-        "What outside sources should the team read?",
-        "Why does contradicting information often signal a risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

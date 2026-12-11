@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00447.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The release moves the paper, not the child.\n\nForm 8332 transfers the dependency claim, and the child tax credit travels with it. Everything that depends on where the child actually lives stays with the custodial parent: head of household, the earned income credit, and the child and dependent care credit.\n\nOne question sorts them: does the benefit need the child in the taxpayer's home? If it does, it stays with Pam. If it needs only a dependent, it can go to Lou.\n\nThe trap is assuming a release hands over the whole child. Lou gets one benefit from the son: the child tax credit.",
-      "followups": [
-        "What if the son lived with Lou for 250 nights?",
-        "Why does Pam keep the child and dependent care credit?",
-        "What if Lou paid for the after-school care?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

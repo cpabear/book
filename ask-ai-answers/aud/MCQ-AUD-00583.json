@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00583.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a three-legged stool: objectivity, competence, and a systematic and disciplined approach. Remove any leg and the stool falls, however sturdy the other two are.\n\nOnce all three legs stand, the question changes from whether to how much: weaker objectivity or competence means using less of the work.\n\nThe trap is the low-risk-areas choice. It describes the how-much response, which applies only after all three legs are in place. Here the objectivity leg is missing, so the external auditor uses none of the function's work, despite the CIAs and the documented programs.",
-      "followups": [
-        "What duties count as operating responsibilities?",
-        "Does a CIA credential prove competence by itself?",
-        "Could these internal auditors still provide direct assistance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00058.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Audit partners audit; they do not sell. An audit partner's pay may not depend on selling nonaudit services to the audit client, no matter how proper the service is.\n\nKeep two checklists apart:\n\n- **The service:** Is it prohibited? Was it preapproved?\n- **The partner:** Is any audit partner paid for selling it?\n\nA service can pass the first and still fail the second. The trap is to stop after the first checklist, since every fact about Bear's tax work (permitted, preapproved, Rule 3524 followed) points to independence.",
-      "followups": [
-        "Which regulator's rule governs audit partners' compensation?",
-        "Would a bonus based on audit fees be acceptable?",
-        "What other SEC rules apply to audit partners?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

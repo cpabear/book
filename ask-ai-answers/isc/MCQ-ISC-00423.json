@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00423.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**End-to-end means \"wherever I&T is,\" not \"wherever IT is.\"** Drop the ampersand and the principle shrinks to the IT department, which is exactly Bear's mistake.\n\n| Principle | Question it answers |\n|---|---|\n| End-to-end | How far does the system reach? (All of the enterprise's I&T) |\n| Holistic | What is the system made of? (Many kinds of components) |\n\nThe trap is holistic, because both principles sound like \"covering everything.\" Holistic covers every kind of component; end-to-end covers every corner of the enterprise. A stem about business units running technology outside IT points to end-to-end.",
-      "followups": [
-        "Does end-to-end include data, not just systems?",
-        "Which principle separates the board from management?",
-        "Would departments' own spreadsheets fall under the system too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01029.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One government, one general fund.** Every fund a blended unit brings keeps its type except its general fund, which steps down to special revenue.\n\nPicture blending as moving the Authority's funds into the county's house. Each fund gets its own room, labeled by type, and the debt service and capital projects funds keep their labels. But the house already has a general fund, so the newcomer's general fund takes a special revenue room.\n\nThe traps pull in opposite directions. Merging the Authority's general fund into the county's goes too far: blended funds keep their identity. A second general fund or a separate column does not go far enough: a blended unit is reported as funds of the county, not beside it.",
-      "followups": [
-        "Does a blended unit's enterprise fund stay an enterprise fund?",
-        "Do blended units appear in government-wide statements too?",
-        "Is a discretely presented unit ever in the fund statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

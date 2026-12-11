@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00870.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every tree is fine; the forest leans. Each of Panda's estimates is reasonable alone, but all four leaning toward higher income is a pattern, and the opinion is on the statements as a whole.\n\nThe auditor asks two separate questions about estimates:\n\n- **Is this estimate reasonable?** Yes, each is inside the auditor's range.\n- **Do the estimates together suggest bias?** Possibly, so the auditor evaluates the combined effect.\n\nThe trap is stopping at the first question, or overcorrecting by qualifying the opinion before the evaluation is done.",
-      "followups": [
-        "Can reasonable estimates still produce misleading statements?",
-        "Why does the bonus target matter to the auditor?",
-        "Is an estimate inside the range ever a misstatement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

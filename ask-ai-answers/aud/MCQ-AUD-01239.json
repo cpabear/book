@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01239.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the **\"could you compute it from the audited statements?\"** test.\n\n- Debt-to-equity of 2.0 or less: total debt and equity are both on the audited balance sheet. **Yes**, the auditor can comment.\n- Insurance, keeping the chief executive, environmental permits: none is an accounting matter the audit tested. **No**.\n\nIn short, AU-C 806 comfort stays inside the audited numbers.\n\nThe trap is that all four are real covenants the bank cares about, and the auditor may know something about each of them. Knowing something is not the test. The covenant must relate to accounting matters subjected to audit procedures, and comfort on the other three would take an engagement aimed at compliance.",
-      "followups": [
-        "Would a minimum net worth covenant qualify?",
-        "Does the type of audit opinion limit this too?",
-        "Which engagement would cover the environmental permits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

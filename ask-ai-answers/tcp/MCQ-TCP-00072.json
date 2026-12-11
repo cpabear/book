@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00072.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a QCD as a pipe from the IRA trustee to a charity. Three things can break it:\n\n| Test | Fails when |\n|---|---|\n| The owner is 70½ on the distribution date | The owner is 69 |\n| The trustee pays the charity | The owner withdraws the cash and gives it |\n| The charity is eligible | It is a DAF, a supporting organization, or most private foundations |\n\nThe trap is the donor-advised fund. Its sponsor is a public charity, and a DAF works fine for an ordinary deductible gift, so it looks eligible. For a QCD it is not.",
-      "followups": [
-        "Can a QCD go to a private foundation?",
-        "Does a QCD lower AGI or only taxable income?",
-        "What if the 69-year-old waited until reaching 70½?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

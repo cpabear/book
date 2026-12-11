@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00399.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three questions, two kinds of work:\n\n- **Can it** catch a misstatement? Design.\n- **Is it** in use? Implementation.\n- **Did it** work, every time, all period? Operating effectiveness.\n\nOnly \"did it\" lowers control risk. The first two set up the risk assessment.\n\nThe trap is that observing the controller looks like a test of controls, because it uses the same procedure. The difference is extent and timing: one occurrence in September versus a sample across the period of reliance.",
-      "followups": [
-        "Would this change in an issuer's integrated audit?",
-        "Why does an automated control get an exception?",
-        "What happens to substantive work with control risk at maximum?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

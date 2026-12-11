@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00304.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the company can spend. A rate of return cannot pay a dividend; dollars of value can. So when two projects compete for the same slot, take the one with the bigger NPV.\n\n| Situation | Decide with |\n|---|---|\n| Independent projects, enough capital | Accept every positive NPV (IRR above the required return agrees) |\n| Mutually exclusive projects | The higher NPV |\n| Capital rationing | Rank by PI, then the largest total NPV that fits |\n\nThe trap in this question is the eye-catching 25%. A high rate on a small investment can add fewer dollars than a lower rate on a larger one, and Bear has the money for the larger one.",
-      "followups": [
-        "When does the profitability index beat NPV for ranking?",
-        "What does an IRR exactly equal to 12% mean?",
-        "Why does NPV assume reinvestment at the required return?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

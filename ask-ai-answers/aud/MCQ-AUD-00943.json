@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00943.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Measure the gap between when the cash arrived and when it was credited:\n\n| Gap | Likely cause |\n|---|---|\n| A few days, straddling year-end | Check in transit: timing difference |\n| Weeks, with one person handling both cash and postings | Lapping: suspect fraud |\n\nA check needs days to travel, not weeks. Polar's money was in Bear's hands in November, and the credit waited until January 15. The trap is the \"check in transit\" choice, because the reply looks like the chapter's ordinary example of a customer paying before Bear recorded it. The length of the delay, and the clerk with too many duties, are what turn it into a red flag.",
-      "followups": [
-        "What would a normal timing difference look like here?",
-        "How does segregation of duties prevent this scheme?",
-        "Would the clerk's duties go in the internal control letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

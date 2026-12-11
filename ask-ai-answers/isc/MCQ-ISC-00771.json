@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00771.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each finding its own address in the report:\n\n- **The missing control goes to design.** In a Type 2 report it carries through to operating effectiveness, since a control that could not work cannot have worked.\n- **The harm it caused goes to the description.** DC4 asks for every system incident, so an incident left out misstates the description.\n\nOne finding, the missing duplicate check, produced both: the gap itself and the 300 double payments it allowed.\n\nThe trap is the clean test. The count and total check passes every test because it does its own job perfectly, which tempts an unmodified operating opinion. Test results describe the controls that exist; they say nothing about the one that does not.",
-      "followups": [
-        "Why can't clean test results rescue a missing control?",
-        "What if Bear added a duplicate check partway through the period?",
-        "What would the basis for qualified opinion paragraph say?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

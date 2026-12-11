@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01184.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A forecast opinion is a snapshot, not a subscription.\n\nThe opinion speaks as of its date: the assumptions were reasonable and the presentation followed the AICPA's guidelines then. Events after that date belong to the caveat (\"there will usually be differences ... and those differences may be material\") and the statement that the practitioner has no responsibility to update the report.\n\nThe trap is the notify-the-lenders choice. It sounds like a responsible step, and it is the right step for facts that existed at the report date and come to light later. A customer who leaves months afterward is a new event, not a hidden old one.",
-      "followups": [
-        "What does the caveat say about actual results?",
-        "Why can no one give assurance on forecasted results?",
-        "Is the firm's opinion about whether the forecast will be met?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

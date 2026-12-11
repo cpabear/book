@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00048.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember one phrase: **only discontinued operations get \"net of tax.\"**\n\n| Item | Where | Tax |\n|---|---|---|\n| Unusual or infrequent item (tornado, earthquake, big lawsuit) | Inside income from continuing operations | Before tax |\n| Discontinued operations | Below income from continuing operations | Net of tax |\n\nThe trap is the old extraordinary item. A loss that is both unusual and infrequent sounds as if it deserves special treatment, and before GAAP dropped the category it got exactly that: net of tax, below continuing operations. Today the most it gets is a separate line or a note, still before tax.",
-      "followups": [
-        "What does income from continuing operations include?",
-        "Is a large lawsuit loss handled the same way?",
-        "Where does an unrealized AFS loss go instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

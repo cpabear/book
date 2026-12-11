@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00003.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Advise, don't report, don't decide.\"\n\n- **Advise:** tell Grizzly promptly about the omission and what it means under the Code.\n- **Don't report:** the IRS hears nothing from the CPA about it.\n- **Don't decide:** amending the prior-year return is Grizzly's choice.\n\nThe trap is treating the CPA as the one who fixes the old return, by reporting it, amending it, or walking away from it. The prior-year return belongs to Grizzly and another firm. The CPA's job is to inform its client, and to make sure the same $40,000 does not go missing from the return it signs this year.",
-      "followups": [
-        "Does the duty apply if the CPA prepared the old return?",
-        "Could telling the IRS violate the disclosure rules?",
-        "What other duties does every practitioner owe?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

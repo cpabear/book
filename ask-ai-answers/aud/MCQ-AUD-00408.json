@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00408.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A photograph and a film. The opinion on internal control is a photograph taken on December 31; the financial statement audit is a film of the whole year.\n\n- **Photograph:** only what is true at year-end matters. Polar's weakness was gone by then and the fix was tested, so the picture is clean: unmodified.\n- **Film:** January through July still show the weakness, so control risk for those months stays at the maximum and substantive work covers them.\n\nThe trap is the adverse opinion. Seven bad months feel as if they must count, and they do, but in the film, not in the photograph.",
-      "followups": [
-        "What would make the opinion adverse instead?",
-        "Can an opinion on internal control ever be qualified?",
-        "How long must the replacement control operate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

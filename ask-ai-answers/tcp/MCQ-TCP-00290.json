@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00290.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Leaving is easy; coming back takes five years.\n\n| Corporation | Joins the group's return |\n|---|---|\n| New to the group | At the end of the day it is bought |\n| Left the group | Not for about five years (the 61st month), unless the IRS waives the bar |\n\nOne way to hold it: the group gets one decision about a subsidiary, not one a year. Sell it, and the group cannot take its results back onto the return for about five years.\n\nThe trap is the familiar end-of-day rule. It is right for a first-time member, so the choice that applies it to Kodiak Realty looks correct, but a former member has to wait out the bar.",
-      "followups": [
-        "Who can waive the five-year bar?",
-        "Must Kodiak Realty rejoin once the bar ends?",
-        "Is Kodiak Realty still liable for the group's 2026 tax?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

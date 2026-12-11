@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00831.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No partner, no offset. A balance is internal only when both sides appear in the government-wide statements.\n\n- **Both sides inside, same column** (the general fund and a special revenue fund): eliminated.\n- **Both sides inside, different columns** (the general fund and the water utility): internal balances, which net to zero in the total column.\n- **One side outside** (the general fund and the pension trust fund): a payable to or receivable from external parties.\n\nThe trap is that the pension trust fund is the city's own fund, so the balance feels internal. But fiduciary resources belong to the plan's members and never enter the government-wide statements, so the general fund's $300,000 is reported like a bill from an outsider.",
-      "followups": [
-        "Where does the trust fund report its $300,000 receivable?",
-        "Which balances go on the internal balances line?",
-        "How are balances between two governmental funds treated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

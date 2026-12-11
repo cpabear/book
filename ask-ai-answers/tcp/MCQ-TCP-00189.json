@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00189.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two tax collectors, federal and state, and ask which one each bond lets in:\n\n| Bond | Federal | State |\n|---|---|---|\n| Corporate | Yes | Yes |\n| Treasury | Yes | No |\n| Out-of-state municipal | No | Yes |\n| In-state municipal | No | No |\n\nA cue for the middle two rows: governments do not tax each other's borrowing, except that a state may tax another state's bonds. So the state cannot touch Treasury interest, and the federal government generally leaves municipal interest alone.\n\nThe trap in this question works both ways. Treating the Treasury as taxable by the state (3.50%) makes the corporate bond look best, and treating every municipal bond as tax-free makes the out-of-state bond look best.",
-      "followups": [
-        "What if Kai's state had no income tax?",
-        "Which bond wins at a 37% federal rate?",
-        "Is private activity bond interest fully tax-free?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

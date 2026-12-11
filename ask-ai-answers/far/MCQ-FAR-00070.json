@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00070.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember two words: **\"follows\" and \"later.\"**\n\n- The tax **follows** the item. The gain is in OCI, so the debit is to OCI, not income tax expense.\n- The tax is paid **later**, when the securities are sold, so the credit is a deferred tax liability, not income taxes payable.\n\n| Unrealized gain on | Tax debit goes to | Credit |\n|---|---|---|\n| AFS debt securities (OCI) | OCI | Deferred tax liability |\n| Trading debt securities (net income) | Income tax expense | Deferred tax liability |\n\nThe trap is \"No entry until Grizzly sells the securities.\" The sale is when the tax is paid, but the temporary difference exists at year-end, so the deferred tax is recorded now.",
-      "followups": [
-        "What if the AFS securities had fallen in value?",
-        "How does this entry change AOCI?",
-        "Why is no tax payable for Year 2?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

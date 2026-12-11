@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00860.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"PF means PF.\" A private foundation's return carries its own initials, Form 990-PF, and size never changes that.\n\n| | Small | Large |\n|---|---|---|\n| Public charity | 990-N or 990-EZ | 990 |\n| Private foundation | 990-PF | 990-PF |\n\nTwo traps sit in this question. The first is the matching receipts: both organizations have about $30,000, inviting the same form for both. The second is Form 990-T. Think of the T as \"tax\": it reports unrelated business income, so only an organization that has some files it.",
-      "followups": [
-        "What makes Cub a private foundation?",
-        "Can a small private foundation file Form 990-EZ?",
-        "Does a private operating foundation file Form 990-PF too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

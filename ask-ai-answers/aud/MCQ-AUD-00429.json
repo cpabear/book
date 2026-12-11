@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00429.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A Type 1 report is a photograph; a Type 2 report is a video.\n\nA photograph shows how the controls are set up on one day: the description and the design, as of September 30. It cannot show anything happening, so it cannot prove the controls worked, even on that day. A video shows the controls running over a period, with the service auditor's tests and results, which is what reliance needs.\n\nA photograph is still useful. It shows the auditor what the controls are and how they are meant to work, which is exactly what an auditor taking a substantive approach needs for its understanding and risk assessment.\n\nThe trap is \"operated effectively on September 30.\" The report's date sounds like a test date, but no test was done.",
-      "followups": [
-        "What period should a Type 2 report cover?",
-        "Can a Type 1 report reduce substantive testing at all?",
-        "Do SOC 2 reports come in Type 1 and Type 2 too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

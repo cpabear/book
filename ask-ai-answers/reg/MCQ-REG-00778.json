@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00778.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Everyone who was in this year signs, not just everyone who is in today.\"\n\n| Who | Must consent for a current-year election? |\n|---|---|\n| Shareholders on the filing date | Yes |\n| Anyone who held stock earlier in the year and sold | Yes |\n\nIf any of them does not sign, the election is not lost: it slides to January 1 of the next year.\n\nThe trap is looking only at the shareholder list on the filing date, where everyone consented. Tom's name is gone from that list, but his January ownership still ties him to 2027. Contrast a revocation, which needs only holders of more than 50% of the shares; an election needs every relevant shareholder.",
-      "followups": [
-        "What other failure pushes an election into the next year?",
-        "Does a nonvoting shareholder have to consent?",
-        "What is the deadline for a calendar-year election?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

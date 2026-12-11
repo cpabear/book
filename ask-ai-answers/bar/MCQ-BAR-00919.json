@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00919.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"A gift to the city is the city's.\" Donations are voluntary nonexchange transactions, so under GASB 84 they are not fiduciary, however much they look like a trust. Then sort by what may be spent:\n\n| May spend | Fund |\n|---|---|\n| The gift itself | Special revenue fund |\n| Only the earnings | Permanent fund |\n\nThe trap is the old textbook example. Many older materials still call a scholarship fund the classic private-purpose trust, and \"keep the gifts invested permanently\" sounds trust-like. Under GASB 84 it points to a permanent fund instead.",
-      "followups": [
-        "What does a private-purpose trust fund hold now?",
-        "Which grants can still be fiduciary?",
-        "What if city staff did not choose the recipients?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

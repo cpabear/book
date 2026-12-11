@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00894.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Pervasive has three doors, and walking through any one is enough:\n\n1. **Spread:** the effect is not confined to specific accounts or items.\n2. **Size:** it is confined, but it is a substantial portion of the statements.\n3. **Disclosure:** it is fundamental to users' understanding.\n\nThe trap is stopping at the first door. \"Only two lines are affected\" sounds like a qualified opinion, but Bear walks through the second door because the understatement equals 40% of total assets.\n\nWhen you test the second door, measure the misstatement, not the account. The investment is 70% of assets, but that is not why the effect is pervasive. A small gap between cost and the equity-method amount in the same big account would be material but not pervasive.",
-      "followups": [
-        "Which opinion fits a confined, non-pervasive misstatement?",
-        "Does pervasive mean the same thing for scope limitations?",
-        "Must the auditor quantify the misstatement in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

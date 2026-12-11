@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-00586.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "New facts, new period.\n\n| Situation | Where it goes |\n|---|---|\n| An error: the Year 1 judgment misused facts available at year-end | Restate the earlier statements |\n| A change in judgment: new facts arrived after year-end | Current period, through income tax expense |\n\nKodiak's Year 1 judgment used the facts available at December 31, Year 1. The court ruling is a new fact, so the $50,000 liability and expense land in Year 2, the period the ruling arrived. The issue date does not move it: for tax positions, new facts after the balance sheet date never reach back, even before issuance.\n\nThe trap is to treat the change as backward-looking: restating Year 1, or charging opening retained earnings. Each reassessment, in either direction, hits income tax expense in the period it happens.",
-      "followups": [
-        "What if Kodiak's original judgment had been an error?",
-        "Do changes in a valuation allowance work the same way?",
-        "Is a new enacted tax rate handled the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

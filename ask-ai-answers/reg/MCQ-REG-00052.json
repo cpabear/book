@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00052.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the names: Federal Claims goes to the Federal Circuit.\n\nThe other two trial courts send their appeals home: the Tax Court and the district courts both go to the Court of Appeals for the taxpayer's own circuit. The one court with \"Federal\" in its name sends its appeals to the one appeals court with \"Federal\" in its name.\n\nTwo traps sit in this question. The first is the taxpayer's address: the Ninth Circuit would hear Grizzly's appeal only if it had sued in the Tax Court or a district court. The second is the courthouse's address: the Court of Federal Claims sits in Washington, D.C., but that does not send its appeals to the D.C. Circuit.",
-      "followups": [
-        "Can a district court appeal go to the Federal Circuit?",
-        "Does the Supreme Court have to hear tax appeals?",
-        "Which trial court has no prepayment requirement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01493.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **shrink both sides and the ratio moves away from 1; grow both and it moves toward 1.**\n\n- Above 1: recording held checks makes the ratio look higher than it is.\n- Below 1: recording held checks makes the ratio look lower than it is.\n- Working capital, the difference, never moves when both sides change by the same amount.\n\nPanda's checks were recorded early, shrinking both sides of a ratio below 1. The draft's 0.75 is understated against the corrected 0.79, and working capital is unaffected: No effect; understated.",
-      "followups": [
-        "What happens to a ratio of exactly 1?",
-        "How are held checks corrected at year-end?",
-        "Would paying suppliers early in December have the same effect?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

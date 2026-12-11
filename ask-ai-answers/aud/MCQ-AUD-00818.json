@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00818.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "After release, a refusal climbs a short ladder: talk, warn, act.\n\n1. **Talk.** Discuss the fact with management and the board. Done here.\n2. **Warn.** Tell management and the board that the auditor will seek to prevent reliance on its report. This is the next step for Panda.\n3. **Act.** If they still do nothing, take steps to prevent reliance, such as notifying regulators and known users, usually after consulting legal counsel.\n\nThe trap is the qualified opinion, the right answer to a refusal before release. Once the report is out, the auditor cannot change it in users' hands, so it works on their reliance instead.",
-      "followups": [
-        "What does the auditor do if management cooperates?",
-        "Can the auditor skip the warning and go straight to users?",
-        "Does the report release date or report date matter here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

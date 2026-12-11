@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00323.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four C's of a staged transaction:\n\n- **Complex:** an overly complex structure.\n- **Closed-door:** little discussion with the board.\n- **Cosmetic:** more attention to the accounting result than to the economics.\n- **Connected:** a counterparty that is a related party or has little substance.\n\nKodiak's buyer is connected twice over: controlled by the CFO's brother, and formed only in December.\n\nThe trap is that the other three facts sound like details worth flagging: eight years of holding, a cash payment, a board vote. But each one supports the sale's substance. Only the buyer is connected.",
-      "followups": [
-        "Which required procedure covers significant unusual transactions?",
-        "What would the auditor read to evaluate this sale?",
-        "Does a gain that rescues the year prove fraud?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

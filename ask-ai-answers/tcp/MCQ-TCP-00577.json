@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00577.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Make the election with everyone, break it with a majority:\n\n| Action | Consent needed |\n|---|---|\n| Making the S election | Every shareholder |\n| Revoking it | More than 50% of the shares |\n\nFor timing, think \"by March 15, back to January 1.\" A revocation filed by the 15th day of the third month reaches back to the first day of the year; after that, it waits for next January 1. Only a disqualifying event, such as a sale to an ineligible shareholder, ends the election on the day it happens.\n\nThe traps here are Sam's refusal, which does not matter once 60% consent, and the filing date of March 10, which is not the effective date.",
-      "followups": [
-        "Does exactly 50% consent revoke the election?",
-        "What date applies to a fiscal-year corporation?",
-        "When would a 101st shareholder end the election?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

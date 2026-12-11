@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00042.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "If a question is about splitting a cost or a revenue between periods, the assumption behind it is periodicity.\n\nContrast it with going concern, the assumption most often confused with it here:\n\n| Assumption | What it explains about the premium |\n|---|---|\n| Periodicity | Why there is a reporting date in the middle of the policy, so the cost must be divided |\n| Going concern | Why the unexpired $9,000 can sit on the balance sheet as an asset |\n\nThe trap is going concern: it supports the prepaid asset, but it is the division of Grizzly's life into quarters and years that creates the need to allocate in the first place.",
-      "followups": [
-        "Which assumption explains ignoring inflation?",
-        "Is periodicity the reason interim reports exist?",
-        "What if Grizzly reported only once a year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

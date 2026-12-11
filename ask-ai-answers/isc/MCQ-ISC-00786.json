@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00786.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the little word in the opinion: a CUEC adds an \"if,\" not an \"except for.\"\n\n| Opinion wording | What it signals |\n|---|---|\n| \"...if user entities applied the complementary controls...\" | A CUEC: a condition, opinion still unmodified |\n| \"...except for the effects of the matter...\" | A qualified opinion: a material problem in part of the report |\n\nThe trap is reading \"not tested\" as \"scope limitation.\" Nobody expects Honeycomb & Hollow to visit Polar's customers and check their HR files. The CUEC sits outside the examination by design, so the opinion simply states the condition and leaves each customer to meet it.",
-      "followups": [
-        "What does an \"except for\" opinion paragraph look like?",
-        "Who checks whether customers perform the CUECs?",
-        "Do SOC 1® reports condition opinions on CUECs too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00489.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the organization's activities as a plate. Exempt work must be the **main course**. Nonexempt activity, such as a bit of lobbying or a small unrelated business, can sit on the side, as long as it stays a side dish.\n\nThe restaurant organization fails because a commercial business is its main course. Selling textbooks at cost, paying teachers the going rate, and minor lobbying are either part of the exempt work or small enough to stay on the side.\n\nThe trap is where the profits go. Sending a restaurant's profits to education does not turn the restaurant into education. The test looks at what the organization does, not where the money ends up.",
-      "followups": [
-        "What else can cost an organization its exemption?",
-        "Which test would a dissolution clause favoring members fail?",
-        "How does the operational test treat unrelated business income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

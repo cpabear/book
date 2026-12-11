@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00792.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "A CAM passes three tests. Think **told, material, tough**:\n\n- **Told:** communicated, or required to be communicated, to the audit committee.\n- **Material:** relates to accounts or disclosures that are material to the financial statements.\n- **Tough:** involved especially challenging, subjective, or complex auditor judgment.\n\nAll three met, at an issuer that is not an emerging growth company: it is a CAM.\n\nThen keep the opinion separate. A CAM describes hard audit work; it does not signal that anything is wrong. With appropriate accounting and enough evidence, the opinion stays unqualified.\n\nThe trap is the emphasis paragraph. It looks similar, but it is optional and cannot replace a required CAM.",
-      "followups": [
-        "Why is a litigation reserve such a common CAM?",
-        "Do emerging growth companies have CAMs in their reports?",
-        "Does an emphasis paragraph change the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

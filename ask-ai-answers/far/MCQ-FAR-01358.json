@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01358.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"estimate, forward, explain.\" A change in valuation technique is a change in **estimate**, applied going **forward**, and the fair value notes **explain** what changed and why.\n\nThe contrast is with a change in accounting principle:\n\n| | Change in valuation technique | Change in accounting principle |\n|---|---|---|\n| Treatment | Prospective | Retrospective |\n| Prior periods | Stand as reported | Restated |\n| Opening retained earnings | No adjustment | Adjusted for the cumulative effect |\n\nSo Kodiak discloses one thing about the change: a description of the new technique and the reason for making it, in its Level 3 disclosures. Even the usual change-in-estimate disclosures, such as the effect on income and EPS, are left out.",
-      "followups": [
-        "Why isn't a change in technique a change in principle?",
-        "Are prior-year fair values ever restated for a new technique?",
-        "What triggers a change in valuation technique?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

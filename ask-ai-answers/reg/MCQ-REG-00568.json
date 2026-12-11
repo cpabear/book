@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00568.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line the end dates up, earliest first:\n\n1. **September 30, 2025:** clean vehicles, for vehicles acquired after that date.\n2. **December 31, 2025:** home improvements (§25C) and residential clean energy such as solar (§25D).\n3. **June 30, 2026:** home chargers (§30C), the last one standing.\n\nA short way to hold it: the car left first, the house closed at year-end, and the charger stayed until mid-2026.\n\nThe trap is the solar panels. Paying in 2025 feels like a 2025 expenditure, but for §25D an expenditure is made when installation is complete, and these panels were installed in 2026.",
-      "followups": [
-        "What if the panels were installed in December 2025?",
-        "Did the previously owned vehicle credit end too?",
-        "Do any of these energy credits survive into 2027?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

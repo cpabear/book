@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00585.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture internal auditors on direct assistance as extra hands, never an extra mind. They can do the legwork Honeycomb directs; they cannot do the thinking that is Honeycomb's to do.\n\nOff limits, in four short tags:\n\n- **Big calls:** significant judgments\n- **Hot spots:** higher-risk areas needing more than limited judgment\n- **Own homework:** work they did that internal audit has reported or will report\n- **The hiring decision:** anything about whether to use internal audit's work\n\nThe trap is the purchasing controls test. It sounds routine, but internal audit already reported on those controls, so the internal auditors would be grading their own homework.",
-      "followups": [
-        "Why can't internal auditors judge their own function's reports?",
-        "Who reviews the work done under direct assistance?",
-        "Does Bear have to agree to direct assistance in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

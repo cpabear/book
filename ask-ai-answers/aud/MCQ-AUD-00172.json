@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00172.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A consulted matter is a flag, not a fence. It points the reviewer toward the matter, since anything hard enough to send to the national office is a significant judgment. It does not wall the matter off just because someone else already answered it.\n\nThe reviewer's verb is **evaluate**, never **redo** or **decide**:\n\n- Redo the consultation? No.\n- Decide the lease question herself? No.\n- Skip it? No.\n- Evaluate the consultation and its conclusions? Yes.\n\nThe trap is \"leave the matter out, because the national office resolved it.\" An expert's conclusion feels final, but evaluating exactly these judgments is the reviewer's job.",
-      "followups": [
-        "Is consultation required on every difficult accounting question?",
-        "How is a disagreement with the reviewer resolved?",
-        "Does the reviewer look at the team's workpapers on the lease?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

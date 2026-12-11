@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00766.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One act, two deviations.** When someone changes a control without approval, ask two questions:\n\n1. Was the change itself approved? No: a deviation in change management (CC8.1).\n2. Did the changed control still work as designed? No, for March and April: a deviation in the password control (CC6.1).\n\nCompare a case where change management fails but the setting's change log shows the password minimum never moved. Then there is only the CC8.1 deviation, because nothing touched the password control.\n\nThe trap is \"change management only.\" It treats the setting as innocent because it was restored, but restoring a control does not undo the months it was not in place.",
-      "followups": [
-        "What does a test of one rely on to cover the period?",
-        "Does restoring the setting before year-end help?",
-        "Is an automated control switched off a design deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

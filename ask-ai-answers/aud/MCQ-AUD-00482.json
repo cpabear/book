@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00482.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Moved, not missing.\"\n\nWhen an analytic shows a hole in one place and a bulge in another, and the total has not changed, the money moved between buckets. That smells like a coding or extraction problem, not a misstatement or a fraud.\n\nOn the exam, the order is: suspect the data first, then the business. Choices that jump to fraud, understatement, or an adjustment skip the first step.\n\nThe trap is the concealed cash sales choice. It explains the 14 empty stores, but it cannot explain why the other 46 are unusually high.",
-      "followups": [
-        "Is a data problem ever also a misstatement?",
-        "What validation would have caught this before the analytic?",
-        "What other odd patterns suggest a data problem?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

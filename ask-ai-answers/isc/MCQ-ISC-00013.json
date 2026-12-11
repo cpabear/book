@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00013.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Whoever installs the operating system patches it.**\n\nUnder IaaS the customer installs the operating system on rented virtual servers, so the customer patches it. Under PaaS the provider supplies the operating system as part of the platform, so the provider patches it.\n\nGrizzly installed its own operating system, which settles both halves at once: the model is IaaS, and the patching is Grizzly's.\n\nThe trap is \"IaaS; the provider.\" It gets the model right, then assumes a cloud provider patches everything it hosts. The provider hosts the virtual servers, but its duty stops at the virtualization layer, just beneath the operating system.",
-      "followups": [
-        "Who secures the application under PaaS?",
-        "What would make Grizzly's arrangement PaaS?",
-        "What does security in the cloud include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

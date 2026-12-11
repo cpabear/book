@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00106.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Never let the person being audited write the list of what gets audited.\n\nCompare two monthly reviews:\n\n| Source of the list | What the controller can catch |\n|---|---|\n| The administrator's spreadsheet | Only changes he chose to show her |\n| A report from the system's own log, sent straight to her | Every change made |\n\nSame reviewer, same matching, very different control.\n\nThe trap is the clean reperformance. Three months with every listed change approved looks like a working control, but it only shows the list was approved. Before trusting any review, ask where its population came from.",
-      "followups": [
-        "Who should receive the system-generated change report?",
-        "Is a peer review inside IT a valid compensating control?",
-        "Does the controller need to understand the code?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

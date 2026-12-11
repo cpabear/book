@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01014.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The numbers are **three** and **five**, and they count different things:\n\n- **Three** condition assessments: the most recent complete ones, whenever they were done.\n- **Five** reporting periods of estimated versus actual preservation costs: the current year and the four before it.\n\nOne way to keep them apart: assessments are occasional events, so count the events; spending happens every year, so count the years.\n\nThe trap in this question is blending the two counts: three years of costs to match three assessments, or a single year of each. For a Year 6 report, the costs run from Year 2 through Year 6, however the assessments fell.",
-      "followups": [
-        "How often must assessments be performed?",
-        "Why is no depreciation shown in the RSI?",
-        "What disclosures go with these schedules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

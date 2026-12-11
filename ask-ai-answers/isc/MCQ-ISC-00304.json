@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00304.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name them by what they do with data:\n\n- A **black hole** swallows: data goes in, nothing comes out.\n- A **miracle** conjures: data comes out of nothing.\n\nProcess 3 produces a payment register with nothing feeding it, so it is a miracle. Real registers are built from payment data; if the diagram shows none coming in, the diagram is missing a flow.\n\nThe trap is mixing up the two names, since both describe a process with a missing side. Check which side is empty. Here it is the input side, and the one output, to the treasurer, is perfectly legal because it starts at a process.",
-      "followups": [
-        "What would a black hole mean for this process?",
-        "Where should the payment data come from?",
-        "Which DFD element would hold the payments made?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

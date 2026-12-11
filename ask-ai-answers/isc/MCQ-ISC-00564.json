@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00564.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A code is a nickname, not a disguise.** If someone, anywhere, keeps the list of who goes by which nickname, the people are still identifiable.\n\n| If the link back... | The data is... |\n|---|---|\n| Still exists, even in another system | Pseudonymized, and still personal information |\n| Is gone for good | Anonymized, and outside privacy rules |\n\nThe trap is the separate system the analysts cannot reach. Locking the link table away is good practice, and from the analysts' seat the data looks anonymous. But a locked drawer is still a drawer Kingfisher can open.",
-      "followups": [
-        "Is pseudonymized data still personal data under the GDPR?",
-        "Who should be allowed to reach the link table?",
-        "How does masking differ from pseudonymization?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

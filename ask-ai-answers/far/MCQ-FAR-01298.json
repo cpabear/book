@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01298.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the four sources as the places future taxable income can come from, and the negative evidence as reasons to doubt it will come.\n\n| Supports the asset (positive) | Points to an allowance (negative) |\n|---|---|\n| Existing taxable differences reversing | Cumulative losses in recent years |\n| Future income from operations | Losses expected soon |\n| Carryback years, if allowed | Carryforwards expiring unused |\n| Tax-planning strategies | Uncertain future profits |\n\nA memory aid: facts beat forecasts. Recent cumulative losses are a fact, so they outweigh hopeful projections. In this question, the three other choices are all sources of income; only cumulative losses is a reason for doubt.",
-      "followups": [
-        "How is an existing valuation allowance reduced later?",
-        "What does more likely than not mean here?",
-        "How does a valuation allowance work with an NOL?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

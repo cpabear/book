@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00622.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The firm can draw the map; Kodiak has to pick the route and drive it.\n\n- **The firm:** finds the gap, explains it, recommends a fix.\n- **Kodiak:** a qualified person oversees the work, decides which fix to adopt, has it built, and owns the result.\n\nIf the firm crosses into picking or building, it will later be examining its own work.\n\nThe trap is \"The firm's consulting staff, not its audit team, designs the fix.\" Separating the teams sounds like a safeguard, but independence belongs to the firm as a whole. Which department designed the control does not matter: the firm designed it, and designing a control is a management responsibility.",
-      "followups": [
-        "What four things must Kodiak's management agree to do?",
-        "Could the firm configure a workflow Kodiak had chosen?",
-        "What threat arises if the firm builds the fix?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

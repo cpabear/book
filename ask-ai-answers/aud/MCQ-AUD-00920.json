@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00920.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Adverse means \"we finished, and it's bad.\"** Everything that says the audit was finished stays; everything that says the statements are fair goes.\n\n| Stays (audit finished) | Goes (statements not fair) |\n|---|---|\n| \"We have audited\" | \"in all material respects\" |\n| Evidence is sufficient and appropriate | \"and the results of its operations and its cash flows\" |\n\nKey audit matters go too, unless law or regulation requires them.\n\nThe trap is the engagement terms. Bear asked for key audit matters, and it is tempting to honor the contract. But the prohibition gives way only to law or regulation, not to an engagement letter.",
-      "followups": [
-        "Do the responsibility sections change in an adverse report?",
-        "Does the issuer adverse report have critical audit matters?",
-        "How does a qualified report word its evidence statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

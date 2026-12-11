@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00627.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Judge by the ceiling, not the floor. The sample rate is where the sample landed; the upper deviation rate is how high the true rate could reach at the chosen confidence. Only the ceiling is compared with the tolerable rate.\n\n- **Upper rate ≤ tolerable rate:** rely on the control as planned.\n- **Upper rate > tolerable rate:** do not rely on it as planned.\n\nThe trap is the 2.5% sample rate, well under half the 7% tolerable rate. It looks like an easy pass, but the 5.2 percentage points of allowance for sampling risk lift the ceiling to 7.7%, just over the line.",
-      "followups": [
-        "Can a sample with zero deviations still fail?",
-        "What is the allowance for sampling risk, exactly?",
-        "Must these deviations be reported as a deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

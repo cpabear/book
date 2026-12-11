@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00168.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Creditors can push a debtor into 7 or 11, never 13.**\n\nChapter 13 is for volunteers only, because its plan runs on the debtor's own commitment to pay from future income, and no creditor can make that commitment for the debtor.\n\nThen count the creditors: under 12, and one petitioner with enough unsecured claims will do; 12 or more, and it takes three.\n\nThe trap in this question is Ben's paycheck. Regular income is a Chapter 13 entry requirement that Ben can use if he chooses. It is not a shield against creditors seeking Chapter 7.",
-      "followups": [
-        "Do secured claims count toward the $21,050 minimum?",
-        "What is the means test in Chapter 7?",
-        "How long does a Chapter 13 plan run?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

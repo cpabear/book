@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00623.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No control, no gain. A bargain purchase gain needs an acquirer that got a bargain. A jointly controlled venture has no acquirer, so the shortfall goes straight to equity.\n\nPicture the two outcomes as a seesaw between the equity's fair value and the identifiable net assets:\n\n- **Equity's fair value is higher:** the excess is goodwill.\n- **Identifiable net assets are higher:** the excess is additional paid-in capital, never income.\n\nThe trap is the bargain purchase pattern from business combinations. The numbers look just like one, net assets worth more than what stands against them, but without control the excess never reaches the income statement. A second trap is the venturers' carrying amounts: the joint venture starts fresh at fair value.",
-      "followups": [
-        "How would goodwill arise in a joint venture formation?",
-        "Could a joint venture ever report a bargain purchase gain?",
-        "What if one venturer controlled Kodiak Ventures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

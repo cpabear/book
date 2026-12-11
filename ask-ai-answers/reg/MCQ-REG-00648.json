@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00648.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"A flag is a question, not a verdict.\"\n\nFor each message, ask the chapter's two questions: which line is the item on, and which line should it be on? If the answers match, write a note and leave the return alone.\n\nThe zero that is right: **an SSTB owner above the phase-in range gets no QBI deduction.** A CPA partner with $700,000 of taxable income is above the top of the 2026 range for every filer ($553,500 on a joint return, lower for others). Pair it with the chapter's other \"correct as reported\" case, a nonpassive loss for an owner who works full time.\n\nThe trap is assuming a zero must be a missed deduction. The other three choices are the real errors: box 8 interest is tax-exempt, code W contributions are already out of wages, and a long-term carryover stays long-term.",
-      "followups": [
-        "Why is an accounting practice treated as an SSTB?",
-        "Where does the QBI deduction go on Form 1040?",
-        "Is a nonpassive loss always right for a full-time owner?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

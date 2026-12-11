@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00199.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A hook: **insert means \"no place to put it.\"** The anomaly is named for the step that fails. Polar's office manager is trying to add a client's address, and the table has no place for a client without an engagement. Adding is what fails, so it is an insert anomaly.\n\nIts mirror image is the delete anomaly, \"no place left to keep it.\" Insert keeps a fact from getting in; delete lets it fall out when an unrelated row is removed. Both have the same cause: the client has no table of its own.\n\nThe trap is the referential integrity violation. It sounds like a missing-link problem, but it needs a foreign key pointing to a missing parent, and Polar's table has no client table to point to.",
-      "followups": [
-        "What would an update anomaly look like for Polar?",
-        "Which table should hold the client's billing address?",
-        "How would a client ID link Clients to engagements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

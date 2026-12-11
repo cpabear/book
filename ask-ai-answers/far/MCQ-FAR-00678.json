@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00678.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pro forma means \"as if,\" and the \"as if\" date is the balance sheet date, the date the statements describe.\n\n| Date in the stem | What it does |\n|---|---|\n| Balance sheet date, December 31, Year 1 | The date the pro forma data are prepared as of |\n| Bonds issued, February 15, Year 2 | Makes the bond issue nonrecognized: it came after year-end |\n| Statements issued, March 20, Year 2 | Ends the evaluation period |\n\nThe trap is the adjustment. A nonrecognized event never changes the historical numbers; pro forma data sit beside them. Think \"beside, not inside.\"",
-      "followups": [
-        "What makes an event significant enough for pro forma data?",
-        "Are the bonds still disclosed in a note?",
-        "How does this differ from a recognized subsequent event?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

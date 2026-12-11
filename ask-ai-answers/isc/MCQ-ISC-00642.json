@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00642.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words to keep: **whoever asserts, represents.**\n\nRepresentations reaffirm and back up an assertion, so they come from the same people who gave one.\n\n- **Carve-out:** only Bear Co.'s management asserts, so only Bear Co.'s management represents.\n- **Inclusive:** Bear Co.'s and Kingfisher's managements both assert, so both represent.\n\nUser entities and other auditors never assert about Bear Co.'s system, so they never represent.\n\nThe trap is the engagement letter. Bear Co. hired the firm, so it seems that Bear Co. alone owes the firm anything. Under the inclusive method, the subservice organization's management is in the group too.",
-      "followups": [
-        "What representations would Kingfisher's management give?",
-        "Can Bear Co. switch Kingfisher to carve-out mid-engagement?",
-        "Does Kingfisher assert anything under the carve-out method?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

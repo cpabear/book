@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00973.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The books moved first; the world catches up.\n\n| Reconciliation | Who has not caught up | Name of the item |\n|---|---|---|\n| Bank | The bank, which has not paid it | Outstanding check |\n| Vendor statement | The vendor, which has not received it | Payment in transit |\n\nA hook: a mailed check is paid on the books, outstanding at the bank, and in transit to the vendor.\n\nThe trap is the \"book error\" choice. Recording a check on the day it is mailed is exactly right; the reconciling items are on the other parties' side, and neither calls for an entry.",
-      "followups": [
-        "How would a held check change both reconciliations?",
-        "Which reconciling items do need an entry?",
-        "What if the bank had cleared it December 31?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

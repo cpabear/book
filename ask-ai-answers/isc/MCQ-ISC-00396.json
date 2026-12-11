@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00396.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Five words: **must for federal, may for everyone.**\n\n| Who | SP 800-53 is |\n|---|---|\n| U.S. federal information systems (under FISMA) | Required |\n| Everyone else: state and local governments, private companies | Voluntary |\n\nThe two \"half right\" choices are the trap. One keeps \"voluntary\" but drops the federal mandate; the other keeps the mandate but locks everyone else out. The correct answer keeps both halves. And holding personal data does not, by itself, make the catalog mandatory for anyone.",
-      "followups": [
-        "What law makes the controls required for agencies?",
-        "Can a state government adopt SP 800-53?",
-        "Where are the control baselines published?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

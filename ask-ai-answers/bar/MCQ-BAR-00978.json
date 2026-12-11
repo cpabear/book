@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00978.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same status, different seats.\n\nBoth MD&A and the budgetary comparison schedule are RSI, so the auditor treats them the same way: limited procedures, no opinion. But they sit on opposite sides of the basic financial statements. MD&A sits in front, introducing the statements. The budgetary schedule sits behind the notes, and its variance explanations sit with it in the notes to RSI.\n\nThe trap is the last choice. It was true under GASB 34, when MD&A analyzed budget variances, and it is out of date under GASB 103.",
-      "followups": [
-        "Which other GASB 34 MD&A topic moved to the notes to RSI?",
-        "Is the letter of transmittal RSI too?",
-        "Does the auditor read or test RSI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

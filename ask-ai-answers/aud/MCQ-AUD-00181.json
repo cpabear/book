@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00181.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Take the name literally: PBC means \"prepared by client.\" Ask of each item, \"Does Bear prepare this?\"\n\n- Bank reconciliations: Bear prepares them. On the list.\n- Hours by area and staff level: the auditor's time budget. Off the list.\n- Materiality: the auditor's judgment. Off the list.\n- Fraud risk assessment: the auditor's own work, and best kept from the client. Off the list.\n\nThe trap is that every choice is something used in the audit, and the budget is even a companion document to the PBC list. Being part of planning does not put an item on the list. Only work the client produces does.",
-      "followups": [
-        "Does the time budget change during the audit?",
-        "Where does the auditor record its materiality?",
-        "Why keep the fraud risk assessment away from the client?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

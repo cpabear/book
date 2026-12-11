@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00365.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The Council writes the rules; the brands and the bank decide how you prove you follow them.**\n\nKeep three roles apart:\n\n- **Writer:** the PCI Security Standards Council publishes the standard.\n- **Referee:** the card brands and the acquiring bank set and enforce the validation each merchant needs.\n- **Inspector:** the Qualified Security Assessor performs the assessment when one is required.\n\nThe trap is the transaction count. Seeing \"400,000 transactions,\" it is tempting to recall merchant-level thresholds and pick an answer about levels. But the thresholds are card-brand programs outside the exam References. What the exam tests is who sets them.",
-      "followups": [
-        "Does a QSA prepare a Self-Assessment Questionnaire?",
-        "Which merchants generally need a Report on Compliance?",
-        "Can a government agency fine a merchant under PCI DSS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

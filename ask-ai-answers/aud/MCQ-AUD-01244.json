@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01244.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Found it, report it, even if it is being fixed.** Under GAGAS, every significant deficiency and material weakness identified goes in the examination report. Telling the controller early, and watching the fix begin, does not remove it.\n\nKeep it apart from its neighbor:\n\n- **Control deficiencies, significant or material:** in the report, always.\n- **Noncompliance or fraud that is less than material but warrants attention:** in writing to officials, outside the report.\n\nAnd a control deficiency never changes the opinion on compliance. It is reported, not opined on.\n\nThe trap is the early communication. An issue already raised with management feels handled, but GAGAS says the report still includes it.",
-      "followups": [
-        "What goes in writing to officials instead?",
-        "Would material noncompliance go in the report too?",
-        "Can the deficiency go in a separate report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

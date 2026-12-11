@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00730.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The working rule: if there is no trace, it did not happen.\n\n| What the service auditor has | Does it clear the week? |\n|---|---|\n| A signature, or another record of the review | Yes |\n| The reviewer saying she did it | No: inquiry needs corroboration |\n| Proof that nothing bad happened that week | No: harm is not the test |\n\nThe question offers two ways to excuse the week, her word and a clean outcome, and neither is evidence that the review was performed. The third wrong turn is calling it design: one forgotten signature does not make a signed weekly review a bad design.",
-      "followups": [
-        "Would an email about the review count as evidence?",
-        "What if three of the five weeks lacked signatures?",
-        "How is this deviation worded in the results?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

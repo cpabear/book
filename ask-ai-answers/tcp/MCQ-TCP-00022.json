@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00022.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture the exclusion as a narrow door into one room: the income tax on earned income. Everything else stays outside:\n\n- **Other income:** interest and dividends are not earned income.\n- **Other rates:** what remains is stacked on top, not taxed from 10%.\n- **Other relief:** no foreign tax credit on excluded income.\n- **Other taxes:** self-employment tax still applies.\n\nThe trap is the word \"excluded.\" It sounds as if the $137,300 disappears from the return, but it disappears only from the income tax base. For self-employment tax, the only escape is a totalization agreement, and the question tells you there is none.",
-      "followups": [
-        "How does a certificate of coverage exempt self-employment earnings?",
-        "What is the difference between the two residence tests?",
-        "What is the 2026 maximum exclusion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

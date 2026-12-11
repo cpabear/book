@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00118.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short line to hold on to: **the size of the file shrinks, the size of the yardstick does not.**\n\nIn a one-person audit, cross out only what needs a second person: team discussions, staff instructions, and review sign-offs by others. Everything that explains the audit itself stays, because the reader it is written for, an experienced auditor from outside, is the same in every audit.\n\nThe trap here is the word \"conclusions.\" The sole practitioner keeps her conclusions and drops her reasoning, but the standard asks for the significant professional judgments made in reaching the conclusions. A conclusion without its reasoning is exactly what an outside reader cannot evaluate.",
-      "followups": [
-        "How would a peer reviewer follow a one-person audit?",
-        "Does the file need the alternatives she considered?",
-        "Is a checklist needed to show she planned the audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

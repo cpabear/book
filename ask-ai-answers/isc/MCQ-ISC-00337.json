@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00337.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "If the ERP didn't see it, the miner can't dig it up.\n\nA quick sort for any finding: did the action happen in the ERP, or beside it?\n\n- **In the ERP** (posting, matching, releasing, changing a vendor record): it left an event, so mining can find it, every time, all year.\n- **Beside the ERP** (a spreadsheet, an email, a phone call, paper): no event, so only a walkthrough finds it.\n\nThe trap is that the spreadsheet looks like the least serious finding, so it is easy to assume mining would catch it along with the rest. Seriousness has nothing to do with visibility.",
-      "followups": [
-        "Why does mining complement rather than replace a walkthrough?",
-        "What does a case ID look like in AP events?",
-        "How was the AP log classified in the reconciliation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

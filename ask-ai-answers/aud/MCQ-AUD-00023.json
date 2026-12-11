@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00023.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words, in order: **Learn, Talk, Act.**\n\n1. **Learn:** understand the matter and the law involved.\n2. **Talk:** raise it with the appropriate level of management, and with those charged with governance as appropriate.\n3. **Act:** decide whether more is needed, such as disclosure where law or regulation requires it, or withdrawal.\n\nEvery dramatic response (reporting to the government, resigning, going around management) comes later, if at all.\n\nThe trap is the seriousness of the facts. A possible bribe of a foreign official makes reporting or withdrawing feel urgent, but the question asks what comes first, and nothing comes before understanding the matter.",
-      "followups": [
-        "Does the confidentiality rule still limit any disclosure?",
-        "What counts as further action under NOCLAR?",
-        "When did the NOCLAR interpretations take effect?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

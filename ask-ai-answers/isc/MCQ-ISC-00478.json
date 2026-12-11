@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00478.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of two parties.\n\n- **Allowlist party:** a guest list at the door. A stranger is turned away, because no one put the stranger's name on the list.\n- **Denylist party:** a list of banned troublemakers. A stranger walks right in, because no one has banned the stranger yet.\n\nNew malware is the stranger. Only the guest list stops it.\n\nThe trap is that Polar already has a list, and \"list of known malware\" can sound like allowlisting. Ask which way the default runs: a list of the bad, with everything else allowed, is a denylist, and that is the approach that just failed.",
-      "followups": [
-        "Why can't antivirus alone stop zero-day malware?",
-        "Is allowlisting the same as least privilege?",
-        "What does a denylist still do well?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

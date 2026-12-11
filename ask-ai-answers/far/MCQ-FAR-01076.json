@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01076.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of accrual as a gate with two locks: **probable** and **estimable**. Both must open before anything goes on the balance sheet.\n\n| Probable? | Estimable? | Result |\n|---|---|---|\n| Yes | Yes (a point or a range) | Accrue and disclose |\n| Yes | No | Disclose only, saying no estimate can be made |\n| Reasonably possible | Either | Disclose only |\n| Remote | Either | Nothing (guarantees aside) |\n\nThe common slip is reading a range as \"not estimable\". A range is an estimate: accrue the best amount in it, or the minimum. Panda's only disclose-only lawsuit is the probable loss with no estimate at all.",
-      "followups": [
-        "What disclosure does a reasonably possible loss need?",
-        "Does disclosure ever replace a required accrual?",
-        "Why are remote guarantees disclosed when remote lawsuits are not?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

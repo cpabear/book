@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00305.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"make it\" versus \"show it.\"**\n\n| Cost | Rule |\n|---|---|\n| Make it (production) | Expensed as incurred or when the ad first runs, by policy |\n| Show it (airtime, space) | Expensed when the ad runs |\n\nAirtime and magazine space are like rent for a time slot: until the slot is used, the payment is a prepaid asset. Production follows the company's chosen policy, and Grizzly's is as incurred.\n\nThe trap is the commercial that will first air in March. It has not run, so it feels like a prepayment, but under Grizzly's as-incurred policy its production cost is already an expense. And no number of expected future customers turns advertising into an intangible asset.",
-      "followups": [
-        "Does a three-year campaign change the timing at all?",
-        "Is magazine space paid in advance also prepaid?",
-        "How do production costs work for print ads?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

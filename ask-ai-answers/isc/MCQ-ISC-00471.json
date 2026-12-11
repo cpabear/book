@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00471.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the last word of the name give the classification:\n\n- Intrusion **Detection** System: **detective**. It sits to the side and shouts.\n- Intrusion **Prevention** System: **preventive**. It stands in the doorway and blocks.\n\nTwo details always travel with the IPS: it is inline, and its risk is false positives. Two travel with the IDS: it is passive, and its risk is alerts nobody acts on.\n\nThe trap here is \"IPS; detective control.\" An IPS does detect, so the label feels defensible, but classify by the main purpose. A device that drops attacks before they reach the servers is preventive.",
-      "followups": [
-        "What is a false positive in an IPS?",
-        "Is a firewall preventive like an IPS?",
-        "Why might a company keep an IDS alongside an IPS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

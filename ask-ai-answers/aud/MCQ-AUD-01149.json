@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01149.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**For AUP reports, restriction is a choice, not a default.** Set it beside the restrictions the chapter does require:\n\n| Report | Restricted use? |\n|---|---|\n| Agreed-upon procedures | Only if the practitioner decides one is needed |\n| Examination of a projection | Yes, to the responsible party and parties negotiating directly with it |\n| Examination or review with criteria available only to specified parties | Yes, to those parties |\n\nThe trap is assuming that because one party chose the procedures, only that party may read the report. Instead, the report warns every reader that it may not suit other purposes and that users decide whether the procedures meet their needs.",
-      "followups": [
-        "Does a forecast examination report need a restriction?",
-        "Must Panda's other lenders agree to the procedures?",
-        "Can an AUP report include an opinion for wider readers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

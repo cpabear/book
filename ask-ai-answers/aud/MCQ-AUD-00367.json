@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00367.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Override travels by journal entry, so journal entry controls travel with every audit.\n\nKeep two decisions apart:\n\n- **Which controls to evaluate for design and implementation** comes from the risk assessment, and journal entry controls are always on that list.\n- **Which controls to test for operating effectiveness** comes from the audit plan, and a substantive approach can leave that list empty.\n\nThe trap is the phrase \"does not plan to test the operating effectiveness of any control.\" It tempts the answer \"None,\" but it removes only the second list, never the first.",
-      "followups": [
-        "Are controls over significant risks also always evaluated?",
-        "Why is the financial close significant in every audit?",
-        "Does inquiry alone show a journal entry control is implemented?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

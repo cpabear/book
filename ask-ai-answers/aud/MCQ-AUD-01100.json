@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01100.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Reviews don't qualify; they except.\n\n| Problem | Audit report | Review report |\n|---|---|---|\n| Material departure from the framework, uncorrected | Modified opinion, such as a qualified opinion | An exception in the conclusion: \"with the exception of the matter described...\" |\n\nKeep the review's own vocabulary straight and the qualified opinion falls away, since a review has no opinion to qualify.\n\nThe other trap is the emphasis-of-matter paragraph. It is for a matter that is properly disclosed. An undisclosed lawsuit is the departure itself, not something to emphasize.",
-      "followups": [
-        "Does inadequate disclosure count as a departure?",
-        "Where does the description of the departure go?",
-        "When is an emphasis-of-matter paragraph used in a review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

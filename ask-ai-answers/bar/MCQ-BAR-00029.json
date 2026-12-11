@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00029.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of EBITDA as a reading of the income statement and operating cash flow as a reading of the bank account, operating section only. For each item, ask two separate questions:\n\n1. Is it an expense other than interest, taxes, depreciation, or amortization? If so, it lowers EBITDA.\n2. Is it an operating cash flow? If so, it lowers operating cash flow.\n\nWorking capital is where the two answers split. A sale on account is earnings today and cash later, so EBITDA counts it before operating cash flow does.\n\nThe trap in this question is the equipment purchase and the loan repayment. Both drain cash, so they feel like the answer, but one is investing and the other is financing. Neither touches operating cash flow, and neither is an expense.",
-      "followups": [
-        "Does an increase in accounts payable do the opposite?",
-        "Where does the equipment purchase show up instead?",
-        "Why should I trace EBITDA back to a GAAP measure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

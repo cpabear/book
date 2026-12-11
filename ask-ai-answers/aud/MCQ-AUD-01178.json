@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01178.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A review either finishes or it stays silent.\n\nAn audit has a way to report on work it could not finish: the qualified opinion or the disclaimer. A review does not. Every modified review conclusion, qualified or adverse, is about something wrong in the statements, never about something missing from the work.\n\nThe trap is the disclaimer. It is the right answer to a pervasive scope limitation in an audit, so it is easy to carry over, but in a review the incomplete work means no review report at all.",
-      "followups": [
-        "Does a missing representation letter also mean no report?",
-        "What does a qualified review conclusion respond to?",
-        "How does a review report give limited assurance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

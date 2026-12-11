@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00636.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each procedure to the verb it can prove:\n\n- Documents, such as the website and the policy, prove **should**.\n- Inquiry proves **says**.\n- Tracing proves **did**.\n\nWhen a question asks whether reports actually reached the right people and were resolved, it is asking about \"did,\" so the answer is the procedure that follows real reports from start to finish.\n\nThe trap is the policy choice. A written policy that assigns responsibility sounds like strong evidence, but it shows the design of the process, not its operation. Inquiry is the other trap, since inquiry alone is never enough.",
-      "followups": [
-        "Where do customer contracts fit among these procedures?",
-        "Which criterion covers employees' reporting channels?",
-        "What does a whistleblower hotline add to these channels?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

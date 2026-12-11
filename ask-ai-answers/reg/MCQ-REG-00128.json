@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00128.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Possible, not probable.\" The one-year rule reaches only a contract that cannot possibly be finished within a year of the day it is made.\n\n- The consultant's project is expected to take two years, but it could end in ten months. Possible, so no writing.\n- The plant manager's 18 months start next week. There is no way to finish within a year. Writing needed.\n\nThe trap is that the question mixes rules. The $40,000 price makes the painting job look big enough to need a writing, but dollar amounts matter only for sales of goods, and even there the line is $500, which the $450 chairs fall below.",
-      "followups": [
-        "Would a $600 sale of chairs need a writing?",
-        "Who must sign the writing to satisfy the statute?",
-        "Does a contract for land always need a writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

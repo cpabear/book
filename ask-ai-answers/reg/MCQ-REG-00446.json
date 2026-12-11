@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00446.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Time first, then money.\n\nBetween two parents, ask how long the child lived with each. Only if that is a tie does AGI decide, and the higher AGI wins. Nothing else enters: not whose name is on the deed, and not who paid more of the bills.\n\nMax and Nia's son lived with both all year, so time is a tie, and Max's $48,000 beats Nia's $39,000.\n\nThe trap is the home. \"Nia's home\" sounds as if it should favor Nia, but the test asks how long the son lived with each parent, not who owns the home, and here the time is equal.",
-      "followups": [
-        "Who wins between a parent and a grandparent?",
-        "What if Max had moved out in July?",
-        "Does a higher AGI ever beat a parent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

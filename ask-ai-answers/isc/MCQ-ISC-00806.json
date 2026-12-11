@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00806.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A Type 1 report proves the controls were built. Only a Type 2 proves they ran.\n\n| What the user auditor wants | Report needed |\n|---|---|\n| Understand the system and its controls | Type 1 is enough |\n| Reduce control risk | Type 2, for a period overlapping the user entity's year |\n\nThe trap is the unmodified opinion. A clean Type 1 report sounds reassuring, and its true statements about design and fair presentation sound like support for reliance. They are not. The sentence that matters is the one admitting no work was done on operating effectiveness.",
-      "followups": [
-        "Does a Type 1 report list tests at all?",
-        "What date does a Type 1 opinion speak to?",
-        "Can a Type 1 report help plan Grizzly's audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

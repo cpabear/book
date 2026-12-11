@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00472.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think **\"bills, not ballots.\"** A charity may speak up about bills, as long as lobbying stays insubstantial. It may never take sides on the ballot, for or against a candidate.\n\nEvery other exemption risk works like a dimmer switch: lobbying, unrelated business, and insider pay matter only when they grow too large. Campaign intervention is an on-off switch with no dimmer, so one endorsement, one campaign contribution, or one published statement against a candidate is enough.\n\nThe trap is assuming every rule has a threshold. The question offers three activities that sound risky but are matters of degree, and one that needs no degree at all.",
-      "followups": [
-        "Is excess lobbying ever taxed rather than fatal?",
-        "Who decides whether lobbying is substantial?",
-        "Does running a parking garage threaten the exemption?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00055.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The office rule is a partners' club: in the lead partner's office, every partner, principal, and shareholder is covered, but staff and managers get in only through the other doors (the team, the chain of command, or ten or more nonaudit hours).\n\nSo check two things: which office, and what title. Chicago plus partner is covered. Chicago plus senior associate is not. Denver plus partner is not, unless another door applies.\n\nThe trap is the tax manager with real Kodiak hours. Working for the client feels closer than sharing an office, but 6 hours is below the ten-hour line.",
-      "followups": [
-        "Does the ten-hour test count expected future hours?",
-        "Can a Chicago audit manager with no Kodiak work own shares?",
-        "How does the DOL define a member of the firm?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

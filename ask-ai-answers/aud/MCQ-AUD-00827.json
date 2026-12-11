@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00827.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A rhyme for nonrecognized events: \"Don't adjust, but disclose you must.\"\n\nThen a second line for when management won't: a missing disclosure is a misstatement, and misstatements are graded by pervasiveness.\n\n- Material, not pervasive: qualified.\n- Material and pervasive: adverse.\n\nThe trap is the emphasis-of-matter paragraph. It looks like a polite middle path, letting the auditor mention the acquisition without fighting management. But an emphasis paragraph can only point at something already in the notes. When the note is missing, there is nothing for it to point at.",
-      "followups": [
-        "What if Bear disclosed the acquisition but gave no estimate?",
-        "What if Bear agreed to add the note?",
-        "Is a February bond issuance handled the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00783.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count the branches, not the files.**\n\nAn automated control is a set of rules: \"if this, then that.\" Test each \"if\" once. Bear's sequence check has two:\n\n1. If the number skips ahead, hold the file.\n2. If the number was already received, reject the file.\n\nTwo branches, two tests. How many files passed through is beside the point, as long as no one could change the rules unnoticed, which is what effective change management and access controls show.\n\nThe trap is 9,000. A big population makes a big sample feel safer, but sampling is for controls that people perform, where each instance can go differently.",
-      "followups": [
-        "What sample would a manual daily control need?",
-        "What if the job's configuration changed midyear?",
-        "Would one test cover both gaps and duplicates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

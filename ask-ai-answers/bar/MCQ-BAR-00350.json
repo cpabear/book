@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00350.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Place the components on a rough timeline:\n\n1. **Before:** Governance and Culture sets the tone, and Strategy and Objective-Setting picks the appetite and strategy.\n2. **During:** Performance handles specific risks.\n3. **After:** Review and Revision looks back and fixes what is not working.\n4. **Throughout:** Information, Communication, and Reporting keeps the right people informed.\n\nWords like \"substantial change,\" \"review,\" \"how well it worked,\" and \"improvements\" all point to the after stage.\n\nThe trap is Strategy and Objective-Setting. The committee asks whether the acquisition affects Grizzly's strategy, and \"strategy\" is in that component's name. But looking back at whether a change affects the strategy is principle 15, assessing substantial change, in Review and Revision.",
-      "followups": [
-        "Which component defines Grizzly's risk appetite?",
-        "What does principle 16 review?",
-        "Is assessing new risks from the acquisition part of Performance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

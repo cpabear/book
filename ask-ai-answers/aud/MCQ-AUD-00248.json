@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00248.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a seesaw: when the risk of material misstatement goes up, detection risk goes down, and the evidence has to get better, later, and bigger.\n\n- **Better** (nature): confirmations and tests of details, not analytical procedures\n- **Later** (timing): at or near year-end, not at an interim date\n- **Bigger** (extent): larger samples\n\nThe trap is \"Confirm the balances at September 30, to leave more time to follow up on exceptions.\" Extra time for exceptions sounds diligent, but it moves the work the wrong way on timing, away from December, where Bear's bonus plan puts the risk.",
-      "followups": [
-        "How does an exam question signal higher inherent risk?",
-        "Why is interim testing riskier when the RMM is high?",
-        "Does a higher RMM change the audit risk the auditor accepts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00095.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Privity keeps out claims for carelessness, not for recklessness.**\n\nThe third-party approaches (Ultramares, Restatement, foreseeable users) decide only who may sue for ordinary negligence. Once the CPA's conduct rises to fraud or constructive fraud, the door opens to any third party who reasonably relied and was harmed.\n\nConstructive fraud gets fraud's treatment without fraud's full proof:\n\n| | What the CPA did | Intent needed? |\n|---|---|---|\n| Fraud | Misrepresented a fact knowing it was false, or with reckless disregard for the truth | Yes |\n| Constructive fraud | Gross negligence: reckless disregard of professional duties | No |\n\nThe trap is reading \"Ultramares\" and stopping there. Check how bad the CPA's conduct was before applying any privity rule.",
-      "followups": [
-        "Can a client also sue for constructive fraud?",
-        "Does fraud let a client ignore a liability cap?",
-        "What does scienter mean in a fraud claim?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

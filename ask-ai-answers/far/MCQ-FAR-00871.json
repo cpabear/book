@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00871.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate the label from the verdict:\n\n| Question | Bear's advertising |\n|---|---|\n| Label: did income come out higher than planned? | Yes, so favorable ($40,000) |\n| Verdict: was it good management? | Not shown; sales fell 15% short |\n\nA short phrase to hold onto: \"favorable means income, not good.\" The label is mechanical: a cost below budget is favorable, and a cost above budget is unfavorable. The verdict needs investigation, because a variance tells you where to look, not why.\n\nThe question sets two traps. One is labeling the underspending unfavorable because it missed the plan. The other is taking \"favorable\" as proof of cost control when the sales shortfall points to underinvestment.",
-      "followups": [
-        "How is a revenue variance labeled?",
-        "What can a single period's variances fail to show?",
-        "Why can netting variances hide problems?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

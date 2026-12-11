@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00288.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture debt on a dial from zero to all debt:\n\n- **Zero:** safe but wasteful, because it leaves the tax shield unused.\n- **All debt:** the M&M with taxes answer, which ignores the costs of distress.\n- **The trade-off point:** somewhere between, where the last dollar of debt saves exactly as much in tax as it adds in expected distress costs.\n\nM&M without taxes has no point on the dial at all: every setting gives the same firm value.\n\nThe trap is the word \"optimal.\" Each wrong choice is the optimum of a different model, or of no model. The trade-off theory is the one that weighs both sides, and \"at the margin\" is its signature.",
-      "followups": [
-        "Which theory says there is no target mix?",
-        "What does the interest tax shield do to firm value?",
-        "Why don't real companies borrow without limit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

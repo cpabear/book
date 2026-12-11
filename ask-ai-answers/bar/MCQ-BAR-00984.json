@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00984.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a speed limit. A sign that says 55 miles per hour is checked against a speedometer reading in miles per hour, not kilometers. An appropriation is the legal limit, written in the budget's units, so actual spending is reported in the same units: the budgetary basis.\n\nThe trap is that each wrong choice names a real virtue of financial reporting: agreement with other statements, comparability, or audit coverage. None of them is the schedule's purpose. Its first job is legal compliance, and GAAP gets its turn in the separate reconciliation that ties budgetary amounts to the fund statements.",
-      "followups": [
-        "Does every government need a budget-to-GAAP reconciliation?",
-        "What happens if spending exceeds an appropriation?",
-        "How does accountability differ from legal compliance here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

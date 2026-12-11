@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00184.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort each budget by the question it answers:\n\n| Budget | Question it answers |\n|---|---|\n| Operating | What will we sell, make, and spend? |\n| Financial | What does that do to our cash and financial position? |\n| Capital | Which long-lived assets will we invest in? |\n\nA quick test: if the budget shows cash or financial position (the cash budget, the budgeted balance sheet, the budgeted statement of cash flows), it is financial.\n\nThe trap is the equipment plan. It involves large sums, so it sounds financial, but a long-term investment in plant and equipment is the capital budget.",
-      "followups": [
-        "Is the direct labor budget operating or financial?",
-        "Does the capital budget affect the cash budget?",
-        "What makes up the master budget?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

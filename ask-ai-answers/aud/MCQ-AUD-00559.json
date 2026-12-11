@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00559.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Rear-view mirror or windshield?** Descriptive and diagnostic look in the mirror at what already happened. Predictive and prescriptive look through the windshield at what is ahead.\n\n- Looking ahead to **what will happen**: predictive.\n- Looking ahead to **what to do**: prescriptive.\n\nPanda's auditor is looking ahead at returns still to come, and it is estimating them, not deciding anything. That is predictive.\n\nThe trap is the three years of history. Old data feed the model, so descriptive tempts, but the question is what the analysis produces. Here it produces a forecast.",
-      "followups": [
-        "Is the Grizzly planning summary descriptive or diagnostic?",
-        "Would choosing where to test based on risk be prescriptive?",
-        "How common are predictive analytics in audits today?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

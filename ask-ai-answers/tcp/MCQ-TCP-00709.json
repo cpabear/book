@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00709.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the installment method as a door with four locks, any one of which keeps a sale out:\n\n- **Market:** the property trades on a public market (publicly traded stock).\n- **Minus:** the sale produces a loss.\n- **Merchandise:** it is inventory or a dealer sale.\n- **Mine:** depreciable property goes to an entity the seller controls.\n\nFamily is not a lock. A sale to a child or parent passes through the door; the second disposition rule only watches what the relative does with the property for the next 2 years.\n\nThe trap here is the word \"daughter.\" Related party sales sound forbidden, but only the controlled-entity sale of depreciable property is blocked outright.",
-      "followups": [
-        "How does the second disposition rule accelerate Derek's gain?",
-        "What exceptions apply to the second disposition rule?",
-        "Does the method cover recapture on depreciable property?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00837.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The debt follows its cash. Wherever the unspent proceeds sit, the debt that produced them sits beside them and cancels them out.\n\n| Where the proceeds are | Where the debt goes |\n|---|---|\n| Unspent, restricted by covenants | Restricted net position |\n| Unspent, not restricted | Unrestricted net position |\n| Spent on the capital asset | Net investment in capital assets |\n\nThe trap is treating the bonds as capital-related debt the day they are issued. They join net investment in capital assets only as the jail gets built. Until then, the issue is a wash inside one component: $3,000,000 of restricted cash less $3,000,000 of debt adds nothing.",
-      "followups": [
-        "How is net investment in capital assets computed?",
-        "Which liabilities reduce unrestricted net position?",
-        "How does the capital projects fund report the proceeds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

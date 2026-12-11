@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00650.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read CC3 as four questions management asks, in order:\n\n1. Where are we going? (CC3.1, objectives)\n2. What could stop us? (CC3.2, risks)\n3. Who inside might cheat? (CC3.3, fraud)\n4. What has changed? (CC3.4, significant changes)\n\nPolar answered the second question with threats from outside and skipped the third. Fraud has its own criterion, so the gap lands on CC3.3.\n\nThe trap is CC3.2: a risk list that looks complete can still be missing the threats from inside.",
-      "followups": [
-        "What do CC4.1 and CC4.2 cover?",
-        "Where does vendor risk fit in the criteria?",
-        "Is risk assessment evaluated the same way in SOC 1®?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

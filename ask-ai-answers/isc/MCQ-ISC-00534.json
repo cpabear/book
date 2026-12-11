@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00534.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Coverage comes first.\n\nImagine buying a house and being handed an excellent inspection report by a licensed, independent inspector, done last month, for the house next door. Every quality of the report is real, and none of it tells you anything about your roof.\n\nBear's test is that report. Qualified, independent, and recent are three good facts, but they describe a test of the website and email, not the payroll portal.\n\nThe trap is letting three strengths outweigh one fatal gap. Check scope before quality: a test of the wrong system cannot be rescued by anything else.",
-      "followups": [
-        "What are the other three questions about a test?",
-        "Is a black-box test a weakness for outside threats?",
-        "What if the test covered the portal but not its database?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

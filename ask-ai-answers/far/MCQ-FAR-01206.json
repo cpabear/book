@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01206.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the loss test as \"locked in, already under water, unprotected.\"\n\n- **Locked in:** firm and noncancelable. A purchase order Kodiak can cancel freely is not locked in.\n- **Already under water:** the market price is below the contract price at the balance sheet date. A decline expected next year does not count, and a contract priced below market is a bargain, which is never recorded as a gain.\n- **Unprotected:** no firm sales contract recovers the cost.\n\nOnly the noncancelable contract priced above market passes all three, so it is the only one with a Year 1 loss. Ordinary commitments fail the \"under water\" test and stay in the notes.",
-      "followups": [
-        "How is the loss on that contract measured?",
-        "What entry records the materials when they arrive?",
-        "What if a sales contract protected half the materials?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

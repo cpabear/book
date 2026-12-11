@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00928.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: a reconciliation finds differences, not omissions.\n\n| Procedure | Compares | Finds a sale missing from both records? |\n|---|---|---|\n| Subledger to ledger reconciliation | Two internal records | No |\n| Footing and tracing the aging | The aging to itself and the ledger | No |\n| Shipping log to invoices | An outside record to the books | Yes |\n\nTo find something left out, start outside the books and look for it inside.\n\nThe trap is that a reconciliation sounds like the most thorough choice. When a question mentions shipping dates or terms, it is pointing at cutoff, and cutoff is found with outside evidence.",
-      "followups": [
-        "What outside evidence pairs with an inventory reconciliation?",
-        "Can a reconciliation ever catch a cutoff error?",
-        "What if the sale were recorded only in the subledger?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00572.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Walk the path in order, one verb per criterion: **spot, sort, stop, restore.**\n\n- CC7.2 **spots** anomalies and finds security events.\n- CC7.3 **sorts** events to find the incidents.\n- CC7.4 **stops** the incident: contain, remediate, communicate.\n- CC7.5 **restores**: recover, find the root cause, prevent a recurrence.\n\nA control that opens with \"when a security incident is declared\" has already passed the sorting. If its verbs are isolate, remove, and notify, it is stopping the incident: CC7.4.\n\nThe trap is the customer notice. Communication appears in both CC7.4 and CC7.5, so it cannot decide the question by itself. Isolating systems and removing the cause do.",
-      "followups": [
-        "Which criterion covers a SIEM correlation rule?",
-        "Is every security incident also a data breach?",
-        "What escalation criteria turn an event into an incident?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

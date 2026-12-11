@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00638.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the \"bad supervisor\" test on each option: if the shift supervisor were the one doing wrong, would the report still get through?\n\n- New ticket category: no, the supervisor logs it.\n- Supervisor-run meeting: no, the supervisor hears it.\n- Weekly forwarding to the COO: no, the supervisor decides what to forward.\n- Outside hotline to the audit committee: yes, it never touches the supervisor.\n\nOnly a channel that passes the test is separate. The trap is the forwarding rule: it ends with a senior executive, so it looks independent, but every report still has to get past a supervisor first.",
-      "followups": [
-        "Which criteria list separate lines as a point of focus?",
-        "Is a hotline required for CC2.2 to be met?",
-        "What would the service auditor inspect in the hotline log?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

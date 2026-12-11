@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01034.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Shared control splits two ways, and money decides which:\n\n- **Joint venture:** shared control **plus** money at stake (an equity interest or a duty to fund). There is something to report: an investment.\n- **Jointly governed organization:** shared control and **no** money at stake. There is only a note.\n\nA memory aid: in a venture, each participant has something riding on it.\n\nThe trap is the deficit-funding duty. It is a financial burden, so it pulls toward a component unit. But a burden needs a voting majority or fiscal dependency to complete the component unit test, and a board split evenly between two governments gives Bear City neither.",
-      "followups": [
-        "What notes does a joint venture require?",
-        "Could the authority be a related organization of either government?",
-        "How is a jointly governed organization disclosed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

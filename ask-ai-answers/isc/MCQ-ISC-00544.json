@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00544.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of the key to your front door. You might change the locks every few years anyway. But if a former contractor may have copied your key, you change them today, and taking back his visitor badge does nothing: the copy still opens the door.\n\n| Trigger | When to rotate |\n|---|---|\n| Routine | On the schedule, such as Polar's two years |\n| Suspected compromise | At once, and re-encrypt the data |\n\nThe trap is the removal of the contractor's access. It sounds as if the threat is handled, but a key is not tied to Polar's systems. It opens the encrypted data wherever a copy of that data turns up. A spare copy of the key fails for the same reason: it guards against losing the key, not against someone else having it.",
-      "followups": [
-        "When does crypto-shredding make data unreadable?",
-        "Why are keys stored apart from the data they protect?",
-        "What does dual control mean for key operations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00164.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Change my deal without me, and I walk.\"\n\nFor a surety, the test is consent, and how completely it walks depends on pay:\n\n- **Unpaid surety:** any material change made without its consent releases it completely. It was doing a favor, and the favor covered only the original deal.\n- **Paid surety:** released only if the change materially increases its risk.\n\nThe question sets two traps. One is the \"benefit to the debtor\" idea: helping Kodiak does not make up for the lack of Ben's consent. The other mixes up notice and consent: no notice is needed for a default, but consent is needed for a change.",
-      "followups": [
-        "Would Ben's consent have kept him liable at 9%?",
-        "Does releasing Kodiak also release Ben?",
-        "Must Polar Bank sue Kodiak before turning to Ben?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

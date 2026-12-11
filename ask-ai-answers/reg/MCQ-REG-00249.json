@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00249.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Climb the ladder only as far as the defect reaches:\n\n1. **Small flaw, cure promised:** accept the lot, and claim damages if the cure fails.\n2. **Flaw that ruins the lot and cannot be cured:** reject that lot.\n3. **Flaw that ruins the whole deal:** cancel the contract.\n\nThirty wrong-colored chairs with a promised fix sit on the bottom rung.\n\nThe trap is reaching for the perfect tender rule, which would let Bear reject the lot for any flaw. In an installment contract, \"perfect\" gives way to \"substantial.\"",
-      "followups": [
-        "How would one delivery of 6,000 chairs be different?",
-        "What if every lot so far had been unusable?",
-        "Can Bear still recover damages for the 30 chairs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01474.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **\"Follow the paper.\"** The record that agrees with the source documents is right, and only the wrong record gets fixed.\n\n| Which record is wrong? | Fix |\n|---|---|\n| General ledger | Journal entry |\n| Perpetual records (subledger) | Correct the subledger, no entry |\n| Both | Journal entry and subledger correction |\n\nHere the receiving report, the invoice, and the count back the ledger, so only the perpetual records change. Contrast the chapter's debit memo for Panda's stoves: there the perpetual records matched the paper, so the ledger took the entry.",
-      "followups": [
-        "What if both records missed the receipt?",
-        "Is a missed receipt a control problem to report?",
-        "How would this difference affect the shrinkage figure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00699.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Missed the count? Count now and walk it back.\n\nWhen the auditor cannot be at the count, the moves come in order:\n\n1. **Find another way.** Observe a current count and reconcile it back through the receipts and shipments since year-end, or trace specific items to their later sales.\n2. **Only if nothing works,** treat it as a scope limitation and modify the opinion.\n\nThe trap is the qualified opinion. It sounds like the honest response to a missed count, but it skips the first step: a late engagement makes attendance impracticable, not evidence impossible to get. The representation and the purchase invoices are the other shortcuts. One is not evidence of quantities at all, and the other speaks to cost, not existence.",
-      "followups": [
-        "What else besides a late engagement makes attendance impracticable?",
-        "Does PCAOB AS 2510 require the same for issuers?",
-        "What opinion follows if the alternatives also fail?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

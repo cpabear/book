@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00347.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Two systems, two sets of tests, plus a bridge between them.**\n\nDraw the year as a line split at July 1:\n\n- **January to June, old system:** needs its own tests of controls.\n- **The bridge on July 1:** needs evidence the balances converted completely and accurately.\n- **July to December, new system:** needs its own tests.\n\nReliance covers only the stretches of the line that have evidence under them.\n\nThe trap is the year-end retest. It feels like the thorough answer, but the new system's half is already covered: one test of an automated control, backed by effective general IT controls, supports reliance for the months it ran. The uncovered stretch is the first half.",
-      "followups": [
-        "How does a conversion affect the auditor's risk assessment?",
-        "What controls should exist over the conversion itself?",
-        "Does this apply to manual controls too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

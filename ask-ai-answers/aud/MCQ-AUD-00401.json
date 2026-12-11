@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00401.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the control would miss if it worked perfectly. If the answer is something that matters, the design is deficient.\n\n- Works perfectly and still misses something: **design**.\n- Would catch it, but was skipped or done badly: **operation**.\n\nKodiak's match, run flawlessly, still skips every service invoice, so it fails on design, specifically coverage.\n\nThe trap is the walkthrough result. Watching the match block an inventory invoice is real evidence, but it proves implementation for the invoices the match checks, not coverage of the ones it skips. Also beware \"not implemented for services\": a control doing exactly what it was set to do is implemented.",
-      "followups": [
-        "Which design question catches a loose tolerance?",
-        "What does implemented mean, exactly?",
-        "Who should approve service invoices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

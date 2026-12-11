@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00298.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: did the work slow down, or did it stop?\n\n| Problem | What happens | Fix |\n|---|---|---|\n| Bottleneck | Work piles up at one step | Add capacity, automate, or route by rules |\n| Single point of failure | Work stops when one person or system is gone | Cross-train, document, add a backup |\n\nGrizzly's payments stopped for a week, so this is a single point of failure.\n\nThe trap is routing by amount, the bottleneck fix. It reorganizes the analyst's queue, but no queue moves at all while the analyst is out. A second trap is adding approvals: the process already has two, and more controls do not add a second person who can do the work.",
-      "followups": [
-        "Can the backup also be the treasurer?",
-        "Who should approve the batch the backup builds?",
-        "How would the improved flowchart show the backup?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00734.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who keeps the benefit:\n\n| Transfer | Recipient reports | Transferor reports |\n|---|---|---|\n| A true gift for the recipient's own use | Contribution revenue | Contribution expense |\n| Transferor names itself as the beneficiary | Liability | Asset, its beneficial interest |\n\nMemory aid: \"Money that comes back to you was never given away.\" Bear Haven's fund pays its income back to Bear Haven, so Bear Haven still has an asset, and Bruin owes it the money.\n\nThe trap is the two mixed choices, each of which gets one side right. Both sides follow from the same fact: no contribution happened, so there is neither revenue nor expense on either side.",
-      "followups": [
-        "What is an agency endowment?",
-        "How would a true gift to the foundation be recorded?",
-        "Does the foundation ever report such a transfer as revenue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

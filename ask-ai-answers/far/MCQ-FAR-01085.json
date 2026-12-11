@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01085.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: **say it, show it.** Whatever a note says, the statements and the other notes must show.\n\n| Note says | Statements and other notes must show |\n|---|---|\n| Inventory costed on FIFO | FIFO amounts, and no LIFO reserve |\n| Covenant violation, qualifying waiver | Debt may stay noncurrent |\n| Probable, estimable loss | An accrual |\n| Fire after year-end | No loss recorded in the year |\n\nKodiak's FIFO policy beside a LIFO reserve breaks the first row. The other three findings each match their row, so they need no correction.",
-      "followups": [
-        "What should Kodiak check in its debt maturities?",
-        "How would a missing use-of-estimates statement be fixed?",
-        "What if the waiver lasted only until mid-Year 3?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

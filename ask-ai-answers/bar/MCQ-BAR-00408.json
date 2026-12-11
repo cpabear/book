@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00408.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Divide by what the borrower can spend.** Every short-term source has one honest rate: annual cost over usable money.\n\nEach term either shrinks the usable money or adds to the cost:\n\n- **Compensating balance:** the deposit cannot be spent, so divide the rate by (1 - the balance %).\n- **Discounted interest:** the interest never reaches the borrower, so divide by (1 - the rate).\n- **Trade discount:** the cost is per period, so annualize it with 365 ÷ the extra days.\n\nThe trap is the 7.5% loan, the lowest number on the page. A 20% compensating balance lifts it to 9.38%, above the 8% discounted loan that only looked dearer.",
-      "followups": [
-        "How do I combine discounting and a compensating balance?",
-        "What if the loan also had a commitment fee?",
-        "Is trade credit within the discount period really free?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

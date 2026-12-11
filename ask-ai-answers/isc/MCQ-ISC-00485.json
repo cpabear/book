@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00485.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Accept is standing still; pursue is stepping forward.\n\n- **Accept:** the risk is already there, and Bear leaves it be.\n- **Pursue:** the risk is not there yet, and Bear walks toward it on purpose, because something better is on the other side.\n\nA quick test: did the organization's exposure go up because of its own decision, in exchange for expected performance? If yes, it is pursue.\n\nThe trap is the phrase \"within the appetite.\" It sounds like the language of acceptance, but accept and pursue both require the risk to fit within the appetite. What makes this pursue is the new risk Bear chose to take on for 20% more sales.",
-      "followups": [
-        "Do four-response policies have a name for pursue?",
-        "Would buying insurance for the app change the response?",
-        "Where is risk appetite set in COSO's ERM?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

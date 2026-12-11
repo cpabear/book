@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00573.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Under the GDPR, a breach is not only a leak. Personal data can be seen, changed, or lost, and any of the three is a breach:\n\n| What happened to the data | Breach? |\n|---|---|\n| Seen or copied by someone unauthorized | Yes (confidentiality) |\n| Altered | Yes (integrity) |\n| Destroyed or made unusable, even for a while | Yes (availability) |\n\nThe trap is the reassuring fact in the stem: no data left the network. That rules out only the first row. Ransomware lands in the third, so Bear has a breach, and a full restore afterward does not erase it.",
-      "followups": [
-        "Does Bear have to tell its employees?",
-        "What would make this breach a high risk?",
-        "What must the notice to the authority contain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

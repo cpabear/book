@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00331.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the money backward: where will the buyer get the $4,750,000? If the only answers are \"from Ursa\" or \"by reselling the building,\" the sale goes in a circle.\n\n- **Form:** the deed, the confirmation, and the gain computation prove the paperwork and the arithmetic.\n- **Substance:** the buyer's financial capability proves whether the sale is real.\n\nThe trap is the confirmation. It feels like strong outside evidence, and it does show the buyer acknowledges the debt. But a buyer can acknowledge a debt it has no means to pay.",
-      "followups": [
-        "Why does 95% seller financing matter so much?",
-        "What makes this sale significant and unusual?",
-        "How does board approval fit into the evaluation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

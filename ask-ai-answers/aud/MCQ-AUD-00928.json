@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00928.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A CAM is a spotlight, not a verdict.** It lights up where the audit was hardest. It does not change the verdict on the statements, and it does not hand down a new verdict on the item it lights up.\n\nThe section's two statements, in short:\n\n1. No change to the opinion.\n2. No separate opinion on any matter, account, or disclosure.\n\nThe trap is the misstatement choice. \"Critical\" sounds like \"something went wrong,\" but a CAM is about difficult judgment, not error. A goodwill impairment test full of estimates is a classic CAM in an audit that ends with a clean opinion.",
-      "followups": [
-        "Who decides which matters are critical audit matters?",
-        "How does the report describe the audit response?",
-        "Are key audit matters the nonissuer version of this?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

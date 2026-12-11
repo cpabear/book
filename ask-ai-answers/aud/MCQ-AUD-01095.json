@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01095.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same tools, different foundation.\n\nBoth reviews use the same three tools: analytical procedures, inquiries, and written representations. Only the auditor's interim review is built on an understanding of internal control, because the auditor already has it from the annual audit and simply updates it.\n\nA quick way to keep them apart: the AU-C 930 reviewer has been inside the client's controls; the SSARS reviewer has not, and is not required to go there.\n\nThe trap is that three choices name genuine review procedures, which makes each look like a good answer. The question asks for a difference, and those three are shared.",
-      "followups": [
-        "Does the SSARS reviewer ever consider internal control?",
-        "What changes in internal control would the auditor update for?",
-        "Does understanding controls mean testing them?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

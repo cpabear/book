@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00366.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Compensating means can't; customized means chose to.**\n\n- **Can't:** a legitimate, documented constraint stops the entity from meeting the requirement as written. It uses a compensating control, under the defined approach.\n- **Chose to:** the entity could meet the requirement as written but prefers its own design. It uses the customized approach, with a targeted risk analysis.\n\nPanda \"could meet one PCI DSS v4.0.1 requirement exactly as written.\" That one phrase rules out a compensating control.\n\nThe trap is the compensating control. It is the older, more familiar way to depart from a requirement's wording, so it comes to mind first. But it is a remedy for a constraint, not a way to swap in a better idea.",
-      "followups": [
-        "Does the customized approach still need an assessor?",
-        "Is the customized approach meant for every entity?",
-        "What document records a compensating control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

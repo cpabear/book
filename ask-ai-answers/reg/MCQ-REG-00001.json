@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00001.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two gates. An AFSP participant may represent a client only by passing both:\n\n- **The return gate:** \"I prepared and signed this return.\"\n- **The stage gate:** \"This is the examination, before a revenue agent or similar employee.\"\n\n| Matter | Return gate | Stage gate | May Derek represent? |\n|---|---|---|---|\n| Revenue agent, current-year return | Passes | Passes | Yes |\n| Appeals, current-year return | Passes | Fails | No |\n| Collection, current-year return | Passes | Fails | No |\n| Examination, prior-year return | Fails | Passes | No |\n\nThe trap is that every wrong choice passes one gate. Appeals and collection involve the right return at the wrong stage, and the prior-year exam is the right stage for the wrong return.",
-      "followups": [
-        "Who else may represent a taxpayer without being enrolled?",
-        "Can Derek still prepare Marcus's returns in later years?",
-        "Does a CPA face any of these limits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

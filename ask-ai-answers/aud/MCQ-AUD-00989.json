@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00989.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A five-part checklist for an \"in relation to\" opinion: **same books, same year, my audit, usable opinion, statements in reach.**\n\n- Same books: derived from the records behind the statements\n- Same year: the period the statements cover\n- My audit: the auditor audited the statements\n- Usable opinion: not adverse and not a disclaimer\n- Statements in reach: they accompany the information or are readily available\n\nPanda fails \"same year\": a June 30 schedule beside December 31 statements.\n\nThe trap is the qualified opinion. \"Modified\" feels disqualifying, but a qualification still leaves a usable base; only adverse opinions and disclaimers do not.",
-      "followups": [
-        "What if the schedule were derived from other records?",
-        "Is this opinion the same as auditing the schedule?",
-        "Can the schedule be reported on in a separate report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

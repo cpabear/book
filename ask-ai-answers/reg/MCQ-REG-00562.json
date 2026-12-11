@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00562.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the EIC as a door with three locks, each of which shuts out one taxpayer:\n\n- **Age lock, no qualifying child:** 25 through 64 at year-end. Ava, at 23, is out.\n- **Marriage lock:** filing separately works only for a spouse who is separated. Ben lived with his, so he is out.\n- **Investment lock:** investment income over the limit shuts the door completely. Cleo is out.\n\nDev, 45 and single, opens all three.\n\nThe trap is thinking the EIC requires a qualifying child. It does not; a worker without one just has to be in the 25-to-64 window. Do not mix this up with the child tax credit's age rule, under 17, which is about the child, not the worker.",
-      "followups": [
-        "Which other credits are refundable?",
-        "What if Ben had been separated from his spouse?",
-        "Does the child tax credit have an age limit too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00666.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A SOC 1® description is a bus timetable, not a private car service. It is printed once for everyone who rides, so it lists the routes all riders use, not one rider's custom trip, however big a customer that rider is.\n\nKeep the two \"No\" answers apart:\n\n- **Right reason:** the description serves the common needs of a broad range of users.\n- **Wrong reason:** \"reports are never described.\" The process for preparing reports for user entities is a minimum element, so the standard reports are in.\n\nThe trap is Grizzly's status. It is the largest client, and its auditor is a real intended user, so the request sounds like it should carry weight. It does not: one user's need does not set the content.",
-      "followups": [
-        "What if every client received the labor-cost report?",
-        "Does the same idea apply to SOC 2® descriptions?",
-        "Can a description leave out processes users do not care about?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

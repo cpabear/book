@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-00727.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "A restriction changes the column; a condition changes the timing.\n\n| Feature | Question it answers | Effect |\n|---|---|---|\n| Restriction | How or when may the money be spent? | Revenue now, with donor restrictions |\n| Condition (barrier plus right of return or release) | Has the NFP earned the right to it? | No revenue until the barrier is overcome |\n\nMemory aid: \"Restricted is still received.\" A gift with strings on its use is revenue the day it arrives; only the column changes.\n\nThe trap here is the word \"until.\" \"Until the scholarships are awarded\" sounds like a deferral, which pulls you toward a liability or a note. But awarding scholarships is the purpose of the gift, not a hurdle Polar must clear to keep it, and nothing requires Polar to return the money.",
-      "followups": [
-        "What would make this gift conditional?",
-        "When does the $300,000 move to without donor restrictions?",
-        "Is a time restriction treated like a purpose restriction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

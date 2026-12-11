@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00036.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One question sorts every project: does it end with a report on someone else's financial statements?\n\n- **Yes** (an audit, review, or compilation report): licensees only.\n- **No** (bookkeeping, payroll, tax returns, consulting, even preparing statements with no report): anyone who stays away from the CPA title.\n\nThe trap is the compilation. It sounds like the bookkeeping Taylor already does, so it is easy to file it with the open work. But the UAA reserves compilation services right alongside attest services, because a compilation report is still a report on Panda's statements.",
-      "followups": [
-        "What may a former CPA do after revocation?",
-        "Can a board act against someone it never licensed?",
-        "Does preparing tax returns require any credential?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

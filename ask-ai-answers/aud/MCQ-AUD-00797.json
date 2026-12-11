@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00797.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Understand the deal; don't grade the deal.\"\n\nPCAOB standards ask the auditor of an issuer to understand the company's financial relationships with its executive officers, because pay and perks create incentives, and incentives create misstatement risk. They do not ask the auditor to decide whether the pay is fair.\n\nThe trap is the peer comparison, which sounds rigorous. Judging whether compensation is reasonable is not the auditor's job here; reading the contracts and the proxy statement to see what drives the CEO is.\n\nOne more contrast: ASC 850 lets ordinary compensation go undisclosed as a related party item, but that exception does not relieve the issuer's auditor of this requirement.",
-      "followups": [
-        "Why is an earnings-based bonus a fraud risk factor?",
-        "Which sources describe the CEO's arrangements?",
-        "How does this differ from the disclosure exception?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

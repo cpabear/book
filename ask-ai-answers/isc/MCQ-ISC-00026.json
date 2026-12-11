@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00026.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each component its own verbs:\n\n- Governance and culture: **oversee**.\n- Strategy and objective-setting: **align**, and **set** the appetite.\n- Performance: **identify, assess, respond**.\n- Review and revision: **monitor** and **revise**.\n- Information, communication, and reporting: **inform**.\n\nPanda's team estimated, compared, and responded: performance.\n\nThe trap is the risk appetite in the stem. The appetite is set under strategy and objective-setting, so its mention pulls toward that component. But Panda only measured a risk against an appetite already set, and measuring and responding are performance.",
-      "followups": [
-        "Which component covers the board approving the cloud strategy?",
-        "How does this framework differ from COSO's internal control framework?",
-        "Is accountability for this risk still Panda's?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

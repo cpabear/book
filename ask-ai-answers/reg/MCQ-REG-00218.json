@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00218.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No paperwork, no shield.**\n\n- Acting as co-owners and sharing profits is enough to form a general partnership. No filing and no signed agreement are needed.\n- Limited liability, on the other hand, takes a state filing: an LLC's articles of organization, an LLP registration, or a corporation's articles of incorporation.\n\nSo informal co-owners get the partnership with none of the protection.\n\nThe trap is the $9,000 choice. Splitting profits equally sounds like splitting debts equally, and between Ann and Bea it is. But to the supplier, each is liable for the whole $14,000 the truck's assets do not cover.",
-      "followups": [
-        "Is a sole proprietor's liability also unlimited?",
-        "Must the supplier sue the partnership before Ann?",
-        "What filing creates a limited partnership?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

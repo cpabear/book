@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00773.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every estimate gets two verdicts, one for the number and one for the notes. Passing one does not pass the other.\n\n- **The number:** inside the range is reasonable, wherever it sits in the range.\n- **The notes:** a required disclosure that is missing is a misstatement, however good the number is.\n\nThe higher the estimation uncertainty, the more the notes matter, because the reader needs the assumptions and their sensitivity to understand the number.\n\nThe trap is \"both reasonable.\" The in-range amount makes it feel like the estimate passed, and it did, but only half of the conclusion is about the amount.",
-      "followups": [
-        "Is a missing disclosure judged for materiality too?",
-        "What if Bear's amount were $4,400,000?",
-        "When would a disclaimer of opinion be appropriate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

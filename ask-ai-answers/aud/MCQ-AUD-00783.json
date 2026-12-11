@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00783.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Remote needs a flat no.\"\n\nAsk of each phrase: does the lawyer say Grizzly will not lose? \"Without merit\" and \"will not result in any liability\" say exactly that. The others only sound comforting:\n\n- \"Meritorious defenses\" says Grizzly can fight, not that it will win.\n- \"A substantial chance of prevailing\" is a chance, so also a chance of losing.\n- \"Settled for less than the damages claimed\" says Grizzly may pay something.\n\nThe trap is \"meritorious,\" which sounds like a verdict on the merits. It means only that the defenses are substantial enough not to be dismissed out of hand.",
-      "followups": [
-        "Would \"a reasonable opportunity to succeed\" support remote?",
-        "How should an unclear matter be disclosed?",
-        "Why do lawyers' phrases need such careful reading?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

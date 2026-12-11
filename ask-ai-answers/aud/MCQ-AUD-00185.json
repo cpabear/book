@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00185.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "New auditor, new starting line. On a first-year audit, the auditor did not audit where the client started the year, so it has to check that starting line: the opening balances.\n\nA quick way to match planning factors to facts:\n\n- **First year** points to opening balances.\n- **Subsidiaries or several locations** point to component auditors.\n- **A regulated industry** points to specialists.\n- **Strong controls** point to a reliance strategy.\n\nThe trap is the reliance strategy. Testing controls is a real planning decision, but it follows from the auditor's evaluation of internal control, not from the engagement being new. The question asks what arises mainly because of the first year.",
-      "followups": [
-        "What other factors make planning more extensive?",
-        "Can Honeycomb still rely on Panda's controls this year?",
-        "How would a bank client change Panda's planning?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

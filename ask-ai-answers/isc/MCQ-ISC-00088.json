@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00088.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Real shape, fake values.\n\nTest data should look like production (the same formats, field lengths, and volume) but carry none of production's secrets. That is what masking does, and the chapter's rule is that production data goes into a test environment only after it is masked or anonymized.\n\nA contrast helps: the other three choices manage **who sees** the real numbers or **when you find out** they were seen. Masking decides **whether the real numbers are there at all**, which is the only one that removes the risk.\n\nThe trap is restricting access to testers. It sounds like a tight control, but the testers still hold every Social Security number.",
-      "followups": [
-        "Is anonymized data the same as masked data?",
-        "Why is staging riskier than production for sensitive data?",
-        "What other controls separate the three environments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

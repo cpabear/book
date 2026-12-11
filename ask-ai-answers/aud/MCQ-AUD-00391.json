@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00391.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two lists, two questions: who works here, and who got paid? HR's list answers the first; the payroll register answers the second. When they disagree, someone is being paid who should not be, whether invented or left over from a termination.\n\nContrast it with the controls that look busy but miss that person:\n\n| Control | What it checks | Catches a former employee still paid? |\n|---|---|---|\n| Recalculation | The math on each paycheck | No: the math is right |\n| Bank reconciliation | Bank against books | No: both show the payment |\n| Register against HR's active list | Who is paid against who works here | Yes |\n\nThe trap is the bank reconciliation, which sounds like it should notice money going to the wrong person. It only confirms that the bank paid what payroll told it to pay.",
-      "followups": [
-        "Which control prevents this rather than detecting it?",
-        "What does this error do to payroll expense?",
-        "How often should the comparison with HR's list be done?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

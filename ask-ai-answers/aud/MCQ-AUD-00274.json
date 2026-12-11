@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00274.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For communication, the title beats the dollars. Ask \"who did it?\" before \"how much?\"\n\n- **Management did it:** those charged with governance hear about it, whatever the amount.\n- **Someone else did it:** they hear about it only if that person has a significant control role or the fraud causes a material misstatement.\n\nThe trap is \"Only an appropriate level of management, because the amount is immaterial.\" That is the right answer for a clerk's small theft, so it sounds familiar. A sales manager is not a clerk.",
-      "followups": [
-        "Is this misappropriation or fraudulent financial reporting?",
-        "When does an employee's fraud reach the audit committee?",
-        "Should the auditor reassess the fraud risks after this?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

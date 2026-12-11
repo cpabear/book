@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00535.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the technique by its output:\n\n- An **old number** next to a new one: trend analysis.\n- A **ratio** next to a benchmark: ratio analysis.\n- **How many times how much**: reasonableness test.\n- A **statistical model**: regression.\n\nUnits leased times monthly rent is how many times how much, so it is a reasonableness test.\n\nFor suitability, remember that the income statement is a **film** and the balance sheet a **snapshot**. A film of steady, predictable activity, such as rent from 50 units at fixed rates, is easy to predict. A snapshot can be thrown off by a few unusual transactions.\n\nThe trap is regression: it sounds the most rigorous, but nothing here is a statistical model.",
-      "followups": [
-        "What if some units were leased at varying rents?",
-        "Is payroll another good fit for a reasonableness test?",
-        "What would make this rental expectation more precise?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

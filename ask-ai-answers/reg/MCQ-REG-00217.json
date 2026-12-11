@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00217.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One knockout for each form that fails:\n\n- **C corporation:** out on tax, because income is taxed twice.\n- **Limited partnership:** out on liability, because the general partner is exposed.\n- **S corporation:** out on ownership, because a corporation cannot hold its shares.\n- **LLC:** no knockout.\n\nWhen a question asks for limited liability, a single level of tax, and flexible ownership all at once, the LLC is the form built for that combination.\n\nThe trap is the S corporation, which passes the first two goals and sounds like the natural choice for a small business. Its shareholder rules stop it the moment a corporation like Polar wants in.",
-      "followups": [
-        "How many shareholders may an S corporation have?",
-        "Why is a C corporation's income taxed twice?",
-        "Can a limited partner lose limited liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

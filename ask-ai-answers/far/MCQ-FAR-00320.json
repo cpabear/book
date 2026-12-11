@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00320.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **new payee, same debt, more notes.**\n\n| What changes | What does not |\n|---|---|\n| Bear pays the bank instead of the supplier | The amount Bear owes, $400,000 |\n| Bear adds disclosures | The due date and the balance sheet line |\n\nThe trap is that every wrong choice changes the liability itself: its line (reclassified to bank borrowings), its amount (the bank's discounted payment), or its existence (removed because the supplier was paid). ASC 405-50 changes none of those. It only asks Bear to tell readers about the program: its key terms, the amount outstanding and where it sits, and a yearly rollforward.",
-      "followups": [
-        "Does the supplier's discount reduce Bear's inventory cost?",
-        "Is the rollforward required every quarter?",
-        "Would the payable still be current?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

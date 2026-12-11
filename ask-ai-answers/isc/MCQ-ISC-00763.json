@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00763.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Judge the team, not the player.** A slow player on a team with a fast one does not lose the game.\n\nThe monthly cycle, by itself, would be a design deficiency against a 10-day commitment. But the criterion is judged with every control that addresses it, and the expedited process, described, tested, effective, and done within 4 days, covers the critical patches the monthly cycle would leave waiting.\n\nThe trap is \"Qualified, since the monthly cycle alone is too slow.\" The word \"alone\" is the giveaway. The opinion never looks at a control alone when another one covers the same risk in time.",
-      "followups": [
-        "What if no critical patches were released all year?",
-        "Does the expedited process need its own sample?",
-        "Would the answer change in a Type 1 report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

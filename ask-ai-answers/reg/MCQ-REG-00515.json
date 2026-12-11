@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00515.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No K-1, no Part II.\n\nSchedule E has two halves for two kinds of owners:\n\n- **Part I** is for rental property the taxpayer owns directly, and a disregarded LLC counts as direct ownership.\n- **Part II** is for income that arrives on a K-1 from a partnership or S corporation.\n\nSo before naming a schedule, ask: did this owner get a K-1? Only partners and S corporation shareholders do. Everyone else reports as if no entity existed: a business on Schedule C, a rental on Schedule E, Part I.\n\nThe trap is the LLC renting the office building. \"Schedule E\" is right for it, which makes it tempting, but it is the wrong part.",
-      "followups": [
-        "Which forms issue a Schedule K-1?",
-        "Where does a K-1's interest income go?",
-        "Is the LLC's rental income self-employment income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

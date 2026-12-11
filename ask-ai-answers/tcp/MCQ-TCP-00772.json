@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00772.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Software matches numbers; it cannot read names. If an error shows up as two figures that disagree (a price and a Form 1099-S, a ledger and Form 4797, a depreciated building and Part I), the software catches it. If the error lives in a fact it never saw, it passes every check.\n\nThree blind spots, all from the exercises:\n\n1. **Who** the buyer is: the owner's controlled company, or an owner buying from the company.\n2. **When** the losses were: a §1231 loss on a prior return from another program.\n3. **What should have been** claimed: depreciation allowable but never deducted.\n\nThe trap is to pick the error that sounds most serious, such as a misplaced building. The test is not how serious the error is but whether the software can see it.",
-      "followups": [
-        "What did Panda's headquarters sale look like to the software?",
-        "Which messages did Logan's draft raise?",
-        "What does the reviewer read to find a lookback?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

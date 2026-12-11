@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00671.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Risk follows judgment, not size. Ask of each value: who decided this number?\n\n- **The market decided it** (Level 1): a closing price anyone can look up.\n- **The market hinted at it** (Level 2): prices of similar items, observable but indirect.\n- **Management decided it** (Level 3): a model built on management's own forecasts and discount rate.\n\nThe more the number depends on management's choices, the higher the risk. The trap is hunting for a size difference, but every investment here is about $2,000,000. With size equal, the only Level 3 item, the private company stake, stands out.",
-      "followups": [
-        "Would a larger Level 1 holding ever outrank Level 3?",
-        "Which Level 3 assumptions does the auditor test?",
-        "Why are Treasury notes from dealer quotes Level 1?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00074.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three rules, one audience. Every PCAOB independence communication goes to the audit committee:\n\n- **Rule 3524:** before preapproving a tax service.\n- **Rule 3525:** before preapproving a nonaudit service related to internal control over financial reporting.\n- **Rule 3526:** before accepting an initial engagement, and at least annually, covering all relationships that may bear on independence.\n\nThe steps are always the same: write it, discuss it, document it.\n\nThe trap is the PCAOB filing. The PCAOB writes the rule, but it is not the audience. The audit committee is.",
-      "followups": [
-        "When does the annual written affirmation happen?",
-        "Must the discussion with the committee be documented?",
-        "What relationships with oversight personnel must be described?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00161.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **\"If we lost it tomorrow, could we replace it quickly?\"** If not, and losing it could cause a severe near-term impact, it is a concentration to disclose.\n\n| Situation | Replaceable? | Disclose? |\n|---|---|---|\n| Sole licensed supplier of a key chemical | No | Yes |\n| One supplier, many alternatives at similar prices | Yes | No |\n| Thousands of small customers, or 40 small markets | Spread out | No |\n\nThe trap in this question is the word \"one\" in the first choice. Using one supplier sounds like a concentration, but when others sell the same part at similar prices, Kodiak could switch without a severe impact. Dependence matters only when there is no easy substitute.",
-      "followups": [
-        "Can a big supplier also be a related party?",
-        "What is the near term under ASC 275?",
-        "Are foreign operations a concentration to disclose?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

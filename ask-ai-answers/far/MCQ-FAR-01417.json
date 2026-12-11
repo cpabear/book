@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-01417.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember Part I of the 10-Q as the 10-K's financial core, shrunk to a quarter and put in a different order:\n\n| 10-K, Part II | 10-Q, Part I |\n|---|---|\n| Item 7, MD&A | Item 2, interim MD&A |\n| Item 7A, market risk | Item 3, changes in market risk |\n| Item 8, financial statements | Item 1, condensed financial statements |\n\nThe 10-Q puts the statements first (Item 1), then the discussion (Item 2), then market risk (Item 3). Anything outside those three, such as legal proceedings and changes to risk factors, is other information in Part II. Kodiak's lawsuit is not a statement, a discussion of results, or a change in market risk, so it goes in Part II.",
-      "followups": [
-        "Which 10-K items does FAR focus on?",
-        "Are the 10-Q financial statements audited?",
-        "What is the 10-Q deadline for an accelerated filer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

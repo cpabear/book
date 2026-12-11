@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00316.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A compensating control covers everyone below the person who performs it, and never that person.\n\n- **Below the owner:** reconciliation errors, theft by one employee, and unapproved disbursements over $1,000 are all caught by the owner's review and approval.\n- **The owner:** nothing catches the person who reviews, approves, and could just as easily override.\n\nThe trap is reading \"compensating control\" as \"problem solved.\" Each wrong choice is a risk the owner's review was built for, so it sounds like a plausible gap. Look instead for the risk that sits with the person doing the compensating.",
-      "followups": [
-        "Why is management override a risk on every audit?",
-        "How is override different from collusion?",
-        "What makes an owner's review an effective compensating control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

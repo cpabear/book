@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00194.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Carve what's stable; table what changes.\n\n- **Stable:** a short list that has stayed the same for years, such as Check, ACH, and Wire, or Open, Paid, and Disputed. Carve it into the schema with a `CHECK`.\n- **Changing:** a list that grows or gets reorganized, such as accounts, regions, and seasonal categories. Keep it in a lookup table, where the data's owner adds rows.\n\nThe trap is thinking the bigger, more important field deserves the `CHECK`. Importance has nothing to do with it; how often the list changes decides.",
-      "followups": [
-        "Could Method move to a lookup table later?",
-        "Why is a chart of accounts the classic lookup table?",
-        "What risk comes with a lookup table's added rows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

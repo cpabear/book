@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00998.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two floors of disclosure:\n\n| Floor | What goes there |\n|---|---|\n| Notes to RSI | Every excess of expenditures over appropriations at the legal level, and the explanation of significant variances |\n| Notes to the basic statements | Only a significant violation of finance-related legal provisions, with the actions taken |\n\nA minor overrun stays on the RSI floor. A significant violation goes up to the basic statements as well.\n\nThe trap is the $400,000 of fund-wide savings. At function-level control, it does not offset the $80,000 overrun in parks and recreation, so the violation stands. Neither a liability nor a rewritten final budget makes it go away.",
-      "followups": [
-        "What is the legal level of budgetary control?",
-        "What if Bear City controlled appropriations by object class?",
-        "Does the overrun change the general fund's GAAP statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

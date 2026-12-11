@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00121.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"show, don't certify.\" A document that does the work also proves the work was done:\n\n- The audit plan proves the audit was planned.\n- The signed engagement letter proves the terms were agreed.\n\nA checklist that says \"planned: yes; terms agreed: yes\" adds a certificate on top of the proof, and the standard does not ask for certificates.\n\nWatch the last choice. It also says \"no,\" which makes it tempting, but its reason is wrong: planning and the engagement terms must be documented. The right \"no\" rests on the fact that they already are.",
-      "followups": [
-        "Which documents can the team discard at assembly?",
-        "Does a smaller audit need fewer documents?",
-        "What does the experienced auditor standard actually require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

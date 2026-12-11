@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00416.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A wheel, not a ladder.** Picture the Functions as a wheel with Govern at the hub and Identify, Protect, Detect, Respond, and Recover around the rim. A wheel turns all at once; you do not climb it one rung a year.\n\nThe order G-I-P-D-R-R is a memory aid for the six names, not a schedule.\n\nThe trap is reading that list as a project plan. A second trap is \"Govern replaced Identify\": Govern was added as a sixth Function, and Identify is still there.",
-      "followups": [
-        "What are the six Functions again?",
-        "Did Identify lose any Categories to Govern?",
-        "Which Function would containing an incident fall under?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

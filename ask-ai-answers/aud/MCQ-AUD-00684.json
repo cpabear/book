@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00684.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four questions for any bill-and-hold sale: Why? Whose? Ready? Locked?\n\n- **Why** is it held? The customer asked, not the seller's sales team.\n- **Whose** goods are they? Set apart and tagged as the customer's.\n- **Ready** to ship? Finished, nothing left to assemble.\n- **Locked** away from the seller? It cannot use them or send them to someone else.\n\nOne \"no\" means no revenue yet. The trap is that three of Panda's arrangements look like customer sales, two even at the customer's request, but each fails at least one question.",
-      "followups": [
-        "Why does the seller's request fail the first question?",
-        "What makes goods \"identified\" as the customer's?",
-        "How does the auditor check that goods are ready?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

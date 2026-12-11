@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00890.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two checks, in order: **who** is audited, then **what** opinion.\n\n- **Who is out:** emerging growth companies, brokers and dealers, investment companies other than business development companies, and employee stock purchase, savings, and similar plans.\n- **What is out:** adverse opinions and disclaimers.\n\nA simple line: for most issuers, CAMs ride along with clean and qualified opinions.\n\nThe trap is the qualified opinion. It feels as if any modification should knock out the CAM section, but only adverse opinions and disclaimers do. The qualified report keeps its CAMs, and the reason for the qualification goes in the basis section.",
-      "followups": [
-        "Do key audit matters follow the same opinion rules?",
-        "What makes a matter a critical audit matter?",
-        "Which PCAOB standard covers modified opinions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

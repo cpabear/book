@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00887.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every item: **do the fund and the government-wide statements see it the same way?**\n\n- Same amount on both sides, such as cash, inventory, or available taxes: no adjustment.\n- Missing from the funds, or measured differently: a reconciling item.\n\nA shortcut for the liability side: the funds stop at \"due,\" and the government-wide statements go all the way to \"owed.\" Anything owed but not yet due, such as accrued bond interest, most compensated absences, or bonds payable, is the gap, and it is subtracted.\n\nThe trap is \"Unspent bond proceeds held in a capital projects fund.\" The bonds are a reconciling item, so their proceeds sound like one too. But the leftover cash sits on both balance sheets at the same amount.",
-      "followups": [
-        "Which reconciling items are added?",
-        "Does accrued interest also reconcile the change in net position?",
-        "What if the interest were due but unpaid?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

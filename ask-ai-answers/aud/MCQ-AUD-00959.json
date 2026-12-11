@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00959.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Negative requests: sometimes solo for the AICPA, never solo for the PCAOB.**\n\nRead the entity type before the facts. If the stem says \"issuer,\" the four AICPA conditions stop mattering: negative requests can only be a supporting player.\n\nThe trap here is two-sided. The facts are written to satisfy every AICPA condition, pulling toward \"yes.\" And among the \"no\" choices, the one that bans negative requests from issuer audits entirely overshoots. The PCAOB lets them in, just never alone.",
-      "followups": [
-        "What are the four AICPA conditions again?",
-        "Can an issuer auditor use a blank positive form?",
-        "Why is a positive request stronger than a negative one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {
