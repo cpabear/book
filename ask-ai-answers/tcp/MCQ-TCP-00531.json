@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00531",
+  "hash": "13afa3fa771b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00531.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. Grizzly recognizes gain and loss on each asset as if it sold it, except that the loss on the land is disallowed: it goes to Pat, who owns more than 50%, and Grizzly acquired it in a §351 transfer within the previous 5 years.\n\n**$0.** This treats the liquidation as tax-free to the corporation, as a partnership's would be. A C corporation recognizes gain and loss on each distributed asset as if it sold it at FMV.\n\n**$80,000.** This allows both losses: $150,000 - $50,000 - $20,000 = $80,000. The $160,000 - $210,000 = $50,000 loss on the land is disallowed, because Pat owns more than 50% and Grizzly acquired the land in a §351 exchange within 5 years.\n\n**$130,000.** This is the answer. The building produces a $400,000 - $250,000 = $150,000 gain. The land's $50,000 loss is disallowed. The equipment's $180,000 - $200,000 = $20,000 loss is allowed, because it goes to Jordan, who owns only 30%, and Grizzly bought it. Net: $150,000 - $20,000 = $130,000.\n\n**$150,000.** This disallows both losses, as in a §351 formation, where losses are never recognized. In a liquidation, a loss is allowed unless a limit applies, and the equipment goes to Jordan, a 30% shareholder, so no limit reaches it.\n\nThe fact that the land was worth more than its basis when Pat contributed it does not save the loss. The rule for a more-than-50% shareholder disallows the loss on property acquired in a §351 transfer within 5 years, whenever the decline happened. The $60,000 of cash produces no gain or loss.",
+      "followups": [
+        "What tax does Grizzly owe on its net gain?",
+        "What if Pat owned exactly 50% of Grizzly?",
+        "What if the equipment had gone to Pat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00531.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on losses in a C corporation's liquidation.\n\nThe idea: a liquidating C corporation recognizes gain and loss on each asset as if it sold it at FMV (§336). Losses are the opening for abuse: a controlling shareholder could contribute property, or steer a declining asset to himself, to give the corporation a deductible loss while keeping the property. So no loss is allowed on property distributed to a shareholder who owns more than 50% if either:\n\n- the distribution is not pro rata, or\n- the property was acquired in a §351 transfer or capital contribution within the previous 5 years.\n\nLosses on property going to other shareholders, or on property outside both conditions, are allowed.\n\n| Asset | To | Gain or (loss) | Allowed? |\n|---|---|---:|---|\n| Building: $400,000 - $250,000 | Pat, 70% | $150,000 | Yes, gains always count |\n| Land: $160,000 - $210,000 | Pat, 70% | (50,000) | No: Pat owns more than 50%, and the land came in a §351 transfer three years ago |\n| Equipment: $180,000 - $200,000 | Jordan, 30% | (20,000) | Yes: Jordan owns 30%, and Grizzly bought it |\n\nGrizzly's net recognized gain is $150,000 - $20,000 = $130,000. See [C Corporation](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation).",
+      "followups": [
+        "Why does the law limit liquidation losses?",
+        "What if Grizzly had distributed the land to Jordan?",
+        "How are Pat and Jordan taxed on their stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00531.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute each asset's gain or loss at FMV.** Building: $400,000 - $250,000 = $150,000 gain. Land: $160,000 - $210,000 = $50,000 loss. Equipment: $180,000 - $200,000 = $20,000 loss. Cash: none.\n2. **Test the land's loss.** It goes to Pat, who owns 70%, more than 50%, and Grizzly acquired it in a §351 transfer three years ago, within 5 years. Disallowed.\n3. **Test the equipment's loss.** It goes to Jordan, who owns 30%, so the limit does not apply. Allowed.\n4. **Net the recognized items.** $150,000 - $20,000 = $130,000.\n\nAnswer: $130,000.\n\nOn the exam, test each loss asset separately: who receives it, and how the corporation got it. A loss going to a more-than-50% shareholder needs a second look; one going to a minority shareholder usually stands.",
+      "followups": [
+        "What if the building's basis were $400,000?",
+        "What if the land were worth $260,000?",
+        "Is the $60,000 of cash taxed to Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00531.mcq-explain-choices": 1,
+    "MCQ-TCP-00531.mcq-concept": 1,
+    "MCQ-TCP-00531.mcq-steps": 1
+  }
+}

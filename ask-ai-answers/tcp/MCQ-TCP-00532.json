@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00532",
+  "hash": "a7d8401ec725",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00532.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000; $30,000. The S corporation taxes all of Jordan's appreciation now, once; the partnership taxes only the cash he receives above his basis and defers the rest in the machine.\n\n**$90,000; $30,000.** The partnership figure is right, but the S corporation figure counts only Jordan's half of the corporation's gain on the machines. That $90,000 raises his stock basis to $120,000 + $90,000 = $210,000, and the $300,000 he receives exceeds it by another $90,000.\n\n**$180,000; $0.** The S corporation figure is right, but this assumes a partner never recognizes gain in a liquidation. A partner recognizes gain when the cash received exceeds outside basis, and Jordan's $150,000 of cash exceeds his $120,000 basis.\n\n**$180,000; $30,000.** This is the answer. As an S corporation, the business recognizes $150,000 - $60,000 = $90,000 on each machine, $180,000 in all, and Jordan's half, $90,000, passes through and raises his basis to $210,000. He receives $150,000 of cash + a $150,000 machine = $300,000 and recognizes $300,000 - $210,000 = $90,000 more, $180,000 in total. As a partnership, the business recognizes nothing, and Jordan recognizes $150,000 - $120,000 = $30,000, the cash above his outside basis.\n\n**$180,000; $180,000.** This applies the S corporation result to the partnership. A partnership recognizes no gain on distributing property, and the partner's gain is limited to cash in excess of basis.\n\nIn the partnership, Jordan's machine takes a zero basis, so the other $150,000 of his appreciation waits until he sells it.",
+      "followups": [
+        "Does Jordan's basis in the machine differ between the two?",
+        "What if Jordan's basis were $200,000?",
+        "What would the business owe as a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00532.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the core comparison of liquidations: an S corporation taxes the owner's appreciation once, now; a partnership taxes it once, mostly later.\n\n**S corporation.** The corporation recognizes gain on distributed property as if it sold it, the gain passes through and raises stock basis, and the shareholder then recognizes gain or loss on the stock. Together, the two pieces equal everything received less the original stock basis.\n\n**Partnership.** The partnership recognizes no gain or loss. The partner recognizes gain only if cash received exceeds outside basis; whatever basis is left goes to the property, carrying the rest of the gain forward.\n\n| Jordan | S corporation | Partnership |\n|---|---:|---:|\n| Entity-level gain passed through: half of $180,000 | $90,000 | None |\n| Basis after the pass-through | $210,000 | $120,000 |\n| Owner's own gain | $300,000 - $210,000 = $90,000 | $150,000 - $120,000 = $30,000 |\n| Total gain now | $180,000 | $30,000 |\n| Basis in the machine | $150,000, its FMV | $0 |\n\nBoth forms tax Jordan on the same $180,000 of appreciation in the end. The S corporation taxes all of it now; the partnership taxes $30,000 now and defers $150,000 in the machine's zero basis. See [Comparing Liquidations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-liquidations).",
+      "followups": [
+        "Why is the partnership's deferred gain locked in the machine?",
+        "Why does an S corporation recognize gain on distributions?",
+        "Could the built-in gains tax change the S result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00532.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **S corporation: find its gain on the machines.** ($150,000 - $60,000) × 2 = $180,000. Jordan's half: $90,000.\n2. **S corporation: raise Jordan's basis.** $120,000 + $90,000 = $210,000.\n3. **S corporation: find his gain on the stock.** $150,000 cash + $150,000 machine = $300,000; $300,000 - $210,000 = $90,000.\n4. **S corporation: add.** $90,000 + $90,000 = $180,000. Check: $300,000 - $120,000 = $180,000.\n5. **Partnership: entity gain.** None on distributing the machines.\n6. **Partnership: compare cash with basis.** $150,000 - $120,000 = $30,000 of gain.\n7. **Partnership: basis for the machine.** Nothing is left, so $0.\n8. **Answer in the order asked.** $180,000; $30,000.\n\nOn the exam, a quick check for an S corporation liquidation with no built-in gains tax: total gain equals everything received less the original stock basis.",
+      "followups": [
+        "What if each machine had an $80,000 basis?",
+        "What if the machines' basis equaled their value?",
+        "When does Jordan pay tax on the deferred $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00532.mcq-explain-choices": 1,
+    "MCQ-TCP-00532.mcq-concept": 1,
+    "MCQ-TCP-00532.mcq-steps": 1
+  }
+}
