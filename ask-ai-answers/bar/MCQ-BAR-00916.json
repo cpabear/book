@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00916",
+  "hash": "8d8ebe53e02f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00916.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,030,000. Under GASB 103, the gain and the investment income are nonoperating, so operating income is $4,000,000 - $3,400,000 = $600,000. The reconciliation starts there: $600,000 + $500,000 - $100,000 + $30,000 = $1,030,000.\n\n**$530,000.** This leaves out the depreciation add-back: $600,000 - $100,000 + $30,000 = $530,000. Depreciation is inside the $3,400,000 of operating expenses but uses no cash, so the $500,000 is added back.\n\n**$1,030,000.** This is the answer. Start from operating income of $600,000, add back $500,000 of depreciation, subtract the $100,000 increase in receivables (revenue not yet collected), and add the $30,000 increase in payables (expenses not yet paid).\n\n**$1,070,000.** This starts from the change in fund net position, which here is $600,000 + $60,000 + $40,000 = $700,000, then removes the gain but keeps the investment income: $700,000 - $60,000 + $500,000 - $100,000 + $30,000 = $1,070,000. That treats investment income as operating, as FASB would. In a proprietary fund, investment income is an investing inflow, and the reconciliation starts from operating income, which leaves out both the gain and the investment income.\n\n**$1,230,000.** This adds the $100,000 increase in accounts receivable instead of subtracting it: $600,000 + $500,000 + $100,000 + $30,000 = $1,230,000. Revenue billed but not collected brought in no cash, so an increase is subtracted.\n\nThe equipment sale proceeds belong in capital and related financing activities, and the $40,000 of investment income in investing activities.",
+      "followups": [
+        "What is cash received from customers for the convention center?",
+        "Why is the gain on equipment nonoperating under GASB 103?",
+        "What if receivables had decreased by $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00916.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: GASB 103's definition of operating income, and the reconciliation of operating income to operating cash flows.\n\nThe idea: the reconciliation is the indirect method, run alongside the direct-method statement. It begins with the operating statement's operating income and removes the noncash parts and the timing differences, so it must begin with operating income as GASB 103 defines it. Anything nonoperating is already outside the starting point and belongs to another cash flow category.\n\nThe rules:\n\n- **Operating income:** everything outside GASB 103's nonoperating categories. A gain on the disposal of capital assets and investment income are both nonoperating, so neither is in operating income.\n- **The reconciliation:** start from operating income, add back noncash expenses such as depreciation, subtract increases in operating assets, and add increases in operating liabilities.\n\n| | Amount |\n|---|--:|\n| Charges for services | $4,000,000 |\n| Operating expenses, including depreciation | (3,400,000) |\n| **Operating income** | **600,000** |\n| Depreciation | 500,000 |\n| Increase in accounts receivable | (100,000) |\n| Increase in accounts payable | 30,000 |\n| **Net cash provided by operating activities** | **$1,030,000** |\n\nThe sale proceeds from the equipment are a capital and related financing inflow, and the investment income is an investing inflow. See [Reconciliation of Operating Income to Operating Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#reconciliation-of-operating-income-to-operating-cash-flows).",
+      "followups": [
+        "Why isn't the gain subtracted in the reconciliation?",
+        "How would the direct method present this $1,030,000?",
+        "Does the reconciliation ever include interest paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00916.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute operating income under GASB 103.** Charges for services less operating expenses: $4,000,000 - $3,400,000 = $600,000. The $60,000 gain and the $40,000 of investment income are nonoperating, so they stay out.\n2. **Add back depreciation.** $600,000 + $500,000 = $1,100,000.\n3. **Subtract the increase in receivables.** $1,100,000 - $100,000 = $1,000,000.\n4. **Add the increase in payables.** $1,000,000 + $30,000 = $1,030,000.\n\nThe answer is $1,030,000.\n\nOn the exam, a gain in a GASB reconciliation question is usually a decoy. Under FASB you would subtract it from net income; under GASB it never enters, because the reconciliation starts from operating income and the gain is already below it.",
+      "followups": [
+        "What is the fund's increase in net position?",
+        "What if payables had decreased by $30,000?",
+        "How would a loss on the sale be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00916.mcq-explain-choices": 1,
+    "MCQ-BAR-00916.mcq-concept": 1,
+    "MCQ-BAR-00916.mcq-steps": 1
+  }
+}
