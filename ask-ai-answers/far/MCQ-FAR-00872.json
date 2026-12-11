@@ -1,47 +1,47 @@
 {
   "question": "MCQ-FAR-00872",
-  "hash": "dd55691d7ad3",
+  "hash": "202820b65775",
   "answers": [
     {
-      "id": "MCQ-FAR-00872.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00872.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Quick ratio.\" Kodiak's question is about liquidity, whether Cub can pay a bill within a month, and most of Cub's current assets are slow-selling inventory. The best measure is the liquidity ratio that leaves that inventory out.\n\n**Current ratio.** This is a liquidity ratio, but it counts all current assets, including the slow-moving inventory. Inventory that sells slowly may not turn into cash within 30 days, so the current ratio would overstate how much Cub could pay soon.\n\n**Debt-to-equity ratio.** This is a solvency ratio. It measures long-term financial health, how much of Cub is financed with debt rather than equity. Kodiak's question is about paying a bill within a month.\n\n**Inventory turnover.** This is an activity ratio. It measures how quickly inventory sells, and it might confirm that Cub's inventory is slow, but it does not compare Cub's liquid assets with what Cub owes.\n\n**Quick ratio.** This is the answer. It compares cash, marketable securities, and net receivables with current liabilities, leaving out inventory and prepaid expenses, so it shows what Cub could pay without waiting for its inventory to sell.\n\nOn questions that ask you to choose a ratio, first name the group the decision calls for (liquidity, activity, solvency, or profitability), then pick the ratio in that group that fits the facts.",
+      "text": "The answer is \"Quick ratio.\" Kodiak's question is about liquidity, whether Cub can pay a bill within a month, and most of Cub's current assets are slow-selling inventory. The best measure is the liquidity ratio that leaves that inventory out.\n\n**Current ratio.** This is a liquidity ratio, but it counts all current assets, including the slow-moving inventory. Inventory that sells slowly may not turn into cash within 30 days, so the current ratio would overstate how much Cub could pay soon.\n\n**Debt-to-equity ratio.** This is a solvency ratio. It measures long-term financial health, how much of Cub is financed with debt rather than equity. Kodiak's question is about paying a bill within a month.\n\n**Inventory turnover.** This measures how quickly inventory sells. The chapter teaches it with the turnover (activity) ratios, and the FAR blueprint lists it among the liquidity ratios, because it shows how fast working capital turns into cash. Either way, it does not compare Cub's liquid assets with what Cub owes. It might confirm that the inventory is slow, but it cannot show whether Cub can pay a bill within 30 days.\n\n**Quick ratio.** This is the answer. It compares cash, marketable securities, and net receivables with current liabilities, leaving out inventory and prepaid expenses, so it shows what Cub could pay without waiting for its inventory to sell.\n\nOn questions that ask you to choose a ratio, first name what the decision needs to know (here, whether Cub can pay its current liabilities soon), then pick the ratio that measures exactly that, given the facts in the stem.",
       "followups": [
         "When would the cash ratio be even better here?",
         "What would make the current ratio a fair measure for Cub?",
         "Which ratios would a long-term lender look at instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-00872.mcq-concept.v1",
+      "id": "MCQ-FAR-00872.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests choosing the right ratio for the user's question. The chapter groups ratios by what they measure:\n\n| Group | Question it answers | Examples |\n|---|---|---|\n| Liquidity | Can the company pay its bills as they come due? | Current, quick, cash, and operating cash flow ratios |\n| Activity | How efficiently does it use its assets? | Receivable and inventory turnover, DSO |\n| Solvency | Can it meet its long-term obligations? | Debt-to-assets, debt-to-equity, TIE |\n| Profitability | How well does it generate profit? | Margins, ROA, ROE |\n\nA supplier selling on 30-day credit has a liquidity question. Within liquidity, the facts pick the ratio. The current ratio counts all current assets, but most of Cub's are inventory that sells slowly, and inventory must be sold before it brings in cash. Counting it would overstate what Cub can pay in a month.\n\nThe quick ratio, (cash + marketable securities + net receivables) ÷ current liabilities, removes inventory and prepaid expenses and keeps only the assets that turn into cash quickly. That makes it the best measure here. The chapter calls a quick ratio below 1.0 a warning sign that a company may struggle to cover near-term debts without selling inventory, which is exactly Kodiak's worry. See [Quick Ratio (Acid-Test Ratio)](/far/specialized-reporting/financial-ratio-analysis#quick-ratio-acid-test-ratio).",
+      "text": "This question tests choosing the right ratio for the user's question. The chapter groups ratios by what they measure:\n\n| Group | Question it answers | Examples |\n|---|---|---|\n| Liquidity | Can the company pay its bills as they come due? | Current, quick, cash, and operating cash flow ratios |\n| Activity | How efficiently does it use its assets? | Receivable and inventory turnover, DSO |\n| Solvency | Can it meet its long-term obligations? | Debt-to-assets, debt-to-equity, TIE |\n| Profitability | How well does it generate profit? | Margins, ROA, ROE |\n\nThe FAR blueprint lists receivable turnover, inventory turnover, and DPO among the liquidity ratios, so expect either label on the exam. Still, none of the turnover ratios compares liquid assets with current liabilities.\n\nA supplier selling on 30-day credit has a liquidity question. Within liquidity, the facts pick the ratio. The current ratio counts all current assets, but most of Cub's are inventory that sells slowly, and inventory must be sold before it brings in cash. Counting it would overstate what Cub can pay in a month.\n\nThe quick ratio, (cash + marketable securities + net receivables) ÷ current liabilities, removes inventory and prepaid expenses and keeps only the assets that turn into cash quickly. That makes it the best measure here. The chapter calls a quick ratio below 1.0 a warning sign that a company may struggle to cover near-term debts without selling inventory, which is exactly Kodiak's worry. See [Quick Ratio (Acid-Test Ratio)](/far/specialized-reporting/financial-ratio-analysis#quick-ratio-acid-test-ratio).",
       "followups": [
-        "Why does the blueprint list some turnover ratios as liquidity ratios?",
         "What quick ratio would reassure Kodiak?",
-        "How would the operating cash flow ratio help here?"
+        "How would the operating cash flow ratio help here?",
+        "How does days in inventory relate to inventory turnover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-00872.mcq-remember.v1",
+      "id": "MCQ-FAR-00872.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Match the ratio to the time frame and to the assets that matter:\n\n| Creditor's horizon | Ratio group | Best ratio when inventory sells slowly |\n|---|---|---|\n| Days to a year | Liquidity | Quick ratio, not the current ratio |\n| Years | Solvency | Debt-to-equity or debt-to-assets |\n\nThe name is the memory aid: the quick ratio counts only the assets that turn into cash quickly.\n\nThe trap is the current ratio. It is a liquidity ratio, so it sounds right, but it counts the slow inventory the stem warns about. When a question says inventory is slow-moving, it is pointing you to the quick ratio.",
+      "text": "Match the ratio to the time frame and to the assets that matter:\n\n| Creditor's horizon | Ratio group | Best ratio when inventory sells slowly |\n|---|---|---|\n| Days to a year | Liquidity | Quick ratio, not the current ratio |\n| Years | Solvency | Debt-to-equity or debt-to-assets |\n\nThe name is the memory aid: the quick ratio counts only the assets that turn into cash quickly.\n\nThe trap is the current ratio. It is a liquidity ratio, so it sounds right, but it counts the slow inventory the stem warns about. Inventory turnover is a second lure, since the blueprint lists it with the liquidity ratios, but it measures how fast inventory sells, not whether Cub can pay. When a question says inventory is slow-moving, it is pointing you to the quick ratio.",
       "followups": [
         "When is the current ratio good enough?",
-        "Why is inventory turnover called an activity ratio?",
+        "Why does the blueprint list inventory turnover as a liquidity ratio?",
         "How does the quick ratio treat prepaid expenses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-FAR-00872.mcq-explain-choices": 1,
-    "MCQ-FAR-00872.mcq-concept": 1,
-    "MCQ-FAR-00872.mcq-remember": 1
+    "MCQ-FAR-00872.mcq-explain-choices": 2,
+    "MCQ-FAR-00872.mcq-concept": 2,
+    "MCQ-FAR-00872.mcq-remember": 2
   }
 }
