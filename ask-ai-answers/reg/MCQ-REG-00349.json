@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00349",
+  "hash": "6667c333dcc5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00349.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,400. Business use fell from 75% to 45%, so for 2026 and later years the vehicle is depreciated under ADS straight-line on each year's business-use basis. 2026 is its second recovery year: $60,000 × 45% × 20% = $5,400.\n\n**$5,400.** This is the answer. The 2026 log controls, and at 45% the vehicle must switch to ADS, applied as if ADS had been used from the start, so 2026 takes the second-year ADS rate of 20%. Because the president owns more than 5% of Bear, the personal miles cannot count as business use.\n\n**$8,640.** This keeps regular MACRS at the second-year rate: $60,000 × 45% × 32% = $8,640. Once business use is 50% or less, only ADS straight-line is allowed.\n\n**$9,000.** This applies the ADS rate to last year's 75% business use: $60,000 × 75% × 20% = $9,000. Each year's deduction uses that year's business-use percentage, from that year's log.\n\n**$14,400.** This is the draft's figure: regular MACRS on the 75% carried forward from 2025, $60,000 × 75% × 32% = $14,400. Software often carries last year's percentage forward until someone changes it, which is exactly what the review should catch. The 2026 log shows 45%, which also ends MACRS.\n\nBear has a second consequence for 2026: it recaptures the excess of the $9,000 claimed for 2025 over the $4,500 ADS would have allowed ($60,000 × 75% × 10%), including $4,500 in income and adding it to the vehicle's basis.",
+      "followups": [
+        "Does the 6,500-pound rating matter for this vehicle?",
+        "Where does Bear report the $4,500 of recapture?",
+        "What if the 2026 log had shown 55% business use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00349.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the yearly business-use test for listed property and what happens to depreciation once business use falls to 50% or less.\n\nThe more-than-50% test applies in every year of the recovery period, and each year needs that year's percentage from that year's log. Tax software usually carries last year's percentage forward, which is how a vehicle drifting into personal use keeps getting accelerated depreciation. Bear's draft did exactly that, carrying 75% into 2026.\n\nWhen business use falls to 50% or less after the first year:\n\n- **From that year on**, the property is depreciated under ADS straight-line, as if ADS had applied from the start, on each year's business-use percentage. So 2026, the second recovery year, takes the second-year ADS rate.\n- **Excess depreciation is recaptured**: earlier years' depreciation minus what ADS would have allowed for those years at their actual business use, included in income and added to basis.\n\n| Bear's vehicle | 2025 | 2026 |\n|---|---|---|\n| Business use | 75% | 45% |\n| Method | MACRS | ADS |\n| Depreciation | $60,000 × 75% × 20% = $9,000 | $60,000 × 45% × 20% = $5,400 |\n\nThe 2026 recapture is $9,000 - $4,500 = $4,500, since ADS would have allowed $60,000 × 75% × 10% = $4,500 for 2025. The question asks only for the 2026 depreciation deduction, which is $5,400.",
+      "followups": [
+        "Why does 2026 use the second-year ADS rate?",
+        "Would passenger automobile caps change anything here?",
+        "How does the president's ownership affect business use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00349.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use the 2026 log, not the draft.** Business use is 45%. The president owns more than 5% of Bear, so the personal miles do not count.\n2. **Apply the more-than-50% test.** 45% fails, so regular MACRS ends. From 2026 on, the vehicle uses ADS straight-line.\n3. **Pick the rate.** ADS applies as if it had been used from the start. 2026 is the second recovery year, so the rate is 20%.\n4. **Find the 2026 business-use basis.** $60,000 × 45% = $27,000.\n5. **Compute 2026 depreciation.** $27,000 × 20% = $5,400.\n6. **Note the recapture separately.** For 2025, Bear claimed $9,000; ADS would have allowed $60,000 × 75% × 10% = $4,500. The $4,500 excess is 2026 income, added to basis, but it is not part of the depreciation deduction.\n\nThe answer is $5,400. On the exam, the stem gives four rates. Once business use drops to 50% or less, use only the ADS rates, by recovery year, with this year's business-use percentage.",
+      "followups": [
+        "What if 2026 business use had stayed at 75%?",
+        "Is the $4,500 of recapture ordinary income?",
+        "How should the reviewer correct the draft's 75%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00349.mcq-explain-choices": 1,
+    "MCQ-REG-00349.mcq-concept": 1,
+    "MCQ-REG-00349.mcq-steps": 1
+  }
+}
