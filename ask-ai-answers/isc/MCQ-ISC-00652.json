@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00652.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A line to keep: **the carve-out cuts out Kingfisher's controls, not Bear Co.'s eyes on Kingfisher.**\n\n- Kingfisher's physical access controls: carved out, listed as CSOCs, not tested.\n- Bear Co.'s review of Kingfisher's report: Bear Co.'s own control, tested.\n\nThen ask at whose desk the failure happened. The exceptions arose at Kingfisher, but ignoring them happened at Bear Co.'s vendor manager's desk, so the deviation belongs in Bear Co.'s results.\n\nThe trap is the name in the finding. Because the exceptions are Kingfisher's, the whole finding seems to belong to Kingfisher's report.",
-      "followups": [
-        "What are complementary subservice organization controls?",
-        "Does the carve-out method require independence from Kingfisher?",
-        "What if Kingfisher's report had listed no exceptions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

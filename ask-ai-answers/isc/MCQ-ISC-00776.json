@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00776.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Number the availability criteria by what they protect:\n\n| Criterion | Think of it as |\n|---|---|\n| A1.1 | Room to grow: monitoring and adding capacity |\n| A1.2 | Backups and recovery infrastructure |\n| A1.3 | Rehearsing recovery: testing the recovery plan |\n\nThen classify in two passes. First do the clock math on paper: if the time allowed to begin plus the time to add capacity fits inside the warning period, the design is sound. Only then look at the people: an alert that waited longer than the control allows is a deviation.\n\nThe trap is the happy ending. Storage never filled up, so the late alerts feel harmless, but a full disk was avoided by luck. Outcomes do not decide whether a control operated.",
-      "followups": [
-        "Which criterion covers a quarterly restore test?",
-        "Why doesn't avoiding harm rescue a late response?",
-        "When is one missed alert enough to fail a control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

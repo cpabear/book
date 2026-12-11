@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01096.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "In a review, management's answers need to pass a fit test, not a proof test.\n\n- **Fit test:** does the answer make sense alongside the numbers and what the auditor already knows? If yes, accept it.\n- **Proof test:** is there independent evidence that the answer is true? That is audit work, and a review does not require it.\n\nThe controller's answer passes the fit test: half the claims, half the expense rate, backed by data the auditor has already seen.\n\nThe trap is the corroboration choice. Testing claims sounds diligent, but it is an audit procedure the review does not call for.",
-      "followups": [
-        "What happens when an answer fails the fit test?",
-        "Is an analytical surprise a misstatement by itself?",
-        "Does the auditor ever test warranty claims in a review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01173.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"return to sender\": the cost goes back to the fund it belongs to, and nothing new is created along the way.\n\n| Fund | Reports |\n|---|---|\n| The fund that paid (general fund) | Less expenditure, as if it never paid |\n| The fund that owed the cost (parking fund) | Its own ordinary expenditure or expense |\n\nNo revenue, transfer, or subsidy appears anywhere. The trap in this question is the cash moving from the parking fund to the general fund, which looks like income to one fund and a payout to the other. Ask instead whose cost it was. The parking garage's insurance was always the parking fund's.",
-      "followups": [
-        "What entry does the general fund make on repayment?",
-        "Would anything change if the parking fund were governmental?",
-        "What if the general fund had recorded revenue by mistake?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

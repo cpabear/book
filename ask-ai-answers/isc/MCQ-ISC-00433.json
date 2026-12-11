@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00433.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a bomb with a fuse that only its builder knows about. A logic bomb:\n\n- **is built by an insider** who can change production code,\n- **hides in a legitimate program**, and\n- **waits for a condition**, such as a date or the builder's own termination.\n\nBecause the builder wrote it fresh, there is nothing for antivirus software to recognize. The reliable way to find it is to have a second person read the code before it goes live, and to keep the builder from moving it into production alone.\n\nThe trap is \"Trojan horse,\" which also hides malice inside something that looks legitimate. The difference is who brings it in: a user installs a Trojan; a programmer plants a logic bomb in the organization's own code.",
-      "followups": [
-        "What triggers a time bomb?",
-        "Is a logic bomb usually an internal or external threat?",
-        "What other malware avoids antivirus detection?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

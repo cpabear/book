@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00736.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split Bear's books down the middle:\n\n| Side of the books | Follows | Result here |\n|---|---|---|\n| Asset side | The sublease with Sloth | Sales-type, so the right-of-use asset becomes a net investment |\n| Liability side | The head lease with Polar | No release, so the lease liability stays |\n\nThe asset side asks, \"What did Bear hand on?\" The liability side asks, \"Whom does Bear still owe?\"\n\nThe trap is to let one answer drive both sides: either a sublease that ends everything, or one that changes nothing. A sales-type sublease swaps the asset and leaves the debt.",
-      "followups": [
-        "What would change if the sublease were operating?",
-        "How does Bear compute 78% of remaining economic life?",
-        "Could the sublease be direct financing instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

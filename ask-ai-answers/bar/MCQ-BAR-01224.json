@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01224.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the budget entry as a scale with **inflows on the debit pan** and **outflows on the credit pan**. Budgetary Fund Balance is the weight that levels it, and it always goes on the **lighter** pan:\n\n- Inflows heavier, a planned surplus: credit Budgetary Fund Balance.\n- Outflows heavier, a planned deficit: debit Budgetary Fund Balance.\n\nHere the debit pan holds $6,700,000 and the credit pan $6,750,000, so the debit side is lighter by $50,000.\n\nThe trap is loading the scale with only revenues and appropriations. That shows a $150,000 surplus. Put every transfer on its pan first: transfers in with revenues, transfers out with appropriations.",
-      "followups": [
-        "Which pan does an expected bond issue go on?",
-        "What if the transfer in were $400,000?",
-        "How would an amendment shift the balance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

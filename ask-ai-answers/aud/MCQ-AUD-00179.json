@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00179.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**Riskier area, newer person, closer watch.**\n\nTwo dials set how much direction, supervision, and review an area gets: the assessed risk of material misstatement, and the competence and experience of the person doing the work. When both are turned up, as with a significant risk tested by a senior new to the client, the area gets the most: an early briefing, regular check-ins, and a detailed review.\n\n| Area | Risk | Person | Supervision |\n|---|---|---|---|\n| Warranty reserve | Significant | New to Kodiak | Most |\n| Cash, prepaid expenses, payroll | Low | Knows the client, industry, or tests | Routine |\n\nThe trap is that each wrong choice offers a reassuring detail, such as four years on the account or effective controls, and every one of them points toward less supervision, not more.",
-      "followups": [
-        "Do the entity's size and complexity matter too?",
-        "What does direction mean, compared with supervision?",
-        "Who sets the overall audit strategy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

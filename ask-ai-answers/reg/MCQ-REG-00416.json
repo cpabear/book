@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00416.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of gross income as a gate on the return:\n\n| Item | Where it acts | Effect on the filing test |\n|---|---|---|\n| Exclusion | Before the gate: it never enters | Does not count |\n| Deduction | After the gate: it comes later | Does not help |\n\nAn exclusion keeps money out of the test, and a deduction cannot take money back out of it.\n\nThe trap is reading the qualified tips deduction as an exclusion. Dru's tips are wages; they pass through the gate and count in full. Abe, Bo, and Cleo look better off than Dru, but their extra amounts never got through the gate at all.",
-      "followups": [
-        "Does a cash gift count toward the threshold?",
-        "When must an employee report cash tips?",
-        "Does municipal bond interest count for anything else?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

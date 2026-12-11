@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00919.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Know it's wrong and it's everywhere: adverse. Can't tell and it could be everywhere: disclaimer.**\n\nThe trap in this question is the phrase \"management has not determined the amounts.\" It sounds like missing information, so it pulls toward a disclaimer. But the auditor is not missing evidence; it is missing a number that management never calculated. The auditor knows the statements are wrong and knows the error reaches many elements.\n\nA second trap sits in the qualified choice: \"a single investment.\" Count the elements the error touches, not the number of transactions that caused it. One unconsolidated subsidiary can misstate the whole balance sheet and income statement.",
-      "followups": [
-        "Would a smaller unconsolidated subsidiary change the opinion?",
-        "Why does the issuer version have no critical audit matters?",
-        "When would a disclaimer be right instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

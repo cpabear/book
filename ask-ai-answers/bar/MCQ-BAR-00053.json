@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00053.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two checks, in this order, before comparing a turnover rate with a target:\n\n1. **Right base:** separations over the **average** of opening and closing headcount, never one end alone.\n2. **Right clock:** a quarterly rate against an annual target is apples to oranges. Multiply by four first.\n\nA quick memory hook: **average the people, annualize the period.**\n\nThe trap here is the \"on track\" choice, which gets the arithmetic right and the clock wrong. 7.5% looks comfortably under 15% until it is stretched over four quarters.",
-      "followups": [
-        "How do I annualize a monthly turnover rate?",
-        "What if the target were stated per quarter?",
-        "Which perspective does turnover belong to?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00429.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the hands on the keyboard, not the name in the log.\n\n| What the log says | Who actually acted | Label |\n|---|---|---|\n| Payroll manager's user ID | An outsider with a bought password | External |\n| Payroll manager's user ID | The payroll manager herself | Internal |\n\nThe same log line can belong to either row, so the log cannot settle the question. Ask whether the person who made the changes ever had authorized access to Kodiak. The attacker did not.\n\nThe trap is the password reuse. It is a real failing, and it can make the payroll manager an unintentional internal threat, but she is not the person the question asks about.",
-      "followups": [
-        "Would an alert on unfamiliar sign-ins have helped here?",
-        "How is credential stuffing related to this attack?",
-        "How do controls differ for insiders and stolen credentials?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

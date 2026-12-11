@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00091.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The customer signs for the delivery, not the driver.\n\nIT builds and delivers the change; the business receives it and says whether it is what they ordered. When IT signs the acceptance, the driver has signed for the package on the customer's behalf, and no one who ordered it ever looked inside.\n\nThe trap here is a stem full of details that sound like weaknesses but are standard practice: acceptance testing in staging, system tests finishing first, and developers running their own unit tests. Each is correct. Look for the step where the wrong person signed: the \"U\" in UAT stands for users.",
-      "followups": [
-        "Is it ever acceptable for IT to run UAT?",
-        "Who owns integration and system testing?",
-        "What if the business owner signs without running tests?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

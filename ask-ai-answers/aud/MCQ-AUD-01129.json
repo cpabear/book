@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01129.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Where the contract is silent, the note speaks. In contractual-basis statements, any significant judgment management makes to fill a gap in the agreement is described in the statements.\n\nKeep these apart:\n\n| What | Requirement |\n|---|---|\n| The basis and how it differs from GAAP | Describe; do not quantify |\n| A significant interpretation of the contract | Describe |\n| The other party's agreement with the interpretation | Not required |\n\nThe trap is the bank's written approval. It sounds prudent with a covenant at stake, but AU-C 800 asks for disclosure of the interpretation, not sign-off from the lender.",
-      "followups": [
-        "Would including the gain also call for a note?",
-        "What does the restricted-use alert say?",
-        "Does a contractual basis need a Basis of Accounting paragraph?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

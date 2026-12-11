@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00961.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Management can't vouch for itself.** A representation is management repeating its own story in writing; corroboration means someone else telling it.\n\n- Representation: \"We've told you about all our lawsuits.\" (Item 15)\n- Corroboration: the lawyer handling the lawsuit, writing directly to the auditor.\n\nThe trap is that item 15 sounds comprehensive, and the CFO's request sounds efficient. Any time a choice lets a representation stand in for evidence the auditor could get elsewhere, it is wrong, whether the topic is litigation, inventory, or anything else.",
-      "followups": [
-        "What other evidence can't representations replace?",
-        "Can the auditor talk to the lawyer directly?",
-        "Is a lawyer's limited response a scope limitation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

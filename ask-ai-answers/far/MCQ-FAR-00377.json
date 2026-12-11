@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00377.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"Fee: cash. Sale: less gain. Free: expense.\" The credit is always the guarantee liability, at fair value.\n\n| Amount | Where it goes |\n|---|---|\n| Fair value of standing ready ($12,000) | Recorded as the liability |\n| Maximum potential payment ($500,000) | Disclosed only |\n\nThe trap is the $500,000. It is the larger, more visible number, but the liability measures the value of standing ready, not the worst case. And \"no fee\" does not mean \"no entry\": a guarantee given away still has a fair value, and its cost lands in expense.",
-      "followups": [
-        "Is a free guarantee to a subsidiary also recorded?",
-        "Does a free guarantee still need disclosure?",
-        "What if Grizzly charged Polar a $12,000 fee?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

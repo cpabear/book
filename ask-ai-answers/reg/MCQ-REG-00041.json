@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00041.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture each regulator as a gatekeeper with one gate. It can close its own gate and no other.\n\n- **State board:** the license.\n- **AICPA:** membership.\n- **SEC:** practice before the SEC.\n- **PCAOB:** registration of firms that audit public companies.\n- **IRS OPR:** practice before the IRS.\n- **NASBA:** no gate at all; it is the boards' association.\n\nA correct pairing needs the CPA to be inside the gate and the sanction to be that gate's. The traps pair real-sounding powers with the wrong body: the SEC and NASBA acting on a license, and the AICPA expelling someone who never joined.",
-      "followups": [
-        "Can more than one regulator sanction the same conduct?",
-        "Does Circular 230 apply to people who are not CPAs?",
-        "What does the SEC's Rule 102(e) allow?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

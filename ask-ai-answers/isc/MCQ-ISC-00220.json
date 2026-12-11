@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00220.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An unlocked door is a finding even if no one has walked through it yet.\n\nThe dictionary is the house rule: quantities above zero. The schema is the lock, and with no `CHECK`, the door is unlocked. The clean query shows that no one has come in, which is luck, not control.\n\nTwo outcomes, one finding:\n\n- **Bad rows found:** correct them, then add the `CHECK`.\n- **No bad rows found:** add the `CHECK` now.\n\nThe trap is \"no finding.\" Clean data lower the urgency, but the gap between the dictionary and the schema is still there.",
-      "followups": [
-        "Is the clean query still worth running?",
-        "Does NOT NULL count as a domain integrity constraint?",
-        "What else should the examiner compare in the dictionary and schema?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

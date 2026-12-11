@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00841.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two required terms, one banned word, one closing line.\n\n- **Required:** \"substantial doubt\" and \"going concern.\"\n- **Banned:** \"may,\" or any other conditional phrasing.\n- **Closing line (nonissuers):** the opinion is not modified with respect to this matter.\n\nAnd it lives in its own labeled section, not in an emphasis-of-matter paragraph.\n\nThe trap is the emphasis-of-matter paragraph, because that was the form under earlier AICPA standards. Under the current AU-C 570, the going concern language has its own section with its own heading.",
-      "followups": [
-        "Does an issuer's paragraph end the same way?",
-        "Where does the section go in the report?",
-        "Does the going concern section ever modify the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01162.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two switches, two jobs:\n\n- **Disclosure sets the conclusion.** Adequate: unmodified. Inadequate: qualified or adverse.\n- **Remaining doubt adds the section.** Doubt remains: add the \"Substantial Doubt\" section. Doubt alleviated: no section, and an emphasis paragraph is optional.\n\nPanda's note is adequate and its doubt remains, so the conclusion stays unmodified and the section is added.\n\nThe trap is thinking a good note lets the report stay silent. In a review, remaining doubt always gets its own section, even when the note says everything.",
-      "followups": [
-        "Can the going concern section say doubt \"may\" exist?",
-        "What if the disclosure were inadequate and doubt remained?",
-        "Would a compilation report add a going concern section?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

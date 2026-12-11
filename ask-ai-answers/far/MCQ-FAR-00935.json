@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00935.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each item: is the record wrong, or only the count?\n\n| Only the count is off | The records are off |\n|---|---|\n| Owned goods outside the building, or others' goods inside it | A purchase or sale recorded in the wrong period |\n| Adjust the count, no entry | Correct the ledger with an entry |\n\nA short version: the count follows location, the books follow title. When location and title differ but the books already follow title, only the count moves.\n\nThe trap is that all four items involve ownership, so they all look like cutoff problems. Three are handled on the count sheet alone. Only the FOB destination purchase, recorded before title passed, put an error into the books.",
-      "followups": [
-        "What other errors put a mistake into the books?",
-        "How are goods received but not invoiced handled?",
-        "Would goods sold FOB destination in transit change the count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

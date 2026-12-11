@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00943.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Trace, never force. A short way to hold it:\n\n| Approach | What happens |\n|---|---|\n| Force one record to the other's total | Copies the other record's errors and hides the real ones |\n| Trace each difference to its source document | Shows which record is wrong for each asset |\n\nThe source document decides, not the record's rank. The register holds the detail, but it can be wrong; the ledger feeds the statements, but it can be wrong too.\n\nThe trap here is the size of the difference. \"Under 1%\" and far below $60,000 sounds immaterial, but a small net can hide large errors in both directions. Explain first, then judge materiality.",
-      "followups": [
-        "How do I decide which record is wrong?",
-        "What would forcing the register to the ledger break?",
-        "Why reconcile cost and accumulated depreciation separately?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

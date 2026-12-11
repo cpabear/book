@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00208.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Clear and consistent can still be wrong.\n\nThink of a runner who takes the same wrong turn every lap and announces it each time. The announcement is clear (disclosure) and the route never changes (consistency), but it is still the wrong course (appropriateness).\n\nThe four tests are separate, and appropriateness is the gate: if the framework does not allow the policy, the others cannot rescue it.\n\nThe trap is consistency. Five years of the same treatment feels like a sign the policy is settled and accepted. All it shows is that the same error has been made for five years.",
-      "followups": [
-        "Which test would a mid-year policy change call into question?",
-        "Which test applies to the useful lives of the trucks?",
-        "Does consistency matter if the policy is appropriate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

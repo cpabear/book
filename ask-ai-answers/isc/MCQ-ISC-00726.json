@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00726.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One phantom control, two wrongs.**\n\n- It is written down but untrue: a misstatement of fact, which hits the **description** opinion if management keeps it.\n- It is missing from the system: if the criterion fails without it, a design deficiency hits the **controls** opinions.\n\nEach wrong lands on its own opinion. Fixing one does nothing for the other.\n\nThe trap is stopping after the first wrong. \"The scan never existed\" sounds like a description problem only, and \"the scan is a control\" sounds like a controls problem only. Here both are true.",
-      "followups": [
-        "Would removing the claim fix the controls opinions?",
-        "Where is the missing scan reported in the test results?",
-        "Is a policy-only control ever a deviation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

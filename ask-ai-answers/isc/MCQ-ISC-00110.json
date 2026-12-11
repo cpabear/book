@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00110.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Fix now, file later, but always file.**\n\nAn emergency changes the order of the steps, not the list of steps. Approval, testing, and documentation all still happen; some of them just move to after deployment, within a set period such as the next business day, along with a review of whether it was a real emergency.\n\nThe trap is the next-morning scan. Confirming that the patch installed everywhere feels like closing the loop, and it does close the patch-management loop (validation). But the change-management loop is still open until the change is documented, tested, and formally approved.",
-      "followups": [
-        "Does the after-the-fact review apply to every emergency change?",
-        "What step of patch management did the scan perform?",
-        "Could a routine patch be an emergency change?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

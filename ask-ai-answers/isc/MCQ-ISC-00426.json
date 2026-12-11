@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00426.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two framework principles sound alike, so give each a direction:\n\n| Principle | Direction | Question it answers |\n|---|---|---|\n| Open and flexible | Over **time** | Can COBIT change to take in new issues? |\n| Aligned to major standards | **Sideways** | Can COBIT work with other frameworks? |\n\nThe director's question looks sideways, at the CSF, SP 800-53, and the CIS Controls beside COBIT, so the answer is aligned to major standards.\n\nThe trap is open and flexible, which sounds cooperative but is about COBIT's own capacity to grow, not its fit with others.",
-      "followups": [
-        "What does \"based on a conceptual model\" mean?",
-        "Is end-to-end a framework or system principle?",
-        "Why does COBIT need focus areas?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

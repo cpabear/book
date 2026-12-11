@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00092.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Pilot picks a place; phased picks a piece.**\n\n- Pilot: the whole system, at one location (or one group) first.\n- Phased: one part of the system, such as a module, for everyone, then the next part.\n\nA test pilot flies the whole plane before the fleet gets it, so a pilot conversion runs the whole system somewhere first.\n\nThe trap is the word \"stages.\" Panda's rollout came in two stages, one plant then four, which makes phased tempting. But Panda installed every module at once, so the stages were places, not pieces.",
-      "followups": [
-        "How would Panda's rollout look as a phased conversion?",
-        "Which approach keeps the old system as a fallback?",
-        "Which approach costs the least?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

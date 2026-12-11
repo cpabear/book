@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00016.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short line to carry: **\"A spouse stands in my shoes; parents and siblings count only if big or key.\"**\n\n- Immediate family (spouse, spousal equivalent, dependents) is treated like the covered member.\n- Close relatives (parents, siblings, nondependent children) count only through a **key** position or a **big** interest, meaning material to the relative and known to the member.\n\nThen check the kind of interest: a mutual fund holding is indirect, and indirect interests count only if material, even for a spouse.\n\nThe trap is the brother's stock. A direct holding feels automatic, because for a spouse it would be, but a brother is a close relative, and his immaterial interest does not impair independence.",
-      "followups": [
-        "Do dependents count as immediate family or close relatives?",
-        "Is the sister's sales job ever a problem?",
-        "Would a material mutual fund holding by his wife impair independence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

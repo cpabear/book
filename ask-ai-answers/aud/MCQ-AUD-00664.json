@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00664.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Prevent by splitting, detect by comparing.\n\n- **Prevent:** the hands that touch customer checks never touch customer accounts.\n- **Detect:** required vacations, comparing deposit detail with customer postings, and confirming receivables catch lapping that has already begun.\n\nThe trap is the vacation. It is a real anti-lapping measure, so it looks right, but it works after the fact. When a question asks what would prevent lapping, look for the change that takes a duty away from the person handling receipts, not one that adds a duty or catches the scheme later.",
-      "followups": [
-        "Why is a required vacation a detective control?",
-        "Does depositing receipts intact prevent any theft here?",
-        "What scheme does credit memo approval guard against?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

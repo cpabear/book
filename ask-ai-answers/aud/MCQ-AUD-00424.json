@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00424.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question about any provider: do Polar's transactions pass through its hands?\n\n- **Yes** (it records, processes, or reports them): it is a service organization, and its controls are part of Polar's internal control for the audit.\n- **No** (it just sends a bill): it is a vendor, and its invoices are handled through Polar's own payables controls.\n\nA provider can be essential to the business and still be only a vendor.\n\nThe trap here is the staffing agency, which sounds like payroll because it involves workers. Supplying workers is not processing payroll: the agency keeps none of Polar's records, so it is no more a service organization than the cleaning company.",
-      "followups": [
-        "Would a payroll processor be a service organization?",
-        "Which SOC report covers a sales processing provider?",
-        "What if Polar authorized and checked every sale itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

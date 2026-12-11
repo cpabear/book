@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00571.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the tax return does first.\n\n| The tax return... | So the company... | Creates | Examples |\n|---|---|---|---|\n| Taxes the income first, or holds back the deduction | Pays tax early | DTA | Unearned rent, warranties, bad debts |\n| Takes the deduction first, or puts off the income | Pays tax later | DTL | Accelerated depreciation, installment sales |\n\nShort version: tax paid early is an asset, and tax put off is a liability. Unearned rent is taxed before the books report it, so Panda pays tax early, and that prepayment is a deferred tax asset.\n\nThe trap is municipal bond interest. It looks like a difference between book and tax, but it never reverses, so it is permanent and creates neither a DTA nor a DTL. Rule it out first, then sort what is left with the table.",
-      "followups": [
-        "Which side does an allowance for credit losses fall on?",
-        "Is an unrealized gain on equity securities a DTA or DTL?",
-        "What makes a difference permanent instead of temporary?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

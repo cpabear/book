@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00718.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Seeing proves it's there; paper proves it's yours.\n\n- **Existence:** walk the building, inspect the machine.\n- **Rights:** read the title documents. For land and buildings, that means the recorded deed, backed by property tax bills and title insurance in the entity's name.\n\nThe trap is the tour. Watching Bear's staff work in the building feels like strong evidence, and it is, for existence. But a tenant's staff would look exactly the same. When a question names the rights and obligations assertion, look for a document that shows title.",
-      "followups": [
-        "Which document shows ownership of a delivery truck?",
-        "Why does equipment rely on paid invoices instead?",
-        "What if Bear leased the building instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

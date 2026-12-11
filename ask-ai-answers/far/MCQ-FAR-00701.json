@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00701.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the reconciliation as a rollforward for the **riskiest, repeated** numbers. It needs both:\n\n| Test | Passes | Fails |\n|---|---|---|\n| Level 3? | Internal forecasts | Quoted prices (Level 1), matrix pricing (Level 2) |\n| Recurring? | Remeasured every period | Written down once, as for an impairment |\n\nDisclosure grows with judgment: the level for everything, techniques and inputs for Levels 2 and 3, unobservable input data for Level 3, and the rollforward only for recurring Level 3 at public entities.\n\nThe trap is the impaired building: it is Level 3, but a one-time measurement gets the reason for the measurement, not a rollforward.",
-      "followups": [
-        "What goes into a Level 3 rollforward?",
-        "Do Level 1 measurements need any technique disclosure?",
-        "What makes a measurement recurring?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

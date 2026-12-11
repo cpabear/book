@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00109.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A direct cutover burns the bridge behind you. A parallel conversion keeps the bridge standing until you are sure the new road holds.\n\nEach approach has a signature weakness:\n\n| Approach | Its signature weakness |\n|---|---|\n| Direct | No fallback |\n| Parallel | Double work and reconciling two sets of results |\n| Pilot | Some problems wait for full rollout |\n\nThe trap is that three of the choices are real burdens, just not Kodiak's. Duplicate entry and reconciling results belong to parallel, and late-surfacing problems belong to pilot. Ask which approach the stem describes, then name its own weakness.",
-      "followups": [
-        "Which approach is the safest for a payroll system?",
-        "Which approach did Kingfisher Industries use, and why?",
-        "Why is reconciling results a benefit as well as a cost?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

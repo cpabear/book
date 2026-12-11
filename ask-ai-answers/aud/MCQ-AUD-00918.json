@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00918.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Remember the order as **Ask, Tell, Try, then Decide**:\n\n- **Ask** management to remove the limitation.\n- **Tell** those charged with governance if it refuses.\n- **Try** alternative procedures.\n- **Decide** the opinion only if those fail: qualify if not pervasive; disclaim or withdraw if pervasive.\n\nThe question asks what comes *first*, and three of the choices are real steps from later in the list or from the issuer rule. Telling the board is step two, qualifying is a possible ending, and \"disclaim because management imposed it\" is the PCAOB's general rule for issuers, not the nonissuer sequence.",
-      "followups": [
-        "What does the issuer rule say about client restrictions?",
-        "Is a qualified opinion likely for one restricted warehouse?",
-        "When may a nonissuer auditor withdraw instead of disclaiming?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

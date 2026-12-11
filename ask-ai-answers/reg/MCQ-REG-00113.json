@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00113.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The agent holds the pen; the principal signs the deal.**\n\nCapacity is checked for the party who is bound, and that is the principal. A minor agent can sign for an adult principal just as an adult agent can, because the minor is not the one making a promise.\n\nThe contrast to keep straight:\n\n| Rule | Protects | Applies here? |\n|---|---|---|\n| A minor may disaffirm his own contracts | The minor | No: the contract is Bear's |\n| The principal must have capacity | The principal | Yes, and Bear has it |\n\nThe trap is the word \"minor\" in a contracts setting, which pulls toward disaffirmance. Ask whose contract it is before reaching for capacity rules.",
-      "followups": [
-        "Does the principal need capacity when it ratifies, too?",
-        "What if the principal had lacked capacity?",
-        "When does an agency need a written agreement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

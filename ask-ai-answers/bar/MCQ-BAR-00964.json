@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00964.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions about any discretely presented component unit: **How big?** (compared with all the component units together) and **How close?** (to the primary government). When both answers are strong, as with an authority holding 80% of the assets and living on county subsidies, discuss it.\n\nThen follow two handling rules: keep it in its own lane, never blended with the primary government, and point to its own report instead of reproducing it.\n\nThe trap is reading \"MD&A focuses on the primary government\" as \"MD&A ignores component units.\" Focus is not exclusion.",
-      "followups": [
-        "Could MD&A also discuss the small library foundation?",
-        "Who decides whether a component unit is significant?",
-        "Must MD&A analyze the authority's results in detail?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

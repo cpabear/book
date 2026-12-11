@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00616.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a counterbalancing error, remember \"opposite, then even\":\n\n- **Year 1:** the error starts, and income is off one way.\n- **Year 2:** income is off the other way by the same amount.\n- **End of Year 2:** retained earnings and the balance sheet are even again.\n\nSo when the error is not repeated, a two-year question about it has the same shape: Year 2 income moves opposite to Year 1's, and ending retained earnings shows no effect.\n\nHere, expensing next year's rent early makes Year 1 income too low, so Year 2 income is too high. The trap is \"Understated; understated,\" which describes Year 1, not the year the question asks about.",
-      "followups": [
-        "How would a missed wage accrual affect these years?",
-        "What adjusting entry should Bear have made in Year 1?",
-        "What was prepaid rent's misstatement at December 31, Year 1?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

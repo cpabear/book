@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00570.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the confirmation as a relay in which only the auditor may carry the baton: it picks the items, checks the addresses, mails the requests, and receives the replies. If the client carries the baton for any leg, the result does not count.\n\nTwo legs are tested here:\n\n- **Addresses:** checked against a source outside the client, never taken only from the client's list or vouched for by its staff.\n- **Mailing:** done by the auditor, even when the client offers to help.\n\nThe trap is the controller's offer with a condition attached. Preparing and signing the requests sounds like control, but the client would still carry them to the mailbox.",
-      "followups": [
-        "Is client authorization of a request still allowed?",
-        "Which red flags suggest an address the client controls?",
-        "Do the same control rules apply to email confirmations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

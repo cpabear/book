@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00419.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort controls into **people controls** and **pipe controls**:\n\n- **People** (training the workforce): AT in SP 800-53, Control 14 in CIS.\n- **Pipe** (filtering what flows through email and the web): Control 9 in CIS, and technical families such as SI in SP 800-53.\n\nBoth names for the people control contain the word \"awareness\": Awareness and Training, and Security Awareness and Skills Training. Matching words is a fair shortcut here.\n\nThe trap is the email gateway in the stem, which drags attention toward Control 9. And each wrong choice is half right, so check both halves.",
-      "followups": [
-        "Is personnel screening a training control?",
-        "What does Control 14 aim to reduce?",
-        "Which CIS Control addresses malicious software?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

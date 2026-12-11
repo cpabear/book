@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00088.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort by two questions: did the auditor find a misstatement, or could it not find out? And how far does the problem reach?\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement found | Qualified | Adverse |\n| Evidence not obtained | Qualified | Disclaimer, or withdraw |\n\nHoney's problem sits in the bottom right: no evidence about most of the accounts.\n\nThe trap is the adverse opinion. \"The statements may be misstated\" sounds bad enough for one, but \"may be\" means the auditor does not know, and not knowing leads to a disclaimer. Adverse is for what the auditor knows is wrong.",
-      "followups": [
-        "What does \"pervasive\" mean for a modified opinion?",
-        "Is a disclaimer a kind of modified opinion?",
-        "Would one lost account lead to a disclaimer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

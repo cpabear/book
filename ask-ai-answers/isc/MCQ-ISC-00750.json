@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00750.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A reviewer can't review what the report leaves out.** Every review control has two parts to test:\n\n1. **The reviewer:** did she review and follow up? (The 5 signed weeks answer this.)\n2. **The report:** did it list everything it should? (Reperform the query, or test its logic and the general IT controls.)\n\nMost of the wrong choices pile more evidence onto the reviewer: her statement, a walkthrough with her. None of it touches the report.\n\nThe trap is that the stem's testing looks complete. Signed reports, follow-up notes, no deviations: it all checks the reviewer and assumes the report.",
-      "followups": [
-        "Does the same idea apply to a sampled population list?",
-        "What if the reperformed query finds an account the report missed?",
-        "Which criterion does this privileged account review support?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00045.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fix the formula, not the feelings. When the problem is built into how the firm sets budgets, only a change to how budgets are set solves it.\n\nA quick sort for these choices:\n\n- Words (a reminder): no change to the method.\n- A bigger number (5% more): same method, bigger output.\n- A new gatekeeper (the client's fee approval): quality now depends on revenue.\n- A new method (risk-based hours and staffing): the fix.\n\nThe trap is the realization rate. Rising profit can look like proof the budgets work, but here it is part of the problem.",
-      "followups": [
-        "Which SQMS No. 1 objectives cover the firm's resources?",
-        "Is \"keep a profitable client\" also an incentive problem?",
-        "What should a team do when the budget runs short?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

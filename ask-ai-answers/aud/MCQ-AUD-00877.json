@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00877.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Small leaks, one bucket. Each component may leak only a little, but the group statements catch all of it. Component performance materiality is set below group performance materiality so that the leaks at each component stay small.\n\nThe term to attach to it is **aggregation risk**: small misstatements at several components adding up to a material amount for the group.\n\nThe trap is the reliability choice. Under SAS 149, an involved component auditor is part of the engagement team, so the lower amount reflects how misstatements add up across components, not distrust of the people doing the work.",
-      "followups": [
-        "Is component performance materiality ever above group materiality?",
-        "Are component auditors under SAS 149 on the engagement team?",
-        "Who directs and reviews the work of Sloth's auditors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

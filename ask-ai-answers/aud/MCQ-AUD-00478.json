@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00478.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each attribute to the thing being compared:\n\n| Compare the schedule with... | Attribute |\n|---|---|\n| The signed contracts | Accuracy |\n| The contract repository's count | Completeness |\n| The tool's own output | Authenticity |\n| Management's prompts, settings, and overrides | Bias |\n\nComparing management's copy with the tool's copy is a \"spot the difference\" between two versions of the same document. Any difference means someone touched it, which is an authenticity question.\n\nThe trap is accuracy, because any comparison sounds like checking for errors. Accuracy compares the schedule with the contracts themselves.",
-      "followups": [
-        "Does authenticity also cover the tool reading drafts?",
-        "Can one procedure address two attributes at once?",
-        "Which attribute do overrides in one direction suggest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

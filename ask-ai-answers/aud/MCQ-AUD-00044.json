@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00044.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each threat a mirror question:\n\n- Whose work is it? If the firm's own, **self-review**.\n- Whose money is at stake? If the firm's, **self-interest**.\n- Whose friend is it? If the auditor's, **familiarity**.\n- Who is applying pressure? If the client, **undue influence**.\n\nThe trap is fee dependence, which feels like the most serious problem on the list. It is serious, but it is about money, not about reviewing one's own work. Self-review needs something the firm made, such as a model, a system, or records, coming back to it for audit.",
-      "followups": [
-        "Can a single situation create more than one threat?",
-        "How does self-review affect the inventory audit?",
-        "Does a self-review threat also weaken skepticism?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

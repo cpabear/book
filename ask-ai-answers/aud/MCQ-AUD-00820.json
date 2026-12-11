@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00820.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For an omitted procedure, ask \"Did something else cover it?\" before asking \"What do we do now?\"\n\n- **Covered by other evidence:** the opinion stands. Stop.\n- **Not covered, and people rely on the report:** promptly do the procedure or an alternative.\n\nKodiak's team traced cash collected after year-end to every large account, which covers the existence of the receivables that confirmations would have tested.\n\nThe trap is the bank. Reliance makes the omission feel urgent, so the answers that rush to act look responsible. But reliance only comes into play once the assessment shows the opinion is unsupported. Assess first, act second.",
-      "followups": [
-        "What if the cash receipts tests had found exceptions?",
-        "Does the firm have to search old audits for omissions?",
-        "Would a peer reviewer's finding be handled the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

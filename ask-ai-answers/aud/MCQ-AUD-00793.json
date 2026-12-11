@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00793.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Influence, not importance.\"\n\nAsk of each party: could it steer Bear's decisions, or could Bear steer it? Not: does Bear depend on it?\n\n- A big customer, a big lender, and a sizable shareholder can all matter a great deal to Bear without being able to steer its policies. They are not related parties.\n- A company owned by the CFO may be small next to them, but the CFO sits on both sides of every deal. That makes it related.\n\nThe trap is the 40% customer: heavy dependence feels like influence. It is a concentration, disclosed, if at all, under other guidance.\n\nCount the threshold too: a principal owner holds more than 10%, so 8% falls short.",
-      "followups": [
-        "Is a 10% holder a principal owner?",
-        "What other parties count as related under ASC 850?",
-        "How does the auditor find companies owned by officers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

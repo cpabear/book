@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00818.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run two tests, in this order:\n\n| Test | Question to ask |\n|---|---|\n| Float | What is the nonaffiliates' stock worth? $700 million or more is large accelerated, $75 million or more is accelerated, less is non-accelerated. |\n| Revenue | Is revenue below $100 million with float below $700 million? Then the company is a non-accelerated filer, whatever the float test said. |\n\nThen remember \"attestation follows acceleration\": only accelerated and large accelerated filers need the auditor's attestation on internal control.\n\nThis question sets two traps. The first is counting the officers' and directors' $300 million, which pushes float to $800 million. The second is stopping after the float test and never asking about revenue.",
-      "followups": [
-        "Which shares count as held by affiliates?",
-        "Does the revenue test change the 10-K deadline too?",
-        "Can a large company with low revenue be non-accelerated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

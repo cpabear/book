@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00971.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The major fund analysis has a short guest list: the major funds, and the general fund always gets in. Three kinds of fund are never on it:\n\n1. **Nonmajor funds,** however much they changed.\n2. **Internal service funds,** which are never major.\n3. **Fiduciary funds,** such as a pension trust fund, which are not major funds.\n\nThe trap is the nonmajor fund whose balance fell by half. A dramatic change tempts you to think it must be explained, but the guest list is set by major status, not by the size of the change.",
-      "followups": [
-        "Is the general fund analyzed even in a quiet year?",
-        "Do major special revenue funds get analyzed too?",
-        "Does GASB require any nonmajor fund discussion at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

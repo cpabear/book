@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00694.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Catch the thief where the theft lands. A cashier who never records anything can only change the cash, so the gap appears in the cash and nowhere else.\n\n- **Records thief** (posts to the ledger): look at what the records say against outside evidence, such as customer statements or deposit detail.\n- **Cash-only thief** (like this cashier): compare the cash with the independent list of what came in.\n\nThe traps are the three controls built on the postings. The postings came from the full remittance list, so they are right, and anything that checks them against each other, or mails them to customers, will look clean.",
-      "followups": [
-        "Why does the cashier have no access to the records?",
-        "Does depositing receipts intact matter here?",
-        "What makes the remittance list an independent record?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

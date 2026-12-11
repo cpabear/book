@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00593.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of AGI as a dam. Gross income and the adjustments are upstream; every deduction with a floor, cap, or phase-out sits downstream. A change upstream reaches everything below the dam.\n\nTo find what needs recomputing, ask of each deduction: does its rule contain a percentage or threshold of AGI?\n\n- Medical expenses: yes, 7.5% of AGI. Recompute.\n- Mortgage interest: no.\n- Property taxes: only when MAGI passes $505,000.\n\nThe trap is the property taxes. The SALT cap does phase down with income, so they look AGI-sensitive, but only far above this couple's income, and their taxes are below the cap anyway.",
-      "followups": [
-        "Is the charitable floor on Schedule A also tied to AGI?",
-        "Which Schedule 1-A deductions phase out with income?",
-        "What does AGI drive besides itemized deductions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

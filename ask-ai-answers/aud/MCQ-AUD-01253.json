@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01253.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture **two doors** for pervasive possible effects in a nonissuer audit: disclaim, or walk out. AU-C 705 hands the auditor both keys and does not say which door to try first.\n\n| Standard | Pervasive scope limitation |\n|---|---|\n| AU-C 705 (nonissuer) | Disclaim or withdraw, the auditor's choice |\n| International standard | Withdraw first, if practicable; otherwise disclaim |\n\nThe trap is the phrase \"practicable and permitted by law\" in the stem. It sounds like it should force a withdrawal, and under the international standard it would. Under AU-C 705 it only means withdrawal is available. Honeycomb & Hollow picked the other door, so the report disclaims.",
-      "followups": [
-        "What changes if the possible effects are not pervasive?",
-        "Why is an adverse opinion wrong for missing evidence?",
-        "How would an issuer's auditor respond to this restriction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00448.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The provider guards the building; the customer guards what it brings inside.\n\nThink of a storage unit: the company locks the gate and keeps the roof on, but making a copy of what is inside is the renter's job. Grizzly's IT staff assumed the company was making copies. It was not.\n\nA shared responsibility gap is the space between two assumptions, \"they must be doing it,\" held on both sides. The trap is to blame the accident, or to look for an attacker. The deletion was just the moment the gap showed. The risk was that no one owned the backups.",
-      "followups": [
-        "What usually falls to the customer under IaaS?",
-        "How is misconfiguration different from a responsibility gap?",
-        "What does the multi-tenancy risk mean in practice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

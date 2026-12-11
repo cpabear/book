@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00033.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Write in pen, not pencil. A posted entry is ink: it is never erased, only followed by a new line that corrects it.\n\n| Fix | What the trail shows afterward |\n|---|---|\n| Edit or delete the posted entry | Only the final version, or nothing |\n| Reverse it and post a correct entry | The original, the reversal, the correction, and who made each |\n\nThe same goes for the change log: purging it after 30 days is erasing in another form.\n\nThe trap is the busy setting. With 40,000 entries a month and a five-day close, editing in place sounds efficient, and giving the delete right only to the controller sounds safe. Neither keeps the trail.",
-      "followups": [
-        "What elements make up an electronic audit trail?",
-        "Why do user IDs and timestamps matter for the trail?",
-        "What breaks an audit trail besides editing entries?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

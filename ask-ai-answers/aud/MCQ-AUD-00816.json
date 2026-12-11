@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00816.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: is the report still in the auditor's hands?\n\n- **Still in hand (before release):** fix the report. If management will not fix the statements, the opinion changes.\n- **Already out (after release):** fix the reliance. If management will not act, the auditor moves to stop people relying on the report.\n\nGrizzly's report was dated March 5 and is not released until March 12, so the auditor learned of the bankruptcy on March 9 with the report still in hand. Management refuses, so the opinion becomes qualified.\n\nThe trap is dual dating. It sounds like the tool for \"learned after the report date,\" but it only fits when management revises the statements.",
-      "followups": [
-        "When is dual dating the right response?",
-        "What exactly is the report release date?",
-        "Could an emphasis-of-matter paragraph fix the understatement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

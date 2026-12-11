@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01137.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The CPA may draft; the bank must sign off.** Since SSAE 19, the practitioner may help write the procedures, and procedures may change midway, but the engaging party must acknowledge that every procedure suits its purpose before the report is issued.\n\nWhat drops out: the responsible party's written assertion is no longer required, and since the engagement gives no assurance, there is no evidence to gather for a conclusion.\n\nThe trap is the CPA's help wording the new procedure. It sounds like it compromises the engagement, but SSAE 19 permits it. The bank's sign-off is the step that cannot be skipped.",
-      "followups": [
-        "Must the CPA be independent of the bank too?",
-        "What makes a procedure specific enough for an AUP report?",
-        "Does the AUP report name both the bank and Panda?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

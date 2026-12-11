@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00842.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A going concern section is a snapshot of doubt on the report date. When the doubt is gone, the snapshot is not reprinted.\n\nContrast it with what really does carry a prior-year change into the current report:\n\n| Situation | Other-matter paragraph? |\n|---|---|\n| Updated opinion on the prior year differs from the original | Yes |\n| Prior year's going concern doubt removed; opinion unchanged | No, and the section is dropped |\n\nThe trap is the urge to explain. Repeating the section \"with an update\" feels transparent, but it would put a spotlight on a doubt that no longer exists. The standards simply drop it.",
-      "followups": [
-        "What triggers a going concern section in the first place?",
-        "What if Bear presented only Year 2 statements?",
-        "Does the Year 2 report say anything about the old doubt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

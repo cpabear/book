@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00414.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A reconciliation can only see a disagreement. Two records that make the same mistake together, or that both miss a transaction, look perfectly reconciled.\n\nFor any reconciliation question, ask where the error landed:\n\n- **In one record only:** caught.\n- **In both, or in neither:** missed.\n\nThe trap is the unbilled shipment. It feels like exactly the kind of gap a month-end reconciliation should expose, but it never entered either record, so there is nothing to disagree about.",
-      "followups": [
-        "Does a vendor statement reconciliation work the same way?",
-        "Which control catches an invoice at a wrong price?",
-        "Why couldn't C6 detect Bear Co.'s unbilled shipments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

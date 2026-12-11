@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00807.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who wrote the yardstick.\n\n- **SOC 1®:** management writes it. The control objectives are the service organization's own, tailored to user entities' financial reporting.\n- **SOC 2®:** the AICPA writes it. The Trust Services Criteria are the same for every service organization.\n\nThe traps are near-misses that each get one half right. One reverses the order \"respectively\" fixes. One swaps in the description criteria, which a SOC 2® report does use, but for the description, not the controls. One swaps in COSO, which lives inside the SOC 2® common criteria, not in SOC 1®.",
-      "followups": [
-        "What are the description criteria used for?",
-        "Where does COSO show up in a SOC 2® report?",
-        "Is the security category always in scope?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

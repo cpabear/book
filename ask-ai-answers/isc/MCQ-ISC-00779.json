@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00779.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Inquiry opens the question; inspection closes it.**\n\nFor a legal hold, inspection means three checks, easy to hold as who, when, and where:\n\n- **Who:** the general counsel approved the hold.\n- **When:** the hold is dated before the deletion due date.\n- **Where:** the hold is recorded in the legal hold register.\n\nAll three pass, and the item is the control working. Any one fails, and it is a deviation.\n\nThe trap is the written representation. It sounds formal and final, but it is the same manager's same explanation, signed. Paper from management is still management's word.",
-      "followups": [
-        "When is extending the sample the right next step?",
-        "Would the 2 valid holds appear anywhere in the results?",
-        "Why must the hold predate the deletion due date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

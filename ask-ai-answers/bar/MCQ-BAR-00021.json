@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00021.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the direction of the test: **you can't find what's missing by looking at what's there.**\n\n| Test starts from | Can find |\n|---|---|\n| Records in the extract (sample, recompute, date range) | Wrong or invalid records |\n| A source outside the extract (ledger total, number sequence) | Missing records |\n\nFor completeness, reach outside: agree the extract to the ledger's sales account, check the invoice numbers for gaps, and search for duplicates.\n\nThe trap is the shipping-records comparison. It uses an outside document, so it feels like a completeness test, but it starts from the extracted invoices and works outward. To catch omissions, a test has to start outside the extract and look in.",
-      "followups": [
-        "What does a gap in invoice numbers suggest?",
-        "Is a duplicate invoice a completeness problem?",
-        "Which tests check the accuracy of an extract?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

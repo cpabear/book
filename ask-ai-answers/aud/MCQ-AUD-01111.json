@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01111.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who wrote the rulebook.\n\n- The tax return: tax basis.\n- A regulator: regulatory basis.\n- The other party to a deal: contractual basis.\n- Cash receipts and payments: cash basis.\n- None of these, but a logical set of criteria applied to every material item: other basis.\n\nThe trap is the regulatory basis. Polar's agreement sets rules Kodiak must follow, so it can feel as if Polar regulates Kodiak. But a buyer, lender, or franchisor is a party to an agreement, and rules from an agreement make the basis contractual. One more way to keep it apart: the contractual basis is the one special-purpose framework that was never part of the old OCBOA label.",
-      "followups": [
-        "What is a price-level-adjusted basis?",
-        "Must the report describe the statement's purpose?",
-        "Which modifications keep a basis modified cash?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

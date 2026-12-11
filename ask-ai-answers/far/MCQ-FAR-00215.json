@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00215.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie the old test to two methods: **LIFO and Retail keep the old LCM.** Everything else uses the simpler lower of cost and NRV.\n\n| Method | Rule | Uses replacement cost? |\n|---|---|---|\n| LIFO, retail inventory method | Lower of cost or market | Yes, between a ceiling and a floor |\n| FIFO, average cost, all others | Lower of cost and NRV | No |\n\nA quick cue: when a question gives replacement cost and a normal profit margin, check the cost flow method first. Those numbers matter only for LIFO or retail; for FIFO or average cost, they are distractors.\n\nThe trap in this question is \"respectively\" with a company that uses two methods: the LIFO stoves come first and take lower of cost or market, and the weighted-average tents take lower of cost and NRV.",
-      "followups": [
-        "What are the ceiling and floor under lower of cost or market?",
-        "Does moving average follow the weighted-average rule?",
-        "How is market different from net realizable value?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

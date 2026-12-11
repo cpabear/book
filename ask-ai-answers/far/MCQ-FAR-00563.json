@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00563.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Cash by year, then back to the books.\"\n\n- **Cash by year:** undiscounted payments for each of the next five years plus one total for the rest, with finance and operating leases kept separate.\n- **Back to the books:** subtract imputed interest to reach the lease liability on the balance sheet.\n\nThe trap is the phrase \"present value.\" The balance sheet uses present values, so it seems natural for the note to as well, but then there would be nothing to reconcile. The note shows cash, and its only interest figure is the single imputed interest line.",
-      "followups": [
-        "What would Grizzly's analysis show at commencement?",
-        "Is imputed interest the same as next year's interest?",
-        "Do operating lease liabilities get a maturity analysis too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

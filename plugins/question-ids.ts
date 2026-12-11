@@ -41,6 +41,12 @@ export const KIND_PREFIX: Record<QuestionKind, string> = {
 /** The exam sections, as they appear in an ID and as docs/ folders. */
 export const SECTIONS = ["FAR", "AUD", "REG", "BAR", "ISC", "TCP"];
 
+/** The folders that hold questions: the book's chapters, and the practice
+ *  sets, which are kept apart from the book (see "Practice Sets" in
+ *  AGENTS.md). Both have a folder per exam section, and their questions
+ *  share one set of IDs. */
+export const QUESTION_DIRS = ["docs", "practice"];
+
 export const ID_DIGITS = 5;
 export const QUESTION_ID = /^(MCQ|PRB|EX)-(FAR|AUD|REG|BAR|ISC|TCP)-\d{5}$/;
 
@@ -49,7 +55,8 @@ export function isQuestionRef(ref: string): boolean {
   return /^(MCQ|PRB|EX)-/.test(ref);
 }
 
-/** The exam section of a chapter, from its path under docs/ ("far/..."). */
+/** The exam section of a chapter or practice set, from its path under
+ *  docs/ or practice/ ("far/..."). */
 export function sectionOf(docsPath: string): string | null {
   const first = docsPath.split(/[\\/]/)[0].toUpperCase();
   return SECTIONS.includes(first) ? first : null;

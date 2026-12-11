@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00618.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "False alarms cost time; false comfort costs the opinion.\n\n- **False alarm** (incorrect rejection, or control risk assessed too high): the sample cries wolf, the auditor checks, and the extra work clears the balance.\n- **False comfort** (incorrect acceptance, or control risk assessed too low): the sample says all is well, the auditor stops looking, and a misstatement can reach the opinion.\n\nBear's sample raised a false alarm about a fairly stated balance. The trap is the choice about more testing after an effective control was not relied on: it is also a false alarm with a similar cost, but it belongs to a test of controls, and this was a test of details.",
-      "followups": [
-        "Which risk does the confidence level measure?",
-        "Can a false alarm ever end in a wrong opinion?",
-        "How does a larger sample affect these risks?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

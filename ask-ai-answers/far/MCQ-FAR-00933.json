@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00933.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: fix the record that is wrong, not the one that is easier to change.\n\n| If the source supports | Correct |\n|---|---|\n| The ledger | The subledger, with no ledger entry |\n| The subledger | The ledger, with a journal entry |\n\nPanda's check bounced and Panda owes the money, so the ledger's receivable is right and the subledger is missing it.\n\nThe trap is reversing the ledger to make the two agree. That gives a match, but both records would then be wrong. Making records agree is not the goal; making them right is.",
-      "followups": [
-        "What if the subledger had recorded the charge twice?",
-        "Does a subledger correction ever need a journal entry?",
-        "How would this show up in next month's reconciliation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00095.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, two answers that do not depend on each other:\n\n- **What goes in the report?** Depends on whether the overall objectives are still achieved.\n- **What goes in the file?** Always the failure, as a significant finding or issue.\n\nA short version: the opinion can survive the miss, but the miss still gets written down.\n\nThe trap is letting the clean opinion decide the documentation. \"Unmodified\" makes it tempting to treat the shortfall as if it never happened. The other traps put the matter in the wrong box: a departure is a chosen detour, and the report is not the place for it at all.",
-      "followups": [
-        "Is a missed objective ever disclosed in the auditor's report?",
-        "What are the audit's overall objectives?",
-        "Does a departure also need documentation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

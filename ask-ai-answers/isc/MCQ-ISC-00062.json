@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00062.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A mirror is an echo; a backup is a photograph.\n\n- **The echo** repeats whatever is said the moment it is said, mistakes included. When the primary hardware fails, the echo carries on, so fail over to it.\n- **The photograph** shows the data as it was when it was taken, no matter what happened since. When someone deletes or corrupts data, go back to the photograph.\n\nThe trap is the words \"in real time.\" They make the mirror sound like the safest copy, and for a failed server it is. Here they mean the deletion arrived at the mirror instantly. For a bad change, the answer is always the newest copy taken before the change.",
-      "followups": [
-        "Is replication any different from mirroring here?",
-        "How much of Tuesday's work does Grizzly lose?",
-        "How often should Grizzly back up during the day?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

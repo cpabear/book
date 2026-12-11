@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00821.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Omitted procedure, impaired opinion, users relying: do the work now. The cure for missing evidence is evidence.\n\nKeep the other responses in their place:\n\n- **Warning users** answers a real misstatement that management will not deal with. None has been found.\n- **Calling the lawyers** answers work that cannot be done. This work can.\n- **Waiting for the Year 2 audit** leaves the lenders relying on an unsupported opinion for months.\n\nThe trap is withdrawing the report. It sounds cautious, but nothing shows inventory is wrong. Panda's problem is a gap in the firm's evidence, and the firm fills the gap before it decides anything else.",
-      "followups": [
-        "What alternative procedures could replace the count?",
-        "When does this become a subsequently discovered fact?",
-        "How is this different from the receivables confirmation case?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

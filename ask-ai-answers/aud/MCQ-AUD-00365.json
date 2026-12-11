@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00365.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a mail room. The direct flows are the letters going out: each one lands somewhere, the way an invoice lands in revenue. The indirect flow is the address book every letter is addressed from. The address book is never mailed, but one wrong address in it misdirects every letter sent to that customer.\n\nSo ask of each item: does an amount come out of it? If yes, it is direct. If it only feeds the steps that produce amounts, it is indirect.\n\nThe trap is the sales returns entry. Because it is an estimate, it can feel one step removed from the statements, but it is still an entry, and an entry is a direct flow.",
-      "followups": [
-        "Are credit limits a direct or an indirect flow?",
-        "Why are indirect flows so easy to miss?",
-        "What makes a master file change risky?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

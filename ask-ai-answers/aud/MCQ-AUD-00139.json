@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00139.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Set the bar low in your head. Line up the three likelihoods, **remote**, **more than remote**, and **probable**, and draw the material weakness line right after the first one.\n\nEverything past \"remote\" is a reasonable possibility, and a reasonable possibility of a material misstatement is a material weakness. \"Not probable\" does not move a deficiency back below the line.\n\nThe trap is reading \"reasonable possibility\" as \"probable,\" which is what makes \"a significant deficiency, because a misstatement is not probable\" sound careful. In this definition, \"reasonable\" is a modest word: it rules out the far-fetched, nothing more.",
-      "followups": [
-        "What makes a deficiency significant rather than material?",
-        "Would a supervisor's review of the reconciliations help?",
-        "Must Ursa's material weakness be communicated in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

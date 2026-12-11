@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00528.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**All, outsider, taxable.** Suspended passive losses come free only when all three are true: Nora disposes of *all* of the interest, to an *outsider* (not a sibling, parent, or child), in a fully *taxable* sale.\n\nEach wrong choice fails at least one of the three:\n\n- The gift to her daughter is not a taxable sale, and the daughter is family besides.\n- The brother is not an outsider.\n- Half is not all.\n\nThe trap is the sale to the brother at fair market value. A fair price makes it look like an arm's-length deal, but the related-party rule looks at who the buyer is, not what he pays.",
-      "followups": [
-        "Do the released losses offset Nora's wages too?",
-        "What if Nora had another passive activity with income?",
-        "What does the daughter's higher basis do for her?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

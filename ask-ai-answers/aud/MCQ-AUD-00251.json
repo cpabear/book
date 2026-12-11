@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00251.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Material means tested; significant means tested harder.\n\n| The account is | Substantive procedures? |\n|---|---|\n| Material and significant | Yes, responding to the identified risks |\n| Material, not significant | Yes, though they can be less extensive |\n\nThe trap is the senior's reasoning. The risk assessment found nothing, so it feels like evidence that the balance is fine. But risk assessment procedures only point to where to look. Finding nothing to point at does not replace looking at a material balance.",
-      "followups": [
-        "Can an account without a relevant assertion be significant?",
-        "What is the stand-back requirement guarding against?",
-        "Which procedures count as risk assessment procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

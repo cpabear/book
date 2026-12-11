@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00733.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the guarantor tell you where the guarantee counts:\n\n| Who guarantees the residual | Counts in Step 1 (sales-type)? | Counts in Step 2 (direct financing)? |\n|---|---|---|\n| The lessee | Yes | Yes |\n| An unrelated third party | No | Yes |\n\nA lessee's guarantee is the lessee promising to pay, so it counts wherever the lessee's payments count. An insurer is an outsider, so it counts only once the lessor is asking how it gets its money back, in Step 2.\n\nThe trap is that Lease 3 and Lease 4 show the same 75% and 20%. Add them only after you check who made the guarantee: the lessee's 95% makes a sales-type lease, the insurer's 95% a direct financing lease.",
-      "followups": [
-        "What does the lessee include for a residual guarantee?",
-        "Why does Lease 1 not need a present value test?",
-        "What makes a lease operating if collection is doubtful?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

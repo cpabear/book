@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00087.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the notice rule as a short sentence with two numbers: **500 clients, 30 days, tell the FTC.**\n\nIt helps to keep each agency's job straight, since the wrong choices lean on mixing them up:\n\n- **FTC:** privacy and data security, including the Safeguards Rule and its breach notice.\n- **IRS Office of Professional Responsibility:** practice before the IRS under Circular 230.\n\nTwo traps sit in the choices. One is thinking the Safeguards Rule is only for banks; under the Gramm-Leach-Bliley Act, a tax preparer counts as a financial institution. The other is a plausible but wrong threshold of 1,000, which would let a 650-client breach slip by.",
-      "followups": [
-        "Does the 30 days start at the theft or discovery?",
-        "What does Gramm-Leach-Bliley require besides breach notice?",
-        "What penalty applies to unauthorized disclosure of return information?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

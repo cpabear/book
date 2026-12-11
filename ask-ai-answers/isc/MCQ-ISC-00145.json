@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00145.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Text sorts like a dictionary; numbers sort like a ruler.\n\nIn a dictionary, \"zebra\" comes after \"apple\" no matter how long either word is, because only the first letter that differs matters. Stored as text, \"900\" beats \"12000\" the same way: 9 is higher than 1, and the extra digits never get a say. On a ruler, length is all that counts, and 12,000 is longer.\n\nSo when a sort or a threshold gives an absurd result on amounts, check the field's data type before anything else. The trap here is the other choices, which blame a constraint, a key, or `DESC`. None of those changes how values are compared; only the type does.",
-      "followups": [
-        "Which data type should Kodiak use for Amount?",
-        "How would a filter for large payments go wrong?",
-        "Is a text amount field a finding before errors appear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

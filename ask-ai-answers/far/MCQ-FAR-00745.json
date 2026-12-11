@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00745.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Variance power moves the gift to the recipient and leaves the named beneficiary empty-handed:\n\n| Recipient has variance power? | Recipient | Named beneficiary |\n|---|---|---|\n| Yes | Contribution revenue | Nothing until distributed or promised |\n| No | Depends on the interrelationship | Recognizes its right to the assets |\n\nMemory aid: \"Power to redirect means no right to expect.\" Once the donor gives the recipient the power to send the money elsewhere, the named beneficiary cannot count on it.\n\nThe trap is the receivable. Polar is named in the gift agreement, so recording a receivable feels natural. But a named beneficiary records a receivable only when the recipient lacks variance power and the two are not interrelated.",
-      "followups": [
-        "Who records revenue if Bruin later gives the money to Polar?",
-        "Can a donor grant variance power without saying so explicitly?",
-        "How would Polar report the gift without variance power?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00126.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A backup is a snapshot of now; an archive is a record of then.**\n\nA backup answers \"what did the system look like last night?\" so that the system can be rebuilt after a failure, and each new backup replaces an old one. An archive answers \"what were the records for Year 2?\" and keeps them for as long as the law requires.\n\nSo once data leaves the database, the backups stop carrying it, and the rotation soon erases the last copy. The trap is thinking that nightly backups, or encrypted ones, add up to long-term retention. However many there are, they only ever hold the recent past.",
-      "followups": [
-        "When should Grizzly archive each year's detail?",
-        "What does \"indexed for retrieval\" mean for an archive?",
-        "Does encrypting the backups help with anything here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

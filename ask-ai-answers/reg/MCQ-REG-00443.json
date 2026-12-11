@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00443.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One signature, the whole bill.\n\nSigning a joint return makes each spouse answerable for all of the year's tax, whoever earned the income and whatever the spouses later agree between themselves. Contrast the two documents in this question:\n\n- **The joint return** runs to the IRS, and it makes Kim liable for the full $7,200.\n- **The divorce decree** is an agreement between Kim and Lee, and the IRS is not a party to it.\n\nThe trap is letting the decree or the source of the income shift the liability. The one escape the chapter names, innocent spouse relief, requires that Kim not have known about the income, and she did.",
-      "followups": [
-        "Can the IRS collect part from each spouse?",
-        "Does the deficiency's timing after the divorce matter?",
-        "Does Kim's correct reporting of her wages help her?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00886.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the issuer report as the nonissuer report's core plus the PCAOB's add-ons. Four things are issuer-only:\n\n1. The **title**: Report of Independent *Registered* Public Accounting Firm.\n2. The statement that the firm is **registered** with the PCAOB.\n3. **Critical audit matters**, required for most issuer audits.\n4. **Tenure**: the year the firm began serving consecutively as the auditor.\n\nThe other choices describe common ground: independence, reasonable assurance, and the opinion coming first.\n\nThe trap is the independence statement. It sounds like a securities-law feature, but the nonissuer report states it too, under the relevant ethical requirements. Only its source differs.",
-      "followups": [
-        "Where does the tenure statement sit in the report?",
-        "Are key audit matters the same as critical audit matters?",
-        "Does the issuer report describe the audit procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00713.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each hedged item: **what moves?**\n\n- **Its value moves** (fixed-rate debt, a firm commitment): fair value hedge.\n- **Its cash moves** (variable-rate debt, a forecasted purchase): cash flow hedge.\n- **A foreign stake moves in dollars** (a foreign subsidiary): net investment hedge.\n\nThe trap is the fixed-rate bonds. \"Interest payments\" sound like cash flows, which pulls toward a cash flow hedge. But fixed interest never changes; only the bonds' fair value does. A short rule: fixed in cash means moving in value, so hedge the value.",
-      "followups": [
-        "Which swap would hedge variable-rate bonds instead?",
-        "How does the bonds' hedge change Grizzly's interest cost?",
-        "Where do the euro forward's gains go?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

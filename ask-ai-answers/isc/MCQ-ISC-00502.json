@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00502.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Change\" is the cue word. When a stem says the organization watches for substantial change (new technology, new threats, a move to the cloud) and improves its approach, the component is review and revision.\n\nThink of a ship's voyage:\n\n- **Strategy and objective-setting:** choose the destination and how rough a sea to accept.\n- **Performance:** steer around each storm as it comes.\n- **Review and revision:** when the coastline changes, check the chart and redraw it.\n\nThe trap is performance, because the cloud move will bring new risks to assess. But Polar's committee is not assessing one risk; it is checking whether the whole approach still fits.",
-      "followups": [
-        "What would performance look like for the cloud move?",
-        "What kinds of change should trigger a review?",
-        "Which component covers board oversight?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

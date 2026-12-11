@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00760.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every fact: **what would Panda lose by walking away?**\n\n| Fact | What Panda loses by leaving | Incentive? |\n|---|---|---|\n| Market-rent renewal | Nothing; it can rent elsewhere at the same price | No |\n| Managers' stated intent | Nothing; words cost nothing | No |\n| Renews half the time | Nothing in particular | No |\n| Immovable 15-year fixtures | About ten years of value in the fixtures | Yes |\n\nIf the answer is \"nothing,\" the fact does not make renewal reasonably certain.\n\nThe trap is management's intent. It sounds like the most direct evidence, but the test looks at economics, not words.",
-      "followups": [
-        "What other asset-based factors create an incentive?",
-        "Does a large termination penalty work the same way?",
-        "How does reasonably certain change the lease liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

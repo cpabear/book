@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00213.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Reuse, but recheck.\n\nLast year's understanding is like last year's map of a city. Most streets are probably the same, and starting from the old map saves time. But before relying on it, the auditor drives a route or two (a walkthrough) to see whether any roads changed.\n\n- **Carrying the map forward untouched** ignores construction since last year.\n- **Throwing the map away** wastes good information.\n\nThe trap is the controller's assurance. Asking someone whether the roads changed is a start, but inquiry alone does not confirm it. The auditor evaluates whether the old information remains relevant and reliable, usually with inquiry plus another procedure.",
-      "followups": [
-        "What other earlier work can the auditor draw on?",
-        "Do last year's misstatements matter for this year's audit?",
-        "Does testing operating effectiveness replace this evaluation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

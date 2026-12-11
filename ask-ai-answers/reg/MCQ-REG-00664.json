@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00664.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the liability do the work: the Schedule M-1 adjustment for warranties equals the change in the warranty liability.\n\n| Liability during the year | What happened | Schedule M-1 |\n|---|---|---|\n| Rises | Accruals exceeded payments | Add back the increase |\n| Falls | Payments exceeded accruals | Subtract the decrease |\n\nGrizzly's liability rose $45,000 - $30,000 = $15,000, so add back $15,000.\n\nFor the kind, ask whether the amount will ever be deducted. Unpaid warranty claims will be, once paid, so the difference is temporary. The trap is reading \"not deductible this year\" as \"never deductible\"; that is the line between temporary and permanent.",
-      "followups": [
-        "Does the same shortcut work for the bad debt allowance?",
-        "Where would this go on Schedule M-3?",
-        "What makes a difference permanent instead of temporary?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

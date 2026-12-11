@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00117.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the letters left to right: they are the order of the steps.\n\n- **E-T-L:** the T comes before the L, so data is cleaned before it lands. The control sits in the staging area.\n- **E-L-T:** the L comes before the T, so raw data lands first. The control has to sit inside the target: keep raw and validated tables apart, and let reports use only the validated ones.\n\nA short way to hold it: in ELT the mess moves in with you, so you need a wall between the mess and the reports.\n\nThe trap is the pairing. Two choices name ELT, and one of them borrows ETL's staging-area control, which ELT doesn't have.",
-      "followups": [
-        "Why does ELT keep the raw data after transforming it?",
-        "Does a data lake follow ETL or ELT?",
-        "Do record counts still matter in ELT?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

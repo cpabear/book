@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00715.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture §1231 as the barn and toolshed of a business: things the business keeps and uses, held more than a year.\n\n| In the barn and toolshed (§1231) | Not in it |\n|---|---|\n| Equipment, buildings, business land | The shop shelf: inventory for customers |\n| Breeding, dairy, draft, and sporting livestock | The safe: investment stocks and bonds |\n| Timber, coal, iron ore; crops sold with the land | The author's desk: a creator's own copyright |\n\nThe trap in this question is that three choices sound like business property. Lumber sits on the shop shelf, the supplier's stock sits in the safe, and the author's copyright sits at the desk where it was written. Only the cattle live in the barn.",
-      "followups": [
-        "Does a short holding period knock livestock out?",
-        "Is the rancher's grazing land §1231 property too?",
-        "How is a loss on breeding cattle treated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

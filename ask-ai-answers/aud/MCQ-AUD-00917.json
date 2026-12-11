@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00917.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "A hook: **the PCAOB punishes the choice; the AICPA weighs the effects.**\n\n- **Issuer:** the client chose to block the auditor, so when the restriction significantly limits the scope, the auditor generally disclaims, even if the possible effects look contained.\n- **Nonissuer:** the auditor works through the steps, then lets the possible effects decide: qualify if they are material but not pervasive, disclaim or withdraw if pervasive.\n\nThe trap is the stem's numbers. Twelve percent of total assets and a clean audit everywhere else point toward \"material but not pervasive\", which is the nonissuer's road to a qualified opinion. Read the setting first: \"issuer\" and \"PCAOB standards\" switch that analysis off when the client imposed the restriction.",
-      "followups": [
-        "Would a fire destroying records be treated the same way?",
-        "When does a nonissuer auditor ask management to lift restrictions?",
-        "Where does the disclaimer explain the restriction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

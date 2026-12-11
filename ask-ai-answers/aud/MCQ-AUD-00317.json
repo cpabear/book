@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00317.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask how far the weakness can reach, not how bad it sounds.\n\n| The weakness lives in | Level |\n|---|---|\n| One process, account, or location | Assertion level |\n| The people at the top and their attitude toward controls | Financial statement level |\n\nA clerk, a cashier, or a warehouse can only misstate what they touch. Senior management touches everything, so its disregard for controls is pervasive.\n\nThe trap is severity. An unreviewed cash reconciliation can sound more alarming than \"ignores controls when convenient,\" but reach, not alarm, decides the level.",
-      "followups": [
-        "Which overall responses fit a financial statement level risk?",
-        "What makes a weakness pervasive rather than specific?",
-        "How does segregation of duties link to particular assertions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

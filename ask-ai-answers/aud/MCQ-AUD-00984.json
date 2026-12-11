@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00984.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the letters: RSI is **R**equired by a **S**tandard setter, yet **I**sn't part of the statements. For a government, that means MD&A, budgetary comparison schedules, and pension and OPEB schedules.\n\nThe traps sit on either side:\n\n- **Too far in:** the notes and the statement of net position are part of the basic statements, so they are audited.\n- **Too far out:** the schedule of expenditures of federal awards is called for by the single audit, not by the GASB, so it is supplementary information the auditor reports on in relation to the statements.\n\nSince GASB 103, the general fund's budgetary comparison schedule always sits in the RSI layer.",
-      "followups": [
-        "What does the auditor's report say about RSI?",
-        "What if Bear City left out its MD&A?",
-        "Where do combining statements fit in these layers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

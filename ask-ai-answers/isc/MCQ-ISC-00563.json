@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00563.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a notary's stamp. Anyone can write \"this key belongs to Bear\" on a piece of paper. What makes the paper believable is a stamp from someone the reader already trusts. In PKI, that someone is the **certificate authority**, and the stamped paper is the **certificate**.\n\nSo when a question asks what makes a public key trustworthy, look for a trusted third party's signature. Anything Bear supplies about itself, such as a hash on its own home page, is only Bear vouching for Bear.\n\nThe trap is the session key. It is part of TLS, but it comes after the trust decision, not before.",
-      "followups": [
-        "Can a certificate be cancelled before it expires?",
-        "What does a certificate bind together?",
-        "Why must the private key stay on Bear's server?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

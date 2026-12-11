@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00895.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie the two pervasive opinions to a letter, and keep the qualified opinion for anything confined:\n\n- **Adverse:** the **a**ccounting is wrong, and the auditor knows it.\n- **Disclaimer:** the **d**ata, the evidence, is missing, so the auditor cannot tell.\n- **Qualified:** either problem, but confined, so \"except for\" still works.\n\nPolar's auditor has the evidence and knows exactly what is wrong, so the answer cannot be a disclaimer, however serious the problems look.\n\nThe trap is the disclaimer, which can feel like the strongest response to three big misstatements. A disclaimer means the auditor could not find out, and here it did.",
-      "followups": [
-        "Does an adverse opinion include key audit matters?",
-        "What makes an effect pervasive rather than just material?",
-        "Is an adverse opinion handled the same way for issuers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

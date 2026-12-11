@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00231.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of `NOT` as a light switch. It turns on into off and off into on, but a NULL comparison is a missing bulb, and flipping the switch does not make it light up.\n\n| Row | `CreditLimit > 40000` | `NOT (...)` |\n|---|---|---|\n| Panda, Kodiak | False | True: kept |\n| Sun Bear Sporting | Unknown | Unknown: dropped |\n\nThe trap is assuming that a query and its `NOT` split the table between them. With a NULL in the column, there is a third group that neither returns. To catch it, test for it by name with `IS NULL`.",
-      "followups": [
-        "Why does WHERE drop unknown results along with false ones?",
-        "How would I list the customers with no credit limit?",
-        "Does a CASE expression treat unknown the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

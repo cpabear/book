@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00083.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three criteria, three verbs: **size it, save it, prove it.**\n\n- **A1.1, size it:** enough processing capacity for the demand.\n- **A1.2, save it:** backups, environmental protections, and recovery infrastructure.\n- **A1.3, prove it:** test that recovery works and that backups are complete and can be restored.\n\nPanda's control restores backups and checks the totals, so it proves. That is A1.3.\n\nThe trap is A1.2, because the control involves backups, and backups are A1.2's subject. Ask whether the control makes a copy or checks one: making a copy saves it, and checking it proves it.",
-      "followups": [
-        "What would a skipped quarterly test count as?",
-        "Do the common criteria still apply with availability?",
-        "Which criterion covers alternate processing sites?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01093.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An engagement letter for a review promises less, not more. Read each choice and ask whether it describes a limit or a promise:\n\n- Reasonable assurance: a promise only an audit can keep.\n- A qualified opinion: a promise of an opinion a review never gives.\n- Tests of controls: a promise of audit work.\n- Not designed to find significant deficiencies or material weaknesses: a limit.\n\nThe limit is the one that belongs. The trap is that the right answer sounds like the auditor dodging responsibility. It is not: not looking for deficiencies is different from staying silent about ones it happens to see.",
-      "followups": [
-        "Does a review include any work on internal control?",
-        "What does the report say instead of an opinion?",
-        "When does the auditor document the understanding?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

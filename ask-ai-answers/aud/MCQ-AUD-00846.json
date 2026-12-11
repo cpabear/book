@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00846.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Test the assumption, not just the arithmetic.\n\nA forecast is only as good as its biggest guess. Cub's biggest guess is 25% sales growth in an industry that grows about 3%. That is where the auditor looks first.\n\nKeep the evidence in its place:\n\n| Evidence | Role |\n|---|---|\n| Evaluation of significant assumptions | The core of the work |\n| Management's written representations | Required, but they support; they never replace |\n| An opinion on the forecast | Not given in the report on the statements |\n\nThe trap is the representation letter. It is a real, required step, which makes it look like enough. It is not.",
-      "followups": [
-        "Why is 25% growth a red flag here?",
-        "Who prepares the forecast, management or the auditor?",
-        "Does the auditor report on the forecast anywhere?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

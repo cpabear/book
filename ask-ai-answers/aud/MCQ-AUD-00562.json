@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00562.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three ways out of the receivables presumption, and only three. Picture the auditor asking:\n\n- **Too small?** The overall balance is immaterial.\n- **Won't work?** Confirmation would be ineffective, such as customers known not to reply.\n- **Low and covered?** The assessed risk is low, and other substantive procedures address it.\n\nIf the answer to all three is no, the auditor confirms.\n\nThe traps are near misses. A management request sounds like a reason, but it is a refusal to be evaluated, not an exception. \"Moderate\" risk is not \"low.\" And many small, similar balances decide the form of the request (they point toward negative confirmations), not whether to send one.",
-      "followups": [
-        "Can analytical procedures alone ever replace confirming receivables?",
-        "When can negative confirmations be the only procedure?",
-        "Does an issuer audit have the same three exceptions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

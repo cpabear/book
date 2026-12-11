@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00584.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The kiddie tax follows children who still lean on their parents, and its reach shrinks as they age:\n\n- **Under 18:** always in.\n- **18:** in, unless the child pays her own way (earned income more than half of her support).\n- **19 through 23:** in only as a full-time student who does not pay her own way.\n- **24 and up:** out, student or not.\n\nThe trap here is the pair Ben and Cal. Ben has the right age but the wrong course load: part time does not count. Cal has the right course load but the wrong age: the student window closes after 23.",
-      "followups": [
-        "What if Cal were 23 and a full-time student?",
-        "Is a child's earned income ever taxed at the parent's rate?",
-        "What is the kiddie tax base amount for 2027?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

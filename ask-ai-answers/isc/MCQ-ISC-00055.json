@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00055.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of every extra step: \"Who would notice if it stopped?\" If the answer is no one, the step is inefficient.\n\nPolar's printouts go into a cabinet and are never retrieved. The ERP system already holds the approval, the approver's user ID, and the time. Stop printing tomorrow and the control is exactly as strong.\n\nThe trap is out-of-date documentation, because the flowchart really does omit the printing. But stale documentation describes a control that changed form and still works. The printing is not the control in any form; it is a paper echo of it.",
-      "followups": [
-        "Could the printouts ever count as a control?",
-        "What should Polar do about the printing step?",
-        "What makes a walkthrough finding a design gap?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

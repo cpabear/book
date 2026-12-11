@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00732.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the beneficiary's method to its relationship with the recipient:\n\n| Relationship to recipient | Beneficiary reports |\n|---|---|\n| Financially interrelated | Change in its interest in the recipient's net assets |\n| Not interrelated, no variance power | Receivable and contribution revenue |\n| Not interrelated, recipient has variance power | Nothing yet |\n\nMemory aid: \"Family tracks the net assets; strangers get a receivable.\" An interrelated foundation is family, so the university tracks its share of the foundation's net assets. An unrelated recipient holding a gift for the university owes it, so the university records a receivable.\n\nThe trap is the receivable choice, which is right only for unrelated entities. Board appointment plus an ongoing economic interest makes these two interrelated.",
-      "followups": [
-        "What two tests make entities financially interrelated?",
-        "What if Kodiak had kept the right to redirect the gift?",
-        "Does a university's interest in its foundation ever decrease?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00681.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Carve-out is like a recipe that says \"use store-bought pastry.\" The recipe names the pastry and what it must do, but does not explain how the bakery makes it.\n\n| Carve-out description says | It does not say |\n|---|---|\n| Who Kingfisher is and what it provides | How Kingfisher's controls work in detail |\n| Which criteria Kingfisher's controls must meet | Kingfisher's portions of the system |\n| The CSOCs Bear Co. assumes, and Bear Co.'s monitoring | Kingfisher management's assertion |\n\nThe trap is reading \"carved out\" as \"left out.\" The vendor's controls are excluded from testing, not from the description. Users still need to know the vendor exists and what Bear Co. counts on it to do.",
-      "followups": [
-        "What does CSOC stand for, exactly?",
-        "Does the service auditor test the CSOCs?",
-        "What monitoring would count for Kingfisher?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

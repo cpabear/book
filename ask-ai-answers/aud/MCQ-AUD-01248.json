@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01248.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An AU-C 806 report is **honest about being a by-product**. Each required statement says, in effect, \"we were not looking for this on purpose\":\n\n- **\"Not directed primarily toward compliance\":** the audit's aim was the financial statements.\n- **\"Nothing came to our attention\":** negative assurance, not an opinion.\n- **Restricted use:** meant for the parties to the agreement, not the public.\n\nThe wrong choices each claim more than a by-product can: an opinion, procedures aimed at each covenant, or general use. If a statement sounds as if the CPA set out to test compliance, it belongs to an AT-C 315 examination, not here.",
-      "followups": [
-        "Who may use an AU-C 806 report?",
-        "What does the report say about noncompliance it found?",
-        "When is AU-C 806 negative assurance unavailable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00417.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Take and hide: never give one person both. Theft takes two moves, taking the check (custody) and hiding the hole (recordkeeping). The dangerous pair is the one that hands over both moves.\n\n| Duties | Take? | Hide? |\n|---|---|---|\n| Deposit and prepare the deposit slip | Yes | No |\n| Open mail, list, and endorse | Yes, but the list is the alarm | No |\n| Deposit and post to customer accounts | Yes | Yes |\n| Follow up on past-due accounts | No | No |\n\nThe mail opener looks risky, since she touches every check first. But her list is what later exposes a missing check, and she cannot reach the records to cover one.",
-      "followups": [
-        "What is the third function in segregation of duties?",
-        "How does listing checks on arrival deter theft?",
-        "Why must the cashier not post receivables?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

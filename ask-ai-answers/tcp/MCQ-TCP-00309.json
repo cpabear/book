@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00309.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the deferred gain as a ticket that is only good inside the group. If the seller or the buyer walks out before the property does, the ticket is cashed at the door.\n\n| Event | What happens to S's deferred gain |\n|---|---|\n| B sells the property to an outsider | Matching rule: taken in that year |\n| S or B leaves the group first | Acceleration rule: taken in immediately before it leaves, on the group's return |\n\nThe trap here is assuming acceleration applies only when the buyer leaves. The question has the seller leave while the buyer keeps the land, which tempts you to keep waiting for the land sale. Leaving cannot erase the gain, and it cannot push the gain onto the departing member's later separate return.",
-      "followups": [
-        "Who reports the accelerated gain, Kodiak Realty or Bear Co.?",
-        "What happens to Bear Co.'s basis in the land?",
-        "What if Bear Co. sold only 15% of the stock?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

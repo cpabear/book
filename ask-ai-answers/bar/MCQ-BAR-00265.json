@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00265.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Read the intercept as the answer to a question nobody asked: what would a territory with zero dealers and zero advertising sell? Moon Bear has no such territory, so 150 is where the line starts, not a fact about the business.\n\nA quick key to the four numbers in a regression exhibit:\n\n- **Intercept:** the prediction with every driver at zero\n- **Coefficient:** the change in the prediction per unit of a driver\n- **R Square:** the share of the variation the model explains\n- **Standard error of the estimate:** how far actual results typically miss\n\nThe trap is the word \"base.\" Calling 150 a base level that every territory earns treats a point outside the data as real. Before reading meaning into an intercept, ask whether zero falls inside the range of the data.",
-      "followups": [
-        "Why is a model unreliable outside the range of its data?",
-        "What does 1 - R Square tell me?",
-        "How do I use the standard error to build a range?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

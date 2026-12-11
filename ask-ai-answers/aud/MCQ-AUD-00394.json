@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00394.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "From the book to the floor for existence; from the floor to the book for completeness.\n\nPicture someone holding the register and walking the plant. Every line with no machine behind it is an existence problem. Reverse the walk: every tagged machine missing from the register is a completeness problem.\n\nThe reconciliation is the bait. \"Reconcile\" sounds like the strongest check, but the register and the ledger make the same mistake together: the scrapped machine is in both. Two records that share an error always agree.",
-      "followups": [
-        "Which direction finds assets that were expensed?",
-        "Why does a scrapped asset keep being depreciated?",
-        "What disposal controls should Sloth Security have?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

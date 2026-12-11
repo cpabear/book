@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00747.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A test of one is a photo; the general IT controls are the security camera.** The photo shows the setting is right today. The camera, effective change and access controls, shows nobody touched it the rest of the year. Photo plus camera covers the period.\n\nHere the camera was off: changes went in without approval. So the photo alone covers one day, and the service auditor has to find another way to see the rest of the year, such as the platform's change log.\n\nThe trap is \"report three deviations in the password control.\" The unapproved changes are a change management problem. They become a password control problem only if the evidence shows the password setting was one of the things changed.",
-      "followups": [
-        "Is an automated control ever sampled like a manual one?",
-        "What makes a password rule a design deficiency?",
-        "Do weak access controls also undermine a test of one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

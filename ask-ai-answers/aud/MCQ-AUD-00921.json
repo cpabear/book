@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00921.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Sort each item by asking one question: **does it claim evidence or describe work done?**\n\n- **Yes, so it goes:** \"sufficient and appropriate\" evidence, reasonable assurance, the bulleted procedures, key audit matters.\n- **No, so it stays:** management's responsibilities and the auditor's independence.\n\nIndependence is a fact about the auditor, not about the audit's results, so it survives every opinion type. In a disclaimer it just changes seats, moving into the auditor's responsibilities section because the GAAS paragraph that usually holds it is gone.\n\nThe trap is the description of the audit procedures. It lives in the auditor's responsibilities section, which survives, so it is easy to assume it survives too. It does not.",
-      "followups": [
-        "What two paragraphs remain in the auditor's responsibilities section?",
-        "Where do the reasons for the disclaimer appear?",
-        "Does a disclaimer still state the audit followed GAAS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

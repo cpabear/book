@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00719.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A disposal nobody recorded leaves no trace in PP&E, so follow its footprints outside the account: the scrap money in miscellaneous income, the plant staff who hauled the machine away, the new machine standing where the old one was.\n\nThen pick the direction that starts with the books:\n\n- **Register to floor** (existence): a listed machine that cannot be found is caught.\n- **Floor to register** (completeness): a machine that is gone is never selected.\n\nThe trap is the floor-to-register trace. It sounds like a physical check of the equipment, but it starts on the floor, where a scrapped machine no longer is.",
-      "followups": [
-        "Which direction would catch unrecorded equipment purchases?",
-        "How do inquiries of plant staff help here?",
-        "What does a scrapped machine left on the books misstate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

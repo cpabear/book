@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00080.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the grant to the rulebook: when a grant requires a Government Auditing Standards audit, the GAO's rules come along, stacked on top of the SASs.\n\nTwo contrasts keep the other choices straight:\n\n- **Public bonds are not public company status.** PCAOB standards follow SEC issuer status, and a government is a nonissuer however widely its bonds are held.\n- **Nonissuer does not mean SSARSs.** The SSARSs stop at review; an audit of a nonissuer is a GAAS audit, with GAGAS added when required.\n\nThe trap is the bonds. \"Held by the public\" sounds like \"public company,\" but the test is whether the entity is an issuer, and Bear City is not.",
-      "followups": [
-        "What are the three kinds of GAGAS engagements?",
-        "Who issues the SSAEs?",
-        "Does GAGAS replace GAAS or add to it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

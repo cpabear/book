@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00354.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the event does to the transactions:\n\n| What happened | Assertion at risk |\n|---|---|\n| Real sales may **drop out** before they are recorded | Completeness |\n| **Fake** sales may be recorded | Occurrence |\n| Real sales may land in the **wrong year** | Cutoff |\n\nA ransomware outage that forces staff onto paper is a drop-out risk: paper forms are where real sales go missing. Think \"lost paper, lost revenue.\"\n\nThe trap is cutoff. \"Entered once the system is restored\" sounds like a timing problem, but the restoration came well before year-end, so every sale still lands in the right year. Check the dates before picking cutoff.",
-      "followups": [
-        "How could a breach create contingent liabilities?",
-        "Could data restored after an attack be incomplete too?",
-        "How does a cyber incident change the planned procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00121.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Acceptance on send; everything else on land.\"\n\nPut each communication on the calendar where it takes effect, not where it was mailed:\n\n| Communication | Mailed | Takes effect |\n|---|---|---|\n| Revocation | June 5 | June 7, when received |\n| Acceptance | June 6 | June 6, when sent |\n\nJune 6 comes first, so the contract was formed then.\n\nThe trap is comparing arrival dates, which puts the revocation first. Only the acceptance runs on its sending date; the revocation, like an offer, a rejection, or a counteroffer, runs on its arrival date.",
-      "followups": [
-        "Is a rejection effective when sent or when received?",
-        "What if Kodiak had mailed a counteroffer instead?",
-        "What ends an offer besides a revocation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

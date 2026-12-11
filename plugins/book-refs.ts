@@ -27,6 +27,7 @@ import type {
   AskAiQuestion,
   AskAiSection,
 } from "../src/components/AskAI/protocol";
+import { isQuestionSetTitle } from "../src/components/AskAI/reading";
 
 // Stable references for the test bank.
 //
@@ -63,6 +64,18 @@ import type {
 // for IDs MCQ-REG-00000 to 00999, written here) and moves on to the
 // question's page and anchor. There are too many questions for one static
 // redirect each.
+//
+// The practice sets (practice/, served at /practice/...) are checked and
+// listed the same way, kept apart from the book: each is a page with its own
+// uid and a `chapter` in its front matter, the uid of the chapter it
+// practices. Its questions sit under `##` headings that repeat the
+// chapter's own headings, IDs and all, so each question names the section
+// of the book it tests. refs.json lists a set like a chapter, with its
+// `chapter`, and each of its questions with `tests`, the chapter section it
+// tests (`far-inventory#lower-of-cost-and-net-realizable-value`). Ask AI
+// reads that chapter section with a question from a set, and the set's URL
+// leads to its chapter in paths.json, so the panel works on the set's page
+// as on the chapter's.
 //
 // Retired IDs (a page or section that was removed, merged, or split) map to
 // their replacement in `retired-refs.json` at the repository root.
@@ -106,6 +119,8 @@ export type PageRef = {
   updated: string | null;
   hash: string;
   sections: Record<string, SectionRef>;
+  /** For a practice set, the uid of the chapter it practices. */
+  chapter?: string;
 };
 
 export type QuestionRef = {
@@ -113,6 +128,9 @@ export type QuestionRef = {
   page: string;
   section: string | null;
   hash: string;
+  /** For a question in a practice set, the chapter section it tests, such
+   *  as far-inventory#lower-of-cost-and-net-realizable-value. */
+  tests?: string;
 };
 
 export type Refs = {
@@ -243,7 +261,11 @@ function readRetired(siteDir: string, errors: string[]): Record<string, string> 
   }
 }
 
-export function collectRefs(context: LoadContext, content: DocsContent) {
+export function collectRefs(
+  context: LoadContext,
+  content: DocsContent,
+  practice?: DocsContent,
+) {
   const { siteDir, siteConfig } = context;
   const errors: string[] = [];
   const pages: Record<string, PageRef> = {};
@@ -256,6 +278,7 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
     version: siteConfig.customFields?.bookVersion ?? null,
     pages: [],
     questions: {},
+    aliases: {},
   };
 
   for (const doc of version.docs) {
@@ -397,6 +420,126 @@ export function collectRefs(context: LoadContext, content: DocsContent) {
     });
   }
 
+  // The practice sets, after the book, whose chapters and sections they
+  // name.
+  const practiceVersion = practice?.loadedVersions[0];
+  const practiceParts = practiceVersion ? partsByDoc(practiceVersion.sidebars) : new Map();
+  for (const doc of practiceVersion?.docs ?? []) {
+    const file = path.join(siteDir, doc.source.replace(/^@site\//, ""));
+    const relative = path.relative(siteDir, file);
+    const uid = doc.frontMatter.uid;
+    const chapter = doc.frontMatter.chapter;
+    if (typeof uid !== "string" || !UID_PATTERN.test(uid)) {
+      errors.push(
+        `${relative}: add a "uid" to the front matter: the chapter's uid and "-practice", such as far-inventory-practice.`,
+      );
+      continue;
+    }
+    if (uidFiles.has(uid)) {
+      errors.push(`${relative}: uid "${uid}" is already used by ${uidFiles.get(uid)}.`);
+      continue;
+    }
+    uidFiles.set(uid, relative);
+    const home = typeof chapter === "string" ? pages[chapter] : undefined;
+    if (typeof chapter !== "string" || !home || home.chapter) {
+      errors.push(
+        `${relative}: add a "chapter" to the front matter, the uid of the chapter the set practices, such as far-inventory.`,
+      );
+      continue;
+    }
+
+    const lines = bodyLines(readFileSync(file, "utf8"));
+    const headings = parseHeadings(lines).filter((h) => h.level > 1);
+    const sections: Record<string, SectionRef> = {};
+    headings.forEach((heading, index) => {
+      const where = `${relative}:${heading.line + 1}`;
+      if (heading.id === null) {
+        errors.push(
+          `${where}: heading "${heading.title}" has no ID. Give it the ID of the chapter heading it repeats.`,
+        );
+        return;
+      }
+      if (sections[heading.id]) {
+        errors.push(`${where}: heading ID "${heading.id}" is used twice.`);
+        return;
+      }
+      if (heading.level !== 2) {
+        errors.push(`${where}: a practice set's headings are all ## headings, one for each chapter section it tests.`);
+        return;
+      }
+      if (!home.sections[heading.id] || isQuestionSetTitle(home.sections[heading.id].title)) {
+        errors.push(
+          `${where}: "${heading.id}" is not a section of ${chapter} that teaches a topic. A practice set groups its questions under the chapter's own headings, with their IDs.`,
+        );
+        return;
+      }
+      const next = headings[index + 1];
+      sections[heading.id] = {
+        title: heading.title,
+        level: heading.level,
+        parent: null,
+        hash: hash(lines.slice(heading.line, next ? next.line : lines.length).join("\n")),
+      };
+    });
+
+    for (const question of findQuestions(lines)) {
+      const where = `${relative}:${question.line + 1}`;
+      if (question.kind !== "multiple-choice") {
+        errors.push(`${where}: a practice set holds only multiple-choice questions.`);
+        continue;
+      }
+      if (question.id === null) {
+        errors.push(`${where}: this question has no ID. Run npm run write-question-ids.`);
+        continue;
+      }
+      if (!QUESTION_ID.test(question.id)) {
+        errors.push(`${where}: "${question.id}" is not a question ID (such as MCQ-REG-00425).`);
+        continue;
+      }
+      if (questionPlaces.has(question.id)) {
+        errors.push(
+          `${where}: question ID "${question.id}" is already used at ${questionPlaces.get(question.id)}.`,
+        );
+        continue;
+      }
+      questionPlaces.set(question.id, where);
+      const heading = [...headings].reverse().find((h) => h.line <= question.line);
+      if (!heading?.id || !sections[heading.id]) {
+        errors.push(`${where}: put each question under one of the chapter's headings.`);
+        continue;
+      }
+      const own = hash(lines.slice(question.line, question.end).join("\n"));
+      questions[question.id] = {
+        kind: question.kind,
+        page: uid,
+        section: heading.id,
+        hash: own,
+        tests: `${chapter}#${heading.id}`,
+      };
+      // Ask AI reads the question with the chapter section it tests.
+      askAi.questions[question.id] = {
+        page: chapter,
+        section: heading.id,
+        hash: own,
+        ...questionText(question, lines, new Map(), new Map()),
+      } as AskAiQuestion;
+    }
+
+    pages[uid] = {
+      exam: examOf(doc),
+      part: practiceParts.get(doc.id) ?? null,
+      title: doc.title,
+      url: doc.permalink,
+      updated: doc.lastUpdatedAt
+        ? new Date(doc.lastUpdatedAt).toISOString().slice(0, 10)
+        : null,
+      hash: hash(lines.join("\n")),
+      sections,
+      chapter,
+    };
+    askAi.aliases[doc.permalink] = chapter;
+  }
+
   const retired = readRetired(siteDir, errors);
   const isLive = (ref: string) => {
     if (isQuestionRef(ref)) return Boolean(questions[ref]);
@@ -524,11 +667,14 @@ export default function bookRefs(context: LoadContext): Plugin {
     name: "book-refs",
 
     allContentLoaded({ allContent }) {
-      const content = allContent["docusaurus-plugin-content-docs"]?.default as
-        | DocsContent
-        | undefined;
+      const docs = allContent["docusaurus-plugin-content-docs"];
+      const content = docs?.default as DocsContent | undefined;
       if (!content) return;
-      const result = collectRefs(context, content);
+      const result = collectRefs(
+        context,
+        content,
+        docs?.practice as DocsContent | undefined,
+      );
       refs = result.refs;
       askAi = result.askAi;
       if (result.errors.length === 0) return;

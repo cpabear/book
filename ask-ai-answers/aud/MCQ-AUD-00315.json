@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00315.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Segregation of duties is a lock that needs two keys held by two people. Collusion is the two key-holders agreeing to open it together.\n\nSort the limitations by who beat the control, and how:\n\n- **Human error:** no one meant it.\n- **Collusion:** peers, by agreement, with every control still running.\n- **Management override:** a manager, by going around the control.\n- **Cost versus benefit:** no control to beat, because the entity chose not to adopt one.\n\nA quick test: if every control \"operates exactly as designed\" and the fraud still works, look for two people in separate roles who cooperated.\n\nThe trap is management override, which also defeats working controls. But it needs a manager, and here the culprits are a purchasing agent and a receiving clerk.",
-      "followups": [
-        "Can any control fully prevent collusion?",
-        "What compensates when a small company cannot separate duties?",
-        "Is faulty judgment the same as human error?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

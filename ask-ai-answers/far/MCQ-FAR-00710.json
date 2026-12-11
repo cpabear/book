@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00710.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run two filters, in order:\n\n1. **Is it ASC 820 fair value?** Share-based payments (ASC 718), lease fair values (ASC 842), and inventory net realizable value are not. Drop them.\n2. **Does it happen every period?** If not, it is nonrecurring, and the entity discloses why it was made.\n\nMemory hook: **impairment is an event, not a routine.** A building is written down to fair value only when it is impaired, so the measurement is nonrecurring.\n\nThe trap is the words \"fair value\" in the lease choice. A measurement another standard calls fair value is not necessarily an ASC 820 measurement.",
-      "followups": [
-        "What else falls outside ASC 820's scope?",
-        "Do nonrecurring measurements need a level disclosure?",
-        "Why is an impairment write-down measured under ASC 820?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01021.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the title literally. \"Definition and Limitations\" holds exactly two things:\n\n- **Definition:** what ICFR is.\n- **Limitations:** why it can still fail. Today, because of inherent limitations, it may not prevent or detect misstatements. Tomorrow, because conditions change, controls may become inadequate.\n\nThe trap is \"limited assurance.\" It sounds like it belongs in a section called Limitations, but the limitations are ICFR's, not the auditor's. An audit of ICFR gives reasonable assurance.",
-      "followups": [
-        "What is the difference between reasonable and limited assurance?",
-        "Does the opinion section mention the COSO framework?",
-        "Where does the report describe the audit procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

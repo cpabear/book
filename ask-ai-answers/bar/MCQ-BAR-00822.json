@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00822.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A formula means a promise, and a promise means more to report.\n\n| The stem says | Kind of plan | Statements |\n|---|---|---|\n| \"X% of final average salary for each year of service\" | Defined benefit | Net asset statements plus accumulated plan benefit information |\n| \"X% of salary into each employee's account\" | Defined contribution | Net asset statements only |\n\nSpot the formula first. Once a plan promises a result, it owes something that has to be measured and reported. A plan that promises only a deposit owes nothing beyond its accounts.\n\nThe trap here is the sponsor's funded status and pension cost: real defined benefit numbers, but they belong in Panda's own statements, not the plan's. The statement of cash flows is the other trap, since neither kind of plan is required to present one.",
-      "followups": [
-        "Which plans are examples of defined contribution plans?",
-        "Can the benefit information be shown in the notes?",
-        "When should a plan add a statement of cash flows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

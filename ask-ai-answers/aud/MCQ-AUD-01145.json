@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01145.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each term to its verb:\n\n- **Participating** practitioners **participate**: they join the engagement team and work under the engagement partner's direction and supervision.\n- **Referred-to** practitioners are **referred to**: they stay outside the team, report on their own part, and the main report may point to that report.\n\nA quick test for any helper firm: does it issue its own report that will be referred to? If not, and it works under the engagement partner, it participates.\n\nThe trap is the reversed pair, which swaps the labels. Thicket & Den lends staff and issues nothing, so it participates.",
-      "followups": [
-        "Is lent staff from another firm part of the engagement team?",
-        "Can Honeycomb & Hollow's report refer to Birch & Burrow's work?",
-        "Why did SSAE 23 drop the term \"other practitioner\"?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

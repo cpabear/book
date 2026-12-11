@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00166.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A disagreement freezes the date. Until the firm's policies resolve it, the report cannot be dated.\n\n| Problem on the engagement | What it holds up |\n|---|---|\n| Unresolved difference of opinion (AU-C 220) | Dating the report |\n| Engagement quality review not complete (SQMS 2, AU-C 220) | Releasing the report |\n\nThe trap is the partner's authority. The engagement partner has overall responsibility, so \"the partner's view prevails\" feels like the chain of command at work. But overall responsibility means resolving the difference under the firm's policies, not ending it by rank.",
-      "followups": [
-        "Is a dispute with the reviewer handled the same way?",
-        "How does consultation tie into differences of opinion?",
-        "Can a partner withdraw over an unresolved difference?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00543.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Don't hand the same person the safe and its combination. Apart, each is harmless; together, they open everything.\n\n| Practice in the stem | Verdict |\n|---|---|\n| Keys stored apart from the database | Sound |\n| Keys rotated every year | Sound |\n| Keys backed up at a recovery site | Sound |\n| Dana runs the database and alone runs the key system | Weakness |\n\nThe trap is \"only once a year.\" The word \"only\" makes a sound schedule sound lax. Scheduled rotation is good practice; the one thing in the stem that breaks a rule is a single person holding both halves.",
-      "followups": [
-        "What does dual control add to separation of duties?",
-        "Would rotating keys monthly fix the problem with Dana?",
-        "What should happen to the keys if Dana leaves?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

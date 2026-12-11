@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00712.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two words, two questions:\n\n| Classification | Asks | Examples |\n|---|---|---|\n| Function | Why was it spent? | Program services, management and general, fundraising |\n| Nature | What was bought? | Salaries, rent, depreciation |\n\nMemory aid: \"Every NFP, both ways, one place, its choice of place.\" Bruin keeps its functional classes and adds a grid that crosses function with nature, on the face of the statement of activities, in a separate statement, or in the notes.\n\nThe trap here is the old rule. Before the FASB's change, only voluntary health and welfare entities had to present a statement of functional expenses, so \"not a voluntary health and welfare entity\" tempts you to answer \"nothing.\" Today the type of NFP does not matter, and a separate statement is only one of three places the grid may go.",
-      "followups": [
-        "How is rent split among program and supporting services?",
-        "Where do most NFPs put the analysis?",
-        "What are the three functional classes of expense?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

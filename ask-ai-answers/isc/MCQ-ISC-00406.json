@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00406.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each management domain to one plain verb:\n\n| Verb | Domain |\n|---|---|\n| Plan | APO (Align, Plan and Organize) |\n| **Build** | **BAI (Build, Acquire and Implement)** |\n| Run | DSS (Deliver, Service and Support) |\n| Monitor | MEA (Monitor, Evaluate and Assess) |\n\nThe board sits above all four in EDM. \"Buy\" belongs with \"build\": whether a solution is built in-house or acquired from a vendor, getting it in place is BAI.\n\nThe trap is that the stem gives you the whole life of the system: the board's decision (EDM) before and the service desk (DSS) after. Find the actor the question names, the IT team, and its verb.",
-      "followups": [
-        "Is change control part of BAI or DSS?",
-        "What does APO include besides planning?",
-        "Which domain holds the board's objectives?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00187.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the two pairs, and notice that the PCAOB is stricter in both directions:\n\n- **AICPA (nonissuer): 60 and 5.** Assemble within 60 days, keep at least 5 years.\n- **PCAOB (issuer): 14 and 7.** Assemble within 14 days, keep 7 years.\n\nThe issuer auditor works faster and keeps the file longer.\n\nThe traps here are a wrong regulator, a wrong starting date, and a wrong clock. March 29 uses the PCAOB's 14 days, April 30 counts from the report date instead of the release date, and March 15, Year 7, answers how long to keep the file rather than when to finish it. Check all three before computing.",
-      "followups": [
-        "Does retention also run from the report release date?",
-        "Why might older study materials show 45 days?",
-        "What must documentation show about who did the work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

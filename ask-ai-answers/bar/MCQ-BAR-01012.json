@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01012.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"No trust, no netting.\" Assets reduce an OPEB liability only when they sit in a qualifying trust: irrevocable, dedicated to benefits, and safe from creditors.\n\n| Plan | Liability | Contribution schedule |\n|---|---|---|\n| Trust | Net | Yes, if a required contribution exists |\n| No trust (pay-as-you-go) | Total | None |\n\nThe trap in this question is the $2,000,000 \"reserve.\" It looks like money for retiree health, but the board can spend it on anything, so it is not plan assets and nothing is netted. A second trap is the sensitivity schedule: it is real information about OPEB, but it is a note disclosure, not RSI.",
-      "followups": [
-        "Which three features make a trust qualify?",
-        "What would Grizzly report with a qualifying trust?",
-        "Where does the discount rate sensitivity go?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

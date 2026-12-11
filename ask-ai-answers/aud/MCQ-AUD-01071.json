@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01071.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Preferable means a better way to report, not a better result to report.\n\nKodiak's reasons, higher income and an easier covenant, describe a better result for Kodiak. They say nothing about FIFO being a better method, so the voluntary change is unjustified.\n\nThen pick the opinion with the usual two questions: is the problem a misstatement-type departure or missing evidence, and is it pervasive? Here it is a departure with a material, confined effect: qualified.\n\nThe disclaimer choice dresses a departure up as a scope problem. The auditor is not missing evidence; it has management's reasons and finds them wanting.",
-      "followups": [
-        "What are the other ways a change can go wrong?",
-        "Would a pervasive effect make this adverse?",
-        "Does the auditor still describe the change in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00433.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tested evidence ages. A Type 2 report shows the controls worked during its period, and every month past that period weakens what it says about the rest of the year.\n\nSo sort the facts into two piles:\n\n- **Adds to the work:** a longer gap, more significant risks, heavier planned reliance.\n- **Reduces the work:** a bridge letter reporting no changes, effective controls at the user entity, clean test results.\n\nThe trap is that every wrong choice sounds like something an auditor would care about. But they are all good news, and good news never increases the evidence needed. Only stretching the gap from one month to six makes the old tests say less.",
-      "followups": [
-        "When is a bridge letter alone enough for the gap?",
-        "How does planned reliance change the evidence needed?",
-        "Which user entity controls help cover a gap?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

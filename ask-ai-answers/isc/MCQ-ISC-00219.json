@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00219.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Normalize the cargo, keep the bridge.\n\n- **Cargo:** the fields that describe the customer, CustomerName and CreditLimit. They move to Customers.\n- **Bridge:** CustomerID, the foreign key. It stays in Invoices, because which customer an invoice is for is a fact about the invoice.\n\nTake the bridge down and both banks still stand, invoices on one and customers on the other, with no way across.\n\nThe trap is the slogan \"store each fact once.\" A foreign key repeating down the Invoices table looks like the redundancy normalization removes. It is not; it is the only way to connect the tables.",
-      "followups": [
-        "Do other foreign keys in Bear's database repeat too?",
-        "Is entity integrity affected by removing CustomerID?",
-        "How do joins use the foreign key to rebuild rows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

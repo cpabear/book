@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00012.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Two providers, two of everything.**\n\n| Oversight item | One provider | Two providers |\n|---|---|---|\n| Shared responsibility splits | 1 | 2 |\n| Settings and identity systems | 1 | 2 |\n| Contracts and service level agreements | 1 | 2 |\n| SOC reports to review | 1 | 2 |\n| Polar's own duties for data and access | Polar's | Still Polar's |\n\nThe trap is the hope that one SOC report can stand in for both providers. A SOC report covers only the provider whose system it describes, so a second provider always means a second report to obtain and review.",
-      "followups": [
-        "Why do companies go multi-cloud despite the extra work?",
-        "Does multi-cloud always prevent vendor lock-in?",
-        "Does each provider's SOC report list its own CUECs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

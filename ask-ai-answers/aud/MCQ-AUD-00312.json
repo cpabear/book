@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00312.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ten, eleven, twelve: the doing principles.\n\n- **Principle 10:** control activities in general\n- **Principle 11:** general controls over technology\n- **Principle 12:** policies and procedures that deploy them\n\nIf an activity is a control that stops or catches a problem, it is a control activity, even when the thing it protects is a computer system.\n\nThe trap is information and communication. Program change controls protect the accounting system, and the system produces information, so it is tempting to file them there. COSO files them by what they do, not by what they protect.",
-      "followups": [
-        "Which principles belong to information and communication?",
-        "Is a locked server room a control activity too?",
-        "Do general IT controls matter to the financial statement auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

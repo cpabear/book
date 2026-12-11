@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00142.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**When the errors keep a schedule, suspect the clock.**\n\nA problem that shows up only between 6 p.m. and midnight is tied to time, not to how data is stored or defined. Format and meaning problems hit every row; duplicates hit particular customers. Only timing hits a particular window, and the window here is the six hours between the two extracts.\n\nThe fix matches the cause: give both extracts the same cutoff.\n\nThe trap is the format choice. Dates sound like a timing issue, but a date format problem would affect every order, not just the evening ones.",
-      "followups": [
-        "Would the gap disappear if both extracts ran at 6 p.m.?",
-        "What would duplicate records look like in this report?",
-        "How should Grizzly confirm each extract's parameters?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

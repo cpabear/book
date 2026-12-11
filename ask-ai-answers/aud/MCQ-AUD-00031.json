@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00031.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The framework has an imaginary judge: **a reasonable and informed outsider** who knows all the facts. Not the partner, and not the client.\n\n| Who might judge? | Sets the test? |\n|---|---|\n| The partner herself | No: she cannot judge how she looks to others |\n| Bear's audit committee | No: client approval does not decide independence |\n| A reasonable and informed third party | Yes |\n\nThe trap is the partner's own assessment. Independence of mind matters, but the framework also protects independence in appearance, and appearance is judged from the outside.",
-      "followups": [
-        "What does the firm do if the threat is significant?",
-        "When does a specific rule replace this test?",
-        "Is a 20-year friendship automatically too close?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

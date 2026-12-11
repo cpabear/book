@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00988.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two tracks, and neither runs through the opinion:\n\n- **Tell the board:** a significant difficulty in dealing with management goes to those charged with governance.\n- **Tell the reader:** the RSI paragraph says the auditor could not apply certain limited procedures, and why.\n\nThe trap is the phrase \"scope limitation.\" It tempts a qualification or a disclaimer, but the work that was limited was the work on the RSI, not the audit of the statements. RSI is outside the opinion, so a gap in the RSI work cannot reach it.",
-      "followups": [
-        "What other RSI exceptions expand the paragraph?",
-        "Must governance hear about every blocked RSI procedure?",
-        "Could an RSI problem ever change the opinion on the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

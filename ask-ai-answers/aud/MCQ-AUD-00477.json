@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00477.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Good data in, black box, unknown out.\"\n\nThe old saying is \"garbage in, garbage out,\" and it tempts people to think the reverse holds: good data in, good answer out. It does not, because the middle step matters too. If no one can see or test what the box does, the answer could be anything.\n\nSo when the logic is hidden, check the answer from the outside: build an independent expectation and compare.\n\nThe trap is the first choice. Tested inputs are real progress, which is why they feel like enough. They clear one of the three links, not all of them.",
-      "followups": [
-        "Does an outside vendor make the tool more reliable?",
-        "Why isn't this a reason to disclaim an opinion?",
-        "How does opacity affect the auditor's own AI tools?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00050.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Availability bias is \"headline risk\": the risk in the news gets the hours, whatever the client's own facts say.\n\nA quick check for any bias question: ask where the auditor's belief came from.\n\n- From a news story or a memorable event: availability.\n- From a starting number: anchoring.\n- From a belief formed earlier, now shaping how evidence is weighed: confirmation.\n\nThe trap here is automation bias, because the plan is about IT. But automation bias is trusting a system's output, and the senior is not relying on any output. The topic of the risk is a red herring; the source of the belief decides.",
-      "followups": [
-        "How does overconfidence differ from availability bias?",
-        "Which bias involves trusting AI-generated output?",
-        "Does brainstorming help counter availability bias?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

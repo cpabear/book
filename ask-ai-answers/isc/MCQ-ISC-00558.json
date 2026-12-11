@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00558.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Number them by the order of a file's life: **C1.1 keeps it, C1.2 clears it out.** C1.1 sets how long confidential data stays and protects it until then; C1.2 disposes of it when the time is up.\n\nThen classify with one question: does a control exist?\n\n- No control at all: design deficiency.\n- A control that exists but was skipped or late: operating deviation.\n\nYou cannot deviate from a procedure you never had.\n\nThe trap is the word \"retention.\" Retention periods are set under C1.1, and the stem talks about them, which pulls toward C1.1. But Bear's periods and protection work. What is missing is the step after the period ends.",
-      "followups": [
-        "What evidence would show a disposal control operated?",
-        "Is crypto-shredding an acceptable way to dispose of client files?",
-        "What do the eight privacy criteria cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

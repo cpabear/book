@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00195.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Retire, don't erase: an account with history is switched off, never deleted.\n\nThen remember what the foreign key can and cannot see:\n\n- It sees **existence**: is account 6150 in ChartOfAccounts? That is why `RESTRICT` refuses the delete.\n- It does not see **status**: is 6150 still active? That takes the application or a trigger.\n\nThe trap is the last choice, which gets the refusal right and then fixes it the wrong way. Deleting the 40 posted lines to make the delete work destroys exactly the history `RESTRICT` was protecting.",
-      "followups": [
-        "What field usually marks a record inactive?",
-        "Where should the check for inactive accounts live?",
-        "Does the same rule apply to vendors and customers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00700.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One run shows the road exists, not that every car drove it.** A walkthrough answers \"Is it there?\" and never \"Did it work all year?\"\n\n| Question | What answers it |\n|---|---|\n| Were the stated controls implemented? | A walkthrough |\n| Did they operate effectively throughout the period? | Tests of operating effectiveness across the period |\n\nThe trap is the word \"observes.\" Watching each control work during the walkthrough can feel like proof that it works. But one observation on one run is a snapshot. Bear Co. processed 15,000 runs, and the walkthrough saw only one of them.",
-      "followups": [
-        "Is a walkthrough enough for a Type 1 examination?",
-        "Does observation alone show a control was implemented?",
-        "What does inquiry add to a walkthrough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

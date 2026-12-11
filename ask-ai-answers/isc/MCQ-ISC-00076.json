@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00076.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every finding: **\"If it ran perfectly, would it work?\"**\n\n| Answer | Finding |\n|---|---|\n| No, or there is no control at all | Design deficiency |\n| Yes, but it did not run as designed | Operating deviation |\n\nWeekly backups, run perfectly, still lose a week. Same-building backups, run perfectly, still burn with the building. Capacity monitoring that does not exist cannot run at all. Nightly backups, run perfectly, would meet 24 hours; they just failed on 3 days.\n\nThe trap is that failed backups sound like the most serious finding, while a schedule sounds like paperwork. But a bad schedule is a design problem, and a good schedule that was missed is an operating one.",
-      "followups": [
-        "What would a skipped quarterly restore test be?",
-        "Do the common criteria also apply here?",
-        "How should Kodiak fix the same-building backups?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

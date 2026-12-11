@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00256.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two people carrying a sofa. You can see the sofa move, but not how much of the lifting each person did. Two drivers that move in lockstep work the same way: the model sees their combined effect, not each one's share.\n\nThe giveaway is a mismatch between the whole and the parts. Contrast it with overfitting, the other common regression problem:\n\n| Pattern | Likely problem |\n|---|---|\n| High R Square, low t statistics, odd signs, drivers set together | Multicollinearity |\n| R Square up a little, adjusted R Square down, added drivers not significant | Overfitting |\n\nThe trap is reading the negative sign as an effect. With linked drivers, no single coefficient can be trusted.",
-      "followups": [
-        "What are the remedies for multicollinearity?",
-        "Does multicollinearity make the model's predictions useless?",
-        "Is a negative coefficient ever a real effect?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

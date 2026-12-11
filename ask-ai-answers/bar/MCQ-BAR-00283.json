@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00283.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in this order:\n\n1. **Can the lender demand the money within a year of the balance sheet date?** A covenant breach that makes the loan callable says yes, so the starting answer is current.\n2. **Before the statements were issued, did the lender give up that right for more than a year?** If so, the loan stays noncurrent.\n\nThe waiver has to outlast the year: 13 months works, 12 does not, because the rule says more than one year. Kodiak's 18 months clears it.\n\nThe trap is to stop at the breach (current) or to credit good behavior (on-time payments). Neither decides it; only the lender's right to call the loan within the year does.",
-      "followups": [
-        "Why doesn't the Year 5 due date settle it?",
-        "What makes a covenant breach a technical default?",
-        "Would a grace period work like a waiver?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

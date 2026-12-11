@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00963.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A car with a missing owner's manual still drives. The basic financial statements are the car; MD&A is the manual that explains them. If the manual is missing, the auditor still judges the car on its own merits, and simply notes that the manual GASB requires is not in the glovebox.\n\nSo the rule is: RSI problems stay in the RSI section of the report. The opinion on the basic statements does not move.\n\nThe trap is the word \"required.\" It makes the omission sound serious enough to qualify the opinion, but required supplementary information is still supplementary.",
-      "followups": [
-        "Does a flawed MD&A change the opinion either?",
-        "What exactly does the report say about the omission?",
-        "Is the auditor's opinion ever modified because of RSI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

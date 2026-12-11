@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00826.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two buckets: assets in one, benefits owed in the other. The funded status is the gap between them.\n\n- **Assets bucket only:** contributions, investment income, administrative expenses.\n- **Benefits bucket only:** benefits accumulated, interest, plan amendments, changes in assumptions.\n- **Both buckets:** benefits paid. The cash leaves the assets bucket, and the same amount of obligation leaves the benefits bucket, so the gap does not move.\n\nThe trap in this question is benefits paid. Take them out of one bucket and not the other, and the gap swings by $2,400,000, which is how an overfunded plan can look underfunded by $500,000.",
-      "followups": [
-        "Does a plan amendment change net assets at all?",
-        "What if the plan had paid $3,000,000 of benefits?",
-        "What if investment income had been a loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

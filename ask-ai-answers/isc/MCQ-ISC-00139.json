@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00139.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Deleting a file tears out the index card, not the page.**\n\nAn ordinary delete removes the system's pointer to the file, so the file vanishes from view, but the data stays on the disk until something writes over it. A recovery tool simply finds the pages that have lost their cards.\n\nDisposition needs three things, and Bear had two:\n\n- **When:** the retention schedule (had it).\n- **Proof:** documentation of each destruction (had it).\n- **How:** secure deletion that overwrites the data, or destruction of the media (missing).\n\nThe trap is the deletion log. It looks like strong control, but it records deletions that left the data in place.",
-      "followups": [
-        "Which life-cycle stage comes just before disposition?",
-        "Why don't access controls fix this problem?",
-        "What should happen to backups holding the deleted files?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

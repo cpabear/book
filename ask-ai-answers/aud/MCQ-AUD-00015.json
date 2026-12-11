@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00015.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The clock needs **two keys to start**: knowing about the shares and being able to sell them. When the second key turns, count 30 days.\n\n- Aunt dies: no keys.\n- Partner learns of the bequest: one key.\n- Estate transfers the shares: both keys, and the clock starts.\n\nCount from the later of the two dates. The death and the report date play no part.\n\nThe trap is July 31, which uses the first key alone. \"Learned of it\" feels like the natural trigger, but a partner who cannot yet sell the shares cannot be expected to dispose of them.",
-      "followups": [
-        "What deadline does the report date actually set?",
-        "Would a mutual fund holding need to be sold too?",
-        "Does \"as soon as practicable\" change the 30 days?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

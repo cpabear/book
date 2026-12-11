@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00695.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each item: **does it go with the share to the next buyer?**\n\n- **Yes, it travels:** a restriction that is part of the security. Reflect it.\n- **No, it stays with Polar:** the block size (a blockage factor), a lock-up Polar agreed to, and the commissions on Polar's sale. Ignore them.\n\nThe trap is lumping all sale restrictions together. A restriction built into the shares lowers fair value; a lock-up Polar signed with its underwriter is Polar's own contract and does not (ASU 2022-03). Blockage discounts are never allowed, at any level of the hierarchy.",
-      "followups": [
-        "What is a contractual sale restriction?",
-        "How do transaction costs differ from transport costs?",
-        "Why is block size a characteristic of the holder?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

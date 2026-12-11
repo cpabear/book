@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01146.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Compare the retiree's cost with the retiree's price. When the price is a blended premium and the cost is higher, someone covers the difference, and here that someone is the county, through the premiums it pays for active employees.\n\n| Subsidy | What the county does | OPEB? |\n|---|---|---|\n| Explicit | Pays part of the retiree's premium | Yes, in the liability |\n| Implicit | Pays nothing for retirees, but their age-adjusted cost exceeds the blended premium they pay | Yes, in the liability |\n\nThe trap is the phrase \"the county pays nothing toward retirees' premiums.\" Nothing explicit, true, but the subsidy is built into the rate. And with no qualifying trust, the answer is a total OPEB liability, not a disclosure and not pay-as-you-go expense.",
-      "followups": [
-        "Would a trust plan include the implicit subsidy too?",
-        "Does the implicit subsidy affect OPEB expense?",
-        "What makes a trust qualifying for OPEB?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

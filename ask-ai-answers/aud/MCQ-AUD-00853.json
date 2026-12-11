@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00853.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whether the representation needs an internal control opinion to make sense. If it would be in the letter for any audit of financial statements, it is not the one the integrated audit adds.\n\n- **Every audit:** recorded transactions, information and access, uncorrected misstatements, litigation, estimates, related parties, subsequent events.\n- **Added by AS 2201:** responsibility for internal control, the assessment against criteria such as COSO and its conclusion, no use of the auditor's procedures as its basis, disclosure of identified deficiencies, and changes after year-end.\n\nThe trap is that all four choices belong in Polar's letter. Only one belongs there because of the internal control opinion.",
-      "followups": [
-        "What if management's deficiencies differ from the auditor's findings?",
-        "What fraud does management describe in an integrated audit?",
-        "Does management report deficiencies from earlier years?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

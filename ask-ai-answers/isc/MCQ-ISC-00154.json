@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00154.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read a composite key as one word, not two. \"5006-202\" is already taken, so a second \"5006-202\" is refused, just as a second invoice numbered 5003 would be. The pieces may each appear elsewhere; the whole cannot repeat.\n\n| New line | Allowed? |\n|---|---|\n| (5006, 202) again | No: the whole pair repeats |\n| (5005, 202) | Yes: the same product on another invoice |\n| (5006, 201) | Yes: another product on the same invoice |\n\nThe trap is treating a non-key field as part of the identity. A new price makes the line look different to a person, but the key never looks at UnitPrice.",
-      "followups": [
-        "How else could Bear key the InvoiceLines table?",
-        "What makes InvoiceLines a junction table?",
-        "Why does UnitPrice live in InvoiceLines, not Products?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

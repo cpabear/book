@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00241.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the spectrum as a reading with two inputs, likelihood and magnitude, and either one can push it up.\n\n| Likelihood | Magnitude | Where it can sit |\n|---|---|---|\n| Quite likely | Potentially large | Near the top |\n| Fairly unlikely | Very large if it occurs | Also near the top |\n\nThe main trap is \"Near the upper end only if the likelihood is high.\" It assumes a high assessment needs high likelihood and high size. It doesn't. The second trap is \"Near the middle, after allowing for revenue controls,\" which lets controls lower inherent risk. Controls belong to control risk, a separate assessment.",
-      "followups": [
-        "Which risks are significant wherever they fall?",
-        "Why assess inherent risk before looking at controls?",
-        "Can a likely but small misstatement be assessed lower?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01014.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The ICFR opinion has a date stamp: December 31, Year 2. Anything management writes about after that date gets a \"no opinion\" label from the auditor.\n\nTwo wrong reactions to the January fix tempt candidates:\n\n- **Upgrading the opinion,** as if the fix reached back to year-end. It does not: the weakness existed on December 31, so the opinion stays adverse.\n- **Blessing the fix,** or staying silent about it. The auditor did not audit it, so it disclaims.\n\nFixed after year-end means adverse, plus a disclaimer on the fix.",
-      "followups": [
-        "Why can't the auditor audit the January corrective actions?",
-        "What if Grizzly fixed the weakness before year-end?",
-        "Is a disclaimer on extra information the same as a scope limitation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

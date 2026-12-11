@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01087.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question first: which document is wrong after the report has gone out?\n\n| What is wrong | Response |\n|---|---|\n| The issued financial statements | Act to prevent reliance on the report |\n| The other information read after the report date | Go to those charged with governance and consider legal advice |\n\nThe report itself cannot be changed to carry the message, because it is already out the door. The trap is the reissued report with an Other Information section, a remedy that only works before the report date.",
-      "followups": [
-        "Is there an Other Information section in Kodiak's report?",
-        "Does the auditor read late documents if none arrived earlier?",
-        "Why does a correct income statement rule out withdrawing the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

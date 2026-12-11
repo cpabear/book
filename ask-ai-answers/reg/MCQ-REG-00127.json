@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00127.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order:\n\n1. **Who was wrong?** Only Cub, about its own numbers. Bear knew exactly what Cub bid, so this is a unilateral mistake, not a mutual one.\n2. **Could the other side see it?** A bid about a third of three others is hard to miss.\n\nA unilateral mistake binds the mistaken party unless the answer to the second question is yes. Put simply, a buyer cannot snap up a bargain it should know is an error.\n\nThe trap is the choice that says \"never.\" The general rule does bind the mistaken party, but on the exam an absolute word often hides an exception.",
-      "followups": [
-        "What if Cub's error had been small and hard to spot?",
-        "Who may avoid a contract for mutual mistake?",
-        "Is undue influence a defense like mistake?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

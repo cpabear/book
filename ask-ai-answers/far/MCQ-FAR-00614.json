@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00614.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask: did something new happen, or did Bear change how it presents what already happened?\n\n- **Something new happened** (Bear bought more of the investee): account for the event from its date. Prospective.\n- **Bear changed how it presents the same facts** (a new inventory method, a new group presented, a fix to a past mistake): redo the past so the periods compare. Retrospective.\n\nThe trap is the word \"adopting.\" Adopting the equity method sounds like adopting a new principle, but it follows from a change in ownership, so it starts on the date the investment qualifies, with no restatement.",
-      "followups": [
-        "Is a change in estimate also \"something new happened\"?",
-        "When does the equity method begin to apply?",
-        "Which side does an error correction fall on?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

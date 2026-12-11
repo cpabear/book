@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00334.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Vacation and sick pay follow the same four conditions, with one difference:\n\n| Benefit | Accrual required when it |\n|---|---|\n| Vacation | Vests **or** accumulates |\n| Sick pay | Vests |\n\nA memory aid: **sick pay must vest to be required.** Sick days that accumulate without vesting are paid only if the employee is actually sick, and the rules make their accrual optional.\n\nThe trap is the sick-day choice that says \"paid in cash when an employee leaves.\" It sounds like ordinary sick leave, but being paid out on leaving is exactly what vesting means. Once sick pay vests, the exception no longer applies, and it must be accrued like vacation.",
-      "followups": [
-        "Is accruing non-vesting sick pay ever allowed?",
-        "What four conditions apply to all compensated absences?",
-        "What does \"accumulate\" mean for vacation days?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01174.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An omission is a choice; a departure is a mistake. A compilation report gives each its own paragraph, but they say different things:\n\n- **Omitted disclosures:** management elected to omit them, and the statements are not designed for uninformed users. A warning label, not a list.\n- **Known departure:** what GAAP requires, what the statements do instead, and the effect if anyone has determined it.\n\nThe trap is the qualified conclusion. It borrows the language of a review, but a compilation report never contains a conclusion, so neither paragraph can qualify one.",
-      "followups": [
-        "Why does the first paragraph drop \"the related notes\"?",
-        "Is a restricted-use alert ever required in a compilation report?",
-        "Can omitted disclosures and a departure appear in one report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

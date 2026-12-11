@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00635.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Skip the test when failure is already expected. If the expected rate is at or above the tolerable rate, the auditor goes straight to maximum control risk and substantive procedures.\n\n| Expected rate compared with tolerable rate | Response |\n|---|---|\n| Well below | Test with a modest sample |\n| Just below | Test with a much larger sample |\n| At or above | Do not test; assess control risk at the maximum |\n\nThe trap is the larger sample. Bigger samples cure many problems, but not this one: a control expected to fail 6% of the time will not produce an upper deviation rate under 5%.",
-      "followups": [
-        "What tolerable rate fits heavy planned reliance?",
-        "Can the auditor still look for other controls?",
-        "When does discovery sampling fit instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

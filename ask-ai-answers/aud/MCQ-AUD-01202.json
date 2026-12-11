@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01202.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Outside auditors post it; inside auditors pass it up.\n\nAn **external** audit organization, like a CPA firm, makes its peer review report public. An **internal** audit organization sends it to those charged with governance. Either way, only the report has to go out; the separate letter of findings and recommendations can stay private.\n\nThe trap is \"Give the report only to clients that request it.\" Giving the report on request is a real duty, so the choice sounds right, but the word \"only\" turns a second duty into a replacement for the first.",
-      "followups": [
-        "Is the peer review letter ever made public?",
-        "Must a firm show its report when bidding for GAGAS work?",
-        "Does a fail rating change who sees the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

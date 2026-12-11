@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00818.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the report by who does the work:\n\n| Management | The service auditor |\n|---|---|\n| Designs and implements the controls | Examines them under AICPA attestation standards |\n| Prepares the description and the assertion | Obtains reasonable assurance |\n| Makes the commitments to customers | Stays independent and meets its other ethical responsibilities |\n\nIf a statement describes building, describing, or promising, it goes in the service organization's section. If it describes examining with independence, it goes in the service auditor's.\n\nThe trap is designing the controls. That is management's job, and a service auditor that designed Polar's controls would be examining its own work.",
-      "followups": [
-        "Who signs the service auditor's report?",
-        "Who is the report usually addressed to?",
-        "Does the report say how CUECs are treated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

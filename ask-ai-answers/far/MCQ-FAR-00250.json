@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00250.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Held for sale means \"ready to hand over the keys.\"\n\n| Delay | Effect |\n|---|---|\n| Usual and customary, such as a few weeks to move out after a sale | Still available for immediate sale |\n| Imposed by the seller, such as staying until a new building is ready | Not available; stays held for use |\n\nThe test is whether a buyer could take the building now on normal terms. A seller who will not leave until its replacement is built cannot offer that.\n\nThe trap is treating the board's commitment and the broker's search as enough. All six criteria must be met, and a single failure keeps the asset held for use, still depreciated.",
-      "followups": [
-        "What are the other held-for-sale criteria?",
-        "Does a sale expected in 14 months qualify?",
-        "How is the building measured while held for use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

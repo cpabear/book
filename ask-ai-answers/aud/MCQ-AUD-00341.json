@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00341.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each control: **can you name the transaction it checks?**\n\n- If yes (a vendor invoice, a purchase, a customer invoice), it is an **application control**.\n- If it is about users, programs, or jobs on the system as a whole, it is a **general IT control**.\n\nA second way to picture it: application controls are the rooms of a house, and general IT controls are the foundation. You do not test the foundation by inspecting one room.\n\nThe trap here is that three choices are automated and sound technical, so they feel like \"IT controls.\" They are, but they are application controls, the very controls the auditor wants to rely on. The question asks what must be in place beneath them.",
-      "followups": [
-        "Is a sequence check an application control?",
-        "Which IT processes do general IT controls cover?",
-        "What happens to automated controls if GITCs are weak?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -218,6 +218,18 @@ export default function homeContent(context: LoadContext): Plugin {
         }
       }
 
+      // The practice sets' questions (practice/) count among the practice
+      // questions too, though the hero shows only the book's.
+      const sets = (allContent["docusaurus-plugin-content-docs"]?.practice as DocsContent | undefined)
+        ?.loadedVersions[0]?.docs;
+      for (const doc of sets ?? []) {
+        const file = path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
+        const lines = readFileSync(file, "utf8").split("\n");
+        for (const found of findQuestions(lines)) {
+          if (found.kind === "multiple-choice") result.counts.multipleChoice++;
+        }
+      }
+
       for (const questions of Object.values(result.multipleChoice)) {
         questions.sort((a, b) => order(a.id) - order(b.id));
       }

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00936.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Value moves, income moves.\" In a fiduciary fund, the change in fair value is investment income, whether the investments were sold or not.\n\n| Item | Where it goes |\n|---|---|\n| Change in fair value, up or down | Net investment income, an addition |\n| Interest and dividends | Net investment income, an addition |\n| Investment manager and custodial fees | Netted within net investment income |\n| Staff, actuarial, and audit costs | Administrative expenses, a deduction |\n\nThe trap is keeping the decline off the statement of changes, either by waiting for a sale or by charging net position directly. Both skip the statement where the year's investment results belong.",
-      "followups": [
-        "What is the year's net investment income here?",
-        "What journal entry records interest received?",
-        "Where do administrative expenses appear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

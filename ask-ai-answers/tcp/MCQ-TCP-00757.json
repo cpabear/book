@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00757.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each part of Form 4797 one job: **Part I nets, Part II is ordinary, Part III computes.**\n\n- **Part I nets** the §1231 items: land, and depreciable property sold at a loss, all held more than a year.\n- **Part II is ordinary**: anything held one year or less goes here directly, whatever the asset.\n- **Part III computes** recapture, so it takes depreciable property held more than a year and sold at a gain.\n\nCapital assets, such as investment stock, have no job on Form 4797 at all; they go on Form 8949.\n\nThe trap is the equipment sold at a gain. Its recapture does end up in Part II, so it looks like a Part II item. But it gets there as a total carried from Part III, not as an entry made directly in Part II.",
-      "followups": [
-        "Where does a §1244 loss above the limit go?",
-        "Why does depreciable property sold at a loss skip Part III?",
-        "Where on Form 4797 does the lookback amount appear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

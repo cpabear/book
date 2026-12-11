@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00711.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Run every hedge through four gates, one after another:\n\n1. **Paper:** was it documented at inception?\n2. **Probable:** is the forecasted item probable and specifically identified?\n3. **Derivative:** is the instrument a derivative (or one of the few foreign currency exceptions)?\n4. **80 to 125:** is it expected to offset about 80% to 125%?\n\nOne \"no\" closes the gate. Here, the reasonably possible purchase fails gate 2, the note payable fails gate 3, and the 60% swap fails gate 4.\n\nThe trap is the word \"group.\" Under the old wording, a group of forecasted transactions had to share the same risk exposure, so a group with only similar exposures sounds like it should fail. ASU 2025-09 changed that: similar is now enough, as long as each transaction is probable and specifically identified.",
-      "followups": [
-        "When does the AOCI on a fuel hedge reach earnings?",
-        "Can a forward contract hedge the fuel purchases too?",
-        "What if the swap's expected offset were 130%?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

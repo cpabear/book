@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00598.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Legal form shows who issued the shares; control shows who acquired. Follow control.\n\nA quick check for a share exchange: ask, \"Whose people run the place now?\" The group of former owners with most of the votes and the board, usually from the bigger entity, marks the acquirer.\n\n| | Before ASU 2025-03 | Under ASU 2025-03 |\n|---|---|---|\n| VIE that is a business, acquired mainly by exchanging shares | Primary beneficiary is always the acquirer | Weigh votes, board, management, and size |\n\nThe trap here is two shortcuts that both point to Bear: \"Bear issued the shares\" and \"Bear is the primary beneficiary.\" Neither decides the question under current U.S. GAAP. When the factors point to the legal acquiree, the deal is a reverse acquisition.",
-      "followups": [
-        "Which company's assets are written up to fair value here?",
-        "Why isn't this deal a joint venture formation?",
-        "What is the acquisition date in a share exchange?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

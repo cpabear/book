@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00326.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When the road is gone, redraw the map; don't ticket the driver.\n\nThe controller did not skip check signing; the checks themselves no longer exist. That makes the difference a documentation problem, not a performance problem, as long as something new covers the risk, and the treasurer's approval at the bank does.\n\nThe trap is the word \"no longer.\" \"The controller no longer signs checks\" reads like a skipped control, a deviation. Ask first whether the step still exists to be performed. If it does not, and a new control replaced it, update the documentation and then test the new control.",
-      "followups": [
-        "Which walkthrough note describes the ACH payments?",
-        "Why is dual approval at the bank a reasonable replacement?",
-        "How should the flowchart change for ACH payments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

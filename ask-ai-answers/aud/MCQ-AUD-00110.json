@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00110.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Clean slate: the review report reads as if the review were the only engagement there ever was.\n\nThree things stay out, every time:\n\n- the original audit;\n- the procedures performed under it, however clean their results; and\n- any scope limitation that led to the change.\n\nThe only place the old procedures can reappear is an agreed-upon procedures report, which is built out of procedures.\n\nThe trap is the good news. Confirmations and an inventory observation with no problems feel like they should earn a mention, but describing them would make the review look like more than it is.",
-      "followups": [
-        "Where is the change in terms documented?",
-        "Does the clean-slate rule apply to a change to a compilation?",
-        "Why doesn't the reason for the change matter to the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

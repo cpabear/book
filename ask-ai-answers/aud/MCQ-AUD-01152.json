@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01152.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Every rung starts with a signature.** Picture the ladder from the bottom:\n\n- **Preparation:** engagement letter, plus a no-assurance statement on each page.\n- **Compilation:** engagement letter, plus a report.\n- **Review:** engagement letter, plus a report, independence, procedures, and a representation letter.\n\nThe only item on all three lines is the signed engagement letter.\n\nThe trap is the independence choice. Bear's CPA is independent, which makes independence look like part of the package, but only a review demands it.",
-      "followups": [
-        "What if Bear's CPA were not independent?",
-        "Does a compilation require a representation letter?",
-        "Who besides management may sign the engagement letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

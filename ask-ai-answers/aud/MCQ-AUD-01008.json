@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01008.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture four warning signs: **the boss, the redo, the miss, and the watchdog.**\n\n- **The boss:** fraud of any size by senior management.\n- **The redo:** a restatement of issued statements to correct a material misstatement.\n- **The miss:** a material misstatement the auditor found that the company's controls would not have caught.\n- **The watchdog:** ineffective oversight by the audit committee.\n\nThe trap is the look-alikes. A retrospective change in principle is a redo, but not one that fixes an error. A misstatement the company's own controls caught is not a miss.",
-      "followups": [
-        "What does a restatement say about past controls?",
-        "Why does the auditor finding the misstatement matter?",
-        "Who hears about ineffective audit committee oversight?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

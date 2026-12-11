@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00522.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Nobody should grade their own exam.\n\nNetwork engineers who administer the systems run the very defenses being tested. A weakness they missed while running the systems is one they are likely to miss again while testing them, and they have little reason to look hard for their own mistakes. So their test is weak evidence, however skilled they are.\n\nTwo choices are set to look worse than they are. Finding weaknesses is not bad news, since that is the purpose of the test, and these were fixed on time. A network diagram given in advance is not cheating either: it makes the test gray-box, a normal design.",
-      "followups": [
-        "Does a gray-box test count as weaker evidence than black-box?",
-        "Why does fixing findings on time matter to the CPA?",
-        "What if the test missed some in-scope systems?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00707.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the minus sign. In beginning inventory + purchases - ending inventory, ending inventory is subtracted, so it moves cost of sales the opposite way and the gross margin the same way:\n\n- **Ending inventory overstated:** cost of sales down, margin up.\n- **Ending inventory understated:** cost of sales up, margin down.\n\nShort version: ending inventory and the gross margin rise and fall together.\n\nThe trap is understated ending inventory, which reverses the chain. A margin jump can also pull attention toward a sales error, but leaving sales out lowers the margin. Under a periodic system, the count lands in December, which is why the spike shows up there.",
-      "followups": [
-        "Would purchases recorded early raise or lower the margin?",
-        "What would the auditor test after spotting this spike?",
-        "How does an opening inventory error move the margin?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

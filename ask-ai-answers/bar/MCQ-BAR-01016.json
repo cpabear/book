@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01016.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the financial section as a sandwich with a side:\n\n- **Top slice:** MD&A, the one piece of RSI that comes first.\n- **Filling:** the basic financial statements and notes.\n- **Bottom slice:** the rest of the RSI, including the budgetary comparison.\n- **On the side:** other supplementary information, such as combining statements.\n\nThe introductory and statistical sections are outside the sandwich entirely.\n\nThe trap is the budgetary comparison's old flexibility. Before GASB 103 it could be a basic statement and sit among the statements. Now it is always RSI, so it falls in the RSI block right after the notes.",
-      "followups": [
-        "Where do the pension schedules sit in this order?",
-        "Is the transmittal letter part of the financial section?",
-        "Do combining statements ever count as RSI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

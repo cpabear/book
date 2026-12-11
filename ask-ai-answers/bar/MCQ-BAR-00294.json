@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00294.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort covenants with three short words: do, don't, and number.\n\n- **Do** (affirmative): insure the plant, deliver audited statements, comply with laws.\n- **Don't** (negative): no dividends, major asset sales, or new debt without consent.\n- **Number** (financial): keep a ratio above or below a line, such as times interest earned of at least 3.0.\n\nThe trap is a provision that contains a number but no ratio. \"Within 90 days\" is a deadline for an action, so that covenant is affirmative. A covenant is financial only when the number is a ratio the borrower must maintain.",
-      "followups": [
-        "Is a minimum current ratio a financial covenant?",
-        "What kind of covenant limits selling major assets?",
-        "Does breaking an affirmative covenant cause a default too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

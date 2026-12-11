@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00458.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A backup is a spare key to the house. It gets the owner back in after the burglar changes the locks, but it does nothing about what the burglar carried out the door.\n\n- **Locked out** (files encrypted): backups fix it. That is availability.\n- **Robbed** (files copied and threatened with publication): backups cannot fix it. That is confidentiality.\n\nThe trap is \"both.\" Once Panda has its files back, it is easy to feel the incident is over. The gang's second demand is aimed at exactly that feeling.",
-      "followups": [
-        "What controls answer the threat to publish?",
-        "Why do ransomware gangs steal data first?",
-        "How does ransomware differ from a DDoS attack?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

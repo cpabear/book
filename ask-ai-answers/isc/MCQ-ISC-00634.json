@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00634.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort an assumed control by who performs it, then ask whether it is tested.\n\n| Assumed control performed by... | Label | Tested in Bear Co.'s examination? |\n|---|---|---|\n| Bear Co.'s customers (user entities) | CUEC | No |\n| Bear Co.'s vendors (subservice organizations, carve-out method) | CSOC | No |\n\nA hook for the labels: the **U** in CUEC is for **user**, and the **S** in CSOC is for **subservice**.\n\nThe question sets two traps, each a half-truth. \"Outside Bear Co.\" does not make a control a CSOC, since customers are outside Bear Co. too. And \"listed\" does not mean \"tested\": the service auditor examines Bear Co.'s system, and the employers' offices are not part of it.",
-      "followups": [
-        "When does the service auditor test a vendor's controls?",
-        "Do SOC 2® descriptions list CUECs too?",
-        "Who checks whether an employer performs a CUEC?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

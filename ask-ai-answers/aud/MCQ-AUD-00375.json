@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00375.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Don't ask the system what it does; make it do it.\n\nEach choice proves something, just not the same thing:\n\n- **A test order over the limit:** the system holds it. That is the control.\n- **The assistant's explanation:** what another person believes.\n- **The credit policy:** what the control was meant to be.\n- **Limits agreed to approvals:** the limits were authorized, a different control.\n\nThe trap is agreeing the limits to the credit manager's approvals. It involves documents and a sample, so it feels like the most rigorous procedure, but it tests the master file data the control uses, not the hold the control performs.",
-      "followups": [
-        "What other corroborating procedures can a walkthrough use?",
-        "What if the test order went through without a hold?",
-        "Is the credit limit an indirect data flow?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

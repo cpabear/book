@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00891.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A CAM is a spotlight, not a verdict. The standard introduction makes two denials:\n\n| The introduction says | So a reader should not think |\n|---|---|\n| Communicating CAMs does not alter the opinion on the statements as a whole | The CAM signals a problem or weakens the opinion |\n| The auditor is not providing separate opinions on the CAMs or their accounts | Goodwill or revenue got its own, narrower opinion |\n\nThe trap is the separate-opinion choice, which sounds like extra assurance and turns the actual rule upside down. The other wrong choices give management a sign-off it does not have, or make the CAMs a complete list of risks, which they are not.",
-      "followups": [
-        "Does a qualified report keep the CAM section?",
-        "Why is goodwill impairment a common CAM?",
-        "How do CAMs differ from an emphasis paragraph?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

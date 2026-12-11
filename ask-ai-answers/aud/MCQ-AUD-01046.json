@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01046.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Big ones by name, small ones by number.\n\n| Uncorrected misstatement | How it reaches governance |\n|---|---|\n| Material | Named individually, with its effect on the opinion |\n| Many that are each immaterial | Their count and total |\n| Clearly trivial | Not accumulated, so not communicated |\n\nAnd every one that is communicated comes with a request to correct it, even after management has said no.\n\nWatch the middle row. \"Immaterial\" invites dropping the 25 small items, but immaterial is not clearly trivial. They are summarized, never left out, and the $340,000 is never buried inside their total.",
-      "followups": [
-        "Who counts as those charged with governance here?",
-        "What effect would the $340,000 have on the opinion?",
-        "How does this differ from communicating control deficiencies?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

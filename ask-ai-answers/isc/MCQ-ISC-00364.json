@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00364.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Three sits still; four travels.**\n\n- **Requirement 3:** stored account data, at rest in a database or file.\n- **Requirement 4:** cardholder data in transmission over open, public networks.\n\nThey sit side by side under the same goal, \"Protect account data,\" which is why they are easy to swap. Ask one question: is the card number sitting somewhere, or moving across the internet?\n\nThe trap is Requirement 1. Network security controls sound like the right tool for anything involving a network, but they decide which traffic may pass, not whether the traffic can be read. Only encryption in transit, Requirement 4, makes the number unreadable on its way.",
-      "followups": [
-        "What does Requirement 1 actually control?",
-        "Is the processor's own handling covered by PCI DSS?",
-        "Does encrypting the database satisfy Requirement 4 too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

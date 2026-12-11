@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00806.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the statement of cash flows as an optional extra for plans: never required, sometimes recommended.\n\n| Situation | Statement of cash flows |\n|---|---|\n| Any pension plan presenting the net asset statements | Not required |\n| Plan with assets that are not highly liquid, or that borrows to finance investments | Still not required, but encouraged |\n\nA quick test: illiquid assets and borrowing raise the question \"Can the plan get cash when benefits come due?\" Those are the facts that make a cash flow statement worth adding, not the facts that make it mandatory.\n\nThe trap here is reading \"encouraged\" as \"required.\" The facts in the stem move the plan from optional to recommended, never to required.",
-      "followups": [
-        "Is a statement of cash flows ever prohibited for a plan?",
-        "Does this exemption apply to 401(k) plans?",
-        "What do the net asset statements show instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

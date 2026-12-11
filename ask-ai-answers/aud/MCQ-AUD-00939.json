@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00939.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the required terms as six questions a client should be able to answer after reading the letter:\n\n1. What is the audit? (objective and scope)\n2. What will the auditor do? (auditor's responsibilities)\n3. What must we do? (management's responsibilities)\n4. How sure can we be? (inherent limitations)\n5. Judged by what rules? (the financial reporting framework)\n6. What will we get? (the expected report)\n\nMoney and calendar items, such as fees, dates, and specialists, answer none of these, so they are optional Other Matters. The trap is that the fee feels like the most essential term of any business deal, but GAAS does not require it.",
-      "followups": [
-        "Where does the fee usually appear in the letter?",
-        "Is a new letter needed every year for Polar?",
-        "What does \"applicable financial reporting framework\" mean here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

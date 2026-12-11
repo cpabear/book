@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00453.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"A head count is not a price tag.\"\n\nCounting tells you how many goods are there; it never tells you what they are worth. Keep a mental checklist for each material account, one box per assertion, and tick a box only with evidence aimed at it. Sixty clean counts tick the existence and completeness boxes over and over, but they never reach the valuation box.\n\nThe trap here is volume. Three of the four choices add more counting, which feels like strengthening the audit. The stale product lines point at a different question, worth rather than quantity, and only the cost-versus-selling-price comparison answers it.",
-      "followups": [
-        "Do confirmations prove receivables will be collected?",
-        "Which direction of test count tests existence?",
-        "Why does a year without sales suggest a write-down?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

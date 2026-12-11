@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-FAR-00789.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**A gift is the government's own: it never goes in a fiduciary fund.**\n\n| A gift the government receives... | Fund |\n|---|---|\n| Only the earnings may be spent | Permanent fund (governmental) |\n| The gift itself may be spent on its purpose | Special revenue fund (governmental) |\n\nA private-purpose trust fund is for resources held in trust for others, such as escheat property held for its owners. The trap in this question is the gift agreement. A resident's gift with conditions sounds like a trust held for someone else, which points to a private-purpose trust fund. But under GASB 84 a donation is never a fiduciary activity, so the endowment stays in the governmental funds as a permanent fund.",
-      "followups": [
-        "How is a special revenue fund different from a permanent fund?",
-        "Are permanent funds reported in governmental activities?",
-        "Which fund holds a trust for employees' retirement benefits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

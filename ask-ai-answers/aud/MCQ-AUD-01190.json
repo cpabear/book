@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01190.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One problem, one paragraph. Count the problems, then count the paragraphs:\n\n- Notes left out on purpose and not to mislead: one paragraph.\n- Trucks at the wrong amount, management won't fix: one more.\n- Not independent: none here, but it would be a third.\n\nNothing in that list ever becomes a conclusion, because a compilation report has none.\n\nThe trap is the first choice. Once the report already has a paragraph about missing notes, it is tempting to think it has said everything about the statements' problems. It has not: the omission paragraph says nothing about how the trucks are measured.",
-      "followups": [
-        "Would a going concern doubt require yet another paragraph?",
-        "Does the truck paragraph need the $90,000 figure?",
-        "Could one paragraph cover both matters?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

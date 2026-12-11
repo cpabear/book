@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00278.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"The IRA swallows the loss.\"\n\n| Replacement shares bought in | The loss is |\n|---|---|\n| A taxable account | Postponed: added to the new shares' basis |\n| An IRA | Disallowed and gone for good |\n\nTwo traps sit side by side here. One is thinking the IRA, as a separate account, escapes the 30-day rule; it does not, because the rule counts the IRA's purchases as Sarah's. The other is applying the usual cure and adding the $4,000 to the IRA's shares; the IRS has ruled that no basis takes it. The $3,000 capital loss limit has nothing to do with either.",
-      "followups": [
-        "How many days does the wash sale window cover?",
-        "Does a sale at a gain ever trigger the rule?",
-        "What if her brokerage account had bought the shares instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

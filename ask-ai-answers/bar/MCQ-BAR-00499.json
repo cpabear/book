@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00499.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One line covers both: **amortization starts the day capitalization stops.**\n\n| Software | Capitalization stops, amortization starts |\n|---|---|\n| Internal-use inventory system | Ready for its intended use |\n| Tax product for sale | Available for general release |\n\nThe traps are dates that sound like a start but are not. \"Placed in service\" is too late for internal-use software. \"Technological feasibility\" is too early for a product, since it starts capitalization. \"First sale\" is not a milestone at all.",
-      "followups": [
-        "When does capitalization start for each kind?",
-        "What if the inventory system is built in modules?",
-        "How is the tax product's amortization measured each year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

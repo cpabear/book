@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00115.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The preconditions are checked at every renewal, not just at the first handshake.\n\nOne test, two moments:\n\n- **Accepting a new client:** no precondition, no audit.\n- **Continuing an existing one:** no precondition, no more audit.\n\nA new management team is the moment the test is most likely to bite, because the people who acknowledged the responsibilities are gone and the revised letter asks the new ones.\n\nThe trap is history. Several years of audits under an old signed letter make continuing feel natural. But the old letter speaks for the former officers, and the new CFO's refusal is today's answer. A representation letter at the end cannot fix a precondition that is missing at the start.",
-      "followups": [
-        "Is the representation letter a precondition or a later step?",
-        "Does the auditor reassess the preconditions every year?",
-        "Would refusing the access responsibility have the same result?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

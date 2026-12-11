@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00433.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three B's: the **bill**, the **books**, and the **battle**.\n\n| Exposure | Where the currency touches the company |\n|---|---|\n| Transaction | The bill: an invoice or payable in a foreign currency |\n| Translation | The books: a foreign subsidiary's statements |\n| Economic | The battle: competition, prices, and long-run sales |\n\nSloth has no foreign bills and no foreign books. What it has is a battle with a rival whose costs are in yen, and a weaker yen arms that rival with lower dollar prices.\n\nThe trap is \"No exchange rate exposure.\" Dealing only in dollars feels safe, but economic exposure needs no foreign currency on the books. A foreign competitor is enough.",
-      "followups": [
-        "What is an example of translation exposure?",
-        "Which exposure changes reported equity but not cash flows?",
-        "Can one company have all three exposures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

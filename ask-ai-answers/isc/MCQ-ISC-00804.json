@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00804.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the reader is connected to: the system, or the stock?\n\nEvery specified party has a relationship with the system: it uses it, partners with it, advises someone who uses it, might use it, or regulates it. The bank and the fund are tied to Bear Co.'s money, and website visitors are tied to nothing at all. They get the SOC 3® report.\n\nThe trap is the bank. Lenders are a classic user of financial statements, so they feel like natural readers of an auditor's report. But a SOC 2® report is not about Bear Co.'s financial position; it is about its system.",
-      "followups": [
-        "Which parties appear on both SOC 1® and SOC 2® lists?",
-        "Can business partners of Bear Co. get the report?",
-        "What does a SOC 3® report leave out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

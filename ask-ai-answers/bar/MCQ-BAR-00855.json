@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00855.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in this order:\n\n1. **Whose resources are they?** A gift to the government is its own, so it goes in a governmental fund. Resources held in trust for others go in a private-purpose trust fund. \"A gift stays home.\"\n2. **Can the principal ever be spent?** If never, the fund is a permanent fund and the principal is nonspendable, before you even ask who imposed the limit.\n\n| Piece of the gift | Classification |\n|---|---|\n| Principal kept intact | Nonspendable |\n| Earnings limited by the donor | Restricted |\n\nThe trap is the word \"donor.\" An outside party's constraint usually signals restricted, but nonspendable is tested first, and principal that can never be spent stops there. Restricted fits the earnings, not the gift itself.",
-      "followups": [
-        "What fund would hold a scholarship endowment?",
-        "Are inventories nonspendable for the same reason?",
-        "Who can make fund balance committed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

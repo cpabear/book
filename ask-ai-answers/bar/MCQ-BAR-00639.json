@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00639.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two signatures on every key decision means no one is in charge.\n\n- **Shared power** (both must approve the same key decisions): no primary beneficiary, so no one consolidates.\n- **Split power** (each directs different activities): whoever directs the activities that matter most has the power and consolidates, if it also has significant exposure.\n\nThen rule out the tempting shortcuts: consolidation is all or nothing, never half each, and a VIE never has more than one primary beneficiary.\n\nThe trap is the matching exposure. Kodiak and Grizzly each own half and guarantee half, which makes each look entitled to consolidate. Equal exposure without power on either side leaves Den's assets and liabilities off both balance sheets.",
-      "followups": [
-        "What would make one company the primary beneficiary?",
-        "Does the voting interest model ever apply to a VIE?",
-        "How would a primary beneficiary present Den's debt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00212.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the question to the record that holds the answer:\n\n| What the auditor wants to know | Where it is recorded |\n|---|---|\n| What the board approved | Board minutes |\n| Whether customers can pay | Credit reports |\n| How the industry usually accounts for things | AICPA guides and industry publications |\n| What the auditor learned last year | Prior-year audit documentation |\n\nThe board decided, so the minutes are the answer.\n\nThe trap is the prior-year documentation. It is the auditor's own file on Polar and holds a lot of what the auditor knows, so it feels like the natural first stop. But the transactions were approved this year, and last year's file cannot contain them.",
-      "followups": [
-        "Do board minutes also help find unrecorded commitments?",
-        "Why read the minutes if management answered inquiries?",
-        "Who besides management should the auditor make inquiries of?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

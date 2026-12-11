@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00236.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Under CIF, the seller pays the way, and the buyer rides the risk.\"\n\nThe letters tell you what is in the price, not where delivery ends. Delivery under CIF ends at the carrier, like FOB shipping point and FAS. Only a term such as FOB destination keeps the risk with the seller until the goods arrive.\n\n| Term | Who pays the freight | Risk passes |\n|---|---|---|\n| CIF | Seller | At the carrier |\n| FOB destination | Seller | At the destination |\n\nThe trap is following the money. Both terms have the seller paying freight, but only one is a destination contract.",
-      "followups": [
-        "Why does the seller buy insurance under CIF?",
-        "Which contract type is presumed when none is stated?",
-        "What does FOB shipping point mean for title?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00382.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Right thing, right time, wrong bucket.\n\nAsk three questions of the misstatement:\n\n- **Did it happen?** If not, occurrence.\n- **Is it in the right period?** If not, cutoff.\n- **Is it in the right account?** If not, classification.\n\nThe legal invoice passes the first two and fails the third, so it is a classification problem.\n\nThe trap is November. A month in the stem pulls attention toward cutoff, but November is the right month here: the services were received, billed, and recorded then. The date is there to rule cutoff out, not in.",
-      "followups": [
-        "What would make this a cutoff problem instead?",
-        "Which assertion covers the amount of a purchase?",
-        "Why does no review of coding make this a design weakness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

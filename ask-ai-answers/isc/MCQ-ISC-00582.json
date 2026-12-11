@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00582.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two circles. The inner circle hears at once: executives, legal counsel, and the insurer. The outer circle (regulators, affected people, customers, sometimes the media) hears only when the law requires it and the facts are known.\n\nThe insurer is the one outsider in the inner circle, because the policy itself demands prompt notice and late notice can cost the coverage.\n\nThe trap is the attorney general. A regulator sounds like someone to call right away, but state notice duties start only once a notifiable breach is established, and Polar does not yet know whether any data was taken.",
-      "followups": [
-        "Does a medium-severity incident go to the insurer?",
-        "When must the media be told under HIPAA?",
-        "Who decides whether state breach laws apply?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

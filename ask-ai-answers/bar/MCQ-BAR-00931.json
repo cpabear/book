@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00931.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Either kind of involvement makes the grant the government's own.\" A pass-through grant is fiduciary only when the government is a pure cash conduit, with no administrative and no direct financial involvement.\n\n| The government... | Kind of involvement |\n|---|---|\n| Monitors, selects, or has discretion | Administrative |\n| Matches costs or is liable for disallowed costs | Direct financial |\n\nA picture: a courier is not on the hook for what is in the envelope. Once the city can be made to repay the federal agency, it is no longer just a courier.\n\nThe trap is the stem's run of \"no\" facts: no monitoring, no matching, no discretion. They pull toward a custodial fund, but a single \"yes,\" the liability for disallowed costs, makes the grant the city's own.",
-      "followups": [
-        "Which fund type gets a cash conduit grant?",
-        "Does choosing recipients under grantor criteria count?",
-        "What if the city had no liability for disallowed costs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

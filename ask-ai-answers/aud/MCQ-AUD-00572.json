@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00572.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Three moves come before any thought of the opinion: **why, risk, workaround.**\n\n- **Why:** ask, and verify the reason (court filings, for a lawsuit).\n- **Risk:** consider what the refusal says about the risk of misstatement, including fraud.\n- **Workaround:** get the evidence through alternative procedures.\n\nThe opinion comes into it only when the workaround fails. An unreasonable reason goes to those charged with governance, but if alternative procedures still provide the evidence, it is not a scope limitation by itself.\n\nThe trap is treating \"management limited what we could do\" as an instant scope limitation, which leads to the qualified opinion or to withdrawal. Here the reason is plausible and checkable, so neither is in view.",
-      "followups": [
-        "Who must receive the confirmation responses?",
-        "How should the auditor verify a confirming party's address?",
-        "Why is fear of losing customers an unreasonable reason?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

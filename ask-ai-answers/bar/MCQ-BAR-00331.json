@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00331.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask *who* and *what values* before *what to do*:\n\n- **Governance and Culture** answers who oversees risk and what values guide people. The board's oversight, operating structures, culture, ethics, and attracting and keeping capable people all live here.\n- The other four components answer what to do with risk: set the appetite, manage specific risks, review, and report.\n\nA handy cue: if an action is about the board's oversight role or a statement of values, it is Governance and Culture, whatever document it ends up in.\n\nThe trap in this question is the word \"code.\" A code of conduct gets written down and handed to employees, which sounds like communication. But its content is core values and expected behavior, so it belongs to Governance and Culture. Communicating it afterward is a separate step.",
-      "followups": [
-        "Which component covers reviewing whether ERM still works?",
-        "What would make an action part of Performance instead?",
-        "Which component communicates risk information to employees?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

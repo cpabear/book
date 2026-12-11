@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00524.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One question sorts it out: **what does Kodiak still have to do to get paid?**\n\n| Still to do | Balance |\n|---|---|\n| Something besides waiting, like delivering product Y | Contract asset |\n| Nothing but wait for the due date | Receivable |\n| Deliver goods it has already been paid for | Contract liability |\n\nA short hook: a receivable is \"just wait\"; a contract asset is \"work first.\"\n\nThe trap here is mixing up two questions. When revenue is recognized depends on control, so product X's $4,000 is revenue on delivery. What kind of asset Kodiak holds depends on the payment terms. Payment only after both deliveries makes it a contract asset rather than a receivable, and it never delays the revenue.",
-      "followups": [
-        "Why isn't the $4,000 an account receivable?",
-        "What if the customer had paid $10,000 upfront?",
-        "Can one contract show both an asset and a liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

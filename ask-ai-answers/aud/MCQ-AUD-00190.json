@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00190.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short questions keep these apart:\n\n- **Existence:** \"Is it real?\"\n- **Rights and obligations:** \"Is it ours?\"\n\nA sold receivable passes the first and fails the second: the customer really owes the money, but not to Polar.\n\nThe trap is existence, because the procedure checks the year-end listing, and checking a listing sounds like an existence test. Look at what the auditor compares the listing with: sale agreements. Agreements about who owns what point to rights and obligations. If the procedure had compared the listing with customer confirmations or shipping documents, existence would fit.",
-      "followups": [
-        "Is rights and obligations a transaction or balance assertion?",
-        "What does completeness ask about Polar's receivables?",
-        "Which assertions apply only to account balances?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

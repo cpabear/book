@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00923.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the goods and the paperwork separately. At December 31 the customer owns the goods (FOB shipping point), but Polar's records still show them on the shelf and show no sale.\n\nMemory line: \"Missed sale: profit low, inventory high.\"\n\n| Recorded | Gross profit | Inventory |\n|---|---|---|\n| Sale left out, inventory relieved only with the invoice | Understated | Overstated |\n| Sale left out, inventory already relieved at shipment | Understated | No effect |\n\nThe trap is the second row. A perpetual system usually suggests inventory is up to date, but here Polar relieves inventory only when it records the invoice, so the $6,000 of goods is still counted. Read the order of a \"respectively\" question carefully: gross profit first, then inventory.",
-      "followups": [
-        "What if the sale had been recorded early instead?",
-        "How would net income for Year 2 be affected?",
-        "Why does Polar's invoicing practice matter for inventory?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

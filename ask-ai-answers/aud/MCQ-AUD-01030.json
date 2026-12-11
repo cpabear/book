@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01030.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One person, two hats. When the owner wears both the management hat and the governance hat, telling her once is enough, as long as she is adequately informed. The auditor does not need to make her change hats and hear it again.\n\nThe trap is the bank. It requires audited statements, so it feels like an interested party who should hear the findings. But the bank is a user of the statements, not part of Cub's governance, and the auditor's findings are confidential.",
-      "followups": [
-        "Would the answer change with two owners, one not managing?",
-        "Is the bank one of those charged with governance?",
-        "Does a sole owner still receive significant deficiencies in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

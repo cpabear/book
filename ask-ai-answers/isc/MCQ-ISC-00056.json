@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00056.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Check the toolbox before buying a new tool.\n\n| Option | What has to be added |\n|---|---|\n| Switch on the ERP feature | Configuration and testing |\n| Bot, outsourcing, or a new system | New code, a new vendor, or a new platform, each with its own costs and controls |\n\nThe trap is the bot. RPA is the improvement the chapter discusses most, and invoice matching is its standard example, so building a bot feels like the obvious answer. But a bot that does what the ERP system can already do is extra code, credentials, and monitoring for nothing.",
-      "followups": [
-        "What did Grizzly's bot save in clerk hours?",
-        "Which tasks make poor candidates for a bot?",
-        "When does removing a step count as an improvement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00872.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Thrown back home, and only when the far state can't tax it.\"\n\nTwo checks, and both must pass:\n\n| Check | Question |\n|---|---|\n| Home | Did the goods leave from this state? |\n| Far state | Is the seller not taxable where the goods arrived (no nexus, or only protected solicitation)? |\n\nGrizzly's State C sales pass both: shipped from State A, and P.L. 86-272 shields Grizzly in State C.\n\nThe trap is the State D sales. Grizzly has no nexus in State D, which sounds like a throwback, but the goods left from State W, so State W is home for them, not State A.",
-      "followups": [
-        "Do sales shipped to the U.S. government get thrown back?",
-        "What if State A had no throwback rule?",
-        "Is a company taxable where its employees install goods?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

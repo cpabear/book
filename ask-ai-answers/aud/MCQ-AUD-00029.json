@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00029.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rank the three by how hard they bind:\n\n- **Principles:** ideals. Not enforceable on their own.\n- **Rules:** requirements. A violation can bring discipline.\n- **Interpretations:** \"follow, or justify.\" A departure is allowed only if the member can justify it.\n\nThe trap is \"disclose the departure in the attest report.\" That requirement belongs to the Accounting Principles Rule, which deals with departures from GAAP in a client's statements, not departures from the Code's own interpretations. Two different kinds of departure, two different requirements.",
-      "followups": [
-        "Can a principle alone be the basis for discipline?",
-        "Which bodies can discipline a member for a rule violation?",
-        "Why do older materials cite Rule 101 and Rule 301?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

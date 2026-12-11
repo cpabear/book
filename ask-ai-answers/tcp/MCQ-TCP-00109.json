@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00109.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One line from the chapter's list of traps carries this question: the wash sale rule \"applies only to losses.\"\n\nThink of the rule as a one-way valve. Losses on a quick round trip get caught; gains flow straight through. A gain is always recognized when shares are sold, repurchase or not, which is exactly why harvesting gains works.\n\nLosses then pass through a second filter: the replacement must be substantially identical. A fund that tracks a different index gets through.\n\n| | Gain sale | Loss sale |\n|---|---|---|\n| Same security bought within 30 days | Gain taxed | Loss disallowed |\n| Something not substantially identical bought | Gain taxed | Loss allowed |\n\nThe trap is the quick reinvestment. Finley bought right after both sales, but neither sale is a wash sale.",
-      "followups": [
-        "What happens to the basis after a gain harvest?",
-        "Does the window also cover purchases before the sale?",
-        "How is a disallowed loss recovered later?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

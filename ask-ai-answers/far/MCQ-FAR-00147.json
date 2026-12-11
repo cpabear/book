@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00147.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"Note 1 says how; the other notes say how much.\"**\n\n| Note 1 (policies) | The account's own note |\n|---|---|\n| Methods chosen where GAAP allows a choice | Amounts and breakdowns |\n| FIFO, straight-line depreciation | Inventory components, the year's depreciation, debt maturities |\n\nIf an item is a dollar amount, a schedule, or the parts of a balance, it is \"how much\" and belongs in the note for that account. If it names a method the entity picked, it is \"how\" and belongs in Note 1.\n\nThe trap here is that all four choices sound like useful disclosures, and three of them mention inventory, depreciation, or debt, topics Note 1 does cover. Note 1 covers their methods, not their numbers.",
-      "followups": [
-        "Is the depreciation method a Note 1 disclosure?",
-        "Does Note 1 disclose the LIFO reserve?",
-        "Where do unusual applications of GAAP get disclosed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

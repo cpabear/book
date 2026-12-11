@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00997.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of RSI in an issuer's report as a stagehand: out of sight while all is well, it steps forward only when something goes wrong, and even then it gets a line, never a verdict.\n\n- **A line:** the report describes the exception, here the unresolved doubts.\n- **Never a verdict:** no qualification and no disclaimer, because RSI is outside the opinion and never had an opinion of its own.\n\nThe trap is \"Grizzly is an issuer,\" which recalls the rule that issuer reports usually say nothing about RSI. That silence holds only when there is no exception.",
-      "followups": [
-        "What are the four RSI exceptions again?",
-        "Does a nonissuer's report always mention RSI?",
-        "How does RSI differ from supplementary information the auditor reports on?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

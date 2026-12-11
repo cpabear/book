@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00951.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two words separate the frameworks: **before** and **after**.\n\n- **Issuer (PCAOB): before.** The written letter must be out before the auditor's report is issued.\n- **Nonissuer (AICPA): after.** The written letter may come up to 60 days after the report release date.\n\nBoth are always in writing. The trap is the 60-day number, which sticks in memory and then gets attached to the wrong anchor: here, the fiscal year-end, a date no deadline is measured from. If you remember \"60\" only as \"60 days after release\" and only for nonissuers, both distractors fall away.",
-      "followups": [
-        "What date starts the nonissuer 60-day window?",
-        "Is the letter addressed to the audit committee for issuers?",
-        "Does the issuer rule apply outside an integrated audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

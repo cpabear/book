@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00143.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of test 4 as a club with an entry fee and a goal.\n\n- **Entry fee:** more than 100 hours in a business. Only then does the business join the club.\n- **Goal:** the members' hours together top 500. Then every member is nonpassive.\n\nThe restaurant (300) and the bakery (220) pay the fee, and together they make 520, past the goal. The car wash, at 90, never gets in, so its hours do not count and it does not share the result.\n\nThe trap is adding all 610 hours together. Hours from a business below the entry fee never count toward the 500.",
-      "followups": [
-        "Do the employees' hours matter under test 4?",
-        "Would 510 hours in the restaurant alone qualify it?",
-        "Which test could the car wash still meet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

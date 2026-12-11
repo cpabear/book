@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00555.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of net share settlement as **issue, then buy back**:\n\n| Step | What it means for Bear |\n|---|---|\n| Withhold up to the maximum statutory rate | The award stays equity |\n| Withhold above it | The whole award becomes a liability |\n| Pay the tax authority for the withheld shares | A buyback of its own shares: financing |\n\n\"Up to the max, stay equity; pay the tax, it's a buyback.\"\n\nThe trap is operating. The payment goes to a tax authority and relates to an employee's pay, so it feels like a payroll cost. But Bear's compensation was the RSUs themselves; the $80,000 is cash paid in place of shares, which is a financing outflow.",
-      "followups": [
-        "What tax rate sets the withholding limit?",
-        "Does the same rule apply when options are exercised?",
-        "What if Bear withheld shares worth $100,000 here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

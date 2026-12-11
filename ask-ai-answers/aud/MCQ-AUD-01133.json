@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01133.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each engagement to how its report ends:\n\n- **Examination:** an opinion. Reasonable assurance, the top rung.\n- **Review:** \"we are not aware of any material modifications.\" Limited assurance, the middle rung.\n- **Agreed-upon procedures:** a list of procedures and findings, with no opinion or conclusion. No assurance.\n\nSo \"the highest level of assurance\" on the exam always points to an examination and its opinion.\n\nThe trap is the disclaimer choice, which plays on the idea that attestation is only about numbers. The SSAEs reach any subject matter with suitable criteria, so emissions, controls, and compliance can all be examined.",
-      "followups": [
-        "Does a review report have \"independent\" in its title too?",
-        "Who agrees to the procedures in an AUP engagement?",
-        "Can internal control be reviewed under the SSAEs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

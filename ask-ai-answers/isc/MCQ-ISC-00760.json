@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00760.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**You can't deviate from a control that doesn't exist.**\n\n| What the evidence shows | Classification |\n|---|---|\n| The control was in place but sometimes failed to operate | Operating deviation |\n| The control was described but never put in place | Description misstatement and, with nothing else in place, a design deficiency |\n\nA purchase order is not a control. Neither is a line in the description. Something has to actually be in place and running.\n\nThe trap is \"an operating deviation in the tool for the period.\" It sounds like the natural label for a control that never worked, but a deviation needs a control that exists and slipped. This one never existed, which is a bigger problem, and it touches more of the report.",
-      "followups": [
-        "Is a tool bought but never configured treated the same way?",
-        "What if management adds the tool before the report date?",
-        "How would the auditor discover a tool was never installed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

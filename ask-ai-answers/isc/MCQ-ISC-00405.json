@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00405.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Two monitors, two owners.** COBIT has monitoring in both a governance domain and a management domain, so ask whose direction is being checked:\n\n| Who monitors | Against what | Domain |\n|---|---|---|\n| The board | The direction it set itself | EDM |\n| Management | Performance and compliance of its own work | MEA |\n\nA memory line: the board **E**valuates, **D**irects, and **M**onitors, in that order, which is exactly the domain's name.\n\nThe trap is MEA's name, which shares two of EDM's verbs. When the board is the actor, the answer is EDM.",
-      "followups": [
-        "What are the four management domains?",
-        "Who usually carries out COBIT governance?",
-        "Does management ever evaluate anything under COBIT?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00255.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Under the 2022 amendments, the goods' rules travel with the goods.\n\nEven when labor is the main event and common law runs the contract, the cabinets bring their Article 2 protections along, warranties included. Under the old all-or-nothing rule, services winning the predominant purpose test meant common law took everything. Now the goods keep their own rules even when services win.\n\nThen check the seller: does Cub deal in cabinets? Yes, so it is a merchant for them, whatever else it does.\n\nThe trap is the pre-amendment answer, \"common law, so no warranty.\" The question tells you the state has adopted the amendments, and that fact changes the result.",
-      "followups": [
-        "Who counts as a merchant under Article 2?",
-        "Do the amendments change anything when goods predominate?",
-        "What makes goods merchantable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00872.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Opening inventory hits the flow, not the stock. The income statement measures a flow over the year and needs opening inventory to compute cost of sales; the year-end balance sheet is a snapshot that needs only ending inventory.\n\n- **Opening inventory not verified:** modify the opinions on income, retained earnings, and cash flows.\n- **Ending balances verified:** the balance sheet can still be unmodified.\n\nThen size the modification: material but not pervasive is qualified; pervasive is a disclaimer.\n\nThe trap is assuming one problem taints every statement. Different statements can get different opinions, and that is not a piecemeal opinion.",
-      "followups": [
-        "Which statements depend on opening inventory?",
-        "What turns a qualified opinion into a disclaimer here?",
-        "Why isn't the balance sheet affected by opening inventory?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

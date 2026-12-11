@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00422.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Too high, too many; too low, too few.\"\n\n| Price compared with equilibrium | Larger quantity | Result |\n|---|---|---|\n| Above | Quantity supplied | Surplus |\n| Below | Quantity demanded | Shortage |\n\nA high price excites sellers and scares off buyers, so goods pile up. A low price does the reverse, and the shelves empty.\n\nTo size the gap, stay on one row of the table and subtract the smaller quantity from the larger. The trap in this question is the equilibrium row: both 15,000 choices measure one side's quantity at $60 against the 55,000 at $50, which mixes two prices.",
-      "followups": [
-        "Which way does the price move during a shortage?",
-        "Why is the gap the same size at $40 and $60?",
-        "Does a surplus mean the demand curve shifted?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

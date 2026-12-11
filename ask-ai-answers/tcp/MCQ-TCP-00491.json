@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00491.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think **three strikes and out**. Three consecutive years with no required return, and the exemption is gone, automatically, as of the third due date. Filing the old returns late does not reverse the call. The only way back is a new application for recognition.\n\nTwo details make the rule bite:\n\n| Myth | Rule |\n|---|---|\n| Tiny organizations need not file | Receipts normally $50,000 or less still file the Form 990-N |\n| Late returns fix it | The revocation stands; the organization must reapply |\n\nThe trap is the small budget. Honey Bear's $30,000 of receipts changes which return it owed, not whether it owed one.",
-      "followups": [
-        "Which return does a charity with $250,000 of receipts file?",
-        "Does automatic revocation apply to private foundations too?",
-        "What if Honey Bear had missed only two years?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

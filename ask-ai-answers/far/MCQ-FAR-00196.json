@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00196.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate **risk** from **control**:\n\n| Feature | What it affects |\n|---|---|\n| Recourse, credit risk, holdbacks | How the sale is measured (a liability, a receivable, a bigger loss) |\n| Agreement to repurchase | Whether it is a sale at all (no: secured borrowing) |\n\nA short way to hold it: \"Recourse changes the loss; repurchase changes the answer.\" A seller can still owe the factor for bad accounts and have sold the receivables, as long as it let go of control. A seller that is both entitled and obligated to take them back never let go.\n\nThe trap is the recourse choice. Guaranteeing collection sounds like keeping the receivables, but when the control conditions are met, it is still a sale, with the recourse obligation recorded as a liability.",
-      "followups": [
-        "What are the three conditions for a sale?",
-        "How is a factor's holdback recorded?",
-        "Is an assignment of receivables a sale or a borrowing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

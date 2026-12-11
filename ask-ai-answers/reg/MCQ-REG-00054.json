@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00054.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Three from filing, two from paying, the later one wins.\"\n\nLay the two dates on a line and pick the one farther out:\n\n- Filed September 15, 2027, plus 3 years: September 15, 2030.\n- Paid March 1, 2029, plus 2 years: March 1, 2031.\n\nThe 2-year clock wins whenever the tax is paid more than a year after filing, which is common after an audit.\n\nThe trap is the due date. Only a return filed early is treated as filed on its due date. Polar filed after April 15, under an extension, so its 3-year clock starts on the day it actually filed, not on April 15 or the October 15 extended due date.",
-      "followups": [
-        "Does filing early change when the refund clock starts?",
-        "What if Polar had paid the tax with its return?",
-        "When do refunds carry interest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

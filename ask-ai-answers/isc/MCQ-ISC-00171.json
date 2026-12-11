@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00171.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Databases don't do \"close enough.\" 'Pd' is no more 'Paid' than 'Opne' is 'Open': a filter on an exact value matches only that value.\n\nGrizzly has one layer of protection where it needs two:\n\n- `NOT NULL` makes sure something is typed.\n- `CHECK (Status IN ('Open', 'Paid', 'Disputed'))` makes sure what is typed is on the list.\n\nThe trap is reading the stem as a person would. The customer paid, and 'Pd' looks like Paid, so the paid report seems right. But reports filter on stored values, and an unrecognized value falls through every filter at once: the invoice lands in neither report.",
-      "followups": [
-        "What happens to the aging total after the change?",
-        "Can a CHECK be added after bad values are saved?",
-        "Is a lowercase \"paid\" status the same kind of problem?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00655.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For each fact, ask one question: whose economy does this tie Sun Bear to?\n\n| Ties Sun Bear to | Points to |\n|---|---|\n| Germany: local prices, local customers, local labor and materials, local loans, few dealings with the parent | Euro |\n| Bear Co.: world prices, parts from the parent, the parent's money, heavy intercompany activity | U.S. dollar |\n\nA local business has a local functional currency; an extension of the parent has the parent's.\n\nThe trap is that every choice names a real indicator. Three of them simply point the wrong way, so read the direction of each fact, not just its topic. The euro books are a second trap: they make the euro the local currency, which is not proof of anything.",
-      "followups": [
-        "Which indicator matters most when they conflict?",
-        "What if Sun Bear sold mainly to U.S. customers?",
-        "Is the local currency usually the functional currency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

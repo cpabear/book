@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01023.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Settled is still told. A disagreement with management goes to those charged with governance whether it was resolved or not, and whoever won.\n\nWhy? The outcome is in the financial statements; the fight is not. Only the auditor can tell the committee that management wanted a different answer.\n\nThe trap is the word \"resolved.\" It sounds like the end of the matter, so candidates file it as nothing to report. Contrast the clearly trivial misstatements: those really are left out, because they fall below the cutoff for accumulating misstatements at all.",
-      "followups": [
-        "Do disagreements about the report's wording count too?",
-        "Should the auditor raise the disagreement with management first?",
-        "What do nonissuer auditors say about independence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

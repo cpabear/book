@@ -342,6 +342,7 @@ function Body({ state, phone }: { state: AskState; phone: boolean }): React.JSX.
 
 function factsOf(question: QuestionAttachment): PresetFacts {
   return {
+    question: question.id,
     calculation: question.calculation ?? false,
   };
 }

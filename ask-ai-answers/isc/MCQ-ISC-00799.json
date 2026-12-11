@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00799.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run two checks on anything management wants in the report:\n\n1. **When?** The description covers the system during the period examined, here Year 1. A fix installed in February, Year 2, and a move planned for Year 3 fall outside it.\n2. **Whose words?** The results column holds only the service auditor's findings. A response to an exception, however tidy, is management's voice.\n\nWhatever fails either check, and management still wants to include, goes in Section V, where the opinion does not reach.\n\nThe trap is the results column, because a response feels like it belongs right next to the exception it answers.",
-      "followups": [
-        "What does the report say about Section V?",
-        "Why can't a fix go in the description?",
-        "Could the fix make the opinion unmodified?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

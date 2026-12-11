@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00977.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "MD&A answers one question in two parts: \"Better or worse? Why?\" Management looks back at the year just ended and explains it.\n\nMatch each reader's question to the part of the report that answers it:\n\n| Reader's question | Answered by |\n|---|---|\n| Better or worse this year, and why? | MD&A |\n| Did spending stay within the legal budget? | Budgetary comparison schedules (RSI) |\n| Did the auditor find control weaknesses? | The auditor's reports |\n| Will next year's budget balance? | Nothing in the report: that is a prediction |\n\nThe trap is the next-year choice. MD&A does look ahead in its final section, but only to describe decisions and facts already known, such as an adopted budget. Describing a plan is not predicting how the year will turn out.",
-      "followups": [
-        "What are the five sections of MD&A?",
-        "Where are budget variances explained now?",
-        "Does MD&A have to analyze nonmajor funds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

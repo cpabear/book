@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00790.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Recast first; show both bases only as the backup.**\n\n- Can the earlier years be rebuilt at reasonable cost? Then recast every earlier period presented, interim periods included, and say so.\n- Only if recasting is impracticable (the data are not available and would cost too much to develop) does the company show the current year on both the old and the new basis instead.\n\nThe trap is the \"Year 3 also shown on the old basis\" choice. It is a real rule, so it looks right, but it is the fallback. The stem's \"available at reasonable cost\" rules it out.",
-      "followups": [
-        "What does a reorganization have to change to trigger recasting?",
-        "Does Polar disclose that it recast the earlier years?",
-        "How does recasting differ from restating for a new segment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

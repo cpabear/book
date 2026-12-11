@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00330.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Evaluate, then escalate. Once the auditor concludes a transaction lacks substance, the next moves are to evaluate its effect on the statements and to tell those charged with governance.\n\nThe wrong choices are three tempting reflexes:\n\n- **Accept:** the paperwork looks fine. But documents prove form, not substance.\n- **Rely:** management says it is genuine. But that is the people in question vouching for themselves.\n- **Run:** withdraw at once. But withdrawal, if it comes at all, comes after the evaluation and the communication.\n\nThe trap is the signed contract and invoice: a transaction designed to inflate revenue will come with both.",
-      "followups": [
-        "Why isn't a signed contract enough evidence?",
-        "What other evidence would show the contract lacks substance?",
-        "How does this procedure relate to management override?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00660.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as a door that some buyers cannot use when the seller is family. Turned away:\n\n- any **C corporation**, at any size of gain;\n- a **partnership** more than half owned by C corporations;\n- anyone else whose involuntary conversion gains for the year top **$100,000**.\n\nEveryone else may buy from a relative and keep the deferral. And even a turned-away buyer gets through if the relative bought the property from an outsider during the replacement period, because then new property really has entered the family.\n\nThe trap is Bear Co.'s small $40,000 gain. The $100,000 test never helps a C corporation.",
-      "followups": [
-        "How is this different from the §1031 two-year rule?",
-        "Could Bear Co. defer by buying from an unrelated seller?",
-        "Does the $100,000 test apply to an S corporation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

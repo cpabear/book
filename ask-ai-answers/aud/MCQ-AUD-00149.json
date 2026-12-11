@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00149.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Introduce the other firm the way a project lead introduces a colleague to the board: **who** they are (name), **where** they work (location), and **what** they will do (planned responsibilities). Then add why Honeycomb is the one in charge: the basis for serving as lead auditor.\n\nWhat the board never hears is how the colleague will do the job in detail: no materiality amounts, no sample sizes. Those would make the procedures predictable.\n\nThe trap is the materiality amount for the subsidiary. Because it concerns the other firm, it can look like part of the introduction, but a specific materiality amount stays out of the overview no matter who applies it.",
-      "followups": [
-        "Does the committee hear about planned specialists too?",
-        "Are the significant risks part of the same overview?",
-        "Is the lead auditor basis always required?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

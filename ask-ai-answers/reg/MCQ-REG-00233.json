@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00233.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Four by default, one at the least, never more than four.\" The parties can only move the number down.\n\nFor the start date, think of the warranty as a promise about the goods as they arrive. If they arrive defective, the promise is broken that day, and the clock starts that day. Finding out later does not restart it.\n\n| Date in the question | Starts the clock? |\n|---|---|\n| Contract signed | No |\n| Goods delivered | Yes |\n| Defect discovered | No |\n\nThe trap here is the discovery date, August 1, which feels fair as a start but is not the UCC's rule.",
-      "followups": [
-        "What if the contract had said nothing about the period?",
-        "How does unconscionability work as an Article 2 defense?",
-        "Does this period apply to non-merchant sellers too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

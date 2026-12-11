@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00130.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask, \"Whose wallet is the promise protecting?\"\n\n- **The debtor's:** Bear promises only to help Cub out. That is a surety promise, so it needs a signed writing.\n- **The promisor's own:** Bear promises to protect its $80,000 prepayment and its fabric supply. The main purpose rule applies, and an oral promise is enough.\n\nThe trap is that the choice stating the general rule, that a promise to pay another's debt must be in writing, is a true statement. It is just not the whole rule. On the exam, when the promisor has its own money riding on the debtor's performance, look for the main purpose exception.",
-      "followups": [
-        "Does the main purpose rule help with land contracts?",
-        "Can consideration go to someone other than the promisor?",
-        "What does the executor category of MY LEGS cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01179.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture the going concern section as a spotlight, not a penalty. It points readers to a note that is already right; it does not say anything in the statements is wrong. That is why it comes with an unmodified conclusion.\n\nDoubt that remains gets the full section, the same as in an audit. Doubt that management's plans alleviate gets, at most, an optional emphasis-of-matter paragraph.\n\nOnly a flaw in the statements earns a penalty. If Note 3 failed to disclose the doubt adequately, the disclosure would be a departure from GAAP, and the conclusion would be qualified or adverse.\n\nThe trap is the qualified conclusion. Substantial doubt sounds serious enough to modify the report, but seriousness is not the test; adequate disclosure is.",
-      "followups": [
-        "Is the spotlight required in a compilation too?",
-        "What prompts the accountant's going concern evaluation in a review?",
-        "Can management's plans remove the need for the section?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

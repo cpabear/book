@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00061.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a relay race. The UPS is the sprinter: off the blocks instantly, but out of breath within minutes. The generator is the distance runner: slow to get going, then good for hours. The baton passes from one to the other, and the servers never stop.\n\n| Runner | Starts | Lasts |\n|---|---|---|\n| UPS | Instantly | Minutes |\n| Generator | Seconds to a minute | Hours or days |\n\nThe trap is the generator alone. A 30-second start sounds like nothing, but \"without interruption\" means no gap at all, and 30 seconds without power takes the servers down.",
-      "followups": [
-        "What does a UPS do about surges and dips?",
-        "Why test a generator under load?",
-        "When do dual power supplies help?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

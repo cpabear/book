@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01056.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Write it down and staple the list.\n\n- **Write it down:** management's belief that the uncorrected misstatements are immaterial, individually and in the aggregate, goes in its written representations. Saying so out loud is not enough.\n- **Staple the list:** a summary of the uncorrected misstatements is included in or attached to the representation, so it is clear which items management is talking about.\n\nThe oral confirmation is the near miss. It has the right content, management's view that the items are immaterial, but the wrong form.",
-      "followups": [
-        "How are uncorrected misstatements communicated to governance?",
-        "Does management's view settle whether they are material?",
-        "Is a future correction plan ever requested?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01019.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Reasonable possibility\" contains \"possible,\" and that is the clue: it includes reasonably possible, not just probable. The only likelihood that falls short is remote.\n\nSo for a material misstatement, more than remote means material weakness, and material weakness means adverse.\n\nThe trap is the phrase \"though not probable.\" It invites a downgrade to significant deficiency, as if the bar were probable. It is not. A second trap waits in the opinion half: \"qualified\" does not exist for ICFR.",
-      "followups": [
-        "Where do the terms \"reasonably possible\" and \"probable\" come from?",
-        "Does the size of the potential misstatement matter too?",
-        "Who receives the auditor's communication of this weakness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

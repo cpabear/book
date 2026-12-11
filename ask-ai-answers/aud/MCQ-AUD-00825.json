@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00825.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A registration statement speaks when it goes live, so the auditor's search runs until it goes live: the effective date.\n\nA simple line of four dates:\n\n- Report date (March 5): the finish line for an ordinary audit.\n- Filing date (April 10): the statement is submitted but not yet speaking.\n- **Effective date (May 20): the finish line for a registration statement.**\n- Closing date (June 3): the deal's business, not the auditor's.\n\nThe trap is the filing date. Filing feels like the moment the auditor's report goes public, but the Securities Act looks to the date the registration statement becomes effective.",
-      "followups": [
-        "Does the auditor read the whole prospectus?",
-        "What is an S-1 review?",
-        "Who gives the auditor written representations near May 20?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

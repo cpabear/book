@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00268.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture the parent's Form 7004 as an umbrella held over the group's one return. It keeps dry everyone who was under it, but a member that walked out from under it mid-year needs its own.\n\n| Return | Extended by Bear Co.'s Form 7004? |\n|---|---|\n| 2026 consolidated return, including Kodiak Realty through August 31 | Yes, to October 15, 2027 |\n| Kodiak Realty's own return, September through December | No: it needs its own Form 7004, or the group must file by April 15 |\n\nTwo traps sit in the choices. September 15 is the extended date for partnerships and S corporations, not for a C corporation group. And it is tempting to assume the parent's extension follows a former member out the door. It does not.",
-      "followups": [
-        "What is a calendar-year C corporation's original due date?",
-        "Must the Form 7004 list every member?",
-        "When does a departing member stop being a member?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

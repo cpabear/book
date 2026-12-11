@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00377.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "AICPA: only the machine gets a pass. PCAOB: a low-risk control might.\n\nRead the stem for two facts, one for each framework:\n\n- **Manual or automated?** This decides the AICPA half. Manual means no.\n- **Lower risk or not?** This decides the PCAOB half. Lower risk means possibly.\n\nThe trap is that the stem labels the control \"lower-risk,\" which grabs attention for both halves. Risk matters only under the PCAOB's standards; under AICPA standards, the deciding word is \"manual.\"",
-      "followups": [
-        "What if the control had been an automated price check?",
-        "Why is the PCAOB answer \"possibly\" rather than \"yes\"?",
-        "Does the walkthrough still support design and implementation here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

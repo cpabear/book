@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00467.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split tunnel, split protection. The device keeps one foot inside the company and one foot on the open internet, and only the inside foot gets the company's guards.\n\n| Traffic | Route | Protected by corporate defenses? |\n|---|---|---|\n| Bound for corporate systems | Through the encrypted tunnel | Yes |\n| Other browsing | Straight to the internet | No |\n\nThe trap is thinking the danger is to the corporate data. That traffic is still encrypted. The danger runs the other way: malware caught on the unprotected side walks in through the protected side, because it is the same laptop.",
-      "followups": [
-        "What is the safer alternative to split tunneling?",
-        "Would an EDR tool reduce this risk?",
-        "Does split tunneling affect a site-to-site VPN?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

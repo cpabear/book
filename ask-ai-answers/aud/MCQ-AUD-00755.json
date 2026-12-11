@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00755.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Who said yes?\" has only one first-hand answer: the people with the power to say it. For equity, that is the board, and the minutes are its voice.\n\n- **Minutes:** the board's yes.\n- **Canceled check:** the money moved.\n- **Transfer agent:** the share count.\n- **Management's letter:** someone else's account of the board's yes.\n\nThe trap is management's representation. It is written, signed, and says exactly the right words, but it is management reporting on the board's approval, not the approval itself. Representations back up evidence; they do not replace it.",
-      "followups": [
-        "What if the minutes did not mention the repurchase?",
-        "How does the auditor test a new stock issuance?",
-        "Which assertion does the canceled check support?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

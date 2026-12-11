@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00269.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of boomerang sales: what goes out in December and comes back in January was never really sold.\n\nThe trap is \"Strong seasonal demand for Kodiak's products during the holiday season.\" A December spike looks like holiday shopping, and in many businesses it would be. Two facts rule it out: the stem says Kodiak is not seasonal, and real holiday sales stay sold. Only the pairing, a spike out followed by a wave back, points to side agreements.\n\nA quick contrast with cutoff errors: recording December shipments in January would shrink December, not swell it.",
-      "followups": [
-        "What procedure confirms a suspected side agreement?",
-        "Why would a right of return block revenue recognition?",
-        "Which analytics point to fictitious sales instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

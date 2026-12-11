@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00637.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the walls of Polar's office.\n\n| Who is being told how to report? | Criterion |\n|---|---|\n| People inside the walls: employees | CC2.2, internal |\n| People outside the walls: customers and other external users | CC2.3, external |\n\nCustomers are outside, so their subscription agreement is CC2.3.\n\nThe trap is the security flavor of the stem. Outages and suspected security problems make CC7 sound right, but the agreement is about how reports pass between Polar and its customers, which is communication. CC7.3 starts only after a report arrives, when Polar decides whether an event is an incident.",
-      "followups": [
-        "Can one mechanism address both CC2.2 and CC2.3?",
-        "What do CC6 through CC9 add to COSO's principles?",
-        "Which COSO components do CC1 through CC5 follow?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

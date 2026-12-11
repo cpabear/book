@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00019.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A red flag calls for one response: **ask, and write it down as you ask.**\n\n| Response to a red flag | Meets the rule? |\n|---|---|\n| Accept the client's word | No: reliance ends where the facts don't add up |\n| Ask reasonable questions and record them and the answers at the time | Yes |\n| Demand specific documents | Not required: the rule asks for inquiries, not papers |\n| Refuse the engagement | No: questions come first, and good answers allow the credit |\n\nThe trap is that the wrong choices sit on both sides of the right one: too trusting (accept), too strict (birth certificates, refusal). The rule is the middle path, and the word \"document\" matters: notes written later do not satisfy it.",
-      "followups": [
-        "What counts as a reasonable inquiry here?",
-        "Does this rule apply when no covered credit is claimed?",
-        "Can Morgan rely on Lee's answers once she asks?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

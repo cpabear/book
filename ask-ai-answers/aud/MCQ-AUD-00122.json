@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00122.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three dates appear in the stem, and only one starts the clock:\n\n- **March 2, report date:** dates the opinion. Not the start.\n- **March 9, report release date:** the firm says \"you may use it.\" The clock starts here.\n- **March 20, the client mails the statements:** the client's business, not the auditor's. Not the start.\n\nThen pick the window by entity type: a nonissuer gets the roomy 60 days, an issuer the tight 14.\n\nThe traps are built from the neighbors of the right answer: the right window from the wrong date (May 1), and the wrong windows from the right date (March 23 for the PCAOB's 14 days, April 23 for its old 45).",
-      "followups": [
-        "What deadline would apply if Honey Entertainment were an issuer?",
-        "How does the report date differ from the release date?",
-        "Could the firm finish assembling the file before May 8?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

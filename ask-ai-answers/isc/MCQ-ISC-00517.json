@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00517.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When practice and policy disagree, ask one question: is it the people or the paper?\n\n- People who **skip** a rule that still applies: enforce it.\n- People who **don't know** a rule that still applies: train them.\n- **Paper** that no longer says what management decided: update it.\n\nHere the CIO's written approval settles it. Management chose the new practice, so the paper is behind.\n\nThe trap is reading every difference as people breaking the rules. A policy last touched four years ago, describing a board that was replaced two years ago, is the document's failure, not the engineers'.",
-      "followups": [
-        "Does an updated policy end the CPA's work here?",
-        "What if engineers skipped peer approval too?",
-        "Should the CPA report a stale policy as a finding?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

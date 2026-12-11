@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00844.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Spot, sum, plan, then report.\n\n1. **Spot** the conditions (minutes, analytics, and the like).\n2. **Sum** them: weigh them together, not one at a time.\n3. **Plan:** if they raise substantial doubt, evaluate management's plans.\n4. **Report** only after that.\n\nBear's auditor has spotted three conditions, so the next steps are sum and plan.\n\nThe trap is the going concern section. The conditions look grim, so jumping to the report feels decisive. But the section depends on the outcome of step 3: if management's plans alleviate the doubt, there is no section at all.",
-      "followups": [
-        "What if management's plans alleviate the doubt?",
-        "Can one condition alone ever raise substantial doubt?",
-        "Does the auditor need management's own evaluation first?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

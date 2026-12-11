@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00643.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order.\n\n1. **When did the condition exist?** During the period, it can change the description or the opinion. Only after the period, the opinion stands.\n2. **Would users be misled without knowing it?** If so, it is disclosed: by management in the description, or, if management declines, by the service auditor in its report.\n\nBear Co.'s move answers \"after the period\" and \"yes,\" and management declines, so the service auditor discloses it.\n\nThe trap is stopping after the first question. An event after the period leaves the opinion alone, but it can still require disclosure.",
-      "followups": [
-        "Where do subsequent events fall for a Type 1 report?",
-        "Would a minor change after the period need disclosure?",
-        "How does a breach found in January differ from this move?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

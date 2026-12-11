@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00637.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "In discovery sampling, the first deviation ends the search. The sample exists to answer \"is there any?\", and once the answer is yes, the job changes from sampling to investigating.\n\n| Discovery sample result | Next step |\n|---|---|\n| None in all 99 | Conclude, with 95% confidence, that the rate is below 3% |\n| One found, here the 40th | Stop and investigate |\n\nThe trap is finishing the sample. A rate of about 1% sounds comfortably below 3%, but that kind of comparison belongs to ordinary attribute sampling. A discovery sample's conclusion needs zero deviations.",
-      "followups": [
-        "What sample would a 2% critical rate need?",
-        "Why does the nature of a deviation matter so much?",
-        "Is this deviation also a control deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

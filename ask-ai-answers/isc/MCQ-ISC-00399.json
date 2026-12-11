@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00399.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two families, two questions:\n\n- **Contingency Planning** asks, \"What if the system goes down?\" (for any reason: fire, flood, failure, or attack).\n- **Incident Response** asks, \"What do we do about this security incident?\"\n\nBackups, an alternate site, and tested recovery plans answer the first question, so they are CP.\n\nA hook: **contingency means \"what if.\"** Every control that prepares for a \"what if\" outage, and gets the system back, lives there.\n\nThe traps are the malware alerts in the stem, which pull toward IR, and the word \"backup,\" which can pull toward Media Protection because backups sit on media. Media Protection guards the drives and tapes; it does not plan the recovery.",
-      "followups": [
-        "What does the System and Information Integrity family cover?",
-        "What does the Incident Response family cover?",
-        "How many families does SP 800-53 have?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

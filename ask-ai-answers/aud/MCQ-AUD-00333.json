@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00333.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The fraud file tells one story in five beats: think, find, respond, result, report.\n\n- **Think:** the significant decisions from the team's discussion of fraud.\n- **Find:** the assessed fraud risks, including override, at both levels.\n- **Respond:** the overall responses and procedures, linked to the risks.\n- **Result:** what the procedures showed.\n- **Report:** communications about fraud.\n\nBear's file covers the find beat and part of the result beat. Of the four choices, only the think beat is on the list.\n\nThe trap is the bulky choices. Documentation records the auditor's work and conclusions, not a copy of every entry or the client's own governance papers.",
-      "followups": [
-        "Why must procedures be linked to assessed risks?",
-        "Who receives the auditor's communications about fraud?",
-        "Does the file need selection criteria for journal entries?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

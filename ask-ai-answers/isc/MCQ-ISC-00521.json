@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00521.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short rule for direction:\n\n- **Forward finds the missing.** Start from what happened (departures, requests) to see whether the system responded.\n- **Backward finds the extra.** Start from what the system holds to see whether each item belongs.\n\nAccounts no one should own are extras, so start from the list of active accounts.\n\nThe trap is the HR departures choice. It is a sound procedure for a different goal, checking that people who leave lose access. But the consultants in this question never entered HR, so no record of theirs exists to start from.",
-      "followups": [
-        "Why would inquiry of the administrator miss these accounts?",
-        "Can the backward trace show late removals?",
-        "How would the CPA write this up as a finding?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

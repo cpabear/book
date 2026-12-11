@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00395.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each response to a plain-English action on the processing:\n\n- **Mitigate:** change it (add measures until the risk is acceptable).\n- **Transfer or share:** hand part of it off (contracts, or notice and consent).\n- **Avoid:** walk away (forgo or end it).\n- **Accept:** go ahead as is (problems are minimal or unlikely).\n\nPolar walked away, so it avoided the risk.\n\nThe trap is reading \"cancel\" as a strong form of mitigation. Mitigation always lets the processing continue at a lower risk. Once the processing stops altogether, it is avoidance.",
-      "followups": [
-        "Is a consent screen sharing or mitigating?",
-        "What does a privacy risk assessment weigh?",
-        "Can Polar avoid a risk after processing has begun?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

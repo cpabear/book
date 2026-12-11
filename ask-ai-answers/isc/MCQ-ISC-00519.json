@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00519.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the trigger. The purpose decides the starting point:\n\n| To learn whether... | Start from |\n|---|---|\n| The calendar works | The scheduled annual assessment |\n| The triggers work | A recent event the policy names as a trigger |\n\nThe CPA's purpose is the second row, \"whether the process actually responds to significant changes,\" and the Kodiak acquisition in August is the event.\n\nThe trap is the March assessment with the CIO's sign-off. It is real, approved, and on time, but it came before the acquisition, so it can only show that the calendar works.",
-      "followups": [
-        "Is inquiry of the CIO ever useful in a walkthrough?",
-        "What other events might trigger a new risk assessment?",
-        "What does it mean if the register lacks Kodiak's risks?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

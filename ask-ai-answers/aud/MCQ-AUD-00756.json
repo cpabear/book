@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00756.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the chain, not the first link: dividend, then covenant, then debt.\n\n1. The dividend is authorized and recorded correctly.\n2. But it breaks the covenant: retained earnings end at $1,900,000, under the $2,000,000 floor.\n3. The broken covenant hands the lender the right to call the note, which pulls the $5,000,000 into current liabilities unless a long enough waiver arrives.\n\nThe trap is stopping at the first link. \"Properly declared,\" \"disclose the restriction,\" and \"reverse the excess\" all treat this as a dividend problem. It is a debt problem that a dividend caused.",
-      "followups": [
-        "Would a grace period change the auditor's evaluation?",
-        "What if net income had been $500,000?",
-        "Why recalculate covenants from the audited figures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

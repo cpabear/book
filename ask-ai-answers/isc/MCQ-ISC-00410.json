@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00410.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three components, three questions about the employee:\n\n- **Policies:** do they know the rule?\n- **Skills:** can they follow it?\n- **Culture:** will they?\n\nAt Polar the answers are yes, yes, and no. When people know and can, but won't, the weak component is culture, ethics, and behavior.\n\nThe trap is skills: \"employees don't report phishing\" sounds like a training gap. But the stem says everyone has been trained. Punishing the messenger is a culture problem, and no amount of training fixes it.",
-      "followups": [
-        "What would a skills gap look like instead?",
-        "Are the managers an organizational structure problem?",
-        "What is the information component?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

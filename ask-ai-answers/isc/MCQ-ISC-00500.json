@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00500.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two words to pin to allowlisting: **default deny**. Both halves of the answer come from them.\n\n- \"Default deny\" means the unlisted program is **blocked**.\n- Deny happens at the door, before the program starts, so the control is **preventive**.\n\nA quick contrast: a denylist says \"everyone in except the known troublemakers,\" and an allowlist says \"no one in unless invited.\"\n\nThe trap is \"Preventive; the program runs until it is flagged as malicious.\" The label is right, so it looks half-correct and safe, but the behavior is a denylist's.",
-      "followups": [
-        "Is allowlisting a technical or administrative control?",
-        "Why is antivirus mainly a denylist?",
-        "What does a detective control do instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

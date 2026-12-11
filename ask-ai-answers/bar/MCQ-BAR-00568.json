@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00568.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat an option as **buy now, pay later**: the holder locks in the share's upside today and pays the exercise price only at exercise.\n\nA higher interest rate makes \"pay later\" cheaper in today's dollars, so the option is worth more.\n\nThis is the reverse of the bond reflex. For a bond, higher rates lower the value, because the holder is waiting to **receive** cash. For an option, the rate works on cash the holder will **pay**, so higher rates help.\n\nThe trap is that rule-of-thumb about rates: candidates who apply it here rule out the answer and are left choosing among three inputs that all lower the value.",
-      "followups": [
-        "Does the risk-free rate match the expected term?",
-        "Which inputs lower an option's value?",
-        "Why does a longer term raise the value?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

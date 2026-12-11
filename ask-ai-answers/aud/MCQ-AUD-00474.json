@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00474.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"An echo is not a second opinion.\"\n\nThe ledger entry was made from the spreadsheet, so agreeing the spreadsheet to the ledger is like asking an echo to confirm what you said. It will always agree. A real second opinion comes from doing the math yourself: recompute the allowance from the tested inputs and hunt for typed-in numbers where formulas should be.\n\nThe trap is that the $420,000 agreement feels like independent support. It only proves the number was copied correctly.",
-      "followups": [
-        "How would the auditor spot a hard-coded value?",
-        "Does the same logic apply to a lease schedule spreadsheet?",
-        "What if the recomputed allowance differs from $420,000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

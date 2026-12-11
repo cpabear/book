@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00697.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Outside the boundaries needs a reason.** And \"we didn't write it\" or \"it's not the product\" is not a reason. The real test is whether the service and its commitments need the item.\n\nTwo quick checks:\n\n- Does it receive incident reports from customers? Then it is inside.\n- Does it reach customer data? Then it is inside.\n\nThe help desk portal passes the first check, so it stays inside, whoever built it.\n\nThe trap is the offer to say clearly that the portal is outside. That works for functions that really are outside, like billing, but it cannot carry a component the commitments depend on out of the system.",
-      "followups": [
-        "Is a licensed database part of the software component?",
-        "When does a description name something as outside?",
-        "Would the help desk staff be inside the boundaries too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

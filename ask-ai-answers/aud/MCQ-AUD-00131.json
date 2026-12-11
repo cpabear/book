@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00131.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The chapter has two \"W\" triplets, and this question tests the one about conversations:\n\n| Situation | The file records |\n|---|---|\n| A discussion of a significant matter with management or governance | **What** was discussed, **when**, and **with whom** |\n| An addition to the file after the documentation completion date | **When** it was made, **who** made and reviewed it, and **why** |\n\nThink of the first as the header of meeting minutes and the second as the label on a late addition.\n\nThe trap is the happy ending. Bear adjusted revenue, so it is tempting to record only the outcome, but a significant matter keeps its history in the file.",
-      "followups": [
-        "How is a later addition about these talks labeled?",
-        "What would make this file fail the experienced auditor test?",
-        "What else must the file show for a significant matter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00920.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fiduciary funds keep their books like a business but stay out of the government's own picture:\n\n- **How they measure:** like proprietary funds, economic resources and accrual.\n- **Where they appear:** only in their own two statements, never in the government-wide statements.\n\nA memory aid: \"Full books, but not our books.\" The accrual basis measures the resources fully; leaving them out of the government-wide statements reflects that they belong to someone else.\n\nThe trap is assuming the shared basis means shared reporting. Accrual makes fiduciary funds look like business-type activities, and a separate column sounds like a harmless compromise. Neither is allowed.",
-      "followups": [
-        "Which fund category uses modified accrual?",
-        "What two statements do fiduciary funds present?",
-        "Do fiduciary funds use the terms revenues and expenses?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01081.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each reporting tool to the thing it is built for:\n\n| Tool | Built for |\n|---|---|\n| Modified opinion | A misstatement in the financial statements |\n| Emphasis-of-matter paragraph | A matter properly presented or disclosed in the financial statements |\n| Description in the Other Information section | An uncorrected material misstatement of the other information |\n\nOnly the last row fits a wrong letter to shareholders beside correct statements.\n\nThe trap is the qualified opinion. The auditor's instinct is to qualify when something is materially wrong, but the opinion covers only the statements, and these are right.",
-      "followups": [
-        "Is the auditor's opinion ever affected by other information?",
-        "Where does withdrawing from the engagement fit in?",
-        "Does the auditor tell governance before describing the misstatement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

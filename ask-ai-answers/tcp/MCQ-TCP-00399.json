@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00399.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: \"Whose name is on the note as the lender?\" If it is not the shareholder's, there is no debt basis.\n\nA quick way to sort the arrangements is \"follow the IOU, not the cash\":\n\n- The cash can start anywhere: a bank, a sister company, a relative.\n- The IOU from the S corporation must end in the shareholder's hands.\n\nThe trap is control. Owning all of Polar feels like owning Polar's loan, but a corporation is a separate lender, so Polar's direct loan gives Jordan nothing. The guarantee is the other trap, and it is the one most often confused with the partnership rule: a partner who guarantees an LLC loan bears its risk and gets a share of the debt, while an S corporation shareholder gets nothing until he pays.",
-      "followups": [
-        "What if Polar were an S corporation too?",
-        "Does paying on a guarantee create debt basis right away?",
-        "What records prove the money passed through Jordan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00606.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep two phrases apart: \"does not apply\" and \"cannot be done.\"\n\n- **Does not apply** (a properly voided check in an approval test): the item was never part of what is being tested, so swap in a replacement.\n- **Cannot be done** (records lost, no alternative left): the item belongs in the test, so it counts against the conclusion, as a misstatement in a test of details or a deviation in a test of controls.\n\nThe trap is the replacement choice. Pulling another random balance feels fair, since it keeps the sample at its planned size. But it would let the one balance that cannot be supported drop out of the evaluation. And the unanswered confirmation alone did not trigger the rule; the loss of every alternative did.",
-      "followups": [
-        "Does this rule apply to nonstatistical samples too?",
-        "How does counting it as a misstatement affect the projection?",
-        "What makes a voided check \"properly\" voided here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

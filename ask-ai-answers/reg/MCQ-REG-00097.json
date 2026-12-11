@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00097.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Advice is shielded; a sales pitch is not.**\n\nSection 7525 exists so a client can ask a CPA for tax advice in confidence. A letter pushing the CPA's own tax shelter is not the client asking for advice; it is the CPA selling, so the privilege does not cover it.\n\nPair that with the privilege's other gap that sounds similar: return preparation. Neither a pitch nor return preparation is advice, and neither is protected.\n\nThe trap is in the stem's format. All four choices are written communications from the same CPA in the same civil exam, and three are plainly protected. In a \"**not**\" question, look for the one that does a different job.",
-      "followups": [
-        "Is there any general accountant-client privilege?",
-        "Why doesn't the privilege reach return preparation?",
-        "Are tax planning emails protected like formal letters?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00956.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Equal hits to both sides: the difference holds, the ratio moves.\n\n| Measure | Math | Equal change to both sides |\n|---|---|---|\n| Working capital | Current assets - current liabilities | No effect |\n| Current ratio | Current assets ÷ current liabilities | Changes |\n\nFor the payables effect, remember that a void undoes a payment. A missing void means one payment too many in the ledger, so the payable is too low.\n\nThe trap is answering \"understated\" for working capital because cash is understated. The same $5,500 is missing from current liabilities too, so the two cancel.",
-      "followups": [
-        "Which way does the current ratio move here?",
-        "What if the void were recorded but the replacement wasn't?",
-        "How do held checks affect working capital?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

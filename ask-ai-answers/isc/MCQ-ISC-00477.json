@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00477.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Defense in depth means different, not double.\n\n| Choice | New layer or same layer? |\n|---|---|\n| Second identical firewall | Same layer, copied |\n| Stricter firewall rules | Same layer, tightened |\n| Standby firewall | Same layer, kept running |\n| Encrypting the data | New layer, at the data itself |\n\nA useful test: imagine the firewall has been bypassed. Which measure still protects the data? Only encryption.\n\nThe trap is the standby firewall. Backup equipment sounds like depth, but it protects the firewall's availability, not the data. A bypassed firewall has not failed, so the standby never steps in.",
-      "followups": [
-        "Does adding monitoring count as a new layer?",
-        "Why does a same-vendor firewall add little?",
-        "What sits at the center of the layered model?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00397.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of SP 800-53 as a buffet, not a set menu. Kodiak walks the line, picks what its systems need, adjusts the portions to its appetite for risk, and keeps checking whether the meal is doing its job.\n\nThe verbs, in order: **manage risk, select, tailor, implement, assess, monitor.**\n\nEach wrong choice breaks one part of that sentence:\n\n- \"Implement all\" skips **select**.\n- \"Assign to the named job title\" relies on names Revision 5 removed.\n- \"Ask NIST to certify\" hands off **assess**, which NIST does not do.",
-      "followups": [
-        "Does NIST certify anyone under SP 800-53?",
-        "What does tailoring a control involve?",
-        "Why did Revision 5 drop who performs each control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

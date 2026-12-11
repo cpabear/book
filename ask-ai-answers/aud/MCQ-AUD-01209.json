@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01209.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the deficiencies, then weigh them:\n\n- **None:** pass.\n- **Some, but the system still holds:** pass with deficiencies.\n- **Significant, so the system fails as a whole:** fail.\n\nThe team weighs what it found, alone and together. One deficiency is enough to rule out a clean pass.\n\nThe trap is \"Pass, with the deficiencies in a separate letter.\" It sounds like a tidy compromise, but GAGAS does not let a deficiency be moved out of the report to keep a clean rating. Once there is a deficiency, the rating says so and the report describes it.",
-      "followups": [
-        "Can several small deficiencies add up to a fail?",
-        "Must the firm give the report to a city that asks?",
-        "When did firms need their quality management systems in place?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

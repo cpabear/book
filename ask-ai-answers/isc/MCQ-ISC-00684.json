@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00684.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Under IaaS, the provider is a landlord renting out an empty, powered, guarded apartment. Everything up to the walls is the landlord's: the building, the front door locks, the wiring, the sprinklers. Everything the tenant brings in and sets up is the tenant's: the furniture, the locks on its own rooms, who gets a key.\n\n- Provider (a CSOC under DC7): the data center, hardware, fire and power protection, hypervisors.\n- Kodiak (its own control under DC5): operating systems, virtual networks, firewall rules, keys it manages, access.\n\nThe trap is the phrase \"in the cloud.\" Firewall rules live in the provider's console, so they feel like the provider's. But Kodiak decides what they allow, so the control is Kodiak's.",
-      "followups": [
-        "What if Kodiak presented the provider by the inclusive method?",
-        "Are Kodiak's own controls tested by the service auditor?",
-        "Who manages encryption keys under IaaS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

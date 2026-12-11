@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00439.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"in at basis; out at FMV only if the gain is taxed on the way out.\"\n\n- **In, to either entity:** a contribution is tax-free, so the owner's basis rises by the land's adjusted basis, never its FMV.\n- **Out of an S corporation:** the corporation is taxed on the appreciation, which passes through the K-1, so the land leaves at FMV, and FMV comes off stock basis.\n- **Out of a partnership:** nothing is taxed, so the land leaves at the partnership's basis, limited to outside basis, and that amount comes off outside basis.\n\nThe trap is FMV. It sounds natural in every entry, and three of the four drafts use it. Only the S corporation distribution has earned an FMV value, because its gain has already been taxed.",
-      "followups": [
-        "Why does the partner keep the built-in gain?",
-        "What if outside basis were below the partnership's basis?",
-        "Does a shareholder get a new holding period too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

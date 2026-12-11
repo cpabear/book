@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00460.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Name it by its job, not its tool.\"\n\nA stethoscope is the same instrument at a routine checkup, where it helps find what might be wrong, and after treatment, where it confirms the problem is fixed. Analytical procedures work the same way:\n\n- **Looking for where problems might be:** risk assessment procedure.\n- **Checking whether a recorded amount is right:** substantive procedure.\n- **Checking whether a control worked:** test of controls.\n\nThe trap is the matching pair, \"substantive; substantive.\" Both procedures compare numbers with expectations, so they look alike. Ask what each was for: the margin review hunted for risks, and only the interest comparison tested an amount.",
-      "followups": [
-        "Is inspection always a substantive procedure?",
-        "Can a single procedure have two purposes at once?",
-        "What further procedures follow a risk found in the margins?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

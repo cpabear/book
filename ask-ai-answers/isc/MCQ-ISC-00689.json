@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00689.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Ask the records, not the author.** The draft is management's claim, so an expectation built by asking management only echoes it. Match each question to the evidence that answers it:\n\n- **What did Polar promise?** Contracts and SLAs.\n- **What happened during the period?** The incident log and help desk records.\n- **Does the control exist?** A walkthrough.\n\nDC4 asks what happened, so the answer is the records that captured what happened.\n\nThe trap is the walkthrough. It is a strong procedure, so it feels like the best choice, but it follows one request through a process. It shows that a process exists, not what went wrong across a year.",
-      "followups": [
-        "Is an outage that led to service credits a DC4 incident?",
-        "Does the help desk count as part of the system?",
-        "How should management gather incidents for the description?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

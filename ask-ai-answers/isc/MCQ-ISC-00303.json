@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00303.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same data, different costume. A translation key for the two notations:\n\n| On a flowchart | On a DFD |\n|---|---|\n| Cylinder (database) | Two parallel lines (data store) |\n| Rectangle (computer process) | Rounded rectangle (process) |\n\nWatch the rectangle: it means different things in the two notations. On a flowchart it is the computer doing work; on a DFD, as this chapter draws it, it is an external entity outside the process.\n\nThe trap is the entity choice. The vendor master feeds data into the step, which makes it feel like a source from outside. But it is data Polar keeps inside the process, at rest, which is a data store.",
-      "followups": [
-        "How does a DFD draw an external entity?",
-        "Why must a data store connect only to a process?",
-        "Which process reads the vendor master in the chapter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

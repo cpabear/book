@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00636.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each property through three gates. It must clear all of them:\n\n1. **Real?** Land, buildings, or a real property lease with 30 or more years left. Trucks, machinery, stock, and crypto stop here.\n2. **Held for business or investment?** Inventory and a personal residence stop here.\n3. **In the U.S.?** A swap across the border stops here.\n\nOnce a property clears the gates, grade does not matter: a building for raw land is fine.\n\nThe trap in this question is the lots. They are real property, so they pass the first gate, and it is easy to stop checking. But Bear holds them for sale to customers, and inventory never qualifies, whatever it is traded for.",
-      "followups": [
-        "Does an office building for farmland qualify too?",
-        "How is a trade of business trucks taxed now?",
-        "What makes property \"held primarily for sale\"?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

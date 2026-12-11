@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00257.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Silence binds only people in the trade.\n\nA merchant who gets a written confirmation and says nothing for 10 days is bound, because merchants are expected to read their mail and object. Everyone else is bound only by their own signature or by one of the other exceptions.\n\nThen ask whose signature counts: always the party being sued. Polar's signature binds Polar, not Ava.\n\nThe trap is Ava's silence. She received a signed confirmation and did not respond to it, which looks exactly like the facts of the merchant rule. The rule just does not reach her.",
-      "followups": [
-        "Which party must sign for a writing to count?",
-        "What if Ava had replied \"Agreed\" and signed?",
-        "What are the other three SWAP exceptions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

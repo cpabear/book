@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00072.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture Appeals as an optional side room off the hallway from the audit to the courthouse.\n\n- **Side room:** Polar may step in or walk past. Skipping it still leads to the 90-day letter and the Tax Court.\n- **Different people:** the room is staffed by the Independent Office of Appeals, not by the examiners who proposed the $120,000.\n- **Deal-making allowed:** inside, the officer can settle by weighing the hazards of litigation, how likely the IRS is to win in court.\n\nAnd the doorway into the courthouse is the 90-day letter, not the 30-day letter. The 30-day letter only points to the side room.\n\nThe trap is treating Appeals as a toll booth that every taxpayer must pass through on the way to court.",
-      "followups": [
-        "Does a math error notice go through Appeals?",
-        "What if Polar wants a jury trial instead?",
-        "What happens after Appeals reaches a settlement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01158.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Stating non-independence is required. Explaining it is optional. Explaining it halfway is not allowed.**\n\nTreat the reasons as all or nothing:\n\n| Option | Allowed? |\n|---|---|\n| \"We are not independent,\" with no reasons | Yes |\n| Every reason described: the spouse's stock and the loan | Yes |\n| Some reasons described: only the spouse's stock | No |\n| No mention of independence | No |\n\nThe trap is the partial explanation. It looks more informative than the bare statement, but describing one reason of two is the one way of giving reasons that the rule forbids.",
-      "followups": [
-        "Does a lack of independence ever get disclosed in a preparation?",
-        "Would a review report ever disclose non-independence?",
-        "What if the CPA's only problem were the loan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

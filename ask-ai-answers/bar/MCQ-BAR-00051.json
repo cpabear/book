@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00051.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a floor and a second story. **Regulation G is the floor** under every public disclosure; **Item 10(e) is the second story**, built only where the measure goes to the SEC.\n\n- Regulation G is the floor. It follows a non-GAAP measure into every public disclosure: website, slides, press release. It asks for two things, the GAAP measure with a reconciliation and no misleading presentation.\n- Item 10(e) of Regulation S-K is the second story. It applies to filed forms like the 10-K and 10-Q, and its reconciliation, prominence, and purpose rules also reach earnings releases furnished on Form 8-K.\n\nThe trap is the word \"furnished.\" It sounds like the 8-K escapes Item 10(e) because it is not filed. For earnings releases, it does not. Only the slides that never go to the SEC escape the prominence rule.",
-      "followups": [
-        "Do the prohibited presentations apply to website slides?",
-        "What happens if Grizzly files the slides with the SEC?",
-        "Must the slides still explain why adjusted EBITDA is useful?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

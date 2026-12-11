@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01163.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Fixing the doubt does not fix the disclosure.** When management's plans alleviate substantial doubt, GAAP still wants the story told: what the conditions were, how management evaluated them, and what plan alleviated the doubt.\n\nSo read the stem in two steps. First, is the disclosure adequate? Grizzly's is missing, so the conclusion is modified, and \"material but not pervasive\" makes it qualified. Only then ask about the going concern section, which is reserved for doubt that remains and is adequately disclosed.\n\nThe trap is the unmodified conclusion \"because the doubt has been alleviated.\" It answers the doubt question and skips the disclosure question.",
-      "followups": [
-        "What if Grizzly's doubt had not been alleviated?",
-        "Is an emphasis paragraph ever used for alleviated doubt?",
-        "Can a review report disclaim a conclusion on going concern?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

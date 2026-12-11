@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00475.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When ITGCs fail, remember three moves: **more, elsewhere, less**.\n\n- **More:** test the data more extensively.\n- **Elsewhere:** get the data from another source.\n- **Less:** lean less on the data and do other substantive work.\n\nEvery right answer to a weak-ITGC question is one of these. What is never right is carrying on as planned, whether the reason offered is a matching ledger total or a letter to governance.\n\nThe trap here is the communication choice. Reporting the deficiency is a real duty, so it sounds responsible, but it leaves the evidence exactly as unreliable as it was.",
-      "followups": [
-        "Which ITGC area covers batch interface failures?",
-        "Must the deficiency still be communicated?",
-        "When would the auditor test controls instead of data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

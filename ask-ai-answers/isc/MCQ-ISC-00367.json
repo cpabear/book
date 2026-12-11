@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00367.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The four criteria in plain words: **same goal, same strength, something extra, sized to the risk.**\n\n- **Same goal:** the intent and rigor of the original requirement.\n- **Same strength:** a similar level of defense, not a stronger one.\n- **Something extra:** beyond what the other PCI DSS requirements already demand.\n- **Sized to the risk:** commensurate with the added risk of not meeting the requirement.\n\nThe trap hides in \"above and beyond.\" It sounds like the compensating control must beat the original requirement. It does not. It must reach beyond the other requirements, so it adds protection Kodiak would not otherwise have, while matching the original requirement's defense.",
-      "followups": [
-        "What must Kodiak document before using a compensating control?",
-        "Which requirement covers patching systems?",
-        "Can an entity with no constraint use a compensating control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

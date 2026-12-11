@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00150.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an election. Every field that could identify each record on its own is a **candidate**. One wins and becomes the **primary** key. The rest are **alternates**, and alternates get no protection unless the schema gives it to them.\n\n| Status | Who protects it? |\n|---|---|\n| Primary key | The database, automatically |\n| Alternate key | Only the constraints declared: `UNIQUE` for no duplicates, `NOT NULL` for always present |\n\nThe trap is the composite key. Adding SKU to ProductID sounds like it locks SKU down, but ProductID is already unique, so the pair is unique even when two products share a SKU. A key that already works gains nothing from an extra field.",
-      "followups": [
-        "Which two vendor fields are candidate keys?",
-        "How is an alternate key different from a foreign key?",
-        "Does a plain index on SKU stop duplicates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

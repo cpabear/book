@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00254.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "R Square is a ratchet: adding a variable only ever turns it up, so it cannot tell a useful variable from noise. Adjusted R Square can turn down, because it charges a fee for each variable, and the fee is what exposes the useless ones.\n\n| Measure | When a useless variable is added |\n|---|---|\n| R Square | Rises a little anyway |\n| Adjusted R Square | Falls |\n\nThe trap is the bigger R Square. Model 2's 0.80 looks better than 0.78, but six drivers that are not significant bought that gain, and adjusted R Square, 0.69 against 0.76, shows what they cost.",
-      "followups": [
-        "Does a higher adjusted R Square guarantee better forecasts?",
-        "Why might a model with fewer drivers predict better?",
-        "When is it fine to compare plain R Square values?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

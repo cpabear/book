@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00575.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Insurance pays for the fire; the sprinkler puts it out.\n\n| Who does it | What it does to the risk |\n|---|---|\n| The policy | Shifts part of the cost after an incident |\n| Kingfisher's own controls, such as multi-factor authentication | Make an incident less likely or less harmful |\n\nThe trap is letting the policy borrow credit from the control it requires. Multi-factor authentication lowers the chance of a breach, but the insurer only demands it; Kingfisher has to run it, and if it lapses, the claim may be denied. The same goes for notification: the policy may pay for the letters, but the legal duty to send them stays with Kingfisher.",
-      "followups": [
-        "Can a claim be denied for a missing required control?",
-        "Does insurance cover incidents that began before the policy?",
-        "What lessons does the chapter draw from the denied claim?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

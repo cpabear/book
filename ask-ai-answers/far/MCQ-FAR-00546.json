@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00546.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions: \"Which asset?\" and \"Who's driving?\"\n\n| Question | Lease only if |\n|---|---|\n| Which asset? | A specific asset the supplier cannot substantively swap out (or a physically distinct part, or substantially all of its capacity) |\n| Who's driving? | The customer directs how the asset is used and gets substantially all of its benefits |\n\nIf the supplier picks the asset or runs it, the customer is buying a service.\n\nThe trap here is that every contract involves an asset (rail cars, trucks, a power plant), so each looks like a lease at first glance. Only the contract where Bear names the trucks and decides their routes passes both questions.",
-      "followups": [
-        "Does an implicitly specified asset count as identified?",
-        "Would buying all of the plant's output change the answer?",
-        "What if Polar could swap the cars but rarely benefits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

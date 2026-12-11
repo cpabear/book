@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00473.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An open door needs a guard who reads the mail.\n\nWhen the attack comes through a port that must stay open, rules about addresses and ports cannot help, because the attack uses the allowed address and port. Ask one question of each choice: does it read the content of the web request?\n\n- Packet-filtering firewall: no, headers only.\n- Stricter port rules: no, and the web port cannot close.\n- Host-based firewall: no, rules about traffic, not content.\n- Web application firewall: yes.\n\nThe trap is the host-based firewall. Putting a firewall on the server itself sounds closer and stronger, but it decides the same way the network firewall does.",
-      "followups": [
-        "Is a WAF preventive or detective?",
-        "Could an application-level proxy firewall stop SQL injection?",
-        "Why can't Polar just close the web port?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

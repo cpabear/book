@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00697.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the customers before choosing the form: big and disputed get positive, small and many get negative.\n\n- **Big balances, past disputes:** the auditor needs to hear back, so the request demands a reply.\n- **Thousands of small, similar balances, low risk:** silence can be read as agreement, so the customer replies only to disagree.\n\nThe trap is answering for the whole population at once. The low-risk facts all describe the retail customers, and the choices that spread them across everyone (negative requests for all, or no requests at all) carry the retail group's comfort over to four distributors who have already disputed invoices.",
-      "followups": [
-        "Do blank requests count as positive confirmations?",
-        "What makes a population \"homogeneous\" for negative requests?",
-        "Would the retail plan change for an issuer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

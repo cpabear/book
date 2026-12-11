@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00559.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Notice comes first; notification comes after.** P1, the first privacy criterion, is the notice people get up front about how their data will be handled. P6's notification is what they get after something has gone wrong, such as a breach.\n\nA way to keep the numbers straight: P1 is page one, the privacy notice you read before you hand over your data. P6 is the letter that arrives later.\n\nThe trap is the shared root word. \"Never notified the customers\" pulls a candidate toward Notice (P1), but Polar's privacy notice was fine. The missing message was a breach notification, and that is P6.",
-      "followups": [
-        "What does P8 cover that P6 does not?",
-        "Does P6 also cover sharing data with vendors?",
-        "Is breach notification also a legal duty outside SOC 2®?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

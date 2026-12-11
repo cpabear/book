@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00234.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Clearly trivial means clearly inconsequential, and a misstatement has to pass two gates to earn the label:\n\n1. **Small:** below the $15,000 threshold. Kodiak's $6,000 passes.\n2. **Harmless:** inconsequential by its nature and circumstances. A deliberate misstatement that triggers the controller's bonus fails.\n\nFail either gate and the misstatement is accumulated.\n\nA shortcut: anything that can make a small misstatement material (fraud, a flipped profit, a covenant, management's bonus) also keeps it from being clearly trivial. The same list works in both directions.\n\nThe trap is treating $15,000 as a bright line. It screens for size and nothing else.",
-      "followups": [
-        "Would a $6,000 error that hid a covenant breach count?",
-        "What happens to accumulated misstatements at the end?",
-        "Does a deliberate misstatement change materiality itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

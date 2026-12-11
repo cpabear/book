@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00745.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Of the three dials, only one turns the other way.**\n\n- Tolerable rate up: sample **down**.\n- Expected rate up: sample up.\n- Frequency up: sample up, or at least not down.\n\nThe tolerable rate is the odd one out because it is the limit the control has to stay under. The looser the limit, the less evidence it takes to show the control is under it.\n\nLast year's clean report is not a dial at all: it never touches this year's sample.\n\nThe trap is the frequency choice. \"Several times a day\" sounds like the review is extra reliable, but more operations mean a larger population, never fewer items.",
-      "followups": [
-        "Can the tolerable rate change after testing starts?",
-        "What sample does an automated control need?",
-        "How does an interim test fit into the sample?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

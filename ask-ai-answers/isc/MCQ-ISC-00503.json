@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00503.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One key to every door needs the best lock.\n\nSingle sign-on turns four keys into one master key. That is convenient, and it is dangerous in the same breath: lose the master key and every door opens. MFA is the lock that a stolen key alone cannot open.\n\nA simple rule to keep: **SSO and MFA travel together.** When a question introduces SSO and asks what to pair with it, MFA at the sign-in is the answer.\n\nThe trap is \"a separate password for each application.\" It protects each door again, but only by handing back the pile of keys SSO was meant to replace.",
-      "followups": [
-        "Does SSO reduce password reuse?",
-        "What does MFA protect against that SSO cannot?",
-        "Is SSO an authorization model?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

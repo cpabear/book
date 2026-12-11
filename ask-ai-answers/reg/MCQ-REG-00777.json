@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00777.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"The clock starts at the first of the firsts.\" Of the three firsts, first shareholders, first assets, and first business, whichever comes earliest starts the year, and the window runs 2 months and 15 days from there.\n\n| Date | Event | Starts the year? |\n|---|---|---|\n| January 10 | Incorporated | No: not one of the three |\n| February 1 | First shareholders and assets | Yes: the earliest of the three |\n| March 3 | Begins business | No: comes later |\n\nThe trap is reaching for a familiar date. March 15 is the deadline for an existing calendar-year corporation, and the incorporation date feels like a natural start, but a new corporation's clock waits for its first shareholders, assets, or business.",
-      "followups": [
-        "How do you count 2 months and 15 days?",
-        "What makes a late S election effective next year?",
-        "What is the deadline for an existing fiscal-year corporation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

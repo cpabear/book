@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00667.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A check in a drawer cannot clear a bank. So held checks show up as silence: the late-December checks that are still missing from the cutoff statement when it ends.\n\nContrast the two January patterns:\n\n- **Late-December checks clearing in the first week of January:** normal float, mailed on time.\n- **Late-December checks still unpaid at the end of the cutoff period:** a sign they sat in a drawer.\n\nThe trap is the checks that cleared on January 4 and 5. They do clear in January, which sounds suspicious, but that is exactly how promptly mailed checks behave. The question to ask is how late, not whether in January.",
-      "followups": [
-        "Does holding checks change the balance per bank?",
-        "What ratio does this scheme usually target?",
-        "Can a vendor confirm when a payment arrived?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

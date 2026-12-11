@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00545.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Converting is not confirming.** Turning scanned contracts into a tidy schedule changes the data's shape, not its reliability.\n\nTwo checks every time AI reads documents for the audit:\n\n- **Did it get them all?** Completeness: all 300 leases on the schedule.\n- **Did it get them right?** Accuracy: terms agreed to the contracts.\n\nThe trap comes in two forms. One choice trusts the output because it is now structured; the other because the auditor's own tool produced it. Neither the format nor the owner of the tool checks a single lease term. At the other extreme, throwing the schedule out is wrong too: unstructured data can be evidence once the extraction is checked.",
-      "followups": [
-        "Why is unstructured data riskier to analyze?",
-        "What if the schedule lists only 296 leases?",
-        "Can AI output ever be used without checking it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

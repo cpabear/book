@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00141.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**TRIM the edges, UPPER the case.**\n\nTwo things kept ' POLAR INC.' from matching 'Polar Inc.': a space at the edge and the letters' case. Each function fixes one:\n\n- `TRIM` shaves spaces off the ends.\n- `UPPER` makes every letter a capital.\n\nWrap them together, `UPPER(TRIM(name))`, on both sides of the comparison.\n\nThe trap is reaching for the clauses and aggregates that are most familiar. `SUM`, `COUNT`, `GROUP BY`, `HAVING`, `WHERE`, and `ORDER BY` all work on rows. Only string functions work on the text inside a value.",
-      "followups": [
-        "Does TRIM remove the spaces between words?",
-        "What's left after cleaning, like \"Inc.\" versus \"Incorporated\"?",
-        "Why compare cleaned names instead of vendor IDs here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

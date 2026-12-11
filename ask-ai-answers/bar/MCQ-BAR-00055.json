@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00055.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Same assets, same cost; only the schedule differs.** Bear and Panda each paid $600,000 for identical equipment. Depreciation decides whether that cost is spread over 5 years or 10, not how much it is. So in any one year, the shorter life makes Bear look worse, and in the sixth through tenth years of the equipment's life, if Bear keeps using it after it is fully depreciated, Bear would look better.\n\nWhen two companies with the same business show different operating income, check the accounting first. Adding back depreciation, as EBITDA does, takes the schedule out of the comparison.\n\nThe trap is reading a policy choice as a fact about the business: either that Panda is better run, or that Bear's equipment physically wears out faster.",
-      "followups": [
-        "Does depreciation policy affect cash flow?",
-        "How could revenue recognition differences distort a benchmark?",
-        "Why normalize before identifying gaps in benchmarking?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

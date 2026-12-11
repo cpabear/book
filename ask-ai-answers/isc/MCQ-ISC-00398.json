@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00398.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an apartment building:\n\n- The building's fire alarm protects every unit: **common**.\n- The lock you install on your own door: **system-specific**.\n- The building's sprinklers plus your own evacuation plan for your unit: **hybrid**.\n\nSo ask one question: does each system inherit all of it, own all of it, or split it? Polar's systems inherit the policy, team, and tools and each adds its own procedure, so they split it.\n\nThe trap is \"control enhancement,\" which sounds like \"a system adding something.\" An enhancement strengthens what the control does; it says nothing about who provides it.",
-      "followups": [
-        "What makes a control fully common?",
-        "What does a control enhancement add?",
-        "Are baselines part of the SP 800-53 catalog itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

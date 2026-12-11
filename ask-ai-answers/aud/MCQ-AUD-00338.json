@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00338.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Entries, estimates, unusual deals: every audit, every time.\n\nThose three are the floor. Everything else in the choices sits above it and rises only with the risk:\n\n- **Timing changes,** such as moving work to year-end: when override risk is elevated.\n- **Extent changes,** such as testing more entries at more locations: when override risk is elevated.\n- **Specialists:** when the assessed risks call for one.\n\nThe trap is that every wrong choice is a good response to override risk, just not a required one at a normal level. Long-tenured management and an active board keep Polar's response at the floor, never below it.",
-      "followups": [
-        "What makes override risk higher than usual?",
-        "Which change would alter the nature of procedures?",
-        "Does an active board reduce override risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

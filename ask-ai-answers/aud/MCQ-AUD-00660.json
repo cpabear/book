@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00660.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The list of banks comes from the year, not from the year-end balance sheet.\n\n| Question | Decides who gets a request? |\n|---|---|\n| Did the client do business with the bank at any time during the year? | Yes |\n| How big is the year-end balance, and is the account still open? | No |\n\nA bank confirmation is partly a search for what the books leave out, such as an unrecorded loan, and that can sit at any bank the client dealt with. The traps here are the immaterial balance at West Bank and the closed account at North Bank. Both feel safe to skip, and both still get a request.",
-      "followups": [
-        "What could a bank report about a closed account?",
-        "Does the confirmation go only to banks that lend to Kodiak?",
-        "What does the auditor send to the bank officer separately?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00753.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the money back one step and ask: did a domestic corporation already pay tax on it?\n\n- Manufacturer: yes, it paid corporate tax. Deduct.\n- REIT: no, it deducted the dividend. No DRD.\n- Tax-exempt co-op: no, it paid no tax at all. No DRD.\n- Bond fund: no, the money is interest that was never a corporation's taxed profit. No DRD.\n\nThe trap is the word \"dividend.\" All four payments are called dividends, but the label does not decide. The DRD relieves tax already paid, so where none was paid, there is nothing to relieve.",
-      "followups": [
-        "What if the mutual fund held only domestic stocks?",
-        "Is the manufacturer's dividend subject to the income limit?",
-        "How much of the manufacturer's dividend can Grizzly deduct?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

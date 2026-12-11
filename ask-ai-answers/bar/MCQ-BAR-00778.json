@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00778.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Follow the cash. An off-balance-sheet arrangement matters to investors because it might take cash, so MD&A discusses it where it discusses cash: liquidity and capital resources.\n\n| Before the Item 303 amendments | Now |\n|---|---|\n| A separate off-balance-sheet section | Discussed in the broader context of MD&A, where it affects the company |\n| A contractual obligations table | Material cash requirements discussed in liquidity and capital resources |\n\nThe trap is outdated study material. Two wrong choices describe rules that once existed, so they feel right. If a choice gives off-balance-sheet arrangements their own section, or puts cash commitments in a table, it is describing the old Item 303.",
-      "followups": [
-        "What are the three main areas MD&A covers?",
-        "Was selected financial data part of MD&A too?",
-        "Why did the SEC drop the contractual obligations table?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

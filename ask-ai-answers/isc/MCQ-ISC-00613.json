@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00613.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a building. The common criteria are the ground floor, and the ground floor is the security category. Availability, processing integrity, confidentiality, and privacy are upper floors. Any upper floor can be added as needed, but none can be built without the ground floor under it.\n\nSo every SOC 2® examination includes security, and adding a category means adding its floor. For Polar: the ground floor plus the availability floor, A1.1 to A1.3, and nothing else.\n\nThe trap is management's preference. \"Management sees no need for the examination to address security\" sounds like a scoping decision management is entitled to make, and for the other four categories it is. Security is the one category management cannot drop.",
-      "followups": [
-        "Can security ever be the only category in scope?",
-        "Could a SOC 2® report cover privacy without availability?",
-        "Does a SOC 3® report also always cover security?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

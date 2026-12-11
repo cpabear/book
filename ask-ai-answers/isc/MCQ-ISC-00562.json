@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00562.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a **big trunk and a small envelope.** The heavy cargo, 40 gigabytes, goes in a trunk with a fast lock: AES. The trunk's key travels to Polar in a small envelope that only Polar can open: Polar's public key.\n\n- Big data, fast lock: symmetric.\n- Small key, safe delivery: asymmetric.\n\nEach wrong choice drops one half. RSA for everything is safe but slow. AES with an emailed key is fast but unsafe. A hash does neither job: it checks the file without hiding it.",
-      "followups": [
-        "Which key does Polar use to open the envelope?",
-        "Does this method also prove Bear sent the file?",
-        "What would a SHA-256 hash let Polar check?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

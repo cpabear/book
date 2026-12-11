@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01064.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Say when and what, not who.\n\n- **When:** the date of the predecessor's report, March 3, Year 2.\n- **What:** the type of opinion, unmodified here, with the reasons if it had been modified.\n- **Not who:** the predecessor stays \"other auditors\" unless its practice was acquired by or merged with the successor's.\n\nThe firm's name is the tempting choice because naming it seems helpful to readers. The rule withholds it, and the stem's line about no acquisition or merger is there to show the exception does not apply.",
-      "followups": [
-        "What else goes in the paragraph if the opinion was modified?",
-        "Does the successor express any opinion on Year 1?",
-        "Why might the stem mention an acquisition or merger?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

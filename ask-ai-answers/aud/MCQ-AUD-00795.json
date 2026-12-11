@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00795.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the owner's hand on a switch. Even if the owner never flips it during the year, it could, so Polar's readers are told the switch exists.\n\n| What the notes need | Transactions during the year | Common control, no transactions |\n|---|---|---|\n| Nature of the relationship | Yes | Yes |\n| Description and amounts of transactions, balances owed | Yes | Nothing to report |\n\nThe trap is reasoning \"no transactions, nothing to disclose.\" Common control is disclosed for what could happen, not for what did. The opposite trap is asking for too much: Panda's results or a pro forma Polar. The note describes the relationship and stops there.",
-      "followups": [
-        "Who else counts as a related party under ASC 850?",
-        "Must the note quantify the owner's possible influence?",
-        "How did the chapter's Grizzly and Kodiak example handle this?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

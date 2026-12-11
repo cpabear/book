@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00945.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "The three conditions in three words: **Show, Shield, Swap.**\n\n- **Show:** held for exhibition, education, or research, not financial gain.\n- **Shield:** protected, kept unencumbered, cared for, and preserved.\n- **Swap:** sale proceeds must buy other items for the collection.\n\nMeet all three and capitalizing is optional. Skip it, and the notes owe the reader two things: **what** the collection is and **why** it is not capitalized.\n\nThe trap is thinking that off the books means out of the report. A noncapitalized collection still gets a note, but the note needs no fair value and no depreciation: a description and the reasons are enough.",
-      "followups": [
-        "Would paintings held as investments qualify for the exception?",
-        "Does the exception cover later additions to the collection?",
-        "What if the county pledged the paintings as collateral?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

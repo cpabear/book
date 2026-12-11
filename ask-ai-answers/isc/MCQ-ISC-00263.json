@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00263.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort a SQL command by what it touches:\n\n- **Reads rows:** `SELECT`, data query.\n- **Changes rows:** `INSERT`, `UPDATE`, `DELETE`, data manipulation.\n- **Changes tables:** `CREATE`, `ALTER`, `DROP`, data definition.\n- **Changes people's rights:** `GRANT`, `REVOKE`, data control.\n\n`REVOKE UPDATE ON Customers FROM sales_clerk` touches neither rows nor tables, only what the sales clerk may do. That is data control, serving logical access and segregation of duties.\n\nThe trap is the word `UPDATE` inside the statement. It names the right being removed; the command that runs is `REVOKE`.",
-      "followups": [
-        "Is GRANT SELECT also a data control command?",
-        "Which category covers DELETE FROM Invoices?",
-        "What does DROP TABLE do to the data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

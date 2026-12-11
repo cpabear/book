@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00702.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A confirmation is only as independent as the custodian who sends it.\n\nTwo red flags call for more than a confirmation:\n\n- **Who holds the goods:** a custodian related to the entity.\n- **How much is there:** inventory that is a large part of total assets.\n\nPanda raises both: the CEO's own company holds goods equal to 35% of Panda's total assets. The trap is the matching quantities. Agreement with Panda's records feels like proof, but when the custodian answers to Panda's CEO, the reply is close to Panda confirming itself. The CEO's representation has the same flaw, and a modified opinion is premature, since nothing stops the auditor from going to the warehouse and observing a count.",
-      "followups": [
-        "What procedures go beyond confirmation for a public warehouse?",
-        "What if the goods were only a small share of assets?",
-        "Could a related custodian ever lead to a qualified opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

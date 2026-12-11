@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00441.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the overlap, not the length.\n\nA Type 2 report is only as useful as the part of the user entity's year it shares. Line the two up:\n\n- Report: October, Year 1, through March, Year 2 (six months).\n- Bear's year: January through December, Year 2 (twelve months).\n- Overlap: January through March, three months. Gap: nine months.\n\nTested months before the year starts don't hurt; untested months after the report ends do.\n\nThe trap is the prior-year months. They look like a flaw because they are the wrong year, but they are simply irrelevant. The real problem is the untested stretch at the end of Bear's year.",
-      "followups": [
-        "What evidence fills a nine-month gap?",
-        "Does a report with no deviations shorten the gap?",
-        "Should the auditor ask for the processor's next report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

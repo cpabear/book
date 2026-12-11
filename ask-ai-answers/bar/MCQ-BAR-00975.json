@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00975.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture MD&A as a house with five rooms. Anything that fits a room may come in, with as much detail as helps; anything else lives elsewhere in the ACFR.\n\nThe three items shut out here each have a known address:\n\n| Shut out of MD&A | Where it lives |\n|---|---|\n| Budget variances | Notes to RSI, beside the budgetary comparison schedule |\n| Officials and organization chart | Introductory section |\n| Five-year projections | Nowhere: forecasts are not allowed |\n\nThe trap is the budget variance analysis. It was one of GASB 34's eight MD&A topics, so it feels familiar, but GASB 103 moved it to the notes to RSI. The general fund explanation, by contrast, has a room: the major fund analysis in the detailed analyses.",
-      "followups": [
-        "What other topic moved from MD&A to the notes to RSI?",
-        "Which funds count as major for MD&A?",
-        "Is the letter of transmittal part of MD&A?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

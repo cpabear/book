@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01120.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Chose it, own it. When management picks the framework, the report says management is responsible for determining that the framework is acceptable in the circumstances. When a regulator or a contract picks it, there is no choice to own.\n\nThe trap is preparing and fairly presenting the statements \"under GAAP.\" Management does have a responsibility for preparation and fair presentation, but always under the framework it actually applied, here the income tax basis. Read the framework named in each choice as carefully as the responsibility.",
-      "followups": [
-        "Who decides whether a framework is acceptable?",
-        "Does the report quantify the tax-to-GAAP differences?",
-        "Would a cash-basis report include this sentence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

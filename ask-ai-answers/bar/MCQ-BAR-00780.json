@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00780.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each taxonomy component to the question it answers:\n\n| Component | Answers |\n|---|---|\n| Labels | What is it called? |\n| References | Where does the rule come from? |\n| Calculation relationships | What adds up to what? |\n| Presentation relationships | In what order is it shown? |\n| Dimensions | Broken down by what? |\n\n\"By segment\" or \"by region\" in a question points straight to dimensions.\n\nThe trap is calculation relationships, which sound as if they split a total. They link different elements to a total. Dimensions slice a single element.",
-      "followups": [
-        "Can one fact carry more than one dimension member?",
-        "What does an element's data type tell software?",
-        "Are comparative amounts tagged with their own contexts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

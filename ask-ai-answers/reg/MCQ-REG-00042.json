@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00042.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ask what each body controls: the board controls the **right to practice**, and the AICPA controls **membership**.\n\n| Body | Controls | So it can |\n|---|---|---|\n| State board | Licenses and firm permits | Issue, renew, suspend, or revoke them |\n| AICPA | Membership | Write the Code for members, set peer review standards and oversee the program, expel |\n\nA permit is a right to practice, so it is the board's.\n\nThe trap is peer review, which sounds like the board's job because the board requires it. Split it three ways: the board **requires** it, the AICPA **sets the standards and oversees** it, and state CPA societies **administer** most reviews. A choice that says the board administers the program mixes up requiring with running.",
-      "followups": [
-        "What sanctions can a state board impose on a licensee?",
-        "What role does NASBA play alongside the boards?",
-        "What happens to a firm's permit without peer review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

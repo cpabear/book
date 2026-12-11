@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00848.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same message, different packaging.\n\n| | Where it goes | Ends with \"opinion not modified\"? |\n|---|---|---|\n| Issuer (PCAOB) | A paragraph right after the opinion | No |\n| Nonissuer (AICPA) | Its own section after the Basis for Opinion | Yes |\n\nBoth use \"substantial doubt\" and \"going concern,\" and neither says \"may.\"\n\nA tag for the PCAOB placement: the doubt sits right on the opinion's heels.\n\nThe trap is the critical audit matter section. It is the part of an issuer's report that discusses especially challenging audit matters, so it seems like the place for a big issue. But a CAM is always in addition to required explanatory language, never instead of it.",
-      "followups": [
-        "Can the paragraph ever say Grizzly \"may\" fail?",
-        "What does a nonissuer's going concern heading say?",
-        "Is the explanatory paragraph needed if plans alleviate the doubt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

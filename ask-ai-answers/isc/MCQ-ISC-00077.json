@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00077.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A recovery plan is a map, and Polar's is an old map of a city that has been rebuilt. Its legend is complete: the team is named, the communication protocol is there, and the ERP system is marked. But the roads it shows, tape restores to servers Polar no longer runs, are gone.\n\nThe trigger to remember: **a change in systems or people means a change in the plan.**\n\nWhen a stem lists what a plan does have, such as a team, a communication protocol, or the system itself, it is ruling those weaknesses out. Look for what no longer matches today's systems. The trap is \"does not assign specific recovery tasks\": the tasks are specific, just aimed at the wrong systems.",
-      "followups": [
-        "What besides a system change should trigger an update?",
-        "Would a tabletop exercise have caught this?",
-        "Should the plan cover the cloud provider failing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

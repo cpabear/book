@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00048.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember skepticism's definition as three habits of a good detective: **Q**uestion, **A**lert, **C**ritique. A questioning mind, alertness to possible misstatement, and critical assessment of evidence. \"QAC\" covers the whole definition.\n\nAnything about training, experience, decisions, or choosing procedures belongs to judgment instead.\n\nThe trap is the dishonesty assumption. It sounds like the most skeptical choice on the list, but skepticism is neutral about management, so it is part of neither definition.",
-      "followups": [
-        "Is noticing an unusual trend skepticism or judgment?",
-        "What does overstating skepticism look like on the exam?",
-        "How must professional judgments be documented?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

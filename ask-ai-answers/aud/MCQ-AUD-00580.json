@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00580.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who holds the keys. Controls, authentication, and a clean SOC report describe how well the platform's locks work. A relationship with the client's management asks who holds the keys, and if the client's CFO does, strong locks do not help much.\n\nThe trap is reading the choices as a list of features to rate. Three are strengths an auditor hopes to find; only one is a relationship. When a question asks what would most concern the auditor about reliability, look for the fact that gives management a path to the responses.",
-      "followups": [
-        "What three things does the auditor evaluate about a platform?",
-        "Is a platform with a SOC report automatically reliable?",
-        "Why does any tie to management matter so much?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

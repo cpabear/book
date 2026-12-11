@@ -8,7 +8,8 @@ import { SectionIcon, plural, styles, totalsLine } from ".";
 /** /practice: the six exam sections, each linking to its practice page. */
 export default function PracticeIndex({ sections }: PracticeIndexProps): React.JSX.Element {
   const total = sections.reduce(
-    (sum, s) => sum + s.totals.multipleChoice + s.totals.review + s.totals.problems + s.totals.exercises,
+    (sum, s) =>
+      sum + s.totals.multipleChoice + s.totals.review + s.totals.problems + s.totals.exercises + s.totals.sets,
     0,
   );
   return (
@@ -17,8 +18,9 @@ export default function PracticeIndex({ sections }: PracticeIndexProps): React.J
         <header className={styles.header}>
           <h1 className={styles.title}>Practice</h1>
           <p className={styles.lead}>
-            {plural(total, "practice question")} across the six exam sections. Pick a
-            section to see its questions chapter by chapter.
+            {plural(total, "practice question")} across the six exam sections: in the
+            chapters, at the end of the sections they test, and in practice sets kept
+            apart from the book. Pick a section to see its questions chapter by chapter.
           </p>
         </header>
         <ul className={styles.chapters}>

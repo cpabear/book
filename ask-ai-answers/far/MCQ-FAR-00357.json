@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00357.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"Taxes take more than half.\" The income tax topic is the one that uses more likely than not (over 50%), for both valuation allowances and uncertain tax positions.\n\n| Word | Topic |\n|---|---|\n| Probable | Contingencies, recoveries, held for sale |\n| More likely than not | Income taxes |\n| Reasonably certain | Lessee options |\n\nAlso remember the order: more likely than not is the lowest bar, so an outcome can clear it without being probable.\n\nThe trap is the insurance recovery. Because it is good news, it can feel like it should get a lower bar, but a recovery uses probable, the same threshold as the loss it offsets.",
-      "followups": [
-        "Does held for sale use more likely than not?",
-        "Which tax items use more likely than not?",
-        "What threshold applies to a gain contingency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

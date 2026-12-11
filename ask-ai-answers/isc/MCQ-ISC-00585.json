@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00585.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The GDPR clock starts when the controller knows, not when the breach happened.\n\n- **Authority:** 72 hours from awareness.\n- **Individuals:** without undue delay, and only for a high risk.\n\nContrast HIPAA, which counts days instead of hours: individuals within 60 days of discovery. Both regimes start from when the entity knows (or, under HIPAA, should have known), so neither starts automatically on the day of the attack.\n\nThe trap is May 8. The stem gives the attack date first, and counting 72 hours from it lands on the evening of May 11, the same day Illini found out.",
-      "followups": [
-        "What if the risk to customers were not high?",
-        "Does the GDPR set a fixed deadline for individuals?",
-        "Must Illini document the breach as well?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00470.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Hardening mostly subtracts. Apart from turning on logging and applying a secure baseline, its steps take something away from the system: a service, a port, a default account, unneeded software, or excess administrator rights. A step that adds a new tool, a copy, or a layer around the system is some other kind of control.\n\nRun the four choices through that test:\n\n- Disabling unused services and ports: takes away. Hardening.\n- Installing an IDS: adds a watcher.\n- Adding a second server: adds a copy.\n- Encrypting backups: adds protection to data.\n\nThe trap is that every choice makes Grizzly more secure. The question is not \"which helps?\" but \"which shrinks the attack surface?\"",
-      "followups": [
-        "Does applying patches count as hardening?",
-        "What is the attack surface of a server?",
-        "Which hardening step limits administrator rights?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

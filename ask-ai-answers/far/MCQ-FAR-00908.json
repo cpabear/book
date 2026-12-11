@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00908.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run two tests on any unexplained difference: size, then direction.\n\n| Size of the difference | Likely cause |\n|---|---|\n| One item | Posted in one record only |\n| Twice an item | Wrong sign: added instead of subtracted |\n| Divisible by 9 | Transposition |\n\nFor direction, remember: if the books record a check for less than the bank paid, the book balance is too high.\n\nThe trap here is that three choices involve $360. Size rules out the deposit in transit subtracted by mistake, which gives $720. Direction then rules out the reversed transposition and the omitted outstanding check, both of which leave the bank side higher.",
-      "followups": [
-        "What if the books were $360 lower than the bank?",
-        "Does a deposit recorded at the wrong amount follow the same rule?",
-        "How does the bank side change for an omitted outstanding check?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

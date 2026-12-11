@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00180.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each item: **who doesn't know yet?**\n\n| Who doesn't know yet | Side | Journal entry? |\n|---|---|---|\n| The books (interest, service charges, NSF checks, bank collections, book errors) | Book side | Yes |\n| The bank (deposits in transit, outstanding checks, bank errors) | Bank side | No |\n\nA short rule: \"If the bank told you, book it. If you told the bank, wait.\" Bear learned of the $85 of interest from the statement, so it books it. Bear already recorded the deposit and the check, and the bank will catch up.\n\nThe trap is the bank error. It is the bank's mistake, so it feels like something Bear must fix, but Bear's books are right. The bank reverses the charge, and Bear makes no entry.",
-      "followups": [
-        "Is an NSF check a book-side or bank-side item?",
-        "What entry records a note the bank collected?",
-        "How is a bank error shown on the reconciliation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00992.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the error to where it lives.\n\n- **Wrong column, right total:** only the schedule is misstated, so only the \"in relation to\" opinion changes. That is Bear's case.\n- **Wrong total:** the statements are misstated too, so the opinion on the statements changes, and the schedule's opinion is qualified for the same matter if it reaches the schedule.\n\nThe trap is \"the consolidated totals are correct.\" That protects the consolidated statements, not the schedule, whose whole point is the split between subsidiaries. Measured against the audit's $250,000 materiality, the $400,000 is material to the schedule.",
-      "followups": [
-        "Is the schedule's materiality ever lower than the audit's?",
-        "What if management corrects the schedule before the report?",
-        "When does an auditor withhold a separate report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

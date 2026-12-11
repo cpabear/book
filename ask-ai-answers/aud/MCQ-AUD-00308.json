@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00308.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "More change, more checks.\n\nSeparate evaluations follow risk and the rate of change. Anything that makes controls more likely to break, such as a new system, new people, or past problems, calls for an outside look that comes sooner and goes deeper. Anything that shows controls holding steady, such as strong daily review, a clean record, or an unchanged process, lets the outside look come less often.\n\nThe trap is daily supervisory review. It sounds like an area getting lots of attention, so it seems to deserve more. But that attention is the ongoing evaluation doing its job, which reduces the need for separate ones.",
-      "followups": [
-        "Is daily exception review an ongoing evaluation?",
-        "Does a reorganization also call for more evaluation?",
-        "What if a reported deficiency is never fixed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

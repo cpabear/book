@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00121.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The three-month line from cash equivalents does double duty:\n\n| Item | May be reported net? |\n|---|---|\n| Debt, loans receivable, or investments with an original maturity of three months or less | Yes |\n| Anything with a longer maturity, and all PP&E | No, report gross |\n\nA short way to say it: net is only for the quick, the big, and the short.\n\nThe trap in this question is volume. Two-year loans drawn and repaid often, or a fleet of trucks bought and sold every year, can look like quick turnover, but the maturity test decides, and equipment never qualifies. Only the 60-day notes clear the three-month line.",
-      "followups": [
-        "What other exception allows net reporting?",
-        "Do six-month notes ever qualify for net reporting?",
-        "What makes an investment a cash equivalent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

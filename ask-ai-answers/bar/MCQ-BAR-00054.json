@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00054.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the cash as a line at a counter. **The fleet gets served first, the shareholders second.**\n\n- Operating cash flow is the money in the drawer: $900,000.\n- Capital spending is the bill that keeps the business running: $650,000.\n- Free cash flow is what is left for the owners: $250,000.\n\nA dividend larger than what is left must be paid with borrowed money or savings, and that cannot go on forever.\n\nThe trap is that every earlier stop in the line, net income or operating cash flow, looks big enough. The test comes only after capital spending. A payout ratio rule of thumb, like 50% of net income, is a distraction: no such rule exists.",
-      "followups": [
-        "What is a payout ratio and does it matter?",
-        "Does a one-year shortfall put a dividend at risk?",
-        "Why is free cash flow used in valuations too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

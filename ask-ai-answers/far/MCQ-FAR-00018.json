@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00018.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Neutral means no lean, in either direction. A lean toward lower numbers is still a lean.\n\n| Older materials | Current framework |\n|---|---|\n| Conservatism is a guiding principle or a constraint | Neither a qualitative characteristic nor a constraint |\n| When in doubt, pick the lower estimate | Record the best estimate |\n\nThe trap is the constraint choice: older materials list conservatism as one, but cost is now the only pervasive constraint. The asymmetric rules that remain, like not recognizing gain contingencies until realized, come from individual standards, not from conservatism.",
-      "followups": [
-        "What are the three components of faithful representation?",
-        "Why was prudence dropped from the framework?",
-        "What does the cost constraint require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

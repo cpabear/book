@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00540.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The third criterion is a **two-key lock**: both keys must turn.\n\n| Key | Question |\n|---|---|\n| No alternative use | Could Grizzly sell this machine to someone else? It must be no. |\n| Right to payment to date | If the deal ended today, could Grizzly collect for the work done? It must be yes. |\n\nA memory line: \"Stuck with it, but paid for it.\" If Grizzly is stuck with a machine no one else could use and is paid as it goes, revenue is recognized over time.\n\nThe trap is the custom machine paid only on delivery. \"Custom\" and \"no other use\" sound like enough, but without a right to payment for the work done, Grizzly bears the risk until delivery, so revenue waits for the point control transfers. The deposit and the pickup location are distractions: neither turns either key.",
-      "followups": [
-        "What are the other two over-time criteria?",
-        "Why doesn't the pickup location matter?",
-        "How does a building on customer land qualify?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

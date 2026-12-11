@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00120.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a hard call, the file answers three questions a skeptical reader would ask:\n\n- **Why?** The basis for the conclusion.\n- **What else?** The alternatives considered.\n- **Who else?** Any consultation with others.\n\nAt Ursa, \"what else\" is the alternative loss-rate scenarios, and \"who else\" is the credit risk specialists.\n\nThe two traps sit at opposite extremes. \"Only the conclusion\" is too little: it gives the answer without the reasoning. \"Every draft\" is too much: superseded drafts are exactly what the final file may leave out. Management's agreement is simply beside the point, because the file records the auditor's judgment, not the client's.",
-      "followups": [
-        "Do preliminary notes on the allowance need to be kept?",
-        "What if the partner discussed this with Ursa's audit committee?",
-        "Who must sign off on the allowance workpapers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

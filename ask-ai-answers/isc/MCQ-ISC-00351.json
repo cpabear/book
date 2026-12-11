@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00351.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The GDPR checks the map, not the passport.**\n\nFor an organization outside the EU, ask where the person is when the organization reaches them, and whether it reached them on purpose:\n\n| Counts | Does not count |\n|---|---|\n| Tracking or profiling users while they are in the EU | Serving EU citizens who live in the United States |\n| Prices in euros, an EU language, delivery to EU addresses | A website that people in the EU can merely visit |\n\nThe trap is nationality. Two of the choices dangle EU citizens (French account holders, a German tourist) to make the GDPR seem to follow them. It does not. A German in Illinois is a person in the United States; a U.S. app user tracked in Rome is a person in the EU.",
-      "followups": [
-        "Is an ad-targeting cookie a form of monitoring?",
-        "Does the GDPR care where the servers are?",
-        "What if the app tracked only users in the United States?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

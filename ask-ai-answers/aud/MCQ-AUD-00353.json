@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00353.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Retraining is a code change in disguise.** A new model version behaves differently, just as edited code does, so it goes through the same gate: test it, approve it, then use it.\n\nPair each risk with its control family:\n\n| Risk | Control |\n|---|---|\n| Model changed without review | Change management: test and approve each version |\n| Wrong people touching the model | Access: restrict models and data |\n| Outputs wrong or hard to explain | Monitoring of performance and management review of outputs |\n\nThe trap is that encryption and backups sound like protection for an AI tool. They guard the data's secrecy and the model's survival, not whether its answers are right.",
-      "followups": [
-        "How does the auditor evaluate data an AI tool produces?",
-        "Why are hard-to-explain outputs a risk?",
-        "What is the link between AI risk and the blueprint?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

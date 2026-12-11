@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00965.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A representation is a receipt, not an inspection.** It records what management said, in writing, with signatures. It does not check whether what management said is true. That checking is the auditor's work, here the turnover analysis and a look at slow-moving items.\n\nTwo traps sit on opposite sides of the right answer:\n\n- Treating the receipt as proof (signed, numbered, so sufficient).\n- Throwing the receipt away (written by management, so no evidence).\n\nRepresentations are evidence, just never enough alone when better evidence can be obtained.",
-      "followups": [
-        "Who signs Bear's representation letter?",
-        "Is the representation still needed after the procedures?",
-        "How is the representation letter dated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

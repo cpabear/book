@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00964.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the question in two and answer each half with its own source:\n\n- **Who signs?** Ask who is in charge **now**: today's CEO and CFO.\n- **What period?** Ask what the **report** covers: every year presented, here Year 2 and Year 1.\n\nTenure never enters either answer. The trap is letting the new CFO's start date shape the letter, either by dropping the CFO as a signer or by cutting the period to the CFO's months in office. The report sets the period; the current officers sign for all of it.",
-      "followups": [
-        "Is the letter addressed to Polar's board or the auditor?",
-        "What if Polar presented only Year 2?",
-        "Why is the letter on Polar's letterhead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

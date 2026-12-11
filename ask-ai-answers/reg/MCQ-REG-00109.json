@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00109.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the chain of control from Bear to the cyclist, and stop where control ends.\n\n- **Bear to Cub:** Bear controls only the result (two-day delivery). The chain of vicarious liability breaks here.\n- **Cub to its driver:** Cub hires, trains, and directs him. The chain holds, so Cub is liable.\n- **The driver:** always liable for his own negligence.\n\nThe trap is the delivery deadline and per-package price. Bear plainly cares about the work, and the driver was carrying Bear's package. But caring about the result is not controlling the method, and only control of the method makes a principal answer for a worker's driving.",
-      "followups": [
-        "What if Bear had hired the driver directly?",
-        "When does a principal answer for a contractor's torts anyway?",
-        "Does the per-package price matter to the test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

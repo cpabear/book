@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01223.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as **two straight years of a clean report card**, graded in five subjects:\n\n1. **Attendance:** audits done every year and filed on time.\n2. **Opinions:** unmodified on the financial statements and the SEFA.\n3. **Controls:** no material weakness reported under GAGAS.\n4. **Survival:** no going concern doubt.\n5. **Type A programs:** no material weakness, modified opinion, or questioned costs over 5%.\n\nOne failing grade in either year costs the status.\n\nThe trap is the significant deficiency: it is a mark on the report card, but not a failing one, since only a material weakness fails \"controls.\" The going concern choice tests the other half of the rule: the earlier year counts just as much as the latest.",
-      "followups": [
-        "Does a qualified opinion on a Type A program fail too?",
-        "How much coverage does a low-risk auditee need?",
-        "How many future audits does one late filing affect?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

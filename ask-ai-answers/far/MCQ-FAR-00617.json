@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00617.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the disclosure to what the change did:\n\n- **Changed the past** (principle, reporting entity, error): disclose the effects on the periods restated.\n- **Brought in a new method** (any change in principle, including depreciation method): disclose why it is preferable.\n- **Changed only the future** (a pure estimate): disclose this year's effect on income from continuing operations, net income, and EPS.\n\nRevised useful lives change only the future, so only the last line applies. The trap is \"Why the revised useful lives are preferable\": preferability belongs to new methods, not new numbers.",
-      "followups": [
-        "Why don't new estimates need a preferability justification?",
-        "What does a change in principle disclose about prior periods?",
-        "Which changes report a cumulative effect on retained earnings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

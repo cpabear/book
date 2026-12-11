@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01012.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**Issuer: every deficiency, in writing, to management.** Severity only decides who else hears.\n\n| | Integrated audit (AS 2201) | Nonissuer audit (AU-C 265) |\n|---|---|---|\n| Material weaknesses and significant deficiencies | In writing: significant deficiencies to the audit committee, material weaknesses to management and the audit committee | In writing |\n| Lesser deficiencies | All of them, in writing to management, and the audit committee is told | Those that merit management's attention, which may be oral |\n\nThe trap is the oral option. It is the nonissuer rule, and it sounds sensible for small problems. In an issuer's integrated audit, even the smallest deficiency goes to management in writing.",
-      "followups": [
-        "What counts as a reasonable possibility of material misstatement?",
-        "Can the ICFR opinion be adverse while the statements are fine?",
-        "Who hears that audit committee oversight is ineffective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00802.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Management vouches for what it knows; evidence covers the rest.\"\n\nThe related party representation is about disclosure to the auditor: management has told the auditor about every related party, relationship, and transaction it knows of, and they are properly accounted for and disclosed.\n\nThe trap is the arm's-length choice. It sounds like a natural thing for management to promise, but ASC 850 treats arm's-length terms as a claim that needs substantiation, so management's word is not enough. The same goes for a related party's ability to pay.",
-      "followups": [
-        "Why is completeness the focus of this representation?",
-        "What if a related party surfaces after the representation?",
-        "Do representations replace confirming related party balances?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

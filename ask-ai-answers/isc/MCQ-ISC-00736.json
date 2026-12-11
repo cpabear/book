@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00736.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the words to what happened, like a referee's scorecard:\n\n- **Played and won:** \"No exceptions noted.\"\n- **Played and lost:** \"Exception noted,\" with the counts.\n- **Never played:** \"Not tested,\" because the event never came up.\n\nA match that was never played is not a win, a loss, or a forfeit. That rules out \"No exceptions noted,\" \"Exception noted,\" and \"operated effectively\" all at once.\n\nThe trap is \"operated effectively, since no request ever required approval.\" It sounds logical, but it is a conclusion, and conclusions never go in the results column.",
-      "followups": [
-        "Where does the conclusion on a criterion appear instead?",
-        "Must the auditor corroborate that no requests were made?",
-        "What would an exception entry for this control include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

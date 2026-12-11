@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00086.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember \"whichever is longer.\" The line between current and noncurrent is the longer of two yardsticks:\n\n| Operating cycle | Dividing line |\n|---|---|\n| Shorter than one year (most companies) | One year from the balance sheet date |\n| Longer than one year (aged whiskey or wine) | The operating cycle |\n\nA memory aid: the yardstick stretches to fit the business. A distiller's normal business takes years, so its \"current\" takes years too.\n\nThe trap in this question is the one-year test. \"Not sold within one year\" sounds noncurrent, but that test only sets the line when the cycle is shorter than a year. And when the cycle is the line, inventory sold within it is current in full, not split into a current and a noncurrent part.",
-      "followups": [
-        "Does the operating cycle test apply to prepaid expenses too?",
-        "How would a long cycle affect Kodiak's working capital?",
-        "Would the winery still present a classified balance sheet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

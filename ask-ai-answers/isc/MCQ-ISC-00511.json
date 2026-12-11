@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00511.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each element a plain question, in order:\n\n1. Condition: What is?\n2. Criteria: What should be?\n3. Cause: Why?\n4. Effect: So what?\n5. Recommendation: Now what?\n\nThe quoted sentence answers \"So what?\": former employees could take customer data.\n\nThe trap is confusing cause and effect, since both explain the condition. Cause looks back to why it happened (HR never tells IT). Effect looks ahead to what could happen because of it (data theft).",
-      "followups": [
-        "Why should the recommendation target the cause?",
-        "Where does the risk rating sit in the finding?",
-        "What makes a recommendation specific enough to be useful?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

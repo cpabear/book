@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00311.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask the \"perfect performer\" question: if the best supervisor in the world did this review flawlessly, would it catch the problem?\n\n- **No, it would still miss it:** a control gap (design).\n- **Yes, but it was not done, or not done properly:** a deviation (operation).\n\nA review of department totals is like counting the cars in a parking lot to spot a stolen one: a perfect count still does not show which car it is. The trap here is that the auditor watched the supervisor do the review as described, which makes \"performed\" feel like \"working.\" Performed is not the same as effective.",
-      "followups": [
-        "What report would let the review catch a ghost employee?",
-        "Is a badly designed review ever just eliminated?",
-        "How does this compare with an unused access right?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

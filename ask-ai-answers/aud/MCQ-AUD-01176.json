@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01176.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Known amount, show it. Unknown amount, say so.\n\nThe accountant reports what is known and never manufactures what is not. If management determined the effect, or the compilation work revealed it, the paragraph gives the amount. If not, it says the effects have not been determined, and that is the end of the duty.\n\nThe trap is the estimate of the allowance. It sounds diligent, as if a good accountant would fill the gap, but AR-C 80 does not require the accountant to determine the effects. The accountant need not make the estimate management declined to make.",
-      "followups": [
-        "What if the compilation work had revealed the allowance amount?",
-        "Does an undetermined effect ever force withdrawal?",
-        "Who is responsible for estimating the allowance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

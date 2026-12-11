@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00023.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of receivables as a bathtub. Credit sales pour in, collections drain out, and DSO is how long the water sits in the tub.\n\n- If the inflow is steady and the tub gets fuller, the drain has slowed: customers are paying more slowly.\n- Anything that speeds the drain, such as a lockbox, or keeps slow payers out, such as tighter credit standards, lowers DSO.\n- Cash sales never enter the tub at all.\n\nThe trap is the cash-sales choice. It sounds as if it changes the sales mix in the ratio, but cash sales are not in the formula, and the stem holds credit sales flat.",
-      "followups": [
-        "What is the formula for days sales outstanding?",
-        "What would lower Cub's DSO next year?",
-        "How does the allowance for credit losses relate here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

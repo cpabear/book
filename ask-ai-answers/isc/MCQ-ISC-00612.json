@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00612.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The Trust Services Criteria are a ruler, not a report. A ruler measures whatever is held up to it, at any size:\n\n| Size of subject | Example |\n|---|---|\n| A service organization's system | Polar Ledger in a SOC 2® report |\n| A whole entity's cybersecurity program | A SOC for Cybersecurity examination |\n| A division or unit | One business line |\n| A single function or type of information | Grizzly's accounts payable, and vendors' banking details |\n\nThe trap is the opening line of the stem, \"Grizzly Inc. provides no services to other entities.\" It pulls toward the idea that the criteria belong only to service organizations. That limit belongs to SOC 2® reports, not to the criteria themselves.",
-      "followups": [
-        "Do points of focus count as criteria?",
-        "Which categories could Grizzly's audit committee choose?",
-        "Why is security always part of a SOC 2® report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

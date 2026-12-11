@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00309.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Understand to assess; test to rely.\n\n| Step | Why | When |\n|---|---|---|\n| Understand internal control | To assess the risks of material misstatement | Every audit |\n| Test operating effectiveness | To rely on controls, or when substantive work alone is not enough, or in an integrated audit | Only then |\n\nA substantive approach skips the second row, never the first.\n\nThe trap is the idea that the understanding is pointless without reliance. It was never about reliance: even a fully substantive audit needs to know where the risks are to aim its procedures.",
-      "followups": [
-        "Does a nonissuer's auditor ever give a controls opinion?",
-        "Which controls must the auditor identify on every audit?",
-        "Does the auditor communicate deficiencies it finds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

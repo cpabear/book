@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00279.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For laws that only govern operations, the auditor's job is to ask and look:\n\n- **Ask:** inquire of management and those charged with governance about compliance.\n- **Look:** inspect correspondence with licensing and regulatory authorities.\n\nThen keep watching for the rest of the audit. That is the whole required list for other laws. Testing compliance, the way the auditor recalculates tax expense, is reserved for direct-effect laws.\n\nThe trap is the large fines. They make stronger steps, such as confirming with every regulator or getting a legal opinion, sound responsible. But the size of the possible fine does not change the category, and the category sets the procedures.",
-      "followups": [
-        "Who decides whether Panda actually broke a regulation?",
-        "Which laws require the auditor to test compliance?",
-        "Are fines Panda has paid an indicator of noncompliance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

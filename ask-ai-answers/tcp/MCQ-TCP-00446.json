@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00446.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of §645 as an income tax return election, not an estate tax one: it answers \"whose Form 1041, and for what year?\" and nothing else.\n\n| Depends on the election | Happens anyway at Sam's death |\n|---|---|\n| A fiscal year for the trust's income | Basis steps up to value at death |\n| The estate's $600 exemption | The assets stay in the gross estate |\n| One Form 1041, the estate's | Income after death leaves Sam's Form 1040 |\n\nThe trap is the step-up in basis: it really does happen at Sam's death, so it looks like a result of the election, but it happens without one. Test each choice by asking, \"Would this happen if no one made the election?\" If yes, it is not a result of the election. Only the fiscal year and the $600 exemption depend on it.",
-      "followups": [
-        "Why does a revocable trust's property get a step-up?",
-        "What makes a trust a qualified revocable trust?",
-        "When does the election period end for Sam's trust?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00962.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the name, then add the location:\n\n- **Management's:** management writes it, not the auditor.\n- **Discussion:** plain language, objective, for non-accountants.\n- **Analysis:** this year against last year, with the weight on this year.\n- **Front door:** the only RSI that comes before the basic statements.\n\nThe trap is the placement choice. MD&A is RSI, and the other RSI follows the notes, so it is tempting to file MD&A with them. Remember that MD&A introduces the statements, so it has to come first.",
-      "followups": [
-        "Which RSI schedules come after the notes?",
-        "Why must MD&A avoid promotional language?",
-        "Is the letter of transmittal part of MD&A?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00025.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "\"Buybacks shrink the base and swell the ratios.\" Equity is the divisor in both ratios, and a buyback makes it smaller.\n\n| Ratio | Top (numerator) | Bottom (equity) | Result |\n|---|---|---|---|\n| Return on equity | Net income: unchanged | Falls | Rises |\n| Debt-to-equity | Liabilities: unchanged | Falls | Rises |\n\nA quick rule: when only the denominator falls, the ratio rises. You do not need numbers to get the direction.\n\nThe trap is the sentence telling you that net income, revenue, and liabilities did not change. It invites \"no effect\" for whichever ratio you check first, but it only tells you the numerators held still. The second trap is \"decrease\": paying cash to owners is not an expense, so it never lowers net income.",
-      "followups": [
-        "What happens to the debt-to-assets ratio after the buyback?",
-        "Is a higher ROE from leverage a good sign?",
-        "How does ROE differ from return on assets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00403.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Spontaneous means it shows up on its own.** Trade credit is the one source that needs no decision: every purchase on credit adds to accounts payable by itself.\n\nFor the other three, ask who has to act:\n\n- Bank line: Polar has to draw on it.\n- Commercial paper: Polar has to issue it.\n- Factoring: Polar has to sign up with a factor.\n\nThe trap is the revolving line. It is pre-arranged, so it feels automatic, but arranged in advance is not the same as spontaneous: until Polar draws, the line provides no money.",
-      "followups": [
-        "How does a revolving credit agreement differ from a line?",
-        "Is commercial paper cheaper than a bank line?",
-        "What does skipping 2/10, net 30 cost?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

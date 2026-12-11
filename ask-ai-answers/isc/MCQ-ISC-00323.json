@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00323.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A warning is a speed bump, not a gate: anyone can drive over it, so someone else has to watch who does.\n\n- **Block (gate):** stops the transaction; little follow-up if no one can open it.\n- **Warn (speed bump):** lets the user carry on; needs a log of overrides and an independent review.\n\nThe trap is that every wrong choice keeps the same clerk as the only check, or looks somewhere a duplicate cannot be seen. Ask of any proposed fix: does it put a second, independent person on the overrides?",
-      "followups": [
-        "Would a bigger invoice volume change the design?",
-        "What happens when a user's role can override a block?",
-        "How did Polar's clerk override turn a block into a warning?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

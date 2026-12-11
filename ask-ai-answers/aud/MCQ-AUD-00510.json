@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00510.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Flagged and fine is not finished.\n\nAn analytic is a sieve: it catches what its holes are shaped to catch and lets the rest through. Examining what the sieve caught tells the auditor about those items, not about everything that passed through. So the last step is to look at what passed and ask whether a material misstatement could be hiding there.\n\nThe trap is \"it compared every transaction.\" Screening all 60,000 sounds like full coverage, but only the 85 were actually examined.",
-      "followups": [
-        "Why can't the 85 results be projected to the rest?",
-        "Does every flagged item need investigation?",
-        "Could the analytic serve as risk assessment too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

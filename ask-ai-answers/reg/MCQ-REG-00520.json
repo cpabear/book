@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00520.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rentals are born passive. Hours cannot change that; only real estate professional status can.\n\n| Activity | What makes it nonpassive |\n|---|---|\n| A business | Material participation, such as 500 hours |\n| A rental | Nothing, unless the owner is a real estate professional |\n\nSo when a question gives hours, check the kind of activity before you count them. Hours are the test for a business, not for a rental.\n\nThe trap here is Ned's 600 hours. They clear the 500-hour bar, which would decide the question for a business, but this is a rental, and Ned's full-time engineering job keeps him from being a real estate professional. The loss is passive.",
-      "followups": [
-        "Is the passive label decided by Ned or the LLC?",
-        "Can passive losses offset portfolio income?",
-        "What if Ned held the building through a single-member LLC?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

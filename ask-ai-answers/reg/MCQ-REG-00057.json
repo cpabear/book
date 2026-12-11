@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00057.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Disclosure buys one rung on the ladder, and some items are off the ladder entirely.\n\n| Position | Disclosure helps? |\n|---|---|\n| Reasonable basis, no substantial authority | Yes: the bar drops from substantial authority to reasonable basis |\n| Below reasonable basis | No: disclosure cannot lower the bar further |\n| Unsubstantiated item | No: disclosure is not proof |\n| Tax shelter item | No: neither substantial authority nor disclosure reduces it |\n\nThe trap is the tax shelter choice. \"Substantial authority\" sounds strong enough to win, but a tax shelter item gets no reduction for it. For a corporation, only the reasonable cause defense can help, and that needs a reasonable belief that the position is more likely than not to be sustained, which this one lacks.",
-      "followups": [
-        "What does reasonable cause require for an ordinary position?",
-        "What standard does a preparer need for a tax shelter?",
-        "Why can't disclosure rescue a frivolous position?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

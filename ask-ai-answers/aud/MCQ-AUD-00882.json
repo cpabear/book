@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00882.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Risk, not size. SAS 149 starts from the group's risks of material misstatement and sends work wherever they are; the old standard started from a list of significant components.\n\nOne way to keep them apart: the old AU-C 600 asked, \"Which components are significant?\" SAS 149 asks, \"Where could the group statements be materially misstated?\"\n\nThe trap is the 15% choice. It describes a real approach, but it belongs to the previous AU-C 600, which SAS 149 replaced for candidates testing from 2027.",
-      "followups": [
-        "Which standard do 2026 candidates get tested on?",
-        "Do component auditors join the engagement team now?",
-        "Does a large subsidiary still matter under SAS 149?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

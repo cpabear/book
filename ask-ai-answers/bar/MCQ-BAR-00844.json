@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00844.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words: separate, gross, last.\n\n- **Separate:** its own lines, not mixed into the functions.\n- **Gross:** the $4,000,000 of costs and the $1,500,000 grant each shown in full.\n- **Last:** after transfers, right before the change in net position.\n\nThe trap is old vocabulary. Many study sources still teach extraordinary items and special items, and one wrong choice uses the old name. Two wrong choices also net the grant against the costs. Under GASB 103 there is one category, and either condition is enough: unusual in nature or infrequent in occurrence.",
-      "followups": [
-        "Where do transfers sit relative to these items?",
-        "Is a flood with a state grant handled the same way?",
-        "What else did GASB 103 change in these statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

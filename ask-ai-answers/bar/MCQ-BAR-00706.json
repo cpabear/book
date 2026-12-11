@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00706.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of bifurcation as three locks on one door. The feature comes out only if every lock opens:\n\n1. **Foreign to the host?** Gold or equity indexing on debt: yes. Ordinary interest rate resets: no.\n2. **Hidden from earnings?** If the whole hybrid is already at fair value through earnings, no: nothing is hidden.\n3. **A derivative on its own?** If a scope exception would cover it, such as one party's own sales, no.\n\nEach wrong choice jams one lock: SOFR the first, the fair value option the second, and Bear's own sales the third. The trap is the S&P 500 bond. Equity indexing is the classic bifurcation example, so it is tempting, but the fair value option already puts every change in value in earnings.",
-      "followups": [
-        "What happens to the host after the feature is separated?",
-        "Is interest tied to a stock index always bifurcated?",
-        "Which scope exceptions matter for the third condition?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

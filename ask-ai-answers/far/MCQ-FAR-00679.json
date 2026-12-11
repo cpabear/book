@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00679.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: was the cause already there on December 31?\n\n- **Yes:** the event is news about an old condition. Adjust (Type I).\n- **No:** the event is a new condition. Disclose if material (Type II).\n\nThe trap here is the bankruptcy. Two customer bankruptcies after year-end can go opposite ways, so ask why the customer failed. Weak finances that existed at year-end mean the receivable was already impaired: adjust. A February fire is a new cause: disclose only. The same question puts a lawsuit over a Year 1 injury in Type I, and market declines and new financing in Type II.",
-      "followups": [
-        "Does it matter when the lawsuit was filed?",
-        "Which tax events break the usual Type I rule?",
-        "How is a cash dividend declared after year-end treated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

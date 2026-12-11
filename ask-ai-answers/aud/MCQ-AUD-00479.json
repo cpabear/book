@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00479.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Approved to use is not proven right.\"\n\n| Approval tells you | Checking tells you |\n|---|---|\n| The tool is acceptable for the firm's engagements | The tool got Polar's 240 contracts right |\n\nA driver's license lets you drive, but it does not prove you took the right turn today. Firm approval is the license; checking the output against the signed contracts is looking at the map.\n\nThe trap is the first choice, because firm approval sounds like the quality review has already happened. It happened for the tool, not for this output.",
-      "followups": [
-        "Does the same rule apply to the firm's analytics software?",
-        "What if a checked contract shows a wrong payment?",
-        "Is the tool's output ever independent evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

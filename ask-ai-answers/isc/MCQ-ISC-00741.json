@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00741.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A backup has to pass its own test.** Check the evening comparison against the three conditions, one by one:\n\n1. In the description? Yes.\n2. Tested and effective? No, 3 missed days in 25.\n3. In time? Yes, the same evening.\n\nTwo out of three is a failing grade, because all three are required.\n\nThe trap is \"it is in the description and runs every day.\" That describes the control's design, not its record. The service auditor's own test showed it did not run every day.",
-      "followups": [
-        "Which condition fails when a backup acts too late?",
-        "What if the backup were not in the description?",
-        "Can two failing controls ever add up to effective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00982.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give the annual report's extras their own room. Other information, like a chief executive's letter, never moves into the other-matter paragraph, even though it sits outside the statements.\n\nA quick sort for anything outside the statements:\n\n- Is it about the audit, the auditor's responsibilities, or the report (a predecessor, a reviewed prior year, supplementary information the auditor reports on, a restriction on use)? **Other-matter paragraph.**\n- Is it something in the annual report that the auditor only reads? **Other Information section.**\n\nThe trap is the reasoning in the other-matter choice. \"Not in the statements\" is half of the other-matter test, so it sounds right, but AU-C 720 gives annual report information a section of its own.",
-      "followups": [
-        "Which matters do belong in an other-matter paragraph?",
-        "Is a government's MD&A other information?",
-        "Does an emphasis paragraph ever point outside the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

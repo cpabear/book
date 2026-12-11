@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01155.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"one door in\": under GASB 68 and GASB 75, every employer measures through the same entrance, the **entry age** method, with service cost level as a percentage of pay.\n\n| Then (older GASB standards) | Now (GASB 68 and GASB 75) |\n|---|---|\n| A menu of methods, including projected unit credit and aggregate | Entry age only |\n| Any method applied consistently | One method, so liabilities are comparable |\n\nTwo traps sit in the choices. \"Any accepted method\" and projected unit credit describe the old menu, so they sound right to anyone who studied the older rules. The aggregate method cannot work at all, because it never separates the cost of past service from future service. And pensions and OPEB share the rule, so one answer covers both liabilities.",
-      "followups": [
-        "What does \"level percentage of pay\" mean?",
-        "Does the rule apply to cost-sharing employers too?",
-        "Which other measurement rules do pensions and OPEB share?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

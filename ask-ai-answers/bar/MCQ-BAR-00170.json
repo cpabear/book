@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00170.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A dollar threshold catches the big one-off and misses the slow leak. Remember the four filters as **size, pattern, control, payoff**:\n\n- **Size:** is it material?\n- **Pattern:** does it recur or trend, even if small?\n- **Control:** can someone act on it?\n- **Payoff:** will fixing the cause repay the cost of looking?\n\nPassing the size filter is not enough, and failing it is not fatal. The labor efficiency variance fails size but passes pattern, control, and payoff.\n\nThe trap is the $9,000 property tax variance, the biggest number on the report. It passes size, but nobody at Panda controls the county's rate and its cause is known, so an investigation leads nowhere.",
-      "followups": [
-        "How do control limits help apply the size filter?",
-        "Why investigate large favorable variances as well?",
-        "What does a trend reveal that one month cannot?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

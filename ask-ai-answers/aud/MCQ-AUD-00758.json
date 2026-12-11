@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00758.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask three questions of any estimate: How sure can anyone be? How hard is the math? How much is a judgment call? The more \"not very,\" \"very,\" and \"a lot\" answers, the higher the inherent risk.\n\nRoutine estimates answer all three the easy way: a bill that is already in hand, a claim pattern that has not moved in years, a straight line. A value built from unobservable inputs answers all three the hard way.\n\nThe trap is the warranty reserve. \"Reserve\" sounds like the classic risky estimate, but a mature product with stable claims is one of the chapter's examples of lower risk. Judge the facts behind the label.",
-      "followups": [
-        "Which estimates usually need a specialist?",
-        "Is a credit loss allowance always high risk?",
-        "How does inherent risk shape the auditor's response?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00302.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Look for the point. The off-page connector is a pentagon with a point, like home plate, and the point says the flow is headed somewhere else: another page. The round on-page connector has no point, and its flow stays on the same page.\n\n- **Circle with a letter:** continues on this page.\n- **Home plate with a letter:** continues on another page.\n- **Box with rounded ends:** the process really starts or ends here.\n\nThe trap is where the symbol sits. At the bottom of the page, it looks like the place a process would end. But an end is a rounded box, and here the same letter B turns up on the billing flowchart, which means the flow goes on.",
-      "followups": [
-        "What shape marks the end of a process?",
-        "How does an on-page connector show its partner?",
-        "Which flowchart symbol shows a database?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

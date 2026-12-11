@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00721.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Gains mean depreciation ran ahead of the trucks.\n\n| Pattern on disposal | What it says | Depreciation has been |\n|---|---|---|\n| Recurring gains | Carrying amounts below what the assets fetch | Too fast: lives too short or salvage too low |\n| Recurring losses | Carrying amounts above what the assets fetch | Too slow: lives too long |\n\nThe trap is impairment. A question about the trucks' values can sound like an impairment question, but impairment is about value falling below the carrying amount. Gains say the opposite: the trucks are worth more than the books show.",
-      "followups": [
-        "How does a change in useful life get applied?",
-        "What if most sales had produced losses instead?",
-        "Do fully depreciated trucks still in use send this signal?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

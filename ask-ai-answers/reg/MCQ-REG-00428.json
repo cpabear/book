@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00428.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Parents may live apart; everyone else must live in.\"\n\nEvery other qualifying person has to share the taxpayer's home for more than half the year. A dependent parent is the exception: paying more than half the cost of the parent's own home, whether an apartment or a nursing home, takes the place of living together.\n\nThen run a second filter, related and dependent. The friend is a dependent but not related. The brother and the married daughter are related but not dependents. Only the mother passes both.\n\nThe trap is the friend. She passes the qualifying relative test as a member of the household, so she is a dependent, but head of household never counts an unrelated person.",
-      "followups": [
-        "Would the brother qualify Pat if he earned $4,000?",
-        "Must Pat pay all of the nursing home's cost?",
-        "Can a married child ever be a qualifying person?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00404.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No paper, so watch. Match the procedure to the trail the control leaves:\n\n- **A paper or system trail:** inspect it.\n- **No trail:** watch it happen.\n\nThe trap is inspecting the bills of lading for initials. It sounds like the standard procedure for a review, but this control leaves no initials, so the inspection would find nothing and prove nothing. When a question says a control \"leaves no signature or other record,\" it is pointing to observation.",
-      "followups": [
-        "Does one observation show the control works all year?",
-        "Why can't inquiry alone show implementation?",
-        "What if the supervisor began initialing each bill of lading?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

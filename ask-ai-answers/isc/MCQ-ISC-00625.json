@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00625.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Design is \"the right controls for the right risks.\" Operation is \"did those controls run.\" Identifying the risks is the first half of design, so a missing risk assessment is a design problem.\n\nWhere management's risk assessment is judged:\n\n- **SOC 1®:** inside suitability of design.\n- **SOC 2®:** under its own criteria, CC3.\n\nThe trap is CC3.2. It describes exactly what Bear Co. failed to do, identifying and analyzing risk, so it feels like a perfect match. But CC3.2 is a Trust Services criterion, and Bear Co.'s engagement is SOC 1®. Read the report type in the stem before reaching for a criterion number.",
-      "followups": [
-        "When are control objectives reasonable in the circumstances?",
-        "Who specifies the control objectives in SOC 1®?",
-        "What would an operating effectiveness problem look like here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01040.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When management says no, the auditor asks why, and keeps the items on the list.\n\n- **Management declines** a correction: the auditor obtains an understanding of the reasons and considers them in the overall evaluation.\n- **The items stay** on the summary of uncorrected misstatements; management's opinion that they are immaterial is not the auditor's conclusion.\n- **The opinion changes** only if the uncorrected misstatements are material.\n\nThe pattern to notice here is one-sided correcting: Bear took the fix that raised income and refused the ones that lowered it. That is the kind of reason the auditor is looking for, a sign of possible bias. The trap is to jump to a qualified opinion or withdrawal just because management refused.",
-      "followups": [
-        "Could $85,000 be material for a qualitative reason?",
-        "Where does the summary of uncorrected misstatements end up?",
-        "What happens if the declined items were material?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

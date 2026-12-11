@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00957.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Make them look it up.** The more the customer has to consult its own records, the stronger the evidence:\n\n1. Blank form: the customer must look up the number. Strongest.\n2. Balance stated: the customer can nod along. Middle.\n3. Negative: the customer can do nothing at all. Weakest.\n\nThen a separate test, which no form can pass without: the auditor sends and receives.\n\nThe trap is the sample itself. The chapter's request states $48,250, so it feels like the model answer. It is a sound, common form, but not the strongest one, and the question asked for the strongest.",
-      "followups": [
-        "Why would a firm accept a lower response rate?",
-        "Does the blank form change who signs the request?",
-        "Why must replies go directly to the auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

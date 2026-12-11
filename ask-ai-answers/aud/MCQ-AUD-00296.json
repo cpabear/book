@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00296.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a building. The components are the floors, the principles are the load-bearing walls, and the points of focus are the inspector's notes on what to look at.\n\n- Every floor and every relevant load-bearing wall must stand and carry weight: present and functioning, and working together.\n- The notes help the inspector decide, but a note that does not fit this building is not a missing wall.\n\nThe trap is that \"points of focus\" sounds official, so leaving two unmatched feels like a gap. COSO calls them guidance, and management may decide that some do not fit.",
-      "followups": [
-        "How many components and principles does COSO have?",
-        "What would rule out a conclusion that control is effective?",
-        "Who decides which points of focus apply?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

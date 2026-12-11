@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00387.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat a Tier like a car's gear, not a school grade. A higher gear is not \"better\" in a parking lot; you choose the one that fits the road. Panda chooses the Tier that fits its risks and resources.\n\nKeep Tiers and Profiles apart with two questions:\n\n| Part | Question it answers |\n|---|---|\n| Tiers | How rigorous are our practices? |\n| Profiles | Which outcomes do we achieve now, and which do we want? |\n\nThe trap is the consultant's confident claim that anything below Tier 4 fails. The CSF is voluntary and has no passing Tier, so any answer that treats Tier 4 as a requirement, or as achieving every outcome, is wrong.",
-      "followups": [
-        "Can an organization choose different Tiers over time?",
-        "What are the names of the four Tiers?",
-        "Is the CSF ever mandatory for anyone?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

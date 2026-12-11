@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01036.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Independence goes in ink. For an issuer, most audit committee communications can be spoken, as long as they are documented and made before the report is issued. Rule 3526 is the exception among these four: the firm describes its relationships in writing and, each year, affirms its independence in writing.\n\nThe trap is importance. Critical accounting estimates, a scope disagreement, and outside consultations all sound serious enough to demand paper. Seriousness does not decide the form; a rule does.",
-      "followups": [
-        "Does the firm also discuss the relationships with the committee?",
-        "Do issuer communications have a deadline?",
-        "Must a nonissuer's auditor affirm independence in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

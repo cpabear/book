@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00362.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Keep the account; never keep the proof.**\n\n- **Cardholder data** tells you whose account it is: the PAN, the name, the expiration date, the service code. It may be kept, if protected.\n- **Sensitive authentication data** proves the card and cardholder are genuine at checkout: the full stripe or chip data, the card verification code, the PIN. Once the transaction is authorized, the proof has done its job, and it must go.\n\nThe trap is the word \"encrypted.\" It sounds like it makes anything safe to keep. For sensitive authentication data, the answer is always no after authorization, \"even in encrypted form,\" as the chapter puts it.",
-      "followups": [
-        "May Kodiak use the code to authorize the payment?",
-        "Can Kodiak keep the encrypted PIN block?",
-        "What does Requirement 3 require for a stored PAN?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

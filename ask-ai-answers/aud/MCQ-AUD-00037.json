@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00037.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the auditor as a referee, not a prosecutor or a fan. A prosecutor assumes guilt, a fan assumes innocence, and a referee calls what the evidence shows.\n\nOn exam questions about skepticism, two wrong answers usually bracket the right one:\n\n- \"Rely on management because it has been honest before\" is the fan.\n- \"Assume management may be dishonest\" is the prosecutor.\n\nThe trap in this question is the eight-year clean history. It makes reliance feel earned, but past honesty is not evidence for this year's statements. And skepticism is not switched on by a red flag; it runs from planning to the final review.",
-      "followups": [
-        "Is a long relationship with management a threat to independence?",
-        "Does skepticism mean testing every management statement?",
-        "How does skepticism apply to fraud risk assessment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00216.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the question in two and answer each half with its own clue:\n\n- **What happened?** Look at the verb. Updating 3 orders but not the 40 older ones is a change that reached only some copies: an update anomaly.\n- **Which form?** Look at the key and the fields. A single-field key, OrderID, rules out 2NF. Single values rule out 1NF. A phone number that hangs off CustomerID is a field describing another non-key field: 3NF.\n\nThe traps are the half-right pairs. Three choices say \"update anomaly,\" so the first half alone does not decide it; the form has to be right too. And repetition down the rows tempts toward 1NF, but 1NF looks only inside each row.",
-      "followups": [
-        "What clue in a stem signals an insert anomaly?",
-        "Does every update anomaly come from a 3NF violation?",
-        "Where would CustomerPhone live after normalizing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

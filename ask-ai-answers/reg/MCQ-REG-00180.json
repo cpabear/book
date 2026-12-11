@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00180.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember that the statute beats the control test in both directions:\n\n| Status | Who | Treated as | Business withholds |\n|---|---|---|---|\n| Statutory employee | Certain drivers, life insurance agents, traveling salespeople, home workers | Employee for FICA | FICA, but no income tax |\n| Statutory nonemployee | Licensed real estate agents and direct sellers | Self-employed | Nothing |\n\nFor the nonemployee list, think of two sellers with two conditions: the house seller and the home seller, each paid for sales rather than hours, under a written contract saying \"not an employee.\"\n\nThe trap is Kodiak's control over Ben's hours, training, and meetings. Once he fits the statutory list, the control test no longer matters.",
-      "followups": [
-        "Does Ben owe self-employment tax on his commissions?",
-        "Are home workers statutory employees or nonemployees?",
-        "Which drivers count as statutory employees?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

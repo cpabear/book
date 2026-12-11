@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00663.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of two separate clocks, and both must run out before the exclusion is available:\n\n| Clock | Starts | Must show |\n|---|---|---|\n| Use clock | Looks back from the sale | 2 of the last 5 years owned and used as a principal residence |\n| Exchange clock | The date of the §1031 exchange | More than 5 years held |\n\nThe trap is that both clocks involve the number 5. The use test's 5 is a look-back window, and only 2 years inside it need to be spent living in the home. The 5 that belongs to exchanged homes is a minimum holding period counted from the exchange. A choice that says \"lived in the house for at least 5 years\" blends the two into a rule that does not exist.",
-      "followups": [
-        "Why does the exchange clock exist at all?",
-        "Does rental time before 2009 count as nonqualified use?",
-        "What if Jordan sold the house in 2027?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

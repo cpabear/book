@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00732.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One form, two jobs. Form 2553 makes the LLC a corporation and an S corporation at once, so it never needs a Form 8832 first.\n\nMatch what was filed to the return:\n\n| Filed | Return |\n|---|---|\n| Nothing, one member | Owner's return, such as Schedule C |\n| Form 8832 | Form 1120 |\n| Form 2553 | Form 1120-S |\n\nThe trap is the missing Form 8832. It pulls toward Schedule C (still disregarded) or Form 1120 (a corporation, but not an S corporation). Neither fits: a valid Form 2553 does both jobs, and the return is Form 1120-S.",
-      "followups": [
-        "Is an S election by an LLC ever permanent?",
-        "What return does a two-member LLC file with no election?",
-        "What happens if the LLC later admits a corporate member?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00913.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The word \"noncapital\" carries the grant through both statements:\n\n| Statement | Category |\n|---|---|\n| Operating statement | **Noncapital** subsidy |\n| Statement of cash flows | **Noncapital** financing |\n\nSo a grant that is not for capital is \"noncapital\" twice. A grant for capital switches both labels: other nonoperating revenue, and capital and related financing.\n\nThe trap is the word \"operating.\" An operating grant pays for operations, but it is not part of operating revenue under GASB 103 and not an operating cash flow under GASB 9. In both statements, \"operating\" means the fund's own business of providing services, and a grant that buys nothing from the fund is not part of it.",
-      "followups": [
-        "How is a subsidy the fund provides reported?",
-        "What if the state got services in return for the money?",
-        "Where does interest received go in the cash flow statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

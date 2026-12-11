@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00807.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask when the problem was born, not when the news arrived.\n\n- **Born on or before December 31:** the event is just news about an old problem. Adjust.\n- **Born after December 31:** the problem itself is new. Disclose if material.\n\nA double-recorded December sale was born in December, so it is adjusted. The February fire, the February market decline, and the January injury were all born in Year 2.\n\nThe trap is the bankruptcy. The chapter's standard example of a recognized event is a customer's bankruptcy, so it is tempting to adjust. But this customer was current at year-end; its problem was born in the February fire. Trace each event back to its cause before you sort it.",
-      "followups": [
-        "What if the customer had been paying late since October?",
-        "Are all errors found after year-end recognized events?",
-        "Does a February flood ever change Year 1 amounts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

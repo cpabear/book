@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00685.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the stack as floors of a building, with the provider owning from the ground up:\n\n- **IaaS:** the provider owns the ground floor (facilities, hardware, virtualization). Grizzly owns everything from the operating system up.\n- **PaaS:** the provider also takes the next floors, the operating system and the database platform.\n\nWhatever floor the provider stops at, the top floor, the data and who can reach it, always stays with Grizzly, and so do keys Grizzly manages.\n\nSo the control that changes hands has to live on the floors PaaS adds. Of the four choices, only operating system patching does.\n\nThe trap is encryption. It sounds like platform work, but keys Grizzly manages are Grizzly's under either arrangement.",
-      "followups": [
-        "Would provider-managed keys change the encryption answer?",
-        "What does the provider secure under IaaS?",
-        "Does the service auditor test the provider's patching under PaaS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

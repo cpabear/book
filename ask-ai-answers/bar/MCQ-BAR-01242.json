@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01242.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of **pencil and ink**:\n\n- **Pencil** entries are plans and promises: the budget, amendments, purchase orders, and the closing entry that erases them. Pencil never changes reported fund balance.\n- **Ink** entries are what actually happened: revenues, expenditures, transfers. Only ink changes total fund balance.\n\nTo sort an event, ask whether anything was received, earned, or transferred. Receiving the consulting services passes that test; ordering, amending, and closing do not.\n\nThe trap is the purchase order. It feels like spending because it commits the money, but it stays in pencil until the services arrive. Even at year-end it only relabels part of fund balance as assigned.",
-      "followups": [
-        "Is a transfer out an ink entry?",
-        "What if the services had not arrived by year-end?",
-        "Does Budgetary Fund Balance ever appear in the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

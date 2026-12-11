@@ -55,7 +55,12 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
 import type { AskAiPage, AskAiQuestion } from "../src/components/AskAI/protocol";
-import { isCalculationChoices, PRESETS, type Preset } from "../src/components/AskAI/presets";
+import {
+  isCalculationChoices,
+  PRESETS,
+  presetsFor as offeredPresets,
+  type Preset,
+} from "../src/components/AskAI/presets";
 import {
   SAVED_SOURCE_DIR,
   savedId,
@@ -240,13 +245,9 @@ type Job = {
 };
 
 /** The presets a question gets, as the panel offers them. */
-function presetsFor(question: MultipleChoice): Preset[] {
+function presetsFor(id: string, question: MultipleChoice): Preset[] {
   const calculation = isCalculationChoices(question.choices.map((choice) => choice.text));
-  return PRESETS.filter(
-    (preset) =>
-      !(preset.when === "calculation" && !calculation) &&
-      !(preset.when === "no-calculation" && calculation),
-  );
+  return offeredPresets({ question: id, calculation });
 }
 
 function chooseJobs(options: Options, questions: Map<string, MultipleChoice>): Job[] {
@@ -257,7 +258,7 @@ function chooseJobs(options: Options, questions: Map<string, MultipleChoice>): J
     if (options.questions.size && !options.questions.has(id)) continue;
     const source = readSource(id);
     const current = source?.hash === question.hash ? source : null;
-    for (const preset of presetsFor(question)) {
+    for (const preset of presetsFor(id, question)) {
       if (options.presets.size && !options.presets.has(preset.id)) continue;
       const key = savedKey(id, preset.id);
       const written = current?.answers.some((answer) => answer.id.startsWith(`${key}.v`));
@@ -420,7 +421,7 @@ function writeAnswers(
     if (!question) continue;
     // So do answers to suggested questions it no longer gets, as when its
     // choices become amounts. Their versions stay, so no ID is reused.
-    const offered = new Set(presetsFor(question).map((preset) => preset.id));
+    const offered = new Set(presetsFor(id, question).map((preset) => preset.id));
     file.answers = file.answers.filter((answer) => offered.has(answer.preset));
     if (file.answers.length === 0) continue;
     // In the order the panel offers them.
@@ -592,7 +593,7 @@ function importAnswers(options: Options, questions: Map<string, MultipleChoice>)
       // An answer, named by its preset: "mcq-concept".
       last = null;
       if (!question) continue;
-      const preset = presetsFor(question.parts).find((offered) => offered.id === name);
+      const preset = presetsFor(question.id, question.parts).find((offered) => offered.id === name);
       if (!preset) {
         problems.push(`${where}: ${question.id} does not offer this suggested question`);
         continue;

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00202.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ask each field one question: \"What do I need to know to fill you in?\"\n\n- BudgetAmount: \"Which department and which account.\" Both halves of the key, so it stays.\n- AccountDescription: \"Just the account.\" Half the key, so it moves to a table keyed by that half.\n\nA field that answers with half the key is a partial dependency, and the 2NF fix always sends it to the table its half belongs to.\n\nThe trap is the surrogate key. A new ID number makes the declared key a single field, which looks as if it ends partial dependencies. It does not: DepartmentID and AccountCode still identify each row, and the description still repeats. Relabeling the rows does not move the fact.",
-      "followups": [
-        "What makes a split into tables lossless?",
-        "When is keeping redundant data a deliberate choice?",
-        "What does first normal form require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

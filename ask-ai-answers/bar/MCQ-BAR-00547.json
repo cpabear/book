@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00547.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A noncompensatory ESPP is **small, open, and plain**:\n\n- **Small:** a discount of 5% or less, or no more than the issuance costs avoided.\n- **Open:** substantially all employees who meet limited qualifications may join.\n- **Plain:** no option features, apart from a short enrollment window, a price set on the purchase date, and a refund if the employee cancels before the purchase.\n\nA look-back breaks \"plain.\" Buying at the lower of two prices is a heads-I-win deal, which is what an option is.\n\nThe trap is that a look-back states no discount, so it sounds harmless next to a 5% discount, which sounds like a giveaway. The 5% discount is the one inside the safe harbor.",
-      "followups": [
-        "Is a 31-day enrollment window an option feature?",
-        "Why does a look-back count as an option?",
-        "Does a 6% discount fail the test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

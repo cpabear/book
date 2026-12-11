@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00132.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a standard as a speed limit. An attainable standard is a limit drivers can keep in normal traffic, so a ticket means something happened. An ideal standard is a limit no one can keep, so everyone gets a ticket every day, and soon no one reads them.\n\n| Standard | Allows for normal breaks and downtime? | Typical variance |\n|---|---|---|\n| Ideal | No | Unfavorable, every period |\n| Attainable | Yes | Small, and a signal when it appears |\n\nThe trap is the favorable choice. A tougher standard can only make actual performance look worse, never better.",
-      "followups": [
-        "Are attainable and practical standards the same thing?",
-        "What makes a variance worth investigating?",
-        "Do ideal standards affect materials variances too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

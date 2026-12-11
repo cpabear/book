@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00808.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every item: **does the answer depend on the partner?** If yes, Schedule K. If no, page 1.\n\nThe pair the question sets side by side:\n\n| | §179 expense | Bonus depreciation |\n|---|---|---|\n| Limited again on the partner's return? | Yes, by its dollar limit and business income limit | No |\n| Where it goes | Schedule K, line 12 | Page 1, with regular depreciation |\n\nThe trap is that both are big first-year write-offs of new equipment, so they look like they belong together. They do not: §179 travels to the partners because the partners limit it, and bonus depreciation stays behind because nobody does.",
-      "followups": [
-        "Who makes the §179 election, the partnership or partners?",
-        "Is §1245 recapture on page 1 or Schedule K?",
-        "What other deductions does a partner limit personally?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

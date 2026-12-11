@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00625.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Lean harder, tolerate less, test more.\n\n| Planned reliance | Tolerable deviation rate | Sample size |\n|---|---|---|\n| Heavy (Control 1) | Lower | Larger |\n| Moderate (Control 2) | Higher | Smaller |\n| None | Not set; the control is not tested | No sample |\n\nThe trap is thinking that a control the auditor leans on heavily has earned a looser standard or a lighter test. It is the reverse: the more of the audit rests on the control, the stricter the limit and the bigger the sample.",
-      "followups": [
-        "What if the upper rate exceeds the tolerable rate?",
-        "Can the auditor raise the tolerable rate after testing?",
-        "How does heavy reliance reduce substantive testing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

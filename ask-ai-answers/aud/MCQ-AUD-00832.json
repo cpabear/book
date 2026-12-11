@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00832.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Once raised, always disclosed. Alleviating the doubt changes what the note says, not whether there is a note.\n\nA way to picture it: the note tells a story with a beginning, a middle, and an ending.\n\n- **Beginning:** the conditions that raised the doubt.\n- **Middle:** management's evaluation of how significant they are.\n- **Ending:** the plans, and whether they worked. A happy ending (alleviated) has no line saying substantial doubt exists. An unhappy one does.\n\nThe trap is \"no disclosure.\" It feels logical that a resolved doubt needs no mention, but users still need to see the problem and its fix.",
-      "followups": [
-        "Does an alleviated doubt change the auditor's report?",
-        "What exact statement does an unresolved doubt require?",
-        "Who writes the going concern note, management or the auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

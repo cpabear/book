@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00237.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question about every fact: **would a bank accept this?**\n\n- A due date and a market rate: a bank insists on them. Debt.\n- Repayment only if earnings allow: no bank agrees to that. Equity.\n- Fourteen dollars of advances for each dollar of equity: no bank lends against so thin a cushion. Equity.\n- Missed payments with no complaint: a bank would call the loan. Equity.\n\nThe trap is the label. Dana calls the advance a loan, and Bear Co. deducts interest on it, but neither fact decides anything. The terms, and how the two sides actually behave, decide whether it is debt.",
-      "followups": [
-        "Which facts point most strongly toward equity?",
-        "What if Dana demanded payment as soon as it was late?",
-        "How would equity treatment affect Dana if Bear Co. fails?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

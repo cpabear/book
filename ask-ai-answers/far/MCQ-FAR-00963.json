@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00963.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A purchase found in payables travels to the count.\n\n| Fix found in | Also check |\n|---|---|\n| Payables: an unrecorded purchase of owned goods | The inventory count |\n| The fixed asset register | Depreciation |\n\nA hook: book it once, count it once. The invoice is recorded once, when title passed, and the goods it bought are counted once, wherever they sit at year-end.\n\nThe trap is stopping at the payables fix. Once the records include the film, a count without it shows $7,800 of false shrinkage.",
-      "followups": [
-        "Why does the purchase belong in Year 2?",
-        "What other corrections have downstream effects?",
-        "How would the count look under FOB destination?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

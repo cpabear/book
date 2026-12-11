@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00404.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Build the road, then patrol it.** Control 12 builds and maintains the road: the firewalls, routers, and switches, kept current and documented. Control 13 patrols it: watching traffic and raising alerts when something odd travels on it.\n\n| Question | Control |\n|---|---|\n| Is the network built and maintained securely? | 12 |\n| Would anyone notice an attack crossing it? | 13 |\n\nThe trap is Polar's well-run network team. A well-built road is still unsafe without a patrol, and the stem's \"no one would notice\" is the patrol's job.",
-      "followups": [
-        "Would firewall change approvals fall under Control 12?",
-        "What does Control 10 protect against?",
-        "What would Polar need to add to close the gap?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

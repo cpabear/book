@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00732.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the direct financing test as two locks on one door, and the lessor needs both keys:\n\n1. **A wider present value test.** The same 90% benchmark, but now a residual guaranteed by an unrelated third party counts too.\n2. **Probable collection.** A condition the sales-type criteria never ask about.\n\nMissing either key sends the lease to operating.\n\nThe trap in this question is the 75% lease term. It sounds like a classification requirement, and it is one, but for Step 1. A lease that met it would already be sales-type, so it cannot be what a direct financing lease requires. Ask which step each fact belongs to before you weigh it.",
-      "followups": [
-        "Why is collectibility a condition here but not in Step 1?",
-        "What does an operating lessor do with the asset?",
-        "How would Grizzly record a direct financing lease at commencement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

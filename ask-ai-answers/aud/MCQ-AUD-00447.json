@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00447.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Test it before you trust it, then check it fits.\"\n\n| Question to ask of a client report | What answers it |\n|---|---|\n| Is it right? | Evidence of accuracy and completeness, such as testing the logic or agreeing totals to the ledger |\n| Is it fine enough? | Whether it is precise and detailed enough for the procedure |\n\nThe trap is the machine. \"The ERP system produced it\" sounds objective, but software only runs the logic and data it is given. A close second trap is confirming every customer: that checks what is on the list, never what was left off.",
-      "followups": [
-        "Why does the aging detail matter for the allowance?",
-        "How would the auditor test the report's logic?",
-        "Does a signed management representation ever help here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

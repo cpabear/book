@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00330.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the title, because it is the definition: *Integrating with Strategy and Performance*. ERM is woven into how strategy is set and carried out.\n\nEach wrong choice misses part of that:\n\n| Wrong description | What it gets wrong |\n|---|---|\n| Checks plans after they are adopted | Comes after strategy instead of inside it |\n| Internal control over operations, reporting, and compliance | That is COSO's other framework, *Internal Control* |\n| Removes risks | ERM keeps risk within chosen limits, and risk has an upside too |\n\nThe trap is the internal control choice. It sounds official and uses COSO's own vocabulary, but it belongs to the narrower framework. ERM is about strategy and value.",
-      "followups": [
-        "Who is responsible for ERM if not one department?",
-        "Which COSO component covers defining risk appetite?",
-        "Does ERM ever aim to eliminate a risk entirely?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

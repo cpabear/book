@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00020.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Consistency is the means; comparability is the end.\n\n| Term | The question it asks |\n|---|---|\n| Consistency | Same method for the same items, over time or across entities? |\n| Comparability | Can users see what is alike and what differs? |\n| Uniformity | Same method for everyone? Not required |\n\nThe trap is assuming two consistent companies are automatically comparable. Each is consistent with itself, but different methods for similar vehicles still make the two harder to compare.",
-      "followups": [
-        "How is a change in accounting principle usually applied?",
-        "Does comparability apply to one company's different years?",
-        "Can forcing uniformity ever reduce comparability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

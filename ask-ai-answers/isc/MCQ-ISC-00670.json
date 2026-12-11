@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00670.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Whoever writes the rules has to post them.\n\n- **SOC 1®:** management writes the criteria, so management posts them, in its assertion inside the report.\n- **SOC 2®:** the AICPA writes the criteria, so the AICPA posts them, in DC section 200.\n\nThe opinion's own words confirm the SOC 1® answer: the description is fairly presented \"based on the criteria described in management's assertion.\" The opinion points straight to where the criteria are.\n\nThe trap is the AICPA choice. It is a true statement about SOC 2®, placed in a SOC 1® question. Bear Co.'s report is SOC 1®, so its criteria are management's.",
-      "followups": [
-        "Who wrote the DC section 200 criteria?",
-        "Is the engagement letter ever part of a SOC report?",
-        "What does \"available\" add to \"suitable\"?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

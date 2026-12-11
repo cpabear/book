@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00112.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Old customers get a call; onlookers get a notice in print.**\n\nMatching the notice to the relationship:\n\n- A third party who **dealt** with the agent needs **actual** notice.\n- A third party who only **knew** of the agency is cut off by **constructive** notice, read or not.\n\nKodiak dealt with the agent for years, so only actual notice would do. Bear's trade journal notice was the wrong tool for this customer.\n\nThe trap is that Bear did something. A published notice feels like diligence, and it would have worked against a supplier that only knew of the agency. Against a supplier with a long course of dealing, it does nothing.",
-      "followups": [
-        "Why does a published notice work for some third parties?",
-        "How long does apparent authority last after firing?",
-        "What if Kodiak had never dealt with the agent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

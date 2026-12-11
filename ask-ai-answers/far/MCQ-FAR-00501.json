@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00501.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A partnership pays no income tax; its partners do. So any income tax a partnership pays is a partner's bill, and paying a partner's bill is the same as handing that partner cash: a drawing.\n\n| Payment | Recorded as |\n|---|---|\n| The partnership's own operating costs | Expense, which reduces net income for everyone |\n| A partner's personal bill, such as income tax | Drawing by that partner, closed to that partner's capital |\n\nThe trap is the word \"tax,\" which pulls toward income tax expense, the answer for a C corporation. A partnership's statements never show income tax expense, so the payment can only be a distribution to the partner who owed the tax.",
-      "followups": [
-        "What if Kodiak paid Bear's personal rent instead?",
-        "How does a drawing differ from repaying a partner's loan?",
-        "When is a drawing closed to capital?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

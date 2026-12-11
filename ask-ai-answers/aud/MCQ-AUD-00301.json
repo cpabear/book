@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00301.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the action changes:\n\n- **The odds or the damage:** reduce (cash counts, cameras, segregation of duties).\n- **Who pays:** share (insurance, outsourcing, hedging).\n- **Whether Honey is in the activity at all:** avoid (stop taking cash).\n- **Nothing:** accept.\n\nA fidelity bond changes only who pays, so it is share.\n\nThe trap is reduce. Insurance does shrink what Honey loses out of its own pocket, which feels like reducing the impact. But COSO calls moving the cost to another party sharing; reducing means acting on the theft risk itself.",
-      "followups": [
-        "Can Honey combine sharing with reducing?",
-        "Which response is discontinuing a product line?",
-        "When is living with petty cash differences acceptable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

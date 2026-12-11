@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00839.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Signed beats sought.\n\nA plan counts only when someone outside the company has signed up and nothing stands in the way:\n\n- **Signed:** a lender's commitment whose conditions Cub meets. Counts.\n- **Sought:** a buyer not yet found, investors not yet approached. Does not count.\n- **Blocked:** an asset the bank has barred Cub from selling. Does not count, however real the asset is.\n\nThe trap is the warehouse. Unlike the other wrong choices, it is concrete: a real building Cub owns. But a plan must be probable of being carried out, and the bank's restriction rules that out.",
-      "followups": [
-        "Does a five-year refinancing fully remove the doubt?",
-        "What if the bank lifted its restriction on the warehouse?",
-        "Why isn't exploring a sale good enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

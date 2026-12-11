@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00947.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of each part of the letter: \"Which standard sent this here?\"\n\n- Item 6 was sent by subsequent events.\n- Item 7 was sent by evaluating misstatements.\n- Item 16 was sent by related parties.\n- The $20,000 floor was sent by no standard, only by convenience.\n\nA part with a standard behind it stays; a part with none can go. The trap is that the floor sounds technical and important, since it mentions materiality and a dollar amount. But it only spares management from listing trivial exceptions and does not change what is material to the statements.",
-      "followups": [
-        "Which items cover management's responsibilities?",
-        "Is the floor the same as materiality for the audit?",
-        "Who drafts the representation letter, the auditor or management?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

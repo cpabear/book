@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00189.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Start where you suspect the problem.\n\n- **Worried about fake entries?** Start in the books and look for proof. That is vouching, and it tests occurrence (or existence for a balance).\n- **Worried about missing entries?** Start with the documents and look for them in the books. That is tracing, and it tests completeness.\n\nA sample pulled from the sales journal can only check sales that are already there, so it can catch fake ones but never missing ones.\n\nThe trap is cutoff. Shipping documents show up in cutoff tests too, so they feel like a clue. But a cutoff test looks at sales just before and after year-end and asks when they happened. A sample from across the year asks whether they happened at all.",
-      "followups": [
-        "What exactly does a cutoff test compare?",
-        "What does the classification assertion ask?",
-        "Is tracing ever used to test occurrence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

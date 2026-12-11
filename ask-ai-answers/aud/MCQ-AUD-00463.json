@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00463.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Answer the two halves with two different questions:\n\n1. **\"What did the auditor do?\"** Checked someone's math: recalculation. (Redoing their whole procedure would be reperformance; comparing with an expectation would be analytics.)\n2. **\"How much did it cover?\"** Every line: all items. (A sample would mean fewer than all, with results projected.)\n\nThe trap is \"audit sampling,\" which slips in because 12,000 lines sounds like a population too big to test fully. With an automated tool, a repetitive calculation can be rechecked for every item, and once every item is checked, there is no sample.",
-      "followups": [
-        "Does testing all items prove the inventory quantities?",
-        "Can manual recalculation also cover all items?",
-        "When would sampling the listing make more sense?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

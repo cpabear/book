@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01059.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "From wrong to right is a fix, not a choice.\n\n- **Right to right** (two acceptable principles): a change in principle. Management justifies preferability.\n- **Wrong to right** (an unacceptable practice to GAAP): a correction of an error. The prior periods are restated, and the report gets an emphasis-of-matter paragraph about the correction.\n\nThe wording \"begins capitalizing\" makes Grizzly's change sound like a new policy choice. The test is whether the old practice was acceptable. Expensing material equipment purchases was not, so there was nothing to choose between, only something to correct.",
-      "followups": [
-        "What does the emphasis paragraph say about the correction?",
-        "What if the expensed purchases had been immaterial?",
-        "Does preferability ever apply to error corrections?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

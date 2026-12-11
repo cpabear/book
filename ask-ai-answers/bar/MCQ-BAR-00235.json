@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00235.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of any cost in a CVP stem: \"What makes this go up?\"\n\nIf the answer is more units, CVP handles it as a variable cost. If the answer is nothing within the relevant range, it is a fixed cost. If the answer is anything else, such as more batches, more setups, or more styles, the volume-only driver assumption is broken.\n\nMemory aid: CVP counts only units. A cost that counts something else, like runs or models, falls outside the formula.\n\nThe trap here is the sales mix choice. \"Number of tent styles\" sounds like a mix question, but the sales mix is about how many of each product customers buy. The study is about what makes two costs rise, and the answer is batches and styles, not tents.",
-      "followups": [
-        "What kind of cost rises with the number of batches?",
-        "Which assumption would a 5% price cut break?",
-        "How does the sales mix assumption differ from this one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

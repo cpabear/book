@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00290.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Go one level above whoever is involved. When there is no one above, call a lawyer, not the state.\n\nThe ladder at Sloth is short:\n\n- The CFO is below the founder, so telling the CFO goes down, not up.\n- The founder is the whole top: management and the only director.\n- Above him there is nothing, so the auditor considers legal advice.\n\nThe trap is reporting to the state's taxing authority. With no one inside to tell, going outside can look like the only option left. But confidentiality does not lift because the entity is small; only law, regulation, or the type of engagement lifts it.",
-      "followups": [
-        "Should the auditor consider withdrawing from the engagement?",
-        "Would a government audit change who the auditor tells?",
-        "How quickly must the auditor raise intentional noncompliance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

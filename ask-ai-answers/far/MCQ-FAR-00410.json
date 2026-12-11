@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00410.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **gross on the balance sheet, net in the income statement.**\n\n| Statement | Liability and recovery |\n|---|---|\n| Balance sheet | Separate: $300,000 liability and $200,000 receivable |\n| Income statement | Combined: $300,000 loss less $200,000 recovery = $100,000 |\n\nSo netting the two is a balance sheet error that leaves income untouched. Whenever a draft \"accrues only the deductible,\" expect liabilities and assets both understated by the probable recovery, and no effect on pretax income.\n\nThe question sets two more traps. The choice that says income is overstated forgets that the recovery reduces the loss, and the $600,000 choice uses the top of the range. With no best estimate, accrue the minimum.",
-      "followups": [
-        "What if the recovery were only reasonably possible?",
-        "What does the correcting entry look like?",
-        "Can a recovery ever exceed the loss recognized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

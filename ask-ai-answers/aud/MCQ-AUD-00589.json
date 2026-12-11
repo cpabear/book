@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00589.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate the chef from the meal. Evaluating competence, capabilities, and objectivity checks the chef; evaluating findings, assumptions, methods, and source data checks the meal. A great chef can still cook with spoiled ingredients, and a lease that ended before year-end is spoiled source data.\n\nWhen the meal is wrong, send it back before walking out: further work by the specialist, or additional procedures by the auditor, come before any talk of a modified opinion.\n\nThe trap is the satisfactory evaluation of the firm in the stem. It checks the chef and says nothing about this meal.",
-      "followups": [
-        "What are the three things checked in a specialist's work?",
-        "Can the auditor fix the problem without the specialist?",
-        "When would a qualified opinion be the right response?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

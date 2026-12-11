@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00867.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two sets of standards in the report means two sets of standards met in full. It is all or nothing, and the \"all\" applies to each set.\n\n| The audit complied with | The report may refer to |\n|---|---|\n| All of GAAS and all of the ISAs | Both |\n| All of GAAS, and all but one ISA requirement | GAAS only |\n\nThe trap is the word \"converged.\" It suggests that meeting GAAS comes close enough to meeting the ISAs. Close is not enough: one missed ISA requirement takes the ISAs out of the report.",
-      "followups": [
-        "Why would a nonissuer want an ISA audit?",
-        "Does disclosing the skipped procedure help at all?",
-        "Is a broker-dealer audit another case that blurs the line?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

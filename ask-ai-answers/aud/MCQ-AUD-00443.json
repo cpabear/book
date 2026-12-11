@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00443.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Under the carve-out method, the description looks both ways at the controls the processor is counting on:\n\n| Assumed controls | Who performs them |\n|---|---|\n| Complementary user entity controls | The processor's customers |\n| Complementary subservice organization controls | The data center |\n\nSame word, \"complementary,\" same idea: controls outside the processor that its own controls need. Only the outsider changes.\n\nThe wrong choices sit on either side. The controls the customers perform are the other row of the table. The data center's controls with tests and results are the inclusive method. And \"nothing more\" forgets that carving out removes the data center's controls, not its services or the processor's assumptions about it.",
-      "followups": [
-        "Are the data center's services still described under carve-out?",
-        "How does the user auditor get evidence on carved-out controls?",
-        "When must the user auditor look at the data center's controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

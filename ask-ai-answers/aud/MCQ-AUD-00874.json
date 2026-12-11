@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00874.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Narrow objective, not narrow scope. Choosing to audit less is different from being prevented from auditing what the report covers.\n\n- **Engaged to audit only the balance sheet, with full access:** an unmodified opinion on the balance sheet is possible.\n- **Engaged to audit the complete set, but evidence is blocked:** a scope limitation, leading to a qualified opinion or a disclaimer.\n\nThe trap is reading \"only the balance sheet\" as if something were missing. Nothing is missing from what the auditor reports on, so there is nothing to modify.",
-      "followups": [
-        "Could a licensor get an audited schedule of royalties?",
-        "When does a narrower engagement become a scope limitation?",
-        "Is an opinion on one statement ever a piecemeal opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

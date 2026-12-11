@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01189.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, two clues:\n\n1. **How sure?** \"Not aware of any material modifications\" means a review.\n2. **Compared with what?** A review that compares itself with an **audit** is a SSARS review of financial statements. One that compares itself with an **examination** is an SSAE review of subject matter.\n\nThe examination is the attestation world's audit, so an attestation review measures itself against it.\n\nThe trap is the SSARS review. The negative-assurance sentence is word for word the same in both reviews, so stopping at the assurance sentence leaves two candidates. The schedule of statistics and the mention of an examination settle it.",
-      "followups": [
-        "What does an attestation examination report conclude?",
-        "Which review report is titled Independent Accountant's Report?",
-        "What does an agreed-upon procedures report say instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01078.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the ACFR as a book with bookends. The other information sits at the two ends: the introductory section in front and the statistical section at the back. Everything between them is the financial section, and none of it is other information:\n\n- the basic financial statements and notes are audited;\n- MD&A and other RSI fall under AU-C 730; and\n- combining and individual fund statements fall under AU-C 725.\n\nThe trap is MD&A. Candidates learn that MD&A is the classic example of other information, which is true for a business. GASB requires it for a government, so there it is RSI.",
-      "followups": [
-        "What does the introductory section usually contain?",
-        "Does the auditor audit the statistical section's trends?",
-        "How does the auditor report on combining statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

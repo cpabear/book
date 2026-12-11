@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00468.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where an ordinary expense goes, and the answer follows: the income statement, in continuing operations. A goodwill impairment loss is that kind of expense, with one extra: a line of its own.\n\nThen strike the three special places:\n\n- **Extraordinary items:** gone from U.S. GAAP.\n- **Other comprehensive income:** a short, named list, and impairment losses are not on it.\n- **Retained earnings directly:** for error corrections, not current-period losses.\n\nThe one exception is a loss tied to a discontinued operation, which goes there instead.\n\nThe trap is the size. A $2,000,000 write-off feels unusual enough to deserve special treatment, but large and unusual is still continuing operations.",
-      "followups": [
-        "Does the notes' goodwill reconciliation include this loss?",
-        "Is the reduced goodwill the basis for next year's test?",
-        "How does a private company report goodwill amortization?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

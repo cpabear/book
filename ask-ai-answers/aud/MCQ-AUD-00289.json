@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00289.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short rules: ask before you accept, and the client holds the key.\n\n- **Ask before you accept:** Honeycomb's inquiries about fraud and noncompliance come before it accepts, so the answers can shape its decision.\n- **The client holds the key:** the predecessor's confidentiality stays in force, and only Grizzly's permission unlocks it.\n\nThe trap is the working papers letter. It belongs to a later step, when a successor that has already accepted reviews the predecessor's files. The required inquiries come earlier and need only Grizzly's permission.",
-      "followups": [
-        "Must Honeycomb document what it asked the predecessor?",
-        "Can a subpoena override the predecessor's confidentiality?",
-        "Does the successor ask about fraud the predecessor only suspected?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

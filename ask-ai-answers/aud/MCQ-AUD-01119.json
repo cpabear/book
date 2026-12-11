@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01119.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two bases are written for someone in particular: a regulator, or the other party to a contract. Their reports say so twice, once by describing the purpose of the statements and once with the alert naming who may use the report (the alert drops out only for regulatory-basis statements meant for general use).\n\nThe other three bases, cash, tax, and other, are not written for anyone in particular, so their reports carry neither.\n\nWhat every special-purpose report shares is an opinion on the framework and a Basis of Accounting paragraph. The trap is that paragraph: it feels like an extra for unusual frameworks, but tax-basis reports have it too, so it cannot be the difference.",
-      "followups": [
-        "What does the restricted-use alert say?",
-        "When does a regulatory-basis report drop its alert?",
-        "Does every report describe management's responsibilities the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

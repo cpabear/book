@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00439.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A SOC report is evidence, not a co-signer.\n\nThe user auditor signs alone, so the service auditor's name stays out of a clean report. Mentioning it would look like sharing the signature (dividing responsibility) or like a warning (a qualification), and neither is true.\n\nKeep it apart from the look-alike:\n\n- **Service auditor:** responsibility is never divided, and an unmodified opinion makes no reference unless law or regulation requires it.\n- **Referred-to auditor in a group audit:** the group auditor may decide to make reference and divide responsibility.\n\nThe trap is the group-audit rule. \"Refer to it and state that responsibility is divided\" is something a group auditor may decide to do for a component auditor, and never something a user auditor does for a service auditor.",
-      "followups": [
-        "When can a modified opinion mention the service auditor?",
-        "Why might a reference look like a qualification?",
-        "What must a reference say when one is made?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

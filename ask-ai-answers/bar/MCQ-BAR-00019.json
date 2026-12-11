@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00019.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask **\"Was it already true on December 31?\"** If yes, fix the numbers. If no, tell the story in a note.\n\n- Customer bankruptcy after years of losses: the weakness was already there. Fix the numbers.\n- December fire found in January: the damage was already there. Fix the numbers.\n- Probable, estimable lawsuit loss from Year 2: accrue it under the contingency rules.\n- February bond issue: the debt did not exist on December 31. Note only.\n\nThe trap is the date of discovery. Learning about the fire in January does not make it a January event, because the inventory was already damaged at year-end. What matters is when the condition arose, not when Polar found out.",
-      "followups": [
-        "Would a February flood be recognized or only disclosed?",
-        "When does the subsequent events period end?",
-        "How is a reasonably possible loss reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

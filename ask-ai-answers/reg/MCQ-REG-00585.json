@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00585.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One rule gives all four dates: each installment is due on the 15th of the month after its period ends.\n\n| Period ends | Due |\n|---|---|\n| March 31 | April 15 |\n| May 31 | June 15 |\n| August 31 | September 15 |\n| December 31 | January 15 |\n\nThe periods run 3, 2, 3, and 4 months, which is why the dates look uneven.\n\nThe trap is December 15, a calendar-year corporation's fourth installment date. Individuals get the extra month: their last payment for the year comes in January.",
-      "followups": [
-        "What period does the June 15 payment cover?",
-        "When does a fisherman make estimated payments?",
-        "What if Pam pays the fourth installment late?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

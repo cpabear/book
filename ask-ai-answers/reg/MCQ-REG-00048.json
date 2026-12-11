@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00048.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow who has to travel:\n\n- **Correspondence audit:** nobody travels. Letters go back and forth about one item.\n- **Office audit:** the taxpayer travels to the IRS office, carrying records for a few issues.\n- **Field audit:** the IRS travels to the taxpayer. A revenue agent goes to the home or business and looks at the books.\n\nThe farther the IRS goes, the more it looks at, so the field audit is the most comprehensive.\n\nThe trap in this question is mixing up place and scope: putting the correspondence audit at the business, or calling the narrowest audit the broadest.",
-      "followups": [
-        "What does a correspondence audit usually ask for?",
-        "What is the 30-day letter after an audit?",
-        "Who settles a case at an Appeals conference?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

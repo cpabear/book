@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00817.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before release, management chooses the path and the auditor follows:\n\n| Management | Auditor |\n|---|---|\n| Fixes the statements | Audits the fix, then dual dates or redates |\n| Refuses | Modifies the opinion |\n\nKodiak fixed the statements, so the auditor takes the first row.\n\nThe trap is the phrase \"misstated on March 4.\" It is true, and it makes a modified opinion look right. But an opinion speaks to the statements that go out with the report, and Kodiak's revised statements are fairly stated. A second trap is the paragraph about an earlier report: that belongs only after a report has been released.",
-      "followups": [
-        "What does the dual-dated report actually say?",
-        "Does a later report date extend all procedures?",
-        "When does a report refer to an earlier report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01023.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Legal separation is the gate. Every other test in the chapter sits behind it.\n\n| Has corporate powers? | What it is | What to ask next |\n|---|---|---|\n| No | Part of the primary government, reported in its own funds | Nothing: stop here |\n| Yes | A separate organization | Is it a component unit, and if so, blended or discrete? |\n\nA quick check: in whose name could the marina be sued, or its docks owned? Here, only Bear City's. An organization without those powers is the city under another name.\n\nThe trap is the look of independence: a separate board, a separate budget, its own fees. They make the commission look like a component unit, but a name, a board, and a budget of its own are not corporate powers.",
-      "followups": [
-        "What are the three corporate powers?",
-        "Can an organization without corporate powers be blended?",
-        "Would an enterprise fund report the marina's operations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

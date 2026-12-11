@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00656.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the gain on a timeline. The books count it bit by bit as the price climbs; the return counts it all at once, at the sale.\n\n- **While held:** the unrealized gain is in book income only, so subtract it.\n- **When sold:** the return catches up on everything the books counted in earlier years, so add that amount back.\n\nPolar's books counted $15,000 in 2025, so it adds $15,000 in 2026. In the year of sale, the adjustment is the earlier years' subtractions turned around.\n\nThe trap is \"No adjustment\": both sides show a gain in 2026, but not the same gain. An unrealized loss runs the same way in reverse: added back while the stock is held, subtracted in the year of sale.",
-      "followups": [
-        "What if the shares were still held at the end of 2026?",
-        "What if the shares had fallen to $70,000 in 2025?",
-        "Why does the return measure the gain from cost?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00981.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"cost method, cost amount, one contra account.\" Under the cost method, Bear records the buyback at what it paid, 5,000 × $45 = $225,000, in a treasury stock account, and nothing else in equity moves. The account is contra-equity: a negative line at the bottom of stockholders' equity.\n\nThe question sets three traps:\n\n- **An asset?** No. A company cannot own a claim on itself.\n- **Retained earnings?** No. Buying shares is a transaction with owners, not a loss or a dividend.\n- **Par, $5,000?** That is how a retirement or the par value method takes shares out of common stock. The cost method leaves common stock at the par of all 210,000 shares issued.",
-      "followups": [
-        "What does a contra-equity account mean, exactly?",
-        "Is the buyback an operating or financing cash flow?",
-        "How many shares does Bear report as issued?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

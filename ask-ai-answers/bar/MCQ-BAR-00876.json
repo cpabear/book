@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00876.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the report as moving from summary to detail, with nonmajor funds at the very back:\n\n1. **Basic statements:** major funds get columns; nonmajor funds share one.\n2. **Notes:** explain those numbers.\n3. **RSI:** what GASB requires outside the statements, such as budgetary comparisons.\n4. **Combining statements:** the nonmajor funds, one by one.\n\nMemory aid: **\"Nonmajor detail comes last.\"** The further a fund is from major, the further back its own statements sit.\n\nThe trap is \"In required supplementary information.\" Combining statements are supplementary information, which makes RSI sound right, but they are other supplementary information, and they come after the RSI, not inside it.",
-      "followups": [
-        "What does the nonmajor column show?",
-        "What three ways can a fund become major?",
-        "Is MD&A part of RSI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

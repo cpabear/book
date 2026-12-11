@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00163.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the partner about to date the report. Before the date goes on, one question: \"Was I involved enough to take responsibility for this audit?\" That stand-back is required on every GAAS audit.\n\nThe rule is easy to confuse with two neighbors:\n\n| Sounds like | Actually |\n|---|---|\n| Involvement means doing the work | Involvement means directing, supervising, and reviewing it |\n| Every audit needs concurring approval | Concurring approval is AS 1220's step for issuer audits; Panda's firm requires no review at all |\n\nThe trap is \"personally perform the audit procedures on each significant risk.\" It sounds like the most responsible choice, but sufficient involvement is about oversight, not taking over the team's work.",
-      "followups": [
-        "What does \"sufficient and appropriate involvement\" cover?",
-        "When would a nonissuer audit need an engagement quality review?",
-        "What must the partner tell the firm about red flags found later?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

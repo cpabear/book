@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00030.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Plans need two \"probables\": probable to happen, and probable to work.\n\n| Test | Kodiak's offering |\n|---|---|\n| Probable of being effectively implemented? | No: no board approval, no committed investors |\n| Probable of mitigating the conditions? | Only if it happens: $5,000,000 would cover $4,000,000 |\n\nFail either test, and the notes must say \"substantial doubt.\"\n\nThe trap is judging the plan by its size alone. A plan big enough to solve the problem still counts for nothing if, as is generally required, it was not approved before the statements were issued.",
-      "followups": [
-        "Is disclosure required even when the doubt is alleviated?",
-        "Does substantial doubt change how the statements are prepared?",
-        "How far ahead must Kodiak look in its evaluation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

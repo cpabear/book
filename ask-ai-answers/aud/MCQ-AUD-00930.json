@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00930.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Always say what's missing; supply it only when it's easy.**\n\nTwo quick reasons make supplying it not practicable, and either one is enough:\n\n- **Never prepared.** Management did not draft the disclosures, so the auditor would have to.\n- **Too long.** The disclosures would be unduly voluminous for the report.\n\nBear's pension notes hit both. So the basis section names the gap, the missing pension disclosures, and leaves the filling to management.\n\nThe trap is the \"prepared by the auditor\" choice. Bear's records may hold the data, but the auditor reports on the statements; it does not write them.",
-      "followups": [
-        "Does the auditor need evidence before supplying information?",
-        "How do issuer reports handle omitted disclosures?",
-        "Is an omitted disclosure ever a scope limitation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

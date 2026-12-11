@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00201.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A new partner can lose what she brought in, but not what she kept at home.\n\n- **What she put in** (the $40,000) is now partnership property, and every partnership creditor can reach it, whenever the debt arose.\n- **What she kept** (her personal assets) is safe from debts the partnership incurred before she joined.\n\nThe trap is the clean-sounding \"None, because she was not yet a partner.\" The timing protects only her personal assets. The contribution stopped being hers the day she made it.\n\nFlip the timing and the answer changes: for a loan Grizzly takes out after Dana joins, she is jointly and severally liable like the other partners.",
-      "followups": [
-        "Is Dana liable for debts Grizzly incurs next year?",
-        "Who covers the rest of the bank loan?",
-        "Can Dana get her $40,000 back before the bank?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

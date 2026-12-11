@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00683.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Overcoming the presumption takes \"single and simple\": one kind of revenue, earned in a way that leaves no room for judgment.\n\n- **Single:** one revenue stream, such as rent from one building.\n- **Simple:** no bundles to separate, no rights of return, no timing calls.\n\nAnything that adds judgment or pressure keeps the presumption in place. The trap is the year-end spike: a sharp rise in sales can look like a strong business, but it is the warning sign the presumption was built for, and it calls for more work, not less.",
-      "followups": [
-        "Which procedures respond to a year-end revenue spike?",
-        "Which revenue schemes does the chapter list?",
-        "What does a revenue spike followed by returns suggest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

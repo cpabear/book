@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00500.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a relay race. Each runner is timed on their own leg, and the anchor's fast finish says nothing about the first runner's time.\n\nGrizzly ran two legs: the manual approval from January through June, then the workflow from July through December. The auditor has timed only the second runner. The trap is that the workflow's clean result feels like it covers the year, and \"extend it back to January 1\" sounds efficient. It cannot be extended to a period when the workflow did not exist. Test the first leg, or treat first-half control risk as maximum.",
-      "followups": [
-        "What if the workflow had started on October 1?",
-        "Should the first-half sample include orders from every month?",
-        "How would the auditor test the manual approval?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

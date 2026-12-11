@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00078.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For partners, the SEC draws a small circle and the DOL draws a big one.\n\n- **SEC:** partners count only if they are on the team, in the chain of command, providing ten or more hours of nonaudit services, or in the lead partner's office.\n- **DOL:** every partner counts, everywhere.\n\nThe same shares, the same partner, two different answers: fine for Grizzly's audit, fatal for the plan's.\n\nThe trap is reading \"Grizzly shares\" and thinking only of Grizzly's audit. Under the DOL, shares in the plan sponsor are as much a problem as shares in the plan.",
-      "followups": [
-        "Do DOL rules treat staff as broadly as partners?",
-        "Would the Denver partner be covered if she gave Grizzly tax help?",
-        "Does a material indirect interest in the sponsor count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

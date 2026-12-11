@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00449.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two dials that set how much evidence you need:\n\n- **Risk dial:** turn it up and you need more evidence.\n- **Quality dial:** turn it up and you need less.\n\nEvery choice in this question turns a dial. Higher risk turns up the risk dial, so it means more evidence. Outside sources turn up the quality dial, and effective controls and a higher performance materiality both let the auditor test less.\n\nThe trap is the outside-sources choice, which sounds like \"more evidence work.\" Better evidence means fewer items are needed, not more. And no amount of turning the quantity up fixes evidence that is poor quality to begin with.",
-      "followups": [
-        "Why can't more documents fix irrelevant evidence?",
-        "What if inventory controls turned out to be ineffective?",
-        "How do sufficiency and appropriateness work together?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

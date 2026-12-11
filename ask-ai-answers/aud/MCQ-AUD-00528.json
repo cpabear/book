@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00528.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as an equation for nonissuer audits:\n\n**Significant risk + substantive procedures only = tests of details required.**\n\nTake away either term on the left and the AICPA rule no longer forces tests of details. Under PCAOB standards, the first term alone is enough.\n\nThe trap here is the stable seasonal pattern. Predictable relationships are exactly what make analytical procedures precise, and precision is what normally earns them a place as substantive evidence. That makes \"substantive analytical procedures alone, if they are precise enough\" look right. For a significant risk met only with substantive procedures, analytics can join tests of details, never replace them.",
-      "followups": [
-        "What if Polar were an issuer instead?",
-        "Would a precise regression change the answer here?",
-        "Is inquiry ever enough for a significant risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

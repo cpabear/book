@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00310.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the thing the control makes trustworthy.\n\n- If it makes a **report** trustworthy, financial or not, internal or external: reporting.\n- If it makes the **business** run well or keeps **assets** safe: operations.\n- If it keeps the entity on the right side of a **law**: compliance.\n\nGrizzly's reconciliation makes a published emissions report trustworthy, so it is reporting.\n\nThe trap is assuming that reporting means financial reporting. Emissions are not dollars, but COSO's reporting objectives cover nonfinancial reports too. \"Safeguarding of assets\" is a second trap: it sounds like a category but sits inside operations.",
-      "followups": [
-        "Is a badge reader at a warehouse an operations control?",
-        "Is a monthly subledger reconciliation a reporting control?",
-        "What does reasonable assurance mean in COSO's definition?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

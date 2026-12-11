@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00612.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pushdown pushes down the basis, not the bargain.\n\nKodiak's balance sheet takes on Polar's numbers, $1,000,000 of net assets, but the gain stays with the buyer. Kodiak's side of the bargain lands in equity, as additional paid-in capital.\n\nThe two things pushdown leaves behind both come from Polar's role as the buyer:\n\n- **Polar's bargain purchase gain:** additional paid-in capital in Kodiak's statements.\n- **Polar's acquisition debt:** stays out of Kodiak's statements unless Kodiak is itself obligated on it.\n\nThe trap is assuming pushdown copies the consolidated statements line for line. It brings down the asset, liability, and goodwill amounts Polar recognized, not Polar's income.",
-      "followups": [
-        "What does Kodiak's total equity become under pushdown?",
-        "Is pushdown accounting required or elective?",
-        "What if Kodiak did not elect pushdown accounting?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00526.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One rule settles this question: **the one-class test looks at the money, not the vote.**\n\n| Shares differ in | One class? |\n|---|---|\n| Voting rights only | Yes |\n| Rights to distributions or liquidation proceeds | No, a second class |\n\nPreferred stock exists to get paid first, so it always differs in the money. That makes it a second class even when it has no vote.\n\nThe trap is the word \"nonvoting.\" It appears in two choices, and since nonvoting common is allowed, nonvoting preferred can look allowed too. Ask what the shares get paid, not whether they vote.",
-      "followups": [
-        "Does an LLC electing S status face the same rule?",
-        "Can a corporation own S corporation stock?",
-        "Can a nonresident alien own S corporation stock?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

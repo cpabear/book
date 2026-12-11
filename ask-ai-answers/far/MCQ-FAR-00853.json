@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00853.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture LIFO in rising prices as \"expensive out, cheap left\":\n\n| LIFO, rising prices | Costs it holds | Compared with FIFO |\n|---|---|---|\n| Cost of goods sold | Newest, highest | Higher |\n| Ending inventory | Oldest, lowest | Lower |\n\nThen read each ratio from its parts. The current ratio has inventory in its numerator, so lower inventory lowers it. Inventory turnover has cost of goods sold on top and inventory below, so LIFO pushes the ratio up from both ends.\n\nThe trap is assuming a lower inventory figure means a weaker ratio across the board, or that a higher turnover means better management. If prices were falling, every effect would reverse.",
-      "followups": [
-        "What changes when prices are falling?",
-        "Does LIFO raise or lower the gross profit margin?",
-        "How do I restate a LIFO turnover to FIFO?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

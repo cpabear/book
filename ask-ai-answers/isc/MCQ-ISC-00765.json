@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00765.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Set the bar before the jump.** Raising the bar after seeing how high the jumper got is not a higher standard; it is no standard.\n\nThe tolerable rate is fixed at planning, alongside the expected rate, and it sizes the sample. Afterward, only two things can respond to bad results: the investigation of causes, and the search for other controls that meet the criterion.\n\nThe trap is \"the service auditor is the one who sets it.\" True, and that is exactly why it has to be set first: the person grading the test cannot rewrite the passing score once the answers are in.",
-      "followups": [
-        "Who sets the expected rate of deviation?",
-        "What if the 2 deviations share a systematic cause?",
-        "Can another control still make CC7.2 met?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

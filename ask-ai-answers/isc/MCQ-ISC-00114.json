@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00114.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A walkthrough grades against the policy, not against the general rule.\n\n\"Developers don't deploy to production\" is the general rule for normal changes. The emergency policy is a designed exception to it, with its own conditions: phone approval by a named manager, a temporary logged account, and paperwork after the fact. When every condition is met, the exception is working, not failing.\n\nThe trap is the absolute: \"developers may **never** deploy.\" On the exam, be wary of a choice that turns a general principle into a never or an always when the stem describes a policy built for the exception.",
-      "followups": [
-        "When is developer access to production a deficiency?",
-        "What is a firefighter account?",
-        "How quickly must formal approval follow an emergency fix?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

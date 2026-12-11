@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00272.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the date of death as a reset button for basis. Whatever the decedent paid, the heir's basis becomes what the property is worth that day:\n\n- **Up:** the gain built up before death is never taxed.\n- **Down:** the loss built up before death is never deducted.\n\nThe trap is treating the step-down as a loss someone can still claim. Death is not a sale, so the mother realized nothing, and Jordan's $250,000 basis leaves him no loss when he sells at $250,000. To use a loss like this one, the owner has to sell before death.\n\nDo not mix this up with a gift, which carries the donor's basis over to the donee.",
-      "followups": [
-        "What if the land had risen in value instead?",
-        "How is a gift of property that lost value treated?",
-        "What if Jordan had sold the land for $260,000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

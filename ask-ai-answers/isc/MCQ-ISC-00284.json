@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00284.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the inverted triangle as a funnel into a filing drawer: paper goes in and stays there. The letter on the drawer says how it is sorted.\n\n| Letter | Filed by |\n|---|---|\n| A | Alphabetical order |\n| N | Number |\n| D | Date |\n\nThe trap is the letter D, which invites two wrong readings: \"destroyed\" and \"decision.\" Neither works. A decision has its own shape, the diamond, and flowcharts have no destruction symbol. Inside an inverted triangle, the letter is the filing order.",
-      "followups": [
-        "How does a database symbol differ from an offline file?",
-        "What shape does a manual operation take?",
-        "Which model traces each copy of a form to its file?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

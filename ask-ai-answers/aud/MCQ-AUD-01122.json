@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01122.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two audiences.\n\n- **Only the regulator reads the statements.** The report speaks the regulator's language and locks the door: one opinion on the statutory basis, a Basis of Accounting paragraph, and an alert.\n- **The public reads them.** The report speaks both languages and opens the door: a GAAP opinion, usually adverse, plus a separate opinion on the statutory basis, with no alert and no Basis of Accounting paragraph.\n\nThe trap is the adverse-opinion-only choice. Reaching the public adds the GAAP opinion; it never takes away the opinion on the statutory basis.",
-      "followups": [
-        "What does the adverse GAAP opinion state?",
-        "Whom would the alert name for a regulator-only filing?",
-        "Does a contractual basis ever get a GAAP opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

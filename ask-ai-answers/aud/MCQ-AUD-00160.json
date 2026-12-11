@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00160.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the reviewer as a referee watching the replay, not a player on the field. The referee looks at the calls that decided the game and asks whether they stand up; the referee never takes a shot.\n\n| Reviewer evaluates | Team performs |\n|---|---|\n| Significant judgments, discussed with the partner and team | Tests of balances, such as inventory pricing |\n| Selected workpapers on those judgments | Choices of what to test, such as which balances to confirm |\n| The basis for the independence conclusion | The auditor's report, which the reviewer does not sign |\n\nThe trap is reperformance. A reviewer who looks at workpapers on inventory pricing may seem to be testing it, but reviewing selected workpapers is evaluation; reperforming the tests would be a second audit.",
-      "followups": [
-        "Does the reviewer read the financial statements too?",
-        "What does the reviewer do about the team's consultations?",
-        "When can the firm let Grizzly use its report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

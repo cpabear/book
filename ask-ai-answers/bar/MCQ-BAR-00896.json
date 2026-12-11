@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00896.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the cash compared with the debt it removed:\n\n- **Paid more than the carrying amount:** the fund gave up extra resources, so it reports a deferred **outflow** that adds to interest expense later.\n- **Paid less than the carrying amount:** the fund kept resources it would otherwise have owed, so it reports a deferred **inflow** that trims interest expense later.\n\nIn short: a business books the gain or loss today; a government spreads it through interest expense over the shorter of the two bond lives.\n\nThe trap here is the word \"gain.\" Paying $3,880,000 for $4,000,000 of debt looks like a $120,000 gain, and a business would call it that. In a refunding, a proprietary fund does not. It parks the amount on the statement of net position as a deferred inflow instead.",
-      "followups": [
-        "What if the escrow deposit had been $4,200,000?",
-        "Which life sets the amortization period here?",
-        "Where does the deferred inflow sit on the statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

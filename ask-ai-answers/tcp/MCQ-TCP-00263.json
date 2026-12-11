@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00263.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the 80% test as a fence with two gates, where only members hold keys.\n\n- **Two gates:** vote and value. Both must reach 80%. Salmon Logistics gets through the vote gate at 85% and is stopped at value, 75%.\n- **Members' keys only:** stakes held by members add up, so Grizzly's 45% plus Cub Supply's 40% opens Den Builders. An individual's stock is not a key, which leaves Honey Supply at 50%.\n- **Some corporations are off the property:** a foreign corporation like Grizzly GmbH is not includible, even at 100%.\n\nThe trap is the corporation that looks most owned. Grizzly GmbH is the only one Grizzly owns outright, yet it is the one that can never join.",
-      "followups": [
-        "Is an S corporation subsidiary includible?",
-        "Does it matter which member holds the Den Builders stock?",
-        "What if Cub Supply owned only 30% of Den Builders?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

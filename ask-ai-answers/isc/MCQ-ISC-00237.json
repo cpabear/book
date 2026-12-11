@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00237.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count says zero; the rest say nothing.**\n\n`COUNT` is a tally, and a tally of nothing is 0. `SUM`, `AVG`, `MIN`, and `MAX` need values to work with; with none, they return NULL, which is SQL's way of saying \"no answer,\" not \"zero.\"\n\nThen one line for the shape of the result: no `GROUP BY` means one row, always; with `GROUP BY`, no rows means no groups and no output.\n\nThe trap is the tidy-looking 0, 0, and 0. It is what a spreadsheet might display, but it is not what the query returns, and a blank total should send a reviewer back to check the filter.",
-      "followups": [
-        "Why does COUNT never return NULL?",
-        "What would MIN(Amount) return over no rows?",
-        "How should a reviewer test a filter that returns nothing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

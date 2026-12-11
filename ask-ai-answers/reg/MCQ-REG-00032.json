@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00032.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Ethics for everyone; A&A for attest.\"\n\nTwo components ride on top of the total hours, and the exam tests whether candidates keep straight which one depends on the CPA's work:\n\n- **Ethics:** every licensee, every reporting period.\n- **Accounting and auditing (A&A):** only CPAs who perform attest work.\n\nSo a tax-only CPA like Casey can skip accounting and auditing courses, but never ethics. Meeting the total does not make up for a missing component.\n\nThe question sets two traps. One flips the components, so ethics looks attest-only. The other gets the outcome right but names the wrong enforcer: the AICPA cannot suspend or revoke a license. The board that licensed Casey enforces her CPE.",
-      "followups": [
-        "How many CPE hours are typical each year?",
-        "Can a CPA lose a license for missing CPE?",
-        "Do CPE courses have to come from certain sponsors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

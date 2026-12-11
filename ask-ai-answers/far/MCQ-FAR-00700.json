@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00700.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep the two questions apart:\n\n- **Approach = how** the value is computed (the technique).\n- **Level = what** the value is built from (the inputs).\n\nA DCF is always the income approach, but its level depends on its inputs: Level 2 if every significant input is observable market data, Level 3 if a significant input is the entity's own forecast. One significant unobservable input pulls the whole measurement down to Level 3.\n\nThe trap is letting the technique decide the level, or assuming a measurement with mostly observable inputs stays in Level 2. \"Significant\" and \"own forecasts\" in the stem point to Level 3.",
-      "followups": [
-        "Can a quoted price ever be a Level 2 input?",
-        "Is real estate valued from comparable sales Level 2?",
-        "Why does one input decide the whole level?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

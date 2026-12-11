@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00538.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Who, what, when.** A wash sale needs all three:\n\n- **Who** bought: the taxpayer, the spouse, a controlled corporation, or the taxpayer's IRA. The household counts.\n- **What** was bought: substantially identical stock. A competitor's shares do not count.\n- **When**: within 30 days before or after the sale.\n\nCy's facts meet all three, because his wife's purchase is treated as his. Ben fails \"what.\" Ana and Di fail \"when,\" one on each side of the window.\n\nThe trap is thinking a separate account escapes the rule. Moving the purchase into a spouse's name changes nothing.",
-      "followups": [
-        "Does the rule apply when the sale produces a gain?",
-        "What if Di had bought on October 15?",
-        "Does the rule reach a dealer's ordinary sales?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

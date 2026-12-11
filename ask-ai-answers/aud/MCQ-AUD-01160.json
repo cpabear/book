@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01160.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The letter and the report share a birthday.** Whatever date goes on the review report goes on the representation letter, so management's word runs right up to the accountant's conclusion.\n\nThe other three dates are milestones in the engagement, but none of them is the conclusion:\n\n- Balance sheet date: where the statements stop, not the review.\n- Trial balance date: where the review work begins.\n- Delivery date: after the report has already been dated.\n\nThe trap is March 16. It is the last date in the stem, but the evidence was complete, and the report dated, on March 9.",
-      "followups": [
-        "Does the letter cover both years in comparative statements?",
-        "What does management confirm about subsequent events?",
-        "How is the review report's date determined?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

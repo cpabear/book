@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00705.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Call it in, put it out:\n\n- A **call** lets the holder **call** the goods in: the right to buy.\n- A **put** lets the holder **put** the goods out to someone else: the right to sell.\n\nThen match the right to the exposure. A future seller, like Panda with its harvest, fears falling prices, so it buys the right to sell: a put. A future buyer fears rising prices, so it buys a call.\n\nThe trap is the forward to sell. It does protect Panda against a fall, so it looks right, but it is an obligation and gives up the gain if corn rises. When a stem says the entity wants to keep the upside and will pay up front, it is describing an option's premium.",
-      "followups": [
-        "Why does a forward give up the upside?",
-        "Does a purchased put ever require Panda to sell?",
-        "What is the most Panda can lose on the put?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00278.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each constraint a one-word job:\n\n- **`PRIMARY KEY`: unique.** No second invoice 5008.\n- **`REFERENCES`: exists.** No customer 199.\n- **`CHECK`: allowed.** No Void status, no zero amount.\n\nRun each new invoice past the three jobs; the one that passes all three is accepted.\n\nThe trap is Sun Bear Sporting's NULL credit limit, which feels as if it should block the sale. But these constraints guard the Invoices table only. Customer 105 exists, so `REFERENCES` is satisfied, and whether to extend credit is a decision for the credit function, not the database.",
-      "followups": [
-        "Would a NOT NULL on CreditLimit change the answer?",
-        "Which integrity rule does NOT NULL enforce?",
-        "Why did the original Invoices table accept invoice 5007?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

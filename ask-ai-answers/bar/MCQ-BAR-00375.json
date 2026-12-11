@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00375.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the day the cash is needed and ask one question: could this be worth less on that day? If so, it is the wrong place for money with a job to do.\n\nThe order is safety, then liquidity, then yield. Yield comes last because a few extra dollars of return are not worth the risk of coming up short when the bill is due.\n\nThe trap is the ten-year Treasury bonds. They sound safe, and against default they are. But their prices fall when rates rise, and Sun Bear would have to sell them in four months. Safe from default is not the same as safe for four months.",
-      "followups": [
-        "Which short-term instruments does the chapter list?",
-        "How does a money market fund compare with Treasury bills?",
-        "Does after-tax yield matter for this choice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

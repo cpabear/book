@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00809.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort related parties into two groups, \"blood\" and \"both sides of the table\":\n\n- **Blood:** siblings, spouse, ancestors, lineal descendants. A granddaughter is a lineal descendant.\n- **Both sides of the table:** a trust's fiduciary and its beneficiary, an estate's executor and its beneficiary, a partnership and a partner over 50%.\n\nThen remember the single carve-out: an estate paying a **pecuniary bequest** with property. Think \"paying a fixed bill,\" the one sale between an executor and a beneficiary that §267 lets through.\n\nThe trap is the granddaughter. Many people stop the family list at children, but \"lineal descendants\" reaches every generation down.",
-      "followups": [
-        "Are great-grandchildren family under §267?",
-        "Does §707(b) count a partner's family's interests?",
-        "What other estate sales would §267 catch?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

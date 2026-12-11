@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00679.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A testable control has a name tag, a target, a method, and a calendar:\n\n- **Name tag:** who does it (the security manager)\n- **Target:** what it touches (user accounts)\n- **Method:** how (compare with HR's staff list, disable the rest)\n- **Calendar:** when (each quarter)\n\nStrip any one away and the service auditor has nothing to test. \"Periodically\" has no calendar. \"Appropriate personnel\" has no name tag. \"Committed to\" and \"best practices\" have no method at all.\n\nThe trap is the periodic review. It sounds like a real control, and it names a real activity, but it is missing two of the four.",
-      "followups": [
-        "Is \"monthly, by the IT director\" specific enough?",
-        "Do CUECs need the same level of detail?",
-        "Does monitoring a vendor need the same four details?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

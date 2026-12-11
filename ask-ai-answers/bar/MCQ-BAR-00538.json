@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00538.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a renewal as a **ticket for a show that has not started**. Kodiak paid on October 1, but the doors to the renewed license do not open until January 1, Year 4.\n\nTwo rules stack:\n\n| Rule | Effect on timing |\n|---|---|\n| Functional IP (software) | All at once, when the customer can use it |\n| Renewal | Not before the renewal period begins |\n\nTogether they give one date: January 1, Year 4.\n\nThe first trap is the payment date. Cash in hand on October 1 makes signing look like the revenue event, but it only creates a contract liability. The second is spreading the fee over Years 4 and 5, which is the pattern for a brand or other symbolic IP, not for software.",
-      "followups": [
-        "What if the renewal fee were paid in Year 4?",
-        "What entry records the fee on October 1?",
-        "Do sales-based royalties follow the same timing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

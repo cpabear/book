@@ -33,7 +33,10 @@ export default function SectionLinkNavbarItem({ section, kind, mobile = false, o
   const icons = useDrawerVariant() === "icons" && mobile;
   const to = kind === "textbook" ? textbook : practice;
   const path = pathname.replace(/\/+$/, "");
-  const active = kind === "textbook" ? path === textbook || path.startsWith(`${textbook}/`) : path === practice;
+  // A section's practice page and its chapters' practice sets
+  // (/practice/far/assets/inventory) count as its practice.
+  const home = kind === "textbook" ? textbook : practice;
+  const active = path === home || path.startsWith(`${home}/`);
   return (
     <li className={mobile ? clsx("menu__list-item", styles.drawerSection) : undefined}>
       <Link

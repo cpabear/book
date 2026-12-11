@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01183.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Uncertainty in the ruler is not an error in the measurement.\n\nWhen the subject matter itself cannot be measured exactly, the report tells readers so in an inherent limitations paragraph and keeps the opinion clean. Opinions change only for what the practitioner found (a material misstatement) or could not do (a scope limitation).\n\nThe trap is the disclaimer. \"Cannot be measured exactly\" sounds like \"cannot obtain evidence,\" but Honeycomb & Hollow got all the evidence it needed. The imprecision belongs to the method the criteria describe, not to the firm's work.",
-      "followups": [
-        "What does a disclaimer in an examination respond to?",
-        "Does the emissions sample give an unmodified opinion?",
-        "Would confidential criteria change this report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

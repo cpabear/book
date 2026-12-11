@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00501.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture control risk at the maximum as multiplying by one: it leaves inherent risk exactly where it was. Tested, effective controls are a factor below one that shrinks the risk. Untested controls are not a penalty factor above one; they simply give no reduction.\n\nSo moderate inherent risk with untested controls is a moderate risk of material misstatement.\n\nThe traps sit on each side. Well-designed, implemented controls tempt a reduction that only tests of operation can earn. \"Maximum, whatever inherent risk is\" mixes up control risk, which is at the maximum, with the combined risk, which is not.",
-      "followups": [
-        "Is choosing not to test controls a control deficiency?",
-        "What if tests of the payroll controls found no deviations?",
-        "Why doesn't design and implementation lower control risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

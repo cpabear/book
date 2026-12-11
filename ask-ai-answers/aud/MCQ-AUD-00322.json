@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00322.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Judge the estimates as a team, not one player at a time.\n\nPicture each estimate as a dot inside its range. One dot near an edge is just judgment. When every dot sits at the edge that helps income, the team has a tilt, and a tilt suggests bias.\n\nThere are two traps, one on each side:\n\n- **Underreacting:** \"Each one is within a reasonable range.\" True, and beside the point, because bias usually hides inside reasonable ranges.\n- **Overreacting:** \"The statements are misstated, so qualify.\" An indicator of bias is not a misstatement, so it calls for more skepticism and a fresh look at the estimates taken as a whole, not an automatic modification.",
-      "followups": [
-        "Is any estimate misstated just for being off-center?",
-        "What does a retrospective review add to this evaluation?",
-        "How does bias affect the auditor's risk assessment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

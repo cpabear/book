@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00403.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question first: **can I split it?**\n\n| Warranty | Treatment |\n|---|---|\n| Assurance only | Accrue the cost at the sale |\n| Assurance plus service, separable | Accrue the assurance cost; defer revenue for the service |\n| Assurance plus service, not separable | Defer revenue for the whole warranty as one obligation |\n\nA memory hook: **when a service can't be pulled out, the whole warranty is a service.** Mixed coverage that cannot be separated gets the deferral treatment, not the cost accrual.\n\nThe trap is the two-obligation choice. It describes the right treatment for a separable warranty, so it looks correct, but the question says Grizzly cannot separate the coverage. Read for that condition before choosing.",
-      "followups": [
-        "Why does deferral win when coverage is mixed?",
-        "How is a separately sold extended warranty treated?",
-        "What counts as service beyond assurance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

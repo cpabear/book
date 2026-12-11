@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00515.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **who decided the seller gets less?**\n\n| Who decided | What it is | Where it goes |\n|---|---|---|\n| The seller (\"I'll take less\") | Price concession | Reduces revenue |\n| The customer's finances (\"I can't pay\") | Credit loss | Credit loss expense |\n\nA concession is a choice about the price, so it lives in revenue. A credit loss is a risk about the customer, so it lives in expenses, and the revenue measured at the sale stands.\n\nThe trap here is timing. The loss arose in Year 1, the year of the sale, so trimming Year 1 revenue can look natural. But Kodiak never agreed to accept less; its customer lost its largest account. That is credit risk, recorded as $30,000 of credit loss expense with an allowance.",
-      "followups": [
-        "What if Kodiak had a history of granting discounts?",
-        "Is a credit loss ever recorded at the time of sale?",
-        "Why isn't the shortfall reported in other comprehensive income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

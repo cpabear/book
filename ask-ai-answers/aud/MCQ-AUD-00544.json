@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00544.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**What went in, what came out, and why.** Every cleaning step leaves a trail that answers those three questions, and the totals must tie back to the source.\n\nA contrast helps with the trap:\n\n| Gap between | Compare it with |\n|---|---|\n| Recorded amounts and the auditor's evidence | Tolerable misstatement |\n| The cleaned file and the source file | Nothing: it must be explained |\n\nThe trap is the $900,000 of tolerable misstatement. A $600,000 shortfall looks small next to it, but a missing slice of the population is not a misstatement to measure. It is a gap in the evidence, and it may hide exactly the duplicate payments the analysis exists to find.",
-      "followups": [
-        "Is it ever acceptable to drop records while cleaning?",
-        "What does reconciling to source totals involve?",
-        "Could the cleaning add records instead of dropping them?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

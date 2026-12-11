@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00983.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who speaks for Year 1:\n\n- **Nonissuer:** the successor tells readers about the predecessor's audit, in an other-matter paragraph, when the predecessor does not reissue its report.\n- **Issuer:** the predecessor speaks for itself. Its reissued report goes in the filing next to the successor's.\n\nA second cue: other-matter paragraphs are an AICPA tool. Once the stem says \"issuer\" or \"Form 10-K,\" any choice built on an other-matter paragraph is out.\n\nThe trap is carrying the nonissuer rule over to Grizzly. The other-matter choice describes a real practice, just for the wrong kind of entity.",
-      "followups": [
-        "Is that other-matter paragraph required for nonissuers?",
-        "How does an issuer report substantial doubt about going concern?",
-        "What if the prior year was never audited at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

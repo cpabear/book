@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00412.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Judge a threshold by the pile, not the pebble. Each credit under $1,000 is a pebble; 810 of them make a $450,000 pile, 1.5 times materiality.\n\nThen sort the diagnosis with three questions:\n\n| Question | Kodiak |\n|---|---|\n| Does the approval step exist and get used? | Yes: implemented |\n| Did it work as configured? | Yes: every memo over $1,000 approved |\n| Even working as configured, could a material amount get through? | Yes: design deficiency |\n\nThe trap is \"each unapproved credit memo is immaterial.\" Materiality is about totals, and the total is what passes the gate.",
-      "followups": [
-        "Where else in the chapter does a threshold fail?",
-        "What would the auditor look for in the credit memo data?",
-        "Would lowering the threshold in October fix the year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

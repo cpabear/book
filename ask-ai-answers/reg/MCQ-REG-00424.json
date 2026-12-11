@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00424.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a photo taken at midnight on December 31. Whatever the photo shows is the status for the whole year.\n\n- **A divorce final by then:** the photo shows an unmarried person, so unmarried all year, even if the decree became final that afternoon.\n- **A pending (interlocutory) decree, or a separation with no decree:** the photo still shows a married couple, just living in different places.\n\nThe one photo taken early is a spouse's death: status is fixed at the date of death, so the survivor counts as married for that year.\n\nThe trap is counting days. Married for 364 days and divorced on the last one is unmarried for the year; separated for twelve months without a final decree is married.",
-      "followups": [
-        "What if the spouse died on December 31?",
-        "When is a married taxpayer considered unmarried?",
-        "Which status does an unmarried taxpayer with no dependents use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

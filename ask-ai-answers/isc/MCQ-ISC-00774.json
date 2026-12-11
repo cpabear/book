@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00774.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Small sample, no slack. Big samples have room to investigate one miss; tiny samples do not.\n\n| Sample | One deviation means |\n|---|---|\n| 25, from a daily control | Investigate; if isolated, test 15 more and judge all 40 |\n| 1 or 2, from a monthly, quarterly, or annual control | The control did not operate effectively |\n\nThen ask \"Was it done?\", never \"Did anything go wrong?\" The trap here is the backup logs: every job succeeded, so the missed review looks harmless. But the review exists for the month a job does fail, and in this month no one was watching.",
-      "followups": [
-        "Would the conclusion differ if a backup had failed that month?",
-        "Which control kept A1.3 met in Case 2?",
-        "Does the missed review go in the report's results?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

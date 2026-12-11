@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01000.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A schedule made for a rule gets checked against the rule. Rule 17a-5 dictates what Sun Bear's supporting schedules must contain and how they must be presented, so AS 2701 has the auditor evaluate their form and content against it.\n\nThe rest of the work mirrors AU-C 725: reconcile, test what the audit did not, get representations, and give an opinion in relation to the statements as a whole.\n\nThe trap is \"rely on the audit.\" The audit is the base, but an \"in relation to\" opinion always adds procedures on the information itself.",
-      "followups": [
-        "How does AS 2701 differ from AU-C 725 on adverse opinions?",
-        "What does \"in relation to\" mean for these schedules?",
-        "Is the net capital computation required supplementary information?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

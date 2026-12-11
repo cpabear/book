@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00734.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Same five tests, different lenses. Each party looks at the payments through its own discount rate:\n\n| Party | Rate it uses | Possible outcomes |\n|---|---|---|\n| Lessee | Implicit rate if readily determinable, else its incremental borrowing rate | Finance or operating |\n| Lessor | Implicit rate | Sales-type, direct financing, or operating |\n\nThen remember the seesaw: rate down, present value up. Panda's 6% pushes the payments to 93% of fair value; Kodiak's 8% leaves them at 88%.\n\nThe trap is the mirror image. A finance lease to the lessee is usually sales-type to the lessor, which tempts you to copy Panda's answer across. Run Kodiak's test at Kodiak's rate, and remember that only an unrelated third party's guarantee can turn a lessor's near miss into direct financing.",
-      "followups": [
-        "What does \"readily determinable\" mean for a lessee?",
-        "Would a lessee-guaranteed residual change Kodiak's result?",
-        "How does Panda measure its lease liability here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

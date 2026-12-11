@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00830.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Columns or combining, never the notes.\n\n| Presentation of major component units | Allowed under GASB 103? |\n|---|---|\n| Each major unit in its own column | Yes |\n| One column backed by combining statements | Yes, when separate columns would hurt readability |\n| Condensed statements in the notes | No, removed |\n| Inside governmental activities or the primary government total | No, never |\n\nThe trap is the notes option. Older study materials still list it, and it sounds tidy, but GASB 103 took it away. The other two wrong choices mix component units into the primary government's columns. Component units always stand to the right of the total primary government column, never inside it.",
-      "followups": [
-        "Do component units appear in the statement of activities too?",
-        "Why are component units kept out of the primary government total?",
-        "What goes in the total primary government column?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

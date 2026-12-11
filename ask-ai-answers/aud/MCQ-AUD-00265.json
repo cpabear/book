@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00265.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the backpack test: could someone walk out with it and sell it by the weekend?\n\n- **Steel coils:** no backpack holds 20 tons.\n- **Branded vans with trackers:** someone could drive one off, but it carries Panda's name and reports where it is.\n- **A building:** it stays put, and its ownership is public record.\n- **Computer chips:** yes, and yes.\n\nThe trap is materiality. All four balances are material, which tempts a pick based on size. Theft risk depends on how portable and how sellable an asset is, not on its balance.",
-      "followups": [
-        "What makes inventory especially open to theft?",
-        "Does a remote location raise the risk too?",
-        "Which fixed assets invite theft?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

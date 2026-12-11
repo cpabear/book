@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01195.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The future can be examined, compiled, or tested with agreed-upon procedures, but never reviewed.\n\nSo any report on a forecast either gives an opinion, lists findings, or gives no assurance at all. The words \"not aware of any material modifications\" never appear on one.\n\nThe trap is the SSAE review. The SSAEs do allow reviews of many subject matters, such as a schedule of delivery statistics, so it is natural to assume a forecast is one more. It is one of the exceptions, along with internal control and compliance.",
-      "followups": [
-        "What would agreed-upon procedures on the forecast give Bear?",
-        "Would a compilation give Bear any assurance?",
-        "Which engagement gives Bear the most assurance on the forecast?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

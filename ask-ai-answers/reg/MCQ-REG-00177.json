@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00177.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the $100,000 rule as a tripwire with two consequences:\n\n1. **Now:** deposit by the next business day, whatever the usual schedule.\n2. **Afterward:** a monthly depositor is a semiweekly depositor for the rest of this year and all of next year.\n\nA phrase that holds both: \"Trip $100,000: deposit next business day, then semiweekly through next year.\"\n\nThe trap is the two-part answer. One wrong choice gets the date right and keeps Grizzly monthly; another gets the new schedule right but uses the semiweekly Friday deadline for a Tuesday payday. Only the tripwire's two consequences together give May 13 and semiweekly for the rest of 2026 and all of 2027.",
-      "followups": [
-        "Does the $100,000 rule apply to semiweekly depositors too?",
-        "What if the $110,000 arose on a Friday?",
-        "Does the $100,000 rule apply to FUTA deposits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

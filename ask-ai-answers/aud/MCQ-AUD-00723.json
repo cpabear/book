@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00723.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Better, longer, or more: capitalize. Same as before: expense.\n\n- **Better:** improves efficiency.\n- **Longer:** extends the useful life.\n- **More:** increases capacity.\n\nAnything that only keeps the asset where it was, or puts it back there after a breakdown, is a repair.\n\nThe trap is the conveyor belt. A breakdown repair can be big enough to clear the $20,000 threshold and look like a major project, but fixing a broken belt only restores normal operation. Size gets a charge onto the auditor's list; the effect on the asset decides its treatment.",
-      "followups": [
-        "Is replacing a building's HVAC system a capital item?",
-        "What does leaving the motor in expense do to income?",
-        "Why scan repairs expense instead of the PP&E accounts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

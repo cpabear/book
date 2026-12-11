@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00885.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the sections by whose job they describe:\n\n- **Opinion and Basis for Opinion:** the conclusion, and why the auditor can give it.\n- **Responsibilities of Management:** what management does, including building and running internal control.\n- **Auditor's Responsibilities:** what the auditor does, including looking at internal control only to plan the audit.\n\nA short way to hold it: management *maintains* the controls; the auditor *considers* them, and says it gives no opinion on them.\n\nThe trap is the phrase \"internal control\" itself, which appears in management's section too. Ask whose action the sentence describes. Considering controls to design procedures is the auditor's action, so it sits in the auditor's section.",
-      "followups": [
-        "Which section states that the auditor is independent?",
-        "In what order do the nonissuer report's sections appear?",
-        "Who is a nonissuer report usually addressed to?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

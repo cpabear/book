@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00590.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four phases, four questions:\n\n1. **Preparation:** Are we ready?\n2. **Detection and analysis:** Is something happening?\n3. **Containment, eradication, and recovery:** How do we stop it and get back?\n4. **Post-incident activity:** What did we learn?\n\nIllini's meeting is a \"what did we learn\" meeting: it happens after the incident is closed and is about doing better next time.\n\nThe trap is the new SIEM rule. Because it improves detection, it pulls toward the detection phase. Ask instead when the work is done and why: after the close, as a lesson, so it is post-incident activity.",
-      "followups": [
-        "Is running a tabletop exercise part of preparation?",
-        "Which phase does writing the incident report belong to?",
-        "How would Revision 3 label Illini's new SIEM rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

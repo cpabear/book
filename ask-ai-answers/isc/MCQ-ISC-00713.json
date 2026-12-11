@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00713.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each omission: **what would the reader lose?**\n\n- Leave out a vendor's CSOCs: the reader loses what its reliance depends on.\n- Leave out a breach: the reader loses the worst news of the year.\n- Leave out a change in change approval: the reader loses how changes were approved for half the year.\n- Leave out physical controls over encrypted backups: the reader loses almost nothing, because the data is unreadable anyway.\n\nThe trap is thinking every omitted control is material. Materiality follows what protects the data, and here encryption already does.",
-      "followups": [
-        "When does omitting a vendor make the opinion adverse?",
-        "Does disclosing the breach affect the controls opinions?",
-        "What does DC9 require for the July change?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

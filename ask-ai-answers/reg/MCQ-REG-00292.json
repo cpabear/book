@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00292.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **borrow the basis, borrow the clock**. Whenever the donee uses the donor's basis, the donor's time comes along with it. When the donee uses the gift-date value instead (a loss on shares that were worth less than the donor's basis at the gift), the clock restarts at the gift.\n\nThen count carefully: long-term means **more than** one year, counting from the day after acquisition, so a sale on the anniversary is still short-term. Inherited property is the contrast: it is long-term no matter how briefly anyone held it.\n\nThe question's main trap is the donor's 3 years on the loss shares. A long donor holding period counts for nothing when the donee is not using the donor's basis. The other trap is tacking without adding: 5 + 4 = 9 months is not more than a year.",
-      "followups": [
-        "Does the donor's holding period tack on for every gift?",
-        "Does a wash sale replacement share keep the old holding period?",
-        "Is the day of sale counted in the holding period?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

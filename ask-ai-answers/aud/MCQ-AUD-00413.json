@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00413.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Look where the control lives. A person's control lives on paper and in sign-offs; a system's control lives in its settings and access rights.\n\nHoney's pricing control lives in the ERP, so the evidence is the configuration and the roles, plus a test: try to change a price and watch the system refuse.\n\nThe signed register misleads. Signatures are the usual evidence for manual controls, so the choice looks right, but a system that prices orders does not sign anything.",
-      "followups": [
-        "What evidence does a manual review leave?",
-        "Why do general IT controls matter for automated controls?",
-        "Is the gross margin review useful at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

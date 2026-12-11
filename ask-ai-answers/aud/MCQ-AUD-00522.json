@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00522.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Boring accounts can be tested early and by analysis. Exciting ones get tested late and in detail.\n\nRent on fixed leases is as boring as accounting gets: the same payment every month, low risk, no judgment. That is exactly what an analytical expectation and interim work need.\n\nThe other three each have something exciting: a few big December contracts, a bankruptcy that shakes up a judgmental estimate, or count controls that failed. Excitement means higher risk, less predictability, or weak controls, and each of those points to tests of details at or near year-end.",
-      "followups": [
-        "What would make rent expense risky enough for details?",
-        "Would an interim analytic suit payroll as well?",
-        "Why do failed count controls push testing to year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

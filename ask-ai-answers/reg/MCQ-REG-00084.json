@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00084.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the engagement letter as a fence around the CPA's job.\n\n- **Inside the fence**, she owes reasonable care in everything she does.\n- **Outside the fence**, she owes nothing, unless something over the fence catches her eye. Then she must tell the client.\n\nHere the theft sat outside the fence, in accounts she never examined, and nothing caught her eye. So she is not liable.\n\nThe trap is the reason, not the result. A choice that says \"not liable\" because the letter \"bars every negligence claim\" gets the fence's purpose wrong: the letter marks where the duty ends, it does not erase the duty inside it.",
-      "followups": [
-        "What counts as a sign of a problem?",
-        "Why is a written engagement letter so important?",
-        "Does noting a problem in the working papers satisfy the duty?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

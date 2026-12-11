@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00216.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Tell, step aside, and let the clean votes decide. Or be fair.**\n\n- **Tell:** disclose the conflict and all material facts first.\n- **Step aside:** the interested director's vote, and shares he holds or controls, do not count.\n- **Clean votes decide:** a majority of the qualified directors who voted, or of the votes cast by qualified shares.\n- **Or be fair:** a fair deal stands even without an approval.\n\nRun each situation through it. Kai's yes vote is not a clean vote, the silent 4 to 0 approval skipped \"tell,\" and the shareholder vote turned on his own shares. Only the 3 to 1 vote of qualified directors after full disclosure passes.\n\nThe trap is the above-market price. It does not doom the deal; it only takes fairness off the table.",
-      "followups": [
-        "Does Kai's vote count if he disclosed everything?",
-        "Can shareholders approve the contract instead of directors?",
-        "Would a fair price protect the deal without any vote?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

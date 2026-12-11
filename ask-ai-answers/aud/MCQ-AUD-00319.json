@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00319.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A good lock does not stop the person holding the key. Testing proves the lock works; override is the keyholder walking through the door.\n\n- **Deficiency:** the control is broken, and testing can find it.\n- **Override:** the control is fine, and management goes around it.\n\nThe trap is the clean test result. \"No exceptions\" would settle a question about a deficiency, but for override, a control that works for everyone else is the starting point, not the answer. And do not narrow override to revenue: management can reach any account through entries, estimates, or unusual transactions.",
-      "followups": [
-        "Why does override need its own procedures?",
-        "Does retesting controls at year-end help at all?",
-        "How is the revenue presumption different from override risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

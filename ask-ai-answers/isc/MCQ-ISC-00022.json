@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00022.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a public swimming pool. Thousands of swimmers share the same water, lanes are reassigned as the crowd shifts, and no swimmer owns a lane. That is resource pooling: many customers, one shared pool, resources moved among them.\n\n- **Many customers sharing one pool:** resource pooling.\n- **One customer's capacity going out and back in:** rapid elasticity.\n\nKodiak shares physical machines with thousands of others and cannot pick its machine: pooling.\n\nThe trap is the phrase \"moves capacity among customers as their demand changes,\" which sounds like elasticity. Among customers points to pooling; one customer's capacity following its own load points to elasticity.",
-      "followups": [
-        "What does rapid elasticity look like in practice?",
-        "Why is a public cloud cost-effective for standard workloads?",
-        "How does a hypervisor let customers share machines?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

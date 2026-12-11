@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00746.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Two 7%s, only one of which matters.**\n\n| Number | What it is | Does it support the conclusion? |\n|---|---|---|\n| 25 ÷ 365, about 6.8% | The share of days tested | No |\n| 0.9 to the 25th power, about 7% | The chance a 10%-failing review gives 25 clean days | Yes |\n\nThink of flipping a coin that comes up tails 1 time in 10: 25 heads in a row would be a surprise. When the sample comes back clean, the better explanation is that the review fails less often than that.\n\nThe trap is the share of the population. A small share sounds weak, but sample assurance comes from how many items were tested, not what fraction.",
-      "followups": [
-        "Why must the 25 days be chosen at random?",
-        "Why doesn't last year's clean result help?",
-        "What happens if the sample finds 2 deviations in 40?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

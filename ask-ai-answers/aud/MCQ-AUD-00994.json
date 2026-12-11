@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00994.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Describe the foundation, judge the building.\n\n- **Describe the foundation, always:** the separate report names the audit report it rests on, with its date and the nature of its opinion, qualifications included.\n- **Judge the building on its own:** the schedule's opinion is qualified only if the qualified matter reaches the schedule.\n\nThen date the report when the work on the schedule is finished, not before.\n\nThe trap is mixing the two. Because the opinion on the statements is qualified, a qualified opinion on the schedule looks consistent. But inventory does not touch selling expenses, so the schedule's opinion is clean, while the reference to the qualification stays.",
-      "followups": [
-        "What happens if the schedule itself is misstated?",
-        "Who must promise that the statements will be available?",
-        "Does the schedule get its own materiality?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

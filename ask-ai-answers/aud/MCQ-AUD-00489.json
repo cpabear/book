@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00489.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A program has no bad days, unless someone rewrites it.\n\n- **Manual control:** people can skip it on any day, so sample its operations across the year.\n- **Automated control:** test it once or a few times, then let the IT general controls over program changes and access vouch for the rest of the year.\n\nThe trap is the statistical sample of 60 invoices. It sounds more rigorous, but it treats a program like a person. Here the IT general controls are effective and nothing in the program or rate table changed, so a few recalculations do the job. Flip either fact, deficient IT general controls or a changed program or table, and more testing is needed.",
-      "followups": [
-        "How is this different from benchmarking in an integrated audit?",
-        "How would the auditor verify that the program had not changed?",
-        "Why can't observation test an automated calculation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

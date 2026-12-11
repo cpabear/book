@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00661.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To find what is missing from a list, start outside the list.\n\n- **From the list to the bank:** proves that the listed checks are real. It can catch a made-up item, never an omitted one.\n- **From the bank to the list:** starts with the checks dated by year-end that cleared in January and asks whether each is on the list. It catches omissions.\n\nIt is the same logic as existence against completeness anywhere in the audit: the population you start from decides what you can find. The trap is tracing the listed checks, a familiar step in testing any reconciliation. It sounds thorough, but it runs the wrong way for this scheme.",
-      "followups": [
-        "Which procedure would catch a fictitious deposit in transit?",
-        "Who should prepare the monthly bank reconciliation?",
-        "Can the cutoff statement also reveal checks held at year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

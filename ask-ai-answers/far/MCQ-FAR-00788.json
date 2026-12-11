@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00788.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Not ours, not in the government-wide.**\n\nThe government-wide statements picture the government itself. Fiduciary funds hold other people's money, so they stay out of that picture and appear only in the fiduciary fund statements.\n\n| Whose resources? | Government-wide statements? |\n|---|---|\n| The government's own (governmental and proprietary funds) | Yes |\n| Others' (all five CIPPOE fund types) | No, fiduciary fund statements only |\n\nThe trap in this question is that the employees are the county's own. A plan for its own workforce feels like part of governmental activities, but the trust assets belong to the plan members, not the county. Whenever a question names one of the CIPPOE funds, look for \"fiduciary fund statements only.\"",
-      "followups": [
-        "Where does an investment trust fund appear?",
-        "What is a private-purpose trust fund used for?",
-        "Which fund holds taxes collected for a school district?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

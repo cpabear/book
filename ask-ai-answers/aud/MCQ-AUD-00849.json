@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00849.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the auditor could find out without management. If a bank, a count, or a market price can answer it, a representation adds little. If the answer lives only in management's head, the representation earns its place.\n\n- **Can be confirmed, counted, or priced:** cash, inventory quantities, quoted fair values.\n- **Can only be stated:** intent, such as holding a security to maturity or refinancing a loan.\n\nThe trap is treating a representation as strong evidence in general. It is not. Even for intent, it is necessary but never sufficient, and the auditor still checks whether management's past actions fit what it says it plans to do.",
-      "followups": [
-        "Which representations are required on every audit?",
-        "What happens if management refuses to represent its intent?",
-        "Why ask for representations if they prove so little?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

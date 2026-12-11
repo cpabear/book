@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00212.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a `CHECK` as a clerk who can see only the form on the desk. The clerk can multiply two boxes on the form and compare the result with a limit, but cannot open the filing cabinet to look at other forms.\n\nAsk of any rule: does it fit on one row?\n\n- Quantity × UnitCost on one PO line: yes, so a `CHECK` works.\n- A customer's open invoices against its limit, an invoice against its lines, a payment against its invoice: no, so each takes a trigger or the application.\n\nThe trap is the arithmetic. A `CHECK` can multiply; what it cannot do is add up rows or look anything up.",
-      "followups": [
-        "Can a CHECK compare UnitCost with a catalog price?",
-        "Which constraint compares one value across rows?",
-        "Why test the data even when a trigger exists?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

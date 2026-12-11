@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00090.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Certified means carved out of audit procedures, not cut out of the auditor's work.\n\nPicture three settings on a dial:\n\n- **No election:** full audit procedures on the investments.\n- **Election, certified information:** specified procedures only.\n- **Off:** no work at all on the certified information. This setting does not exist.\n\nThe trap is \"relying on the certification.\" A bank's certification sounds like it should let the auditor stop, and that is the step the rule does not take. The middle setting is the answer.",
-      "followups": [
-        "Which institutions can certify the investment information?",
-        "Does the election change the rest of the plan audit?",
-        "Is an ERISA plan audit a kind of compliance audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

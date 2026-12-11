@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00376.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat the cost roll-forward as a headcount. Beginning cost plus additions minus disposals must equal ending cost, and ending cost must match the book register. If the tax schedule is $75,000 heavy and one asset cost exactly $75,000, that asset has left and the schedule still has a seat for it.\n\nThen two rules for the asset that left:\n\n- **It comes off** the schedule's ending cost.\n- **It is still paid for the time it was there:** half a year of depreciation under the half-year convention, not a full year and not zero.\n\nThe trap is fixing the wrong side. The register and Form 4797 already show the sale, so the schedule is what changes.",
-      "followups": [
-        "Does a mid-quarter asset also get half a year?",
-        "What did Kodiak's $200,000 difference turn out to be?",
-        "Why can't the reviewer just adjust the book register?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

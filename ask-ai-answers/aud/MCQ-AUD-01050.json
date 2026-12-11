@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01050.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Controls fail, substantive work goes **more, later, better**.\n\n- **More:** larger samples (extent).\n- **Later:** at or near year-end, not at an interim date (timing).\n- **Better:** more reliable types of evidence (nature).\n\nEach wrong choice breaks one part of that. Keeping the plan does not add more. Moving the tests earlier goes the wrong way on timing. Modifying the opinion skips the substantive work entirely and treats a control problem as if it were a misstatement in the statements.",
-      "followups": [
-        "Does a control failure ever change the opinion?",
-        "How would an issuer's integrated audit treat this failure?",
-        "Should the auditor still communicate the deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

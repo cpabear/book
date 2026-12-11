@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01017.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each fund through three gates; it must pass all three:\n\n1. **Special revenue** (beyond the general fund itself)\n2. **Major**\n3. **Legally adopted annual budget**\n\nA shortcut: \"General, plus special, major, annual.\" Each wrong choice fails at least one gate: the capital projects fund is the wrong type and has a project-length budget, the nonmajor special revenue fund is not major, and the enterprise fund is the wrong type.\n\nThe trap is the enterprise fund. A council-adopted annual budget makes it look covered, but proprietary funds are outside the requirement no matter how they are budgeted.",
-      "followups": [
-        "Can the nonmajor fund's comparison appear elsewhere?",
-        "What columns must each schedule show?",
-        "Where are significant budget variances explained?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

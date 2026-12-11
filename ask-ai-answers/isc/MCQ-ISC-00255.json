@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00255.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before working any `NOT IN`, ask one question: **which column does the subquery return, and can it be NULL?**\n\n- A primary key, like Customers.CustomerID, cannot be NULL, so `NOT IN` works normally.\n- An ordinary column, like AuthorizedUsers.UserID, can, and one NULL in it empties the result.\n\nThe trap here is spotting a NULL anywhere in the table. Sun Bear Sporting's NULL credit limit sits in Customers, but the subquery never returns that column, so it never reaches the list. Only invoice 5007, whose customer 199 is missing from the list, comes back.",
-      "followups": [
-        "Which columns in the sample tables can hold NULLs?",
-        "Does the NULL trap affect EXISTS as well?",
-        "Why does the query not return Sun Bear Sporting?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00066.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Signed, started, and done in 180. All three must be true:\n\n- **Signed** before the hire: an executed engagement letter, not just talks about scope and fee.\n- **Started** before the hire: substantive work underway.\n- **Done** within 180 days after the hire.\n\nFor an April 1 hire, the 180 days end September 28.\n\nThe trap is the March discussion. It sounds like the engagement began in March, but talk is not a signed letter. The other near miss is the November finish: right start, but past the 180-day line.",
-      "followups": [
-        "Why is a controller a financial reporting oversight role?",
-        "Do directors fall under the same restriction?",
-        "How is the 180-day deadline counted?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

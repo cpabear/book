@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00831.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Wages can be relabeled; they cannot be invented.**\n\n| The software says \"no officer compensation\" and... | Response |\n|---|---|\n| Payroll shows officer wages, mapped to the wrong line | Fix the return: move them to line 7 |\n| Payroll shows no wages to the owners at all | Fix nothing on the return: raise reasonable compensation with the client |\n\nThe trap is the two choices that sound like fixes. Moving distributions to line 7 creates wages that were never paid, and calling them guaranteed payments borrows a partnership rule. The opposite trap is clearing the message because the distributions are correctly reported: correct reporting of a risky fact is still worth a conversation with the client.",
-      "followups": [
-        "What did the Cub Supply reviewer do with message 6?",
-        "Does the IRS assess penalties on recharacterized wages?",
-        "Why don't partnerships face this same issue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00457.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Few and big: take them all. Many and small: sample.\"\n\nPicture the population as a pile of coins. If it is seven gold bars, you weigh every bar; skipping one would leave a big gap and save almost no time. If it is 14,000 pennies, you weigh a scoop and project.\n\nThe trap is the dollar total. The 14,000 invoices add up to about the same $5,600,000 as the seven investments, so the populations can feel equally important. Size per item and number of items decide the method, not the total.",
-      "followups": [
-        "Is confirming every balance over $100,000 a sample?",
-        "Which test would suit attribute sampling best?",
-        "What is sampling risk, in plain terms?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00627.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two words to check: inside and indispensable.\n\n- **Inside:** is the vendor's work part of the system user entities rely on?\n- **Indispensable:** are the vendor's own controls needed, alongside Bear Co.'s, to meet the objectives?\n\nBoth have to be yes. The cleaning company and the law firm are not inside. The data center operator is inside and indispensable.\n\nThe trap is the data entry firm. It is plainly inside the payroll system, so it is easy to stop at the first check. But Bear Co. reconciles every batch to client control totals, which does the job without the firm's controls. Inside, yes; indispensable, no.",
-      "followups": [
-        "What would make the data entry firm indispensable?",
-        "What controls does the data center operator contribute?",
-        "How is a subservice organization shown in the description?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

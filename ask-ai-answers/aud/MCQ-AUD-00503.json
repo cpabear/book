@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00503.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No test, no opinion.\n\nA substantive approach is a way to audit the numbers without leaning on controls. That works when the only opinion is on the financial statements. In an integrated audit, the auditor also signs an opinion on internal control, and it cannot vouch for controls it never tested.\n\nThe trap is that the stem builds the case for a substantive approach: about 40 large contracts, and Honeycomb's own preference. That reasoning is right for a financial statement audit alone, and it still shapes the revenue procedures. But the word \"integrated\" settles the control question, and management's own tests cannot stand in for Honeycomb's.",
-      "followups": [
-        "What other situations require testing controls?",
-        "Would a nonissuer with 40 contracts need control tests?",
-        "Why isn't design and implementation enough for the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

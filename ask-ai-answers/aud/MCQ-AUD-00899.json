@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00899.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the basis section to the problem: **numbers get numbers, words get explanations, omissions get filled in, missing evidence gets reasons.**\n\n- A misstated amount: describe it and quantify its effects, unless that is impracticable.\n- A misstated narrative disclosure: explain how it is misstated.\n- An omitted disclosure: describe what is missing, and include it when practicable and supported.\n- A scope limitation: give the reasons the evidence could not be obtained.\n\nThe trap is the reference to Panda's note with no amounts. Pointing readers elsewhere feels like enough, but a misstatement of specific amounts must be quantified whenever that is practicable, and here the effects can be readily measured.",
-      "followups": [
-        "Must the auditor warn those charged with governance first?",
-        "When would a misstatement like this become pervasive?",
-        "Who is responsible for correcting Panda's statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

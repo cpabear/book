@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00602.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of any procedure: \"Will the results be projected to items nobody looked at?\" Only sampling says yes.\n\n- **Specific items** (every weekend entry, every balance over $100,000): chosen for a feature, so they speak only for themselves.\n- **100% testing** (a query over all 40,000 entries): nothing is left unexamined, so nothing needs projecting.\n- **Sampling** (60 random invoices out of 8,000): a few stand in for the many.\n\nThe trap is that every item over a threshold sounds like a sample, since it is fewer than all the items. Fewer is necessary but not enough: the items must be chosen to represent the population, and the results must be used to conclude about it.",
-      "followups": [
-        "Is testing the entries a query flags audit sampling?",
-        "How are misstatements in specific items handled?",
-        "Is haphazard selection still audit sampling?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

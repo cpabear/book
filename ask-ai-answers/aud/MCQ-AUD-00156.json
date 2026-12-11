@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00156.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Delegation moves the work, not the accountability. The monitoring partner runs monitoring; the managing partner still owns the whole system.\n\n| Question | Answer | Often confused with |\n|---|---|---|\n| Who is ultimately accountable for the system? | The managing partner (or equivalent) | The partner given operational responsibility, or each engagement partner |\n| How often is the system evaluated? | At least annually | Every three years, the PCAOB inspection cycle for firms with 100 or fewer issuer clients |\n\nThe stem sets the trap in its first sentence: assigning monitoring to another partner makes that partner look like the one in charge. Ultimate responsibility does not travel with the assignment.",
-      "followups": [
-        "What must the firm do after a negative conclusion?",
-        "Which firms does the PCAOB inspect every year?",
-        "What is the engagement partner responsible for under AU-C 220?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00197.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the question to the element:\n\n- What is it? **Description.**\n- How is it stored? **Type and size.**\n- What's valid? **Allowed values.**\n- Where does it come from? **Source.**\n- Who answers for it? **Owner.**\n\n\"Does the amount include tax?\" is a \"what is it\" question, so the description answers it.\n\nThe trap is Source. \"Sum of the invoice's lines\" sounds as if it should settle the question, but it only moves it: do the lines include tax? Only the description says.",
-      "followups": [
-        "Which element shows whether a field may be empty?",
-        "Who owns Bear's Invoices fields?",
-        "Where does the business half of a dictionary live?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

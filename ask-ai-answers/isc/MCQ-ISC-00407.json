@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00407.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a suit. **Tailored** means it was fitted to you when it was made. **Dynamic** means you take it back for alterations every time your shape changes.\n\nBoth principles use design factors, so watch the timing words in the stem:\n\n- \"When it is designed,\" \"customized,\" \"fits the enterprise\": tailored.\n- \"Each time a factor changes,\" \"adjust,\" \"adapt\": dynamic.\n\nPolar's CIO said \"each time a factor such as strategy or technology changes,\" so the answer is dynamic. The trap is tailored, the other design-factor principle.",
-      "followups": [
-        "Is enterprise size a design factor?",
-        "What does \"end-to-end\" mean in COBIT?",
-        "How many governance system principles are there?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00683.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Classification follows the calendar: the plant is held for sale only from the day the criteria are met.\n\n| Criteria first met | Year-end statements |\n|---|---|\n| On or before the balance sheet date | Held for sale, at the lower of carrying amount and fair value less costs to sell |\n| After it, before issuance | Held and used, at carrying amount; the plan is disclosed |\n\nThink of it as a decision, not a discovery. A lawsuit settlement discovers what was already true at year-end; a board's decision to sell creates something new.\n\nThe trap is the $520,000. Fair value less costs to sell is the right measure only once the plant is held for sale, and that happens in Year 2.",
-      "followups": [
-        "How does this differ from a lawsuit settled after year-end?",
-        "What must Polar's note about the sale describe?",
-        "At what amount is a held-for-sale asset measured?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

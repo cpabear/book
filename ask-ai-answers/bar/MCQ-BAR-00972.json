@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00972.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ratings ride with debt. A credit rating is a grade on the government's borrowing, so a change in it travels with the rest of the borrowing news, into the capital asset and long-term financing section.\n\nContrast the neighbor:\n\n| Section | Its question |\n|---|---|\n| Capital asset and long-term financing activity | What happened to our assets and debt this year, including our rating? |\n| Currently known facts, decisions, or conditions | What do we know now that will change future results? |\n\nThe trap is the forward-looking feel of a downgrade. It may affect future borrowing costs, but GASB names rating changes in the financing section.",
-      "followups": [
-        "Where would a new bond issue be discussed?",
-        "Does a rating upgrade go in the same section?",
-        "What else counts as long-term financing activity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

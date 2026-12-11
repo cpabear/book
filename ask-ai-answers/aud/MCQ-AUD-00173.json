@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00173.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Monitoring broadcasts; every partner listens. When the firm sends a finding to all teams, the question for each engagement partner is not \"Was my file inspected?\" but \"Could this be happening on my engagement?\"\n\nA three-word version of the AU-C 220 duty: **understand, relate, act**. Understand what the firm communicated, determine its relevance and effect on the engagement, and take appropriate action.\n\nThe trap is \"act on it only if the Panda audit was one of the files inspected.\" Inspections look at a selection of files. The firm communicates the deficiency to everyone because the uninspected files are where the same gap may still be waiting.",
-      "followups": [
-        "What could appropriate action look like on Panda's audit?",
-        "How does the firm check that its remediation worked?",
-        "Which firm-level component covers sharing this information?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

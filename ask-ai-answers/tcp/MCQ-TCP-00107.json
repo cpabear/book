@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00107.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort year-end moves into two piles by asking, \"Is this an act, or a contribution with a grace period?\"\n\n- **Acts count in the year they are done:** selling shares, deferring pay, giving to charity, converting to a Roth. The door shuts on December 31.\n- **A few contributions get extra time:** traditional IRA and HSA contributions for a year can be made until April 15 of the next year, and a SEP-IRA contribution until the extended due date of the return.\n\nOn February 1, 2027, only the second pile is still open for 2026, and the HSA is the only member of that pile among the choices.\n\nThe trap is the 401(k). It is a retirement contribution too, but it comes out of pay, and February pay is 2027 pay.",
-      "followups": [
-        "What if Harper had enrolled in Medicare in mid-2026?",
-        "Can a Roth conversion in January count for 2026?",
-        "How is an HSA contribution deducted on the return?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

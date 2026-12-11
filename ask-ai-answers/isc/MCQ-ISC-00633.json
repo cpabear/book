@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00633.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Whenever a criterion says \"to meet the entity's objectives,\" swap in two words: **promises** and **specs**.\n\n- **Promises** are the service commitments Polar makes to customers, such as its uptime.\n- **Specs** are the system requirements that make those promises keepable, such as automatic failover.\n\nThe trap is carrying SOC 1® vocabulary across. \"Control objectives\" are the yardstick in SOC 1®: management writes them, and they aim at user entities' financial reporting. SOC 2® has no management-written control objectives; it measures controls with the Trust Services Criteria, which point back to the promises and the specs. And no single customer's goals set the measure, since one report has to serve them all.",
-      "followups": [
-        "Who writes the control objectives in a SOC 1® report?",
-        "Why is security always in a SOC 2® examination?",
-        "How does availability differ from processing integrity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

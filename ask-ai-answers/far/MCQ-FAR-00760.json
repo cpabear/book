@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00760.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think **\"long-term money gets its own line.\"** An endowment gift changes two things and never a third:\n\n| Item | Effect of the gift |\n|---|---|\n| The class of net assets | The gift is with donor restrictions |\n| The asset's presentation | The cash sits apart from cash available for current use |\n| Liabilities | Never: Bruin owes the donor nothing |\n\nThe trap is the choice that keeps the cash in cash and cash equivalents with a note. Notes can carry the detail, but here the face of the statement would overstate the cash Bruin can spend, so the amount itself must be separated.",
-      "followups": [
-        "What is the cash called on Grizzly's statement?",
-        "Could the board ever spend the endowment cash?",
-        "What is the entry for the endowment gift itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

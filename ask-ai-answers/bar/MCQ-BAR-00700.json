@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00700.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each step its own pair: one currency move and one slice of the balance sheet.\n\n| Step | Currency move | Slice that is exposed | Here |\n|---|---|---|---|\n| Remeasure (net income) | Book currency against functional | Net monetary position | Net debtor in francs, franc up: loss |\n| Translate (OCI) | Functional against reporting | Net assets | Positive euro net assets, euro up: gain |\n\nRead the stem twice, once per row, and match each fact to its row: the franc's move and the monetary position go with remeasurement, the euro's move and total net assets with translation.\n\nThe trap is answering both parts from one fact. \"Total assets exceed total liabilities\" suggests a gain everywhere, but in step 1 only monetary items count, and there Cub Alpine owes more than it holds.",
-      "followups": [
-        "Which items are monetary in step 1?",
-        "What if the euro had weakened against the dollar?",
-        "Why does remeasurement come before translation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

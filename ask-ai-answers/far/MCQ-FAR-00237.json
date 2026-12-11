@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00237.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Qualifying means \"being built now, as a project.\" Interest belongs in the cost of something that takes a long, single effort to make. It does not belong in goods that roll off a line or in assets that are already working.\n\n| Built for sale and qualifies | Built for sale and does not qualify |\n|---|---|\n| A discrete project: a ship, a real estate development | Routine inventory made in large quantities |\n\nThe trap is \"to sell.\" Many candidates remember only assets built for the company's own use and reject the ship. But a discrete project built for sale or lease qualifies too. What fails is routine inventory, like the tractors.",
-      "followups": [
-        "Why don't assets bought ready for use qualify?",
-        "Does a strike during construction stop capitalization?",
-        "What is avoidable interest, exactly?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

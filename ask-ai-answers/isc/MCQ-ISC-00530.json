@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00530.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Classify the program by what it does, not by what it talks about.\n\n- **What it talks about:** passwords and badges (CC6), suspicious emails and incidents (CC7), policies (CC5).\n- **What it does:** explains, teaches, models. Every one of those is communicating: CC2.\n\nThe stem says as much: Grizzly's program \"explains\" its policies and \"models\" behavior, and both are ways of communicating.\n\nThe trap is letting the subject of the course pick the series. The topics span half the common criteria; the program itself sits in one.",
-      "followups": [
-        "Which series covers how employees report security problems?",
-        "Why isn't the program a CC5 control activity?",
-        "Which series would cover unwiped drives in the trash?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

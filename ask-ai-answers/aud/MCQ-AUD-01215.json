@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01215.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a program-specific audit as a discount ticket with two conditions printed on it:\n\n- **One program only.** A second program, however small, voids the ticket.\n- **No required financial statement audit.** If the program's statutes, regulations, or award terms demand one, the ticket is void.\n\nR&D adds fine print: one agency (or one agency and pass-through entity), and that agency's or pass-through entity's approval in advance.\n\nThe trap is the nonprofit with two programs, neither requiring a financial statement audit. It looks as if it passes because the program-level condition is met, but the program count comes first: two programs means a single audit.",
-      "followups": [
-        "What does a program-specific audit leave out?",
-        "Can a university ever elect one for R&D?",
-        "What if the second program spent only $10,000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

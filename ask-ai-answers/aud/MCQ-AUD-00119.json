@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00119.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run every workpaper through four short questions:\n\n1. **Which?** The identifying characteristics of the items tested.\n2. **Who did it?** The preparer and the date.\n3. **Who checked it?** The reviewer, with the date and extent of the review.\n4. **So what?** The conclusion.\n\nThis question asks only about \"Which?\", and the test for it is simple: could a stranger pull the same 25 invoices from the client's files using only the workpaper? Invoice numbers and dates pass. A count, a total, or \"no exceptions\" does not.\n\nThe trap is that the staff accountant's initials and date are a genuine requirement. They answer \"Who did it?\", not \"Which?\"",
-      "followups": [
-        "Does every workpaper need a reviewer's sign-off?",
-        "Why does the file record the date work was completed?",
-        "Can a conclusion alone ever satisfy the requirement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

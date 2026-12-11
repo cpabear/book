@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01159.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**In a review, a surprise is answered with a question.** Analytical procedures find the surprise; inquiry of management follows it up.\n\nSort the choices with one test: is it an audit procedure?\n\n- Confirming balances: audit.\n- Testing controls: audit.\n- Assessing fraud risk and designing responses: audit.\n- Asking management why receivables jumped: review.\n\nThe trap is that confirmation feels like the real way to check receivables, and in an audit it often is. A review stays with inquiry and analytical procedures unless more is needed.",
-      "followups": [
-        "Does a review ever need procedures beyond inquiry?",
-        "Who at Grizzly should the accountant ask?",
-        "Does a review require a representation letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

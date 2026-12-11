@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00299.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who would miss the step if it vanished.\n\n- **The employee would miss it:** value-adding. The reimbursement.\n- **Only the business would miss it:** business value-adding. The approval, without which spending would go unchecked.\n- **No one would miss it:** non-value-adding. The tray wait and the unused copies.\n\nBusiness value-adding steps are mostly controls, so they stay, though they can often be automated.\n\nThe trap is the direct deposit. It sounds like the most businesslike step on the list, but it is the very outcome the employee wants, which makes it value-adding. \"Business\" in the name points to the business's needs, not to business-sounding work.",
-      "followups": [
-        "Should Panda automate the manager's approval?",
-        "Why are unused copies non-value-adding?",
-        "Is rework value-adding or non-value-adding?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

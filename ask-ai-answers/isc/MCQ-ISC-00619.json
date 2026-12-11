@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00619.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Records show what was written down; people show what was done. A Type 2 examination needs both, so access to the people who run the controls is something management agrees to before the work starts, not a favor it grants later.\n\n| Management's offer | Enough to accept? |\n|---|---|\n| \"Inspect any records you want\" | Not on its own |\n| Unrestricted access to the personnel the service auditor needs | Yes, together with access to information |\n\nThe trap is the pair of pressures in the stem: 1,850 customers waiting and a generous records offer. Together they make accepting and working around the gap feel reasonable. But the gap is known before acceptance, so it is settled before acceptance: Honeycomb & Hollow declines unless Polar opens access to its administrators.",
-      "followups": [
-        "What if the scope were too narrow instead?",
-        "Does access cover information as well as people?",
-        "Would the same rule apply to a SOC 1® engagement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

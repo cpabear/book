@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00151.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question per level, in order:\n\n1. **Is it the exact item's quoted price in an active market, unadjusted?** Level 1.\n2. **If not, can the market see the input?** Level 2.\n3. **If not, it comes from the entity's own assumptions.** Level 3.\n\nA short version: Level 1 is \"identical,\" Level 2 is \"similar or observable,\" Level 3 is \"our own estimate.\"\n\nThe trap in this question is the phrase \"quoted prices.\" It appears in the correct choice, but for similar bonds, which drops the measurement to Level 2. Words like \"forecasts,\" \"probability estimates,\" or \"management's assumptions\" signal Level 3.",
-      "followups": [
-        "Is a yield curve a Level 2 input?",
-        "What makes a market price Level 1?",
-        "Which level carries the most disclosure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

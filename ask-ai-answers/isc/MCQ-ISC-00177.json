@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00177.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "`UNIQUE` stops twins. `NOT NULL` stops no-shows. A primary key stops both.\n\n`TaxID CHAR(10) UNIQUE` stops two vendors from sharing a TIN, but a vendor with no TIN is a no-show, and `UNIQUE` lets in as many no-shows as arrive, because one NULL never equals another.\n\nThe trap is the choice that says the 25 vendors \"share\" a NULL. NULL is not a value, so 25 NULLs are not 25 copies of anything. When a dictionary says a field is both required and unique, look for both words in the schema: `NOT NULL UNIQUE`.",
-      "followups": [
-        "Why is VendorID never NULL?",
-        "What other alternate keys need NOT NULL UNIQUE?",
-        "Do all databases allow many NULLs in a UNIQUE field?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

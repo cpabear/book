@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00272.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "In the fraud discussion, the team asks \"how could it happen here?\", not \"who would do it?\" The question is how fraud could occur at Polar, not whether the CFO is the type.\n\n| Belief | Place in the discussion |\n|---|---|\n| \"The CFO has always been honest\" | Set aside |\n| \"Management can override controls and direct others\" | Central |\n\nThe trap is \"Agree, but document the senior's long experience with Polar's management.\" Documentation sounds like a careful compromise, but it writes down the very belief the discussion is supposed to set aside. Eight good years make management fraud harder to imagine, not less possible.",
-      "followups": [
-        "Can management ever join the fraud discussion?",
-        "Does skepticism apply to longtime clients too?",
-        "What does the team discuss about asset theft?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

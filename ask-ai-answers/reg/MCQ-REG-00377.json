@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00377.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture the 40% test as a scale that weighs everything but buildings, after Section 179:\n\n| Off the scale | On the scale |\n|---|---|\n| Buildings (residential rental and nonresidential real property) | Machinery, computers, vehicles, and 15-year property such as QIP |\n| Amounts expensed under Section 179 | The basis left after Section 179, before bonus depreciation |\n\nWeigh Grizzly's fourth quarter: $80,000 of $230,000, about 35%. It must be **more than** 40% to tip into the mid-quarter convention, so it does not.\n\nThe trap is the $800,000 warehouse in December. It is the biggest fourth-quarter item, but it never gets on the scale. And if the scale does tip, it tips for every asset on it, not just the fourth-quarter ones.",
-      "followups": [
-        "Which assets in Kodiak Coffee's exercise entered the 40% test?",
-        "What if the computers had cost $200,000?",
-        "Is land ever counted in the 40% test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

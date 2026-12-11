@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00589.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"three splits for everyone, one table for the public.\"\n\n| Who | Discloses |\n|---|---|\n| Every entity | Taxes paid (federal, state, foreign, plus any 5% jurisdiction), pretax income (domestic, foreign), tax expense (federal, state, foreign) |\n| Public business entities only | The tabular rate reconciliation, in percentages and amounts |\n\nTwo old disclosures are gone for everyone: the 12-month outlook for unrecognized tax benefits and the unrecognized deferred tax on subsidiaries' temporary differences.\n\nThe trap is the rate reconciliation. Every entity explains why its rate differs from the statutory rate, but only public business entities do it in a table. Panda describes its reconciling items in words.",
-      "followups": [
-        "What are the eight rate reconciliation categories?",
-        "Does a private company disclose pretax income by country?",
-        "How does the 5% threshold for taxes paid work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

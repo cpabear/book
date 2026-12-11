@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00909.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The report answers one question about controls: \"Did anyone audit them?\"\n\n| Bear's situation | What the issuer report says |\n|---|---|\n| No integrated audit (not required, not engaged) | No audit of internal control was required or performed; we understood controls but express no opinion on them |\n| Integrated audit (larger public company) | Refers to the auditor's separate report on internal control |\n\nThe trap is the word \"understanding.\" The auditor must understand Bear's controls to plan the audit, so it is tempting to think the report says something about how well they work. It says the opposite: understanding is not testing, and no opinion follows from it.",
-      "followups": [
-        "Where in the report does this paragraph sit?",
-        "Would a nonissuer report mention internal control too?",
-        "Why doesn't the report stay silent about controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

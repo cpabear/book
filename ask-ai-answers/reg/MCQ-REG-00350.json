@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00350.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember QIP by what it is and the three things it is not.\n\nIt is **inside** a **nonresidential** building and added **after** the building was first placed in service.\n\nIt is not:\n\n- anything that makes the building **bigger** (an enlargement),\n- anything that moves people **up and down** (an elevator or escalator), or\n- the building's **bones** (the internal structural framework).\n\nInterior walls, ceilings, and lighting pass every part. The trap is the roof: it is not QIP and gets no bonus depreciation, but it is one of the building components Section 179 covers, along with HVAC, fire protection and alarm systems, and security systems. For those components: bonus no, Section 179 yes.",
-      "followups": [
-        "Can the elevator be expensed under Section 179?",
-        "Is QIP depreciated straight-line or declining balance?",
-        "Can an improvement to a rental house be QIP?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

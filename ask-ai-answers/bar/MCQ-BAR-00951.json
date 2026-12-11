@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00951.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Our name, their debt.**\n\nThe county's name is on the bonds, so the notes mention them. Polar's promise to pay stands behind them, so the county's balance sheet does not.\n\nA two-part check for any conduit debt question:\n\n1. **Liability?** No, unless the issuer made an additional commitment and is more likely than not to pay.\n2. **Note?** Yes, always: a description, the commitment, and the aggregate outstanding principal.\n\nThe trap runs both ways. Two wrong choices put the debt on the county's books because the bonds carry its name, and one drops the note because Polar pays everything. The answer keeps the bonds off the balance sheet and in the notes.",
-      "followups": [
-        "Is a moral obligation pledge a limited commitment?",
-        "Which amount goes in the note, original or outstanding?",
-        "Who reports the bonds as a liability, then?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

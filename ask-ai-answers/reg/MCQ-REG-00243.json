@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00243.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Under the version most states use, the warranty reaches only Ava's circle, and only people hurt in body. Two tests, and a claimant must pass both:\n\n- **Who:** Ava's family or household, or a guest in her home\n- **What harm:** injury to the person, not damage to property\n\nThe son is in her circle and was burned, so he recovers. The neighbor at the window is not in it, and neither is the friend, who was hurt at home rather than as a guest in Ava's home, so both are out, burned or not. The houseguest is in the circle, but a ruined laptop is property, not a person.\n\nThe trap is treating any injury from the goods as enough, or letting the warranty travel with the goods when they are lent out. Wider groups come in only under Alternative B or C, and property damage only under C.",
-      "followups": [
-        "What does Alternative B add to Alternative A?",
-        "Does a household member have to be related to Ava?",
-        "Would an \"as is\" sale defeat the son's claim?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00578.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the plan's components to the order of an incident, and a gap shows up as a missing step:\n\n1. **What is an incident?** Purpose and scope.\n2. **How do we find it?** Methods.\n3. **How bad is it?** Classification and escalation.\n4. **What do we do?** Response steps.\n\nGrizzly's plan jumps from the first to the third. The trap is classification and escalation, because severity ratings feel like part of detection. They are not: a rating is given to an incident someone has already found. \"Spot\" and \"investigate\" point to methods, the SIEM alerts and log analysis that do the finding.",
-      "followups": [
-        "Which component sets target response times?",
-        "Where does notifying the insurer belong in the plan?",
-        "Which component covers chain-of-custody records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

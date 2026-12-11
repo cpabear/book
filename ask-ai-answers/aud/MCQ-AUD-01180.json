@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01180.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Compilation may, review and audit must.\n\nClimb the assurance ladder and the going concern duty grows with it: an optional emphasis-of-matter paragraph in a compilation, and a required section of its own in a review or an audit.\n\nThe trap is the review rule. \"It must add a separate going concern section\" is exactly right one rung up, so a candidate who remembers the review rule well is the one most likely to carry it down to the compilation. Check which engagement the stem names before applying the rule.",
-      "followups": [
-        "What changes if Birch & Burrow reviewed Panda instead?",
-        "How would inadequate disclosure change the compilation report?",
-        "Why does the duty grow with the level of assurance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

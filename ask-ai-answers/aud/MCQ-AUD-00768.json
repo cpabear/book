@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00768.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture three coin flips that all land heads. Any one is unremarkable; three in a row make the auditor look at the coin. Each estimate is in range, so each passes alone, but the same lean three times is a pattern.\n\nWhat the pattern does and does not do:\n\n- **Does not:** make any single estimate misstated, or prove fraud.\n- **Does:** raise the auditor's assessment of risk and require it to weigh the combined effect on the statements as a whole.\n\nThe trap is \"accept all three.\" It is the right answer for each estimate alone, and the wrong answer for the set.",
-      "followups": [
-        "What if the estimates leaned different ways?",
-        "Is a single estimate at the favorable end a concern?",
-        "How does bias differ from an honest error?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00803.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: did the sponsor promise what goes in, or what comes out?\n\n- **What goes in** (a contribution): the money goes into accounts, and whatever the accounts earn or lose belongs to the participants. The benefit is the account balance, so there is no obligation to report.\n- **What comes out** (a benefit): the sponsor owes a result, so it must make up any shortfall, and the plan reports the actuarial present value of accumulated plan benefits.\n\nMemory aid: \"Fix the input, and the employees ride the market. Fix the output, and the employer does.\"\n\nThe trap in this question is the name \"profit-sharing,\" which can sound like the company shares in the outcome. Whatever the plan is called, Polar's promise here is 5% of salary going in, so the participants carry the 8% loss and the plan reports no obligation.",
-      "followups": [
-        "Which kind of plan reports a funded status?",
-        "Are 401(k) and 403(b) plans treated the same way?",
-        "What would make Polar's plan a defined benefit plan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

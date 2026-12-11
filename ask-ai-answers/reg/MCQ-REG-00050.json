@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00050.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the Tax Court as a door that stays open for 90 days and costs nothing to enter. The district courts and the Court of Federal Claims are doors that stay open after the 90 days, but the price of entry is paying the tax first.\n\n| Door | When it opens | Price of entry |\n|---|---|---|\n| Tax Court | Only within 90 days of the notice of deficiency | None |\n| District court or Court of Federal Claims | After the tax is paid and a refund claim is filed | The tax itself |\n\nKodiak let the free door close. The IRS assesses, and the paid doors are what is left.\n\nThe trap is thinking the IRS still needs something more from Kodiak (an agreement, a second notice, or an Appeals conference) before it can assess. After the 90 days, it needs nothing.",
-      "followups": [
-        "How long is the window for a taxpayer abroad?",
-        "Does a Tax Court petition require paying first?",
-        "Which refund forum sits in Washington, D.C.?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

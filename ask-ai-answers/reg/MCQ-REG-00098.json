@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00098.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A land contract needs written authority behind it.**\n\nThat is the equal dignities rule: the authority must match the dignity of the contract. If the contract must be in writing, so must the agent's authority.\n\nContrast it with the two relaxed rules the choices lean on:\n\n- **No writing needed** for an agency in general. True, except under equal dignities.\n- **No consideration needed** for an agency at all. True, which is why the unpaid Lee was still an agent.\n\nThe trap is the written contract Lee signed. It looks like the Statute of Frauds is satisfied, but a signature binds Bear only if Lee had authority to give it, and for land that authority must be written.",
-      "followups": [
-        "What if the president had signed a letter authorizing Lee?",
-        "Can an agency arise without any agreement?",
-        "Does the rule apply when an agent buys land?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

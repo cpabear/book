@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01132.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run four quick questions against any set of criteria:\n\n- **Relevant:** Are they about the right thing?\n- **Objective:** Are they fair, with no thumb on the scale?\n- **Measurable:** Would two measurers get the same number?\n- **Complete:** Is anything that matters missing?\n\nThe trap in this question is the pile of good news. The criteria come from an independent firm, are published, and give precise kilowatt-hour counts, so they pass relevance, objectivity, measurability, and even availability. But precision is not completeness: criteria can measure one fuel perfectly and still leave out the other 40% of the energy.",
-      "followups": [
-        "Is availability a fifth characteristic of suitable criteria?",
-        "What would make criteria fail the objectivity test?",
-        "Who is the responsible party in Panda's engagement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00087.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The hand that writes the code should not be the hand that ships it.\n\nPicture three separate keys: one to the development workshop, one to the staging test bench, and one to the production floor. Programmers hold only the first. When a programmer also holds the production key, it is a segregation of duties problem, however good the paperwork looks.\n\nThe trap is that Kodiak's ticket, QA testing, and manager approval are all real controls, so authorization, testing, and documentation each look like possible answers. They are fine. Ask instead: who moved the change, and was that the person who wrote it?",
-      "followups": [
-        "What does the release manager do in a controlled process?",
-        "Is a programmer approving his own change the same weakness?",
-        "What compensates when duties cannot be separated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

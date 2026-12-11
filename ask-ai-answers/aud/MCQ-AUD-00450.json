@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00450.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Expensive is not impossible.\"\n\n| Phrase | What it means for the auditor |\n|---|---|\n| Can't get it | A scope limitation, which may lead to a qualified opinion or a disclaimer |\n| Costs a lot to get it | Get it, if no other procedure gives similar evidence |\n\nCost is a tiebreaker, never a veto: it picks between two procedures that give similar evidence, but it never cancels the only one that works.\n\nThe trap is the scope limitation choice. It borrows the right consequence for the wrong reason. A scope limitation follows when evidence is unavailable, and a $15,000 trip leaves the evidence fully available.",
-      "followups": [
-        "Why don't the photographs count as sufficient evidence?",
-        "Can a representation ever stand in for a procedure?",
-        "What if the auditor simply ran out of time?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

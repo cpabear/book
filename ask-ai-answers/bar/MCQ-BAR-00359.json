@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00359.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, and keep their vocabularies apart:\n\n| Question | Decision | Its words |\n|---|---|---|\n| How much do we hold? | Investment | Relaxed or restricted |\n| How do we pay for it? | Financing | Conservative, matching, or aggressive |\n\nA shortcut: an investment practice names an asset (cash, safety stock, or receivables through credit terms). A financing practice names a source of money (a bank line, 90-day notes, long-term debt).\n\nThe trap here is that two of the choices sound like policy but name a source of money, so they answer the second question, not the first. Of the two practices that name an asset, minimum safety stock is restricted and liberal credit terms are relaxed.",
-      "followups": [
-        "Is a relaxed policy the same as a conservative strategy?",
-        "What does a restricted policy risk?",
-        "Why do liberal credit terms count as holding more?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00103.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The agent's pay is the fee; everything else goes to the principal.**\n\nSeparate the two numbers in the stem:\n\n- **$40,000** is a floor on the agent's authority: the lowest price she may accept.\n- **$1,000** is the agent's compensation: all she gets to keep.\n\nThe trap is reading the floor as a target, as if anything above $40,000 were the agent's to keep. It isn't. The minimum protects Grizzly from a low sale; it does not split the upside. When an agent ends up with money from the agency beyond her agreed pay, it is a secret profit, and it belongs to the principal, harm or no harm.",
-      "followups": [
-        "Why is the buyer allowed to keep the equipment?",
-        "What does the duty of accounting require?",
-        "Which agent duty requires reporting the real offer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

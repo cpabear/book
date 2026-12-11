@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00791.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**On the hook, debt service fund. Off the hook, custodial fund.**\n\n| Is the government obligated in some manner? | Debt service reported in | Bonds |\n|---|---|---|\n| Yes, in any way at all | Debt service fund | A liability |\n| No, not in any manner | Custodial fund | Disclosed only |\n\nA government with no obligation is just a pass-through: assessments come in from the owners and go out to the bondholders, as with taxes collected for a school district.\n\nThe trap in this question is that a debt service fund is the natural home for bond payments. It is right only when the government is on the hook. Watch for phrases like \"not obligated in any manner\" or \"law bars it from paying,\" which make the government an agent, and for the construction phase, which belongs in a capital projects fund either way.",
-      "followups": [
-        "Which fund holds taxes collected for other governments?",
-        "What does a debt service fund normally report?",
-        "How does the capital projects fund report the construction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

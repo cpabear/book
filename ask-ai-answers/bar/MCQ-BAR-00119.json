@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00119.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Normal goes in, abnormal goes out. Inventory carries what it ordinarily costs to get goods ready and in place. Anything extra caused by a mistake, an accident, or an idle plant is a cost of the period, not of the product.\n\nA quick test for each cost: would it have been incurred on an ordinary day? Usual freight, yes, so it goes in. Rush freight after an error, spoilage from an unusual breakdown, and depreciation on a plant shut by a strike, no, so they go to expense.\n\nThe trap is that every wrong choice is a real cost of buying or making something. GAAP's question is not whether the cost relates to production, but whether it is a normal one.",
-      "followups": [
-        "Does the same test apply to handling costs?",
-        "How does this rule affect fixed overhead per unit?",
-        "What does normal capacity mean?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

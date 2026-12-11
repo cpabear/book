@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00967.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "MD&A is a snapshot with a caption; the statistical section is a ten-year movie.\n\nThe snapshot sets two frames side by side, this year and last year, and the caption explains why the picture changed. The movie runs a decade of footage, so readers can judge the government's economic condition over time.\n\nSo when an item says \"ten years,\" it goes to the movie. When it explains this year, it goes to the snapshot.\n\nThe trap is the rating downgrade, which feels like long-term context but is a this-year event that MD&A's long-term financing section reports.",
-      "followups": [
-        "Where would a ten-year trend in net position go?",
-        "What standard governs the statistical section?",
-        "Are revenue capacity schedules always about property taxes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

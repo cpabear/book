@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00204.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the verb to the party:\n\n- **Appoint, pay, oversee the auditor:** the audit committee (301).\n- **Certify the reports:** the CEO and CFO (302).\n- **Report on internal control:** management (404(a)).\n- **Attest to internal control:** the external auditor (404(b)).\n\nA sentence to hold it together: the committee hires the auditor, the officers sign, management reports, and the auditor attests.\n\nThe trap is the internal control report. The audit committee oversees financial reporting, so reporting on internal control sounds like its job. But the report is management's, and the committee's role is to oversee, not to report.",
-      "followups": [
-        "Who sets up the procedures for employee complaints?",
-        "Does the audit committee approve the auditor's fees?",
-        "What does Section 406 require about a code of ethics?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00969.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Capitalize a cost, and its cash moves from operating to investing.\n\n| Error | Operating cash flows | Investing cash used |\n|---|---|---|\n| Expense recorded as an asset (this question) | Overstated | Overstated |\n| Asset recorded as an expense | Understated | Understated |\n\nA hook: the cash follows the debit. Debit an asset and the payment is investing; debit an expense and it is operating. Total cash never changes.\n\nThe trap is thinking \"total cash is right, so no effect.\" The question asks about each section, and both are off by $40,000. The depreciation does not change that: the indirect method adds it back.",
-      "followups": [
-        "Why doesn't the $4,000 depreciation change the cash effect?",
-        "How would the error affect Year 2 net income?",
-        "What entry moves the maintenance back to expense?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

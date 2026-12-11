@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00796.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One question sorts these choices: would a stranger accept these terms?\n\n- Standard terms with a big customer: yes.\n- A market-rate loan with ordinary collateral: yes.\n- Published list prices from a sole supplier: yes.\n- Twice the market price to a brand-new company: no.\n\nA stranger bargains for its own interest. When Grizzly pays double to an entity with no track record, someone on the other side may be able to influence Grizzly.\n\nThe trap is size and dependence. The major customer and the sole supplier feel risky because Grizzly relies on them, but reliance is a concentration, not a sign of a related party.",
-      "followups": [
-        "What if the new company shared Grizzly's address?",
-        "Can a sole supplier ever be a related party?",
-        "Which sources reveal who owns a counterparty?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

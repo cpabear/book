@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00527.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture smoke detectors in a house:\n\n- Detectors in some rooms but not others: design (the scans skip network devices).\n- No detector in a room that needs one: design (no review when users change jobs).\n- A detector too weak to sense smoke: design (4-character passwords).\n- A good detector with its battery pulled for three weeks: operating (monitoring switched off).\n\nOnly the last one is a sound control that stopped working for a while.\n\nThe trap is the password policy's \"configured as described.\" It sounds like the control operated correctly, and it did. The problem is that operating correctly still is not enough.",
-      "followups": [
-        "Is a control performed late an operating deviation?",
-        "What if log monitoring had never been set up?",
-        "Does a design deficiency need a sample to find it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

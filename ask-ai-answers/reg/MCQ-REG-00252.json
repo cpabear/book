@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00252.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three yeses, and the buyer keeps the goods:\n\n1. Did the owner **hand the goods over** to the merchant? (A theft is a no.)\n2. Does the merchant **sell that kind** of goods? (A repair-only truck shop is a no.)\n3. Did the buyer **buy innocently** in the ordinary course? (A buyer who knows is a no.)\n\nAny single no, and the owner keeps title.\n\nThe trap is the good-faith dealer who bought from the thief. Good faith answers only the third question. Without the first, the rule never applies, and a thief has no title to pass along.",
-      "followups": [
-        "Does it matter why Bear left the laptop at the store?",
-        "What if the store only repaired laptops?",
-        "Who bears the loss when goods are stolen?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

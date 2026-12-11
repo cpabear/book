@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00071.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Incrementals are a **chain**; a differential is a **summary**.\n\n- **Incremental:** each link holds only the day since the link before it. Restore the whole chain, from the full backup through the newest link, in order.\n- **Differential:** each one sums up everything since the full backup. Restore the full backup and the newest differential; the earlier differentials are not needed.\n\nShort version: incremental, all of them; differential, the last one.\n\nThe trap is the full-plus-latest pattern. It is right for differentials, and it looks efficient, but Tuesday's incremental holds only Tuesday's changes. With incrementals, the restore needs every link since Saturday.",
-      "followups": [
-        "Which type takes the least time to back up?",
-        "Which type gives the fastest restore?",
-        "What happens to Wednesday's work before the corruption?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

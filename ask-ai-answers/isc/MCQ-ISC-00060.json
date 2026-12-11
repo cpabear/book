@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00060.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of four ways to keep a spare car:\n\n- **Hot site:** a second car, fueled and parked at the door. Ready at once, but paid for every day.\n- **Warm site:** a car in the garage with an empty tank. It runs after some hours of getting it ready.\n- **Cold site:** an empty garage. The car has to be bought and delivered first.\n- **Cloud-based recovery:** a rental reserved in advance and picked up only when needed, with a small fee until then.\n\nThe rule is speed first, then price: rule out every option too slow for the RTO, then take the cheapest of the rest.\n\nThe trap is the hot site. It certainly meets 4 hours, so it looks like the safe answer, but the question asks for the lowest cost that still meets the objective.",
-      "followups": [
-        "How long does a warm site usually take to resume?",
-        "Why can't a cold site meet a 4-hour objective?",
-        "What does Kodiak pay for before a disaster?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

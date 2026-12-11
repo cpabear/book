@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00280.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An extra condition is a finer sieve: it can only let fewer rows through, never more. So a condition the objective does not call for threatens completeness, not relevance.\n\nHere the objective says \"whatever its status,\" and `i.Status = 'Open'` is the extra condition. It lets 5003 and 5006 through and holds back paid invoice 5001. Everything that got through belongs, so the data set is relevant; something that belongs was held back, so it is incomplete.\n\nThe trap is calling the result not relevant because the query contains a condition it should not. Relevance asks whether the rows returned belong, not whether the SQL is right.",
-      "followups": [
-        "What kind of mistake lets extra rows in?",
-        "Would Status <> 'Paid' fix or worsen the query?",
-        "How do relevance and completeness differ in practice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

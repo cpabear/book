@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00157.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who wrote the requirement.\n\n- **The PCAOB wrote it** for issuers: every audit and every interim review, under AS 1220.\n- **The firm wrote it** for nonissuers, in its own policies, unless a law or regulation steps in.\n\nThe stem switches off everything the firm wrote (\"even if the firm's own policies do not call for one\"), so only a requirement the PCAOB wrote survives.\n\nThe trap is that the nonissuer choices name real triggers, significant going concern doubt and many outside lenders, that appear in many firms' policies. They feel like rules because they are common, but they are the firm's choices, not the standard's.",
-      "followups": [
-        "What other triggers do firms commonly put in their policies?",
-        "How long must a former engagement partner wait under AS 1220?",
-        "Does a compilation ever need an engagement quality review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00251.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short line to keep: **ON picks the partners; WHERE picks the survivors.**\n\n- In `ON`, `i.Status = 'Open'` only limits which invoices may pair with a customer. A customer with no open invoice still gets its row of NULLs.\n- In `WHERE`, the same test runs on the finished rows. For a row of NULLs, the comparison is unknown, so the unmatched customers are thrown out.\n\nThe trap is fixing the wrong clause. Changing the count, the grouping, or the join type leaves the test in `WHERE`, where it keeps discarding Sun Bear Sporting. Move the test into `ON`, and keep `COUNT(i.InvoiceID)` so the row of NULLs counts as 0, not 1.",
-      "followups": [
-        "Does this rule apply to right joins too?",
-        "What would the WHERE version return with COUNT(*)?",
-        "How does WHERE c.CustomerID IS NULL fit this rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00398.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Choose the control that would see one wrong price. Picture a single order billed $5 too high, and ask which control would notice:\n\n- **The ERP's pricing:** it sets the price from the master, so the error never happens.\n- **The margin review and the budget review:** $5 vanishes into the totals.\n- **The reconciliation:** the same $5 sits in both records, so they still agree.\n\nThe CFO's margin review tempts because it sounds senior and serious. Seniority is not precision.",
-      "followups": [
-        "What makes a control precise enough?",
-        "How many tests does an automated control need?",
-        "What if the pricing general IT controls failed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

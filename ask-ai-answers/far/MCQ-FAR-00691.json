@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00691.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The price paid (an entry price) usually equals fair value (an exit price). Check the deal against **DRUM**, the four flags that say it may not:\n\n- **D**uress: a forced or distressed seller\n- **R**elated party: a price set by an insider\n- **U**nit of account: one price for several items, or a price that includes transaction costs\n- **M**arket: bought in a market other than the principal market\n\nIf no flag applies, the price paid is the best evidence of fair value. The trap here is that three choices each trip one flag, while the listed shares, an arm's-length trade on the exchange, trip none.",
-      "followups": [
-        "Does the forced sale lower the machinery's fair value?",
-        "Where does a difference from fair value get recorded?",
-        "Is the exchange the principal market for listed shares?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

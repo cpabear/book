@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00414.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The cascade runs like water downhill, from the widest pool to the narrowest stream:\n\n**Needs, then business goals, then IT goals, then objectives.**\n\nA memory line: \"Stakeholders want it, the enterprise aims at it, I&T aligns to it, objectives deliver it.\"\n\nThe key is the order of the two goal levels. **Enterprise** goals come first and speak the business's language (managed business risk). **Alignment** goals come second and speak I&T's language (managed I&T-related risk).\n\nThe trap is that \"focus areas\" and \"components\" sound like natural next steps. Neither is a level in the cascade.",
-      "followups": [
-        "How many enterprise goals does COBIT define?",
-        "Is the cascade one way to tailor the governance system?",
-        "What is the last step of the cascade?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

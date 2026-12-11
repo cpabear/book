@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00728.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Adverse is contagious; qualified is not.** One adverse opinion in a SOC 2® report takes the other two with it.\n\nAnd a hidden vendor is the classic way to get there, because it leaves three footprints:\n\n1. DC3: the wrong people in the components.\n2. DC5: controls credited to the wrong party.\n3. DC7: a subservice organization missing.\n\nDistortion across three criteria is what makes it pervasive here, so adverse, everywhere.\n\nThe trap is the disclaimer. It sounds right because the provider was not tested, but disclaimers are for what the service auditor cannot know, or for an applicable criterion left out. Here it knows exactly what is wrong.",
-      "followups": [
-        "Is a disclaimer ever the result of a misstatement?",
-        "Would correcting the description avoid the adverse opinions?",
-        "Which other refusal in Polar's case would lead to a disclaimer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

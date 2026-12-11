@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01030.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture the right side of the statement of net position as seats at a table: \"Majors sit alone, minors share a bench.\"\n\n| Component unit | Where it sits |\n|---|---|\n| Major | Its own column (or combining statements after the fund statements, if columns would hurt readability) |\n| Nonmajor | One shared column for all of them |\n\nAnd one seat was taken away: under GASB 103, the notes are no longer a place to put major component unit information.\n\nThe trap here is the old GASB 34 menu. Condensed statements in the notes were once a valid choice, so a candidate studying from older materials may still pick it. The other trap is the combining statements choice, which is right only when separate columns would reduce readability, and the stem rules that out.",
-      "followups": [
-        "Is \"major\" for component units decided by the 10% and 5% tests?",
-        "When did GASB 103 take effect?",
-        "How do flows between the county and its component units appear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

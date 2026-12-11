@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01118.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Held for sale takes a **decision** and a **deadline**.\n\n- **Decision**: the government has decided to pursue the sale. Considering it, or planning to demolish instead, is not a decision to sell.\n- **Deadline**: the sale is probable within one year of the statement date.\n\nEach wrong choice breaks exactly one of the two: the undecided garage has no decision, the Year 5 sale misses the deadline, and the garage to be torn down has a date but no sale at all.\n\nThe trap is the demolition garage. It is leaving the county's books within a year, which feels like held for sale, but held for sale is about a sale, not about disposal in general.",
-      "followups": [
-        "What is disclosed for the garage held for sale?",
-        "Would a garage the county plans to donate qualify?",
-        "What does the capital asset rollforward show?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

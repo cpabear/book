@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00607.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in order: \"About what?\" and \"Over what time?\"\n\n- **About what?** A financial statement audit, so SOC 1®. SOC 2® and SOC 3® are about the Trust Services categories.\n- **Over what time?** Reliance means the controls worked all year, so Type 2. Type 1 speaks as of one day.\n\nA picture to hold it: a Type 1 report is a photograph of the controls, and a Type 2 report is a video of them running. An auditor who wants to rely on controls for a year needs the video.\n\nThe trap is the SOC 1® Type 1 report as of December 31, Year 2. Its date lines up with Illini Entertainment's year-end, so it looks made for the audit, but a single date shows design, not a year of operation.",
-      "followups": [
-        "Could a Type 1 report help the user auditor at all?",
-        "Why can't a SOC 3® report support reliance on controls?",
-        "What if the Type 2 period ended September 30?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

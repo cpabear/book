@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00594.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To test a timeline, put two timestamps side by side.\n\n| Procedure | What it shows |\n|---|---|\n| Inspect the plan or the policy | The rule is well designed |\n| Ask the commander | What someone remembers |\n| Compare declaration time with the dated notice | Whether the rule was followed |\n\nOnly the last row tests operation with records. The traps are the two design checks: both are sensible things for a CPA to look at, and both involve the 24-hour rule, so they feel on point. But neither touches a single actual incident.",
-      "followups": [
-        "How many incidents should the CPA select here?",
-        "Is a missed deadline a design or operating problem?",
-        "What evidence supports notices to regulators?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

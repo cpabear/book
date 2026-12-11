@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00120.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A free promise to wait is worth what Kodiak paid for it: nothing.\n\n| Promise to keep an offer open | Binding? |\n|---|---|\n| The offeree paid for it (option contract) | Yes |\n| A merchant's signed offer for goods (UCC firm offer) | Yes |\n| Anything else, signed or not | No; the offeror may revoke until acceptance |\n\nThe trap is the signed letter. A signature and a stated deadline make the promise look firm, and \"firm offer\" sounds like the right label. But the firm offer rule is a UCC rule for goods. For land, services, or employment, the common law asks one thing: did the offeree pay to keep the offer open?",
-      "followups": [
-        "How is a rejection different from a revocation?",
-        "Does the firm offer rule apply to services?",
-        "What is an option contract, exactly?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

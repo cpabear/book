@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00600.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Orders go out, findings come back.\n\n- **Out** from the group auditor: the work required, component performance materiality, related parties, going concern matters.\n- **Back** from the component auditor: misstatements, control deficiencies, fraud.\n\nThe traps all point the wrong way. Component performance materiality and the related parties identified by group management travel out, not back, and an opinion on the group statements never comes from a component auditor at all; it is the group engagement partner's.",
-      "followups": [
-        "Does the component auditor report fraud it finds?",
-        "Why does the group auditor set component materiality?",
-        "What does the group auditor do with reported misstatements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

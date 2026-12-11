@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00313.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of every item: **what has already happened that Polar cannot walk away from?**\n\n| Item | What has happened | Liability? |\n|---|---|---|\n| A plan, an expected cost, or a contract no one has performed yet | A decision, a forecast, or a signature | No |\n| Cash collected before delivery | The customer paid | Yes: unearned revenue |\n\nA short version: **past event, present obligation, no way out.** All three must be there.\n\nThe trap is that each wrong item sounds serious. The board approved the plan, the overhauls are expected, and the contract is signed. But none of them binds Polar to transfer anything at year-end. The customer's cash does.",
-      "followups": [
-        "When would the manager's salary become a liability?",
-        "Does a declared cash dividend meet this test?",
-        "How is unearned revenue split between current and noncurrent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

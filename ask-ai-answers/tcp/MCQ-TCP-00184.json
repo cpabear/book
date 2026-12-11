@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00184.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read each plan's name as the employer's promise:\n\n| Plan | The employer promises | Its cost is | The risk sits with |\n|---|---|---|---|\n| Defined **contribution** (401(k)) | What goes in | Predictable | The employee |\n| Defined **benefit** (pension) | What comes out | Variable | The employer |\n\nWhoever makes the open-ended promise carries the risk. Panda can budget a 5% match, but it cannot budget a pension whose cost rises when markets fall.\n\nThe trap in this question: three choices are true statements, just not about the 401(k). Before you pick, ask which plan each choice describes, not only whether it is true.",
-      "followups": [
-        "Is portability a feature of the 401(k) or the pension?",
-        "Do 401(k) employer contributions vest right away?",
-        "Which kind of plan is a SEP?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

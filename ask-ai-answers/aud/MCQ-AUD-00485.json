@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00485.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Old tests expire when the engine is swapped.\"\n\nA car that passed inspection in March tells you little about its brakes if the brakes were replaced in August by someone who never tested them. The March inspection was real, but it inspected a different car.\n\nSo whenever a stem says the system or model changed after the auditor tested it, ask: was the change tested and approved? If not, test what is running now, or get the evidence another way.\n\nThe trap is the first choice. The first-quarter tests were done well, which is what makes them tempting to rely on. They are evidence about the old version only.",
-      "followups": [
-        "Would a tested and approved change keep the old tests valid?",
-        "Why doesn't the vendor's involvement help here?",
-        "Is this deficiency a reason to disclaim an opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

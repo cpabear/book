@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00340.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Whatever the cloud model, three things never leave home: **who, how, and what.**\n\n- **Who** may use the application and what each user can do (user access)\n- **How** the application is set up (configuration settings)\n- **What** goes in and comes out (the entity's own data and the reports it uses)\n\nEverything the provider physically owns or writes, its buildings, servers, backups, and code, is the provider's, and the auditor reads about it in the SOC 1 report.\n\nThe trap is assuming that SaaS hands the provider every general IT control. Backups, server security, and code changes all fit that idea, which makes them tempting, but the provider cannot know who at Kodiak should have access.",
-      "followups": [
-        "Why can't the auditor use the SOC 1 report for everything?",
-        "How does the auditor learn about Kodiak's own access controls?",
-        "Does a SOC 1 report cover Kodiak's user access?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

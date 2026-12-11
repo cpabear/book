@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00560.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"12 at the start, no buying.\"\n\n- **12 at the start:** the lease term at commencement, counting renewals the lessee is reasonably certain to exercise, is 12 months or less. Exactly 12 months qualifies.\n- **No buying:** no purchase option the lessee is reasonably certain to exercise.\n\nThe trap is looking at whether an option exists instead of how likely it is to be used. A renewal Kodiak is unlikely to exercise does not lengthen the term, so the 12-month lease still qualifies. A reasonably certain renewal does, which turns the 9-month lease into a 15-month lease. And a long lease never becomes short-term as it runs out.",
-      "followups": [
-        "Does a fair value purchase option disqualify a short lease?",
-        "What happens to a lease that does not qualify?",
-        "Is the 12-month test reapplied at each year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00826.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember \"decide, then disclose\": the four business days for a cybersecurity 8-K start when the company **decides** the incident is material, not when it **discovers** it.\n\n| Date | What it starts |\n|---|---|\n| Discovery (April 20) | The duty to assess materiality without unreasonable delay |\n| Materiality determination (May 6) | The four business days to file the 8-K |\n\nThen keep the two cybersecurity filings apart: the 8-K reports the incident; the 10-K describes the company's cybersecurity processes and oversight.\n\nThe trap in this question is the discovery date. It is the first date in the stem and feels like the event, but the clock does not start until Polar concludes the incident is material.",
-      "followups": [
-        "Is the four-day count in business days or calendar days?",
-        "Which officer changes trigger a Form 8-K?",
-        "Does a stock price drop after the attack need an 8-K?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

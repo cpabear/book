@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00525.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Both of the chapter's planning ratios say the same thing when something is wrong: the balance is too big for the activity.\n\n- **Days' sales in receivables** puts the balance on top, so it **rises** when receivables are overstated.\n- **Inventory turnover** puts the balance on the bottom, so it **falls** when inventory is overstated.\n\nSo for turnover, a fall means look for inventory that should not be there at its carrying amount: obsolete goods not written down, or an overstated count.\n\nThe trap is the double write-off. It sounds like an inventory problem, which makes it tempting, but it shrinks inventory and inflates cost of goods sold, which pushes turnover the other way. Work out which way each error moves the top and the bottom before choosing.",
-      "followups": [
-        "What other errors would make inventory turnover fall?",
-        "Does a rising turnover ever signal a misstatement?",
-        "Which assertions does a falling turnover point to?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00663.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Lapping robs Peter to pay Paul: one customer's payment is credited to another customer's account. So look where Peter and Paul get mixed up, the name on the payment against the name on the credit.\n\n| Scheme | What it plays with | What finds it |\n|---|---|---|\n| Lapping | Which customer gets credit, and when | Deposit slip detail compared with customer postings; receivable confirmations |\n| Kiting | The float between two banks at year-end | A bank transfer schedule |\n\nThe trap is the bank transfer schedule. It is a real cash fraud procedure, just for the other scheme the exam pairs with lapping.",
-      "followups": [
-        "Why do lapped payments often post days late?",
-        "Can a required vacation help expose lapping?",
-        "Which of the two schemes overstates year-end cash?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

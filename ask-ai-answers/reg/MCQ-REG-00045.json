@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00045.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A government agency answers to a court, not to an association.\n\nFollow the line in one direction: complaint, investigation, notice and hearing, final decision, then court. Every step stays inside the government. NASBA, the AICPA, and the SEC each sound official, but none of them sits above a state board:\n\n- NASBA is the boards' association, not their appeals court.\n- The AICPA is a voluntary association with power only over its members.\n- The SEC controls practice before the SEC, not state licenses.\n\nThe trap is the choice that sounds like a national referee. There is none: the board decides, and a court reviews.",
-      "followups": [
-        "How is probation different from suspension?",
-        "Who can start a complaint against a CPA?",
-        "What does the SEC's Rule 102(e) allow?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

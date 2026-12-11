@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00156.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The stay stops creditors, not prosecutors and not family support. Hold the two exceptions as **\"crimes and kids\"**:\n\n- **Crimes:** criminal proceedings go on, even when the crime also created a debt, as writing bad checks does.\n- **Kids (and spouses):** domestic support obligations, child support and alimony, can still be collected.\n\nEverything that looks like a creditor trying to get paid (a suit, a foreclosure, a repossession, a garnishment, a collection call) stops on filing, whether the creditor is secured, unsecured, or already holds a judgment.\n\nThe trap is the repossession and the garnishment: a secured lender or a judgment feels stronger, but neither escapes the stay.",
-      "followups": [
-        "Does the stay stop a foreclosure on a home?",
-        "How can a secured lender get its collateral during the case?",
-        "What happens to Ava's debts when the case ends?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

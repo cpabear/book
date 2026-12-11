@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01017.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate reports are twins: born the same day, and each one names the other.\n\n- **Same birthday:** both reports carry the same date.\n- **Each names the other:** the financial statement report refers to the ICFR report, and the ICFR report refers back.\n- **An adverse twin explains itself:** it says whether the weakness affected the financial statement opinion, usually that it did not.\n\nThe trap is thinking the reports must be kept apart, so the ICFR report \"must not mention\" the other opinion. Separate reports are linked, not isolated.",
-      "followups": [
-        "Does a combined report need the cross-reference paragraphs?",
-        "Why would a material weakness not affect the statements?",
-        "Can the ICFR opinion be adverse when the statements are fine?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

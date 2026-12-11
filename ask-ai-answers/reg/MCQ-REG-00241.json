@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00241.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"You pick, I rely, you're on the hook,\" from any seller.\n\nKeep the two implied quality warranties apart by asking whose standard the goods must meet:\n\n- **Merchantability:** the standard of ordinary use, promised only by merchants in that kind of goods.\n- **Fitness:** the standard of this buyer's stated need, promised by anyone who picks the goods for a buyer who relies on the pick.\n\nThe trap is \"Grizzly is not a truck dealer.\" That knocks out merchantability and nothing else. A software company's office manager can create a fitness warranty just by choosing.",
-      "followups": [
-        "Does an \"as is\" clause remove the fitness warranty?",
-        "What makes a purpose particular rather than ordinary?",
-        "Does the seller need special expertise to give this warranty?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

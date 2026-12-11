@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00389.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the two records, then ask what would make them disagree.\n\nKodiak's comparison sets checks in (the mailroom list) against checks banked (the validated deposit slip). Only a check that came in and was not banked makes them disagree.\n\nThe trap is the misposted payment. It sounds like a cash receipts error the assistant controller should catch, but posting happens in receivables, a third record her comparison never touches. Catching it takes a comparison of the list with the postings, or customer statements sent by someone outside receivables.",
-      "followups": [
-        "Who should send customer statements, and why?",
-        "What does restrictive endorsement protect against?",
-        "What would a returned check look like in these records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

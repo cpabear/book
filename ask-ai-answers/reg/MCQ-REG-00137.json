@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00137.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Start the job, lock the offer.\"\n\n| Offer asks for | Accepted by | Offeror may revoke |\n|---|---|---|\n| A promise (bilateral) | Promising | Until the offeree accepts |\n| An act (unilateral) | Finishing the act | Until the offeree starts; then it must allow a reasonable time to finish |\n\nThe trap is that two true statements point the wrong way. A unilateral contract is formed only when the act is finished, and Cub never promised anything. Both are correct, but neither lets Polar revoke once the brushes are moving.",
-      "followups": [
-        "What makes a contract bilateral instead of unilateral?",
-        "When does a mailed revocation take effect?",
-        "What happens if Cub finishes on June 25?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

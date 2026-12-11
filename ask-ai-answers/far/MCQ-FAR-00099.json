@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00099.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Working capital is a difference; the current ratio is a fraction. Take the same amount off both terms and the difference stays put, but the fraction moves.\n\nA memory aid: paying off a current liability pushes the ratio away from 1.0.\n\n| Starting ratio | Pay a current liability with a current asset |\n|---|---|\n| Above 1.0 | Ratio rises |\n| Below 1.0 | Ratio falls |\n| Exactly 1.0 | No change |\n\nTo check it quickly, try tiny numbers. Start at 2 ÷ 4 = 0.50 and pay 1: 1 ÷ 3 = 0.33, lower. Start at 4 ÷ 2 = 2.0 and pay 1: 3 ÷ 1 = 3.0, higher.\n\nThe trap is assuming that paying bills always improves the current ratio. It does only for a company with more current assets than current liabilities. Polar's ratio starts at 0.80, so it falls to 0.75.",
-      "followups": [
-        "How would long-term borrowing change both measures?",
-        "Does the same rule apply when both terms increase?",
-        "Can working capital be positive with a ratio below 1.0?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00813.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the statement for what it actually shows. The pure cash basis records only cash in and cash out, so its income statement equivalent is the statement of cash receipts and disbursements. Once a basis adds accrual items, the title becomes revenues and expenses, with the basis named in parentheses.\n\n| Basis | Income statement equivalent |\n|---|---|\n| Cash | Cash receipts and disbursements |\n| Modified cash or income tax | Revenues and expenses (basis named) |\n\nThe trap is \"statement of cash flows.\" It sounds right for a cash basis entity, but it is a GAAP title, and the statement is not required at all.",
-      "followups": [
-        "What title fits the cash basis balance sheet equivalent?",
-        "What title fits an insurance company's statutory income statement?",
-        "How does the pure cash basis treat equipment purchases?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

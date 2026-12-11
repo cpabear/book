@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00695.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count \"three past the year-end, land on the 15th.\"\n\nPartnerships file first because their partners need K-1s, so the partnership's clock is shorter than a corporation's:\n\n| Return | Due |\n|---|---|\n| Form 1065 (partnership) | 15th day of the 3rd month after year-end |\n| Form 1120 (C corporation) | 15th day of the 4th month after year-end |\n\nThen count the months from the actual year-end. For Cub: November, December, January, so January 15, 2027.\n\nThe trap is March 15. It is the date everyone memorizes for Form 1065, but it is only the calendar-year answer. With a fiscal year, always start counting from the month the year ends.",
-      "followups": [
-        "When would Cub's return be due with an extension?",
-        "When is Form 1065 due for a June 30 year-end?",
-        "Is Form 1065 an information return or a tax return?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

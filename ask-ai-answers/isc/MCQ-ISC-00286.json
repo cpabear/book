@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00286.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the context diagram as the doors of a building and the level 0 diagram as the floor plan inside. A floor plan can add any number of rooms, but it has to show the same doors: every flow in from or out to an external entity on the context diagram appears again on level 0. That is balancing.\n\n| Rule | What breaks it |\n|---|---|\n| Balancing | A boundary flow that appears at one level and not the other |\n| No black holes or miracles | One process with no output, or no input |\n\nThe trap is the missing output. A flow that goes nowhere sounds like a black hole, but a black hole is a single process that takes data in and sends nothing out. Here the IRS flow is missing from the whole diagram, so the levels disagree at the boundary.",
-      "followups": [
-        "Which external entities should Grizzly's level 0 show?",
-        "Can a data store appear on a context diagram?",
-        "Why is the context diagram's process numbered 0?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00091.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory aid: amortize what expires.\n\n| Asset | Amortized? |\n|---|---|\n| Patent, copyright, customer list (life runs out) | Yes, reported net of accumulated amortization |\n| Trademark Bear keeps renewing (no end in sight) | No, tested for impairment |\n| Goodwill of a public business entity | No, tested for impairment |\n| Land | No, and not depreciated either |\n\nA patent expires on a known date, so its cost is spread over the years left. A trademark Bear keeps renewing has no end date, and land lasts indefinitely.\n\nGoodwill is the one to memorize on its own, and it is the trap here. Private companies and not-for-profits may elect to amortize it over 10 years or less, so it can look amortizable, but the stem makes Bear a public business entity, which never amortizes goodwill.",
-      "followups": [
-        "Why isn't land depreciated like the building on it?",
-        "What if Bear stopped expecting to renew the trademark?",
-        "Does a private company's goodwill election change the balance sheet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

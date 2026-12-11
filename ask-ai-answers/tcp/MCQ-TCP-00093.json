@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00093.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the pro rata rule as a snapshot of Sterling's IRAs taken on December 31. Everything in the picture shares the basis; anything outside it does not.\n\n| In the snapshot | Outside it |\n|---|---|\n| Traditional, SEP, and SIMPLE IRAs, wherever held | 401(k) and other employer plans |\n| Amounts converted or distributed during the year | Roth IRAs and a spouse's IRAs |\n\nA new trustee or a SEP-IRA keeps the $93,000 in the picture, and converting it puts it in through the year's conversions. Only a roll-in to an employer plan by December 31 takes it out.\n\nThe trap is assuming any move of the pretax money helps. Ask one question: on December 31, is that money still in one of Sterling's IRAs, or converted out of one this year? If so, it dilutes the basis.",
-      "followups": [
-        "Does a Roth IRA balance affect the pro rata share?",
-        "Why can only pretax money go into the 401(k)?",
-        "Which form tracks Sterling's nondeductible basis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

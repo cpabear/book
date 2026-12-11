@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00685.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The sample's starting point tells you the assertion. Ask: could the item I am looking for be in this pile?\n\n- **An unrecorded sale** is in the shipping file but not in the journal, so start from the shipping file. That is completeness.\n- **A fictitious sale** is in the journal but not in the shipping file, so start from the journal. That is occurrence.\n\nVouch back from the records to prove what is there; trace forward from the documents to find what is missing.\n\nThe trap is occurrence, the assertion revenue questions usually test. This procedure runs the other way, from bills of lading into the journal, so it tests completeness.",
-      "followups": [
-        "Is existence tested the same way as occurrence?",
-        "Why are bills of lading a good starting point?",
-        "What does the chapter's exam tip say to ask?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00889.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the three triggers as three voices insisting the activity pay its own way:\n\n| Who insists | Trigger |\n|---|---|\n| The bondholders | Debt payable **solely** from the activity's own fees |\n| The law | Costs, including capital costs, must be recovered through fees |\n| The city's own price list | Fees set to recover costs, including capital costs |\n\nIf none of them insists, an enterprise fund is a choice, not a requirement.\n\nThe question sets two traps. One is the golf course: charging the public makes an enterprise fund allowed, not required, and half-cost fees fail the pricing test. The other is the pool's bonds: general obligation debt is backed by the city's full faith and credit, so \"solely\" fails the moment taxes stand behind the bonds.",
-      "followups": [
-        "What if state law required the pool to recover its costs?",
-        "Do fees covering operating costs only ever meet the pricing test?",
-        "Can one activity meet more than one trigger?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

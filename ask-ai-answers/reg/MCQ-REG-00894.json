@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00894.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Follow the income, not the entity.\"\n\nAsk one question about each item: did this money come from running a business, or from owning an investment? Dividends, interest, and gains on investment property are investment income and stay out of unrelated business taxable income, unless the investment is debt-financed. A share of an operating business's profits is business income, and when the business is unrelated to the exempt purpose, it is taxable.\n\nThe trap is the word \"partnership.\" Two items come through partnerships, Kodiak Ventures LP and the robot-selling LLC. Passing through does not make income taxable; it only preserves its character. Kodiak passes through an investment gain, which stays excluded. The LLC passes through profits from selling robots, which are unrelated business income.",
-      "followups": [
-        "What if the university borrowed to buy its Cub stock?",
-        "Is interest on a bank account unrelated business income?",
-        "Is a share of Kodiak's dividends taxable to the university?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

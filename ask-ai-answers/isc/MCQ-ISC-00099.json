@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00099.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Standard changes are a pre-approved menu. Anything on the menu can be ordered without asking the chef; anything off it needs the chef's approval, whatever the server writes on the ticket.\n\nSo test each sampled \"standard\" change with two questions:\n\n1. Is its type on the approved menu (the catalog)?\n2. Was the documented procedure followed?\n\nTwo yeses, no exception. A no on either, exception.\n\nThe trap is the label. The threshold change was logged as standard, but a label is not a catalog entry, and a change that weakens a payment control is the kind of change the category was never meant to cover.",
-      "followups": [
-        "Who approves the standard change catalog at Kodiak?",
-        "Would a storage change that skipped the procedure be an exception?",
-        "Are anti-malware signature updates usually standard changes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

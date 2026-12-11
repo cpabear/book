@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01060.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Depreciation method: accounted for like an estimate, reported like a principle.\n\nSort any list of changes with one question: does it break comparability between the periods presented?\n\n- **Change in principle** (including a depreciation method change): yes, paragraph.\n- **Correction of a material misstatement in previously issued statements**: yes, paragraph.\n- **Change in estimate**, such as useful lives: no.\n- **Reclassification applied to all periods**: no, both years already match.\n- **Current-year error fixed before issuance**: no, nothing previously issued changed.\n\nThe pair to keep apart is the two depreciation items. Changing the useful lives is a pure estimate. Changing the method is the estimate that crosses over.",
-      "followups": [
-        "How is a change in estimate accounted for?",
-        "When is a reclassification really an error correction?",
-        "Does an issuer's auditor treat this change the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

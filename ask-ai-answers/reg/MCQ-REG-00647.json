@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00647.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort every loss limit into one of two bins: **deferred** or **denied**.\n\n| Deferred: something carries | Denied: nothing carries |\n|---|---|\n| Capital loss over $3,000 | Hobby expenses |\n| S corporation loss over basis | Loss on personal-use property |\n| Wash sale loss, through the new shares' basis | |\n\nA quick way to sort them: ask whether the money was spent trying to make a profit. Money put into investments or a business was, so the limits only delay the loss. Money spent on a hobby or a personal boat or car was not, so it never counts.\n\nThe trap is the wash sale. \"Disallowed\" sounds permanent, but the loss moves into the basis of the replacement shares and comes back when they are sold.",
-      "followups": [
-        "Is hobby income self-employment income?",
-        "Can hobby expenses ever offset hobby income?",
-        "Which forms track the losses that carry forward?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

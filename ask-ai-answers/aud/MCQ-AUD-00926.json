@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00926.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Fraud hides; errors don't.** An error is an accident; nobody is hiding it. Fraud is done on purpose by people trying not to be caught, so it is harder to find, and the report admits it.\n\nA quick way to sort the other choices: the auditor's section promises less than you might think.\n\n- Not \"always detect\": reasonable, not absolute.\n- Not \"responsible for internal control\": that is management's line.\n- Not \"an opinion on internal control\": understanding only, no opinion.\n\nThe trap is the first choice, which turns \"high level of assurance\" into \"always.\" The report uses the word \"always\" only to deny it.",
-      "followups": [
-        "What five things make fraud harder to detect?",
-        "What does reasonable assurance promise, then?",
-        "When does an auditor give an opinion on internal control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00089.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The line to remember is the criminal line:\n\n| Privilege | Civil tax matter | Criminal tax matter |\n|---|---|---|\n| §7525, a CPA's tax advice | Protected | Not protected |\n| Attorney-client, including a Kovel CPA | Protected | Protected |\n\nSo the sequence matters: **when crime is possible, the lawyer comes first, and the lawyer hires the CPA.** That is why a taxpayer who may face a criminal investigation is advised to hire an attorney and let the attorney engage the accountant.\n\nThe trap is the two-year-old advice memo. It is real tax advice from a CPA and would be protected in a civil examination, so it looks safe. But this is the Criminal Investigation division, and §7525 stops at the door of a criminal case.",
-      "followups": [
-        "What makes a communication fit a Kovel arrangement?",
-        "Are return workpapers ever privileged?",
-        "Do state accountant privileges help against the IRS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

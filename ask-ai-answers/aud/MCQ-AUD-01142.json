@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01142.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the required items as a ticket: no ticket, no report.\n\n- Every forecast or projection needs a **summary of significant assumptions**.\n- A projection also needs its **hypothetical assumptions identified** and its **limitations described**.\n\nIf any one is missing, the CPA issues no compilation report. It is not a matter for an extra paragraph or a restriction on use.\n\nThe trap is \"a compilation gives no assurance,\" which sounds like a reason the presentation does not matter. No assurance on the numbers does not mean no requirements for the presentation.",
-      "followups": [
-        "Is Bear's projection already limited to Kodiak Bank?",
-        "What does a compilation report on a forecast state?",
-        "Can a projection be examined under AT-C 305?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

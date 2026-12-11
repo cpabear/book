@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01061.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The paragraph lasts as long as the columns disagree.\n\n- A **retrospective** change repaints every column at once. The columns agree immediately, so the paragraph appears once, in the year of the change.\n- A **prospective** change, such as a new depreciation method, repaints only the new years. Old columns stay on the old basis until they roll off the statements, and the paragraph stays until they do.\n\nPanda's change was retrospective, and its Year 3 columns, Year 2 and Year 3, match. The tempting \"Yes\" relies on the year of the change still being shown, but what matters is whether any column is on the old basis, and none is.",
-      "followups": [
-        "How many years would a prospective change keep the paragraph?",
-        "What does the paragraph say in the year of the change?",
-        "Does an issuer's three-year income statement change this?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

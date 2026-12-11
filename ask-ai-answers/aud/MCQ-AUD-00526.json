@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00526.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a sandwich. Analytical procedures are the bread on both ends of every audit, and the filling is up to the auditor:\n\n- **Top slice, risk assessment:** required.\n- **Filling, substantive procedures:** optional.\n- **Bottom slice, overall review near the end:** required.\n\nThe trap in this question is that the senior's reasons are good ones. A few large transactions with unpredictable relationships really are a poor fit for substantive analytics, so skipping them is fine. But that is a reason to change the filling, not to throw away the bread. Whenever a stem says the auditor will rely on tests of details, the two required uses still stand.",
-      "followups": [
-        "When would substantive analytics be the better choice?",
-        "Is the overall review a substantive procedure?",
-        "Must planning analytics include revenue procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00275.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The override procedures have no off switch.\n\n| What might seem to excuse them | Does it? |\n|---|---|\n| A low assessed risk for estimates | No |\n| Reliance on effective controls | No, management can override them |\n| A documented rebuttal | No, override cannot be rebutted |\n\nAll three run in every audit: journal entries, estimates (with a look back at last year's), and unusual transactions.\n\nThe trap is \"Testing every manual journal entry recorded during the year.\" It sounds more rigorous than the answer, and journal entries are on the list, but the requirement is to select entries with fraud characteristics, not to test them all.",
-      "followups": [
-        "Why can management override effective controls?",
-        "Which fraud risk can be rebutted, and how?",
-        "Does the auditor need a specialist for estimates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

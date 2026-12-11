@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00494.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**Sample the control, not the cash.** Ask how often the control happens; that number is the population.\n\n- An approval on every check means thousands of occurrences, so sample transactions.\n- A review once a month means twelve occurrences a year, so sample months.\n\nThen two checks: spread the sample across the whole period of reliance, and for a review, look past the initials to what the reviewer actually did with the reconciling items.\n\nThe trap is the 3,000 transactions a month. They make the cash account feel like the population, but the controller's review does not operate on each check. It operates on the reconciliation, once a month.",
-      "followups": [
-        "How would a year-end inventory count control be tested?",
-        "Is a December test ever enough for reliance?",
-        "What does reperformance add to testing a reconciliation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

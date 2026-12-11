@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00706.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two checks, in order:\n\n1. **Who owned the goods at year-end?** FOB shipping point: the buyer, from the moment they ship. FOB destination: the seller, until they arrive.\n2. **Do the goods and the payable match?** Both in December, or both in January.\n\nReport 3122 passes the first check (the goods were rightly excluded) and fails the second (the payable came early). The trap is report 3121. It arrived in January, after the last receiving report, so it looks like the error, but FOB shipping point made the goods Bear's on December 29. The arrival date decides ownership only under FOB destination.",
-      "followups": [
-        "What if report 3122 had shipped FOB shipping point?",
-        "Where does the last receiving report number come from?",
-        "What does a payable without the goods do to the statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

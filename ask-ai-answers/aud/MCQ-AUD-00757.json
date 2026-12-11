@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00757.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The person who adds names to the payroll must never be the person who runs it. A ghost needs someone who can both create it and pay it; split those powers and the ghost has no way in.\n\n| Control | Type | Stops a ghost from being added? |\n|---|---|---|\n| HR alone adds employees and sets rates | Preventive, authorization | Yes |\n| Treasurer reviews the total | Detective, overall | No |\n| Second clerk recalculates pay | Accuracy check | No |\n| Pay by check | Changes the payment method | No |\n\nThe trap is the recalculation. It sounds thorough, but it checks the math, and a ghost's math is perfect.",
-      "followups": [
-        "What does the payroll register record?",
-        "Why is a review of the payroll total weak here?",
-        "Would a surprise distribution help if Kodiak paid by check?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

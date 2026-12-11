@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00174.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A `CHECK` is a printed menu; a lookup table is the specials board.\n\n- A printed menu suits dishes that never change. Adding one means reprinting, which here means a database administrator changing the table definition.\n- A specials board lets the chef add a dish any day. Here the controller adds an account as a row, and the foreign key turns away any journal line whose account is not on the board.\n\nKodiak's chart of accounts changes several times a year, so it goes on the board. The trap is the `CHECK` choice: it does enforce the list, so it looks right, but it is the wrong fit for a list that keeps growing. `NOT NULL` and `UNIQUE` check nothing about approval.",
-      "followups": [
-        "What risk comes with letting clerks add accounts?",
-        "Would Payments.Method suit a CHECK list?",
-        "Why is UNIQUE wrong in the journal lines table?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

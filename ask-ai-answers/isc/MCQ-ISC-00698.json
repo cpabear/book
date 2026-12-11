@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00698.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**SOC 1® is for the books; SOC 2® is for the business.** A SOC 1® report supports financial statement audits, so its circle is the people who keep or audit those books: the service organization's management, its current user entities, and their auditors. A SOC 2® report speaks to anyone dealing with the service organization who understands the service, so its circle is wider.\n\nA quick test for each reader: **has it used the service yet?**\n\n- Used the service during the period: fits both.\n- Still shopping: fits only SOC 2®.\n\nThe trap is the user auditor. It is easy to think of auditors as outsiders, but in SOC 1® the user auditor is the central reader.",
-      "followups": [
-        "Who are the other specified parties of a SOC 2® report?",
-        "Which criteria does Polar's SOC 2® description follow?",
-        "Could a business partner read Bear Co.'s SOC 1® report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

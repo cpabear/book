@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00166.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whether the child is a **part** or a **record of business**.\n\n- A part belongs to its parent and has no life without it: an invoice's lines. If the invoice goes, its parts go. `CASCADE`.\n- A record of business happened, whatever happens to the master file later: an invoice, a payment, a sale of a product. It must outlive any change to the customer, vendor, or product list. `RESTRICT`, and deactivate the master record instead.\n\nThe trap is InvoiceLines.ProductID. It is in the same table as the answer, but a product is not the thing the line is a part of; it is a master record the line refers to. One table can need `CASCADE` on one key and `RESTRICT` on the other.",
-      "followups": [
-        "How does a system retire a customer it cannot delete?",
-        "What would SET NULL do to Polar Inc.'s invoices?",
-        "Is cascading ever right from Customers to Invoices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

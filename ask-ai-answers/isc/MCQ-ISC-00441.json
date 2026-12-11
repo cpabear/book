@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00441.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Spraying is a lottery the attacker wins only if someone holds a ticket with a common password on it. So let no one hold one: screen every new password against lists of common and breached passwords.\n\nThree tempting fixes that miss:\n\n- **Tighter lockout:** spraying already stays under any threshold.\n- **More frequent changes:** users drift to \"Spring1!\" and \"Summer1!\", the very guesses sprayers make.\n- **Encryption:** protects passwords in transit, not against a correct guess.\n\nThe trap is the complexity rule. \"Password1!\" passes it easily, which is why complexity alone does not answer spraying.",
-      "followups": [
-        "Why are common passwords the ones sprayers try first?",
-        "Does password length matter against spraying?",
-        "What signs in sign-in logs point to spraying?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

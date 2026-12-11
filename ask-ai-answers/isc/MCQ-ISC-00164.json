@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00164.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Referential integrity is a one-way street, from child to parent. Ask one question of each child record: \"Does my parent exist?\"\n\n- Yes: fine, however many siblings it has.\n- No parent, and the design allows that (NULL): fine.\n- A parent named who does not exist: an orphan, and the violation.\n\nParents are never asked anything. A customer with no orders is just a parent without children.\n\nThe trap is the NULL. A cash sale with no customer looks like the orphan's cousin, but NULL means \"no link,\" which the design permits, while a value that matches nobody is a broken link.",
-      "followups": [
-        "When should a foreign key be declared NOT NULL?",
-        "What happens if a customer with orders is deleted?",
-        "Is invoice 5007 an example of an orphan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

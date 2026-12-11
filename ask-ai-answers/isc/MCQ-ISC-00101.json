@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00101.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Defaults are the vendor's decisions; the baseline is yours.\n\n| Who sets it | Whose controls it fits |\n|---|---|\n| Vendor defaults | Every customer, so no one in particular |\n| Process owners' approved settings | Grizzly's |\n\nThe verb to remember is **select**: the blueprint asks how parameters are selected, implemented, maintained, and monitored, and selecting means someone at the company actually chose each control-relevant value.\n\nThe trap is keeping the defaults and comparing against them every week. Weekly monitoring sounds rigorous, but monitoring keeps settings where they started. If they started at the vendor's defaults, it faithfully protects settings no one at Grizzly ever chose.",
-      "followups": [
-        "What does \"maintained\" mean for configuration parameters?",
-        "Can a consultant ever set the parameters?",
-        "Which settings count as control-relevant?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

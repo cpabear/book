@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00620.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Independence follows the testing. If the service auditor tests a company's controls, it must be independent of that company; if it does not test them, it need not be.\n\n- **Inclusive:** Kingfisher's controls are in scope and tested, so independence from Kingfisher is required.\n- **Carve-out:** Kingfisher's controls are left out and listed as CSOCs, so it is not.\n\nThe trap is \"Under neither method, since Kingfisher's controls are needed.\" Necessary controls are what make Kingfisher a subservice organization, and that sounds like enough to taint the firm. It is not: the firm's design work becomes a problem only if the firm ends up testing that work, and the carve-out method keeps it out of the examination.",
-      "followups": [
-        "Does Kingfisher need its own SOC report under carve-out?",
-        "Would designing Bear Co.'s own controls impair independence?",
-        "What threats come from operating a client's controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

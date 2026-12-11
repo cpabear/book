@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00589.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask each item one question: **why is it allowed on the balance sheet?**\n\n| Item | Its reason | Where it sits |\n|---|---|---|\n| Multi-use equipment | It has another use | Property, plant, and equipment, like any equipment |\n| In-process R&D from a business combination | It came with a business | Its own intangible line, not goodwill |\n\nMost R&D costs have no such reason and go straight to expense.\n\nThe question sets two traps, one per item. For the equipment, the trap is assuming all R&D is expensed. For the project, the traps are folding it into goodwill or applying the asset acquisition rule. \"Business combination\" in the stem means separate intangible, every time.",
-      "followups": [
-        "What other R&D items can reach the balance sheet?",
-        "What if the project were abandoned in Year 3?",
-        "How is goodwill computed when in-process R&D is recognized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

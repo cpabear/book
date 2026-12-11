@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00129.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Make a guest list for the audit file. Everyone invited is an auditor or someone who checks auditors:\n\n- the engagement team, planning and supervising the work now;\n- reviewers, including engagement quality reviewers;\n- next year's team;\n- inspectors and peer reviewers.\n\nNot invited: the client's bookkeepers (the client keeps its own records), management looking for comfort about its controls (the audit gives none), and investors or lenders (they get the report, not the file).\n\nThe trap is \"showing users how the audit was performed.\" It sounds like transparency, but users see the auditor's report, never the workpapers.",
-      "followups": [
-        "What does the auditor's report give users instead?",
-        "Does an audit give any assurance on internal control?",
-        "Do engagement quality reviewers rely on the file?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

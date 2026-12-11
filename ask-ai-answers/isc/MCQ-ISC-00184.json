@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00184.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Find the odd one out. Line up the three sources:\n\n- Dictionary: Open, Paid, Disputed\n- Schema: Open, Paid, Disputed\n- Data: Open, Paid, Disputed, Void\n\nThe data is the odd one out, so the rule was on paper and in the schema but not applied when those rows were saved. Had the dictionary been the odd one out, that would be drift; had the schema, a rule nobody enforces.\n\nThe trap is the NULL choice. A `CHECK` does let NULL through, but `SELECT DISTINCT` would show NULL, not the word Void.",
-      "followups": [
-        "What would it mean if only the schema differed?",
-        "Can a disabled CHECK be re-enabled without checking rows?",
-        "Is a lowercase \"paid\" status the same kind of problem?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

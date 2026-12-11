@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00505.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Talk is never enough, even in writing.\n\nTo use last year's test, the auditor has to confirm the control is unchanged, and the confirmation takes two kinds of evidence: someone says so (inquiry), and the auditor sees it (observation or inspection).\n\nRun each choice through that filter. Two people saying it is still only talk. A written representation is talk on letterhead. The payroll comparison is something the auditor sees, but it is about the expense, not the review. Only inspecting a Year 2 review pairs the payroll manager's word with evidence of the control itself.",
-      "followups": [
-        "Is inquiry ever useful in testing controls?",
-        "Why is a written representation not evidence about a control?",
-        "What if the payroll review addressed a significant risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

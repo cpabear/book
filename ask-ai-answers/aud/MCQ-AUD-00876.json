@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00876.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Reference reveals the share, not the name. When the group auditor makes reference, the report tells readers how large the other auditors' portion is, such as a percentage of total assets and revenues, but names the other firm only with its consent.\n\nThree things making reference is not:\n\n- joining the engagement team (that is involving a component auditor);\n- a qualified opinion (divided responsibility is not a modification);\n- naming the other firm by default.\n\nThe trap is the word \"divides.\" Divided responsibility sounds like a weaker opinion, but the opinion itself is unaffected.",
-      "followups": [
-        "Does an involved component auditor appear in the report?",
-        "Can the group auditor refer to an audit with a restricted report?",
-        "How do issuer audits divide responsibility with another firm?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

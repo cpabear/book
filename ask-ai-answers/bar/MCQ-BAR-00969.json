@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00969.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think \"W-2\": the financial summary is **W**ide, as in government-wide, and covers **2** years, this one and last.\n\n| Element | Financial summary | Look elsewhere |\n|---|---|---|\n| Level | Government-wide | Major funds: detailed analyses |\n| Time span | Current and prior year | Ten years: statistical section |\n| Amounts | Actual, condensed | Projections: not in MD&A at all |\n\nThe trap is the word \"condensed\" in the major fund choice. It sounds like a summary, but fund statements are not the source. The summary condenses the government-wide statements; the funds get their own explanations in the detailed analyses.",
-      "followups": [
-        "What does the major fund analysis have to explain?",
-        "Which statistical section category shows net position trends?",
-        "Can MD&A mention next year's adopted budget?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00468.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Hiding and filtering are curtains; encryption and authentication are locks. A curtain keeps a casual passerby from looking in, but anyone who wants in pulls it aside.\n\n- **Locks:** WPA3, 802.1X for each user, a separate guest network.\n- **Curtains:** a hidden network name, MAC address filtering.\n\nThe trap in this question is that two of the wrong choices just add more curtains: hide another name, register more addresses. The consultant has already said curtains add little, so look for the choice that installs a lock, and here the lock also replaces the three-year-old shared password with a sign-in for each person.",
-      "followups": [
-        "How does an attacker find a hidden network name?",
-        "What does 802.1X authenticate users against?",
-        "Does moving access points help at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

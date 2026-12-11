@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00009.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture where the firm stands:\n\n- **Beside the client, facing others** (promoting its shares, testifying for it): advocacy.\n- **Across from the client** (suing it, or being sued by it): adverse interest.\n- **Facing its own work** (auditing numbers it produced): self-review.\n- **Facing a payoff** (a fee tied to the outcome, or shares in the client): self-interest.\n\nThe trap here is the lawsuit. A courtroom suggests a fight, which pulls toward adverse interest, but adverse interest needs the firm and its client on opposite sides. In Kodiak's case the firm stands beside Kodiak, facing the supplier and the court. That is advocacy, and for expert witness work the forensic accounting interpretation says no safeguard can fix it.",
-      "followups": [
-        "What threat does a long audit relationship create?",
-        "Which threat arises if Kodiak sues the firm?",
-        "What is the undue influence threat?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

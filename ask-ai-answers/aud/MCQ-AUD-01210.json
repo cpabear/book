@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01210.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture a stack of plates: each layer adds reports, and nothing comes off.\n\n- **GAAS:** opinion on the financial statements.\n- **GAGAS:** add a report on internal control and compliance, with **no opinion** in it.\n- **Single audit** ($1,000,000 or more of federal awards expended): add an **opinion** on compliance for each major program, and more.\n\nTwo quick checks: the only new opinions come from the single audit layer, and the GAGAS report never goes away.\n\nThe trap is the significant deficiency. It invites an \"opinion on internal control,\" but a GAGAS audit reports control findings without giving an opinion on them.",
-      "followups": [
-        "What was the single audit threshold for earlier fiscal years?",
-        "Does the GAGAS report include officials' views on findings?",
-        "How much CPE does GAGAS require of auditors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

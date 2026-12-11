@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00799.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Recount at every handoff, and the day it breaks is day one of the C year.\"\n\nWalk the shares through the year and recount each time they move:\n\n- **March 1:** one shareholder becomes one estate. Count stays 99.\n- **August 1:** one estate becomes three friends. Count becomes 101.\n\nThen remember the two kinds of endings:\n\n| How the election ends | Effective |\n|---|---|\n| Disqualifying event | The date of the event |\n| Revocation, no date named | January 1 of this year or next, depending on when it is filed |\n\nThe traps are the death, which looks like a change of owner but is not a disqualifying one, and July 31, which is where the S year ends, one day before the C year begins.",
-      "followups": [
-        "What if the estate had passed the shares to one heir?",
-        "Would a charity buying shares count toward the 100?",
-        "What other events end an election on the day they occur?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

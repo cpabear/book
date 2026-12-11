@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00641.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A hook: **the letter and the report share a birthday.** Whatever date goes on the service auditor's report goes on management's representation letter.\n\nWhy: one representation says management has disclosed events after the period, up to the report date. A letter dated any earlier would leave a gap between its date and the report, when something could happen that management never confirmed.\n\nThe trap is an earlier milestone that sounds final: the period end, the day management delivered its assertion, or the day testing finished. None of them is the end of the service auditor's work. The report date is.",
-      "followups": [
-        "What if something happens between testing and the report date?",
-        "Can representations replace tests of controls?",
-        "Which events after the period must management disclose?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

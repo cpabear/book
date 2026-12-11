@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00911.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the ending column as the sum of the others: beginning + receipts - disbursements = ending. An error lands in the column where it arose and carries into the ending column, unless it clears during the month.\n\n- **An error in this month's activity:** its own column (receipts or disbursements) and the ending column.\n- **An error in the books from an earlier month:** the beginning and ending columns.\n- **A list error at the start of the month that clears this month:** the beginning column and this month's activity column, with the ending column fine.\n\nThe trap here is the November check left off the list. It sounds like a disbursements error, but it starts at November 30 and clears by month-end, so its pattern skips the ending column.",
-      "followups": [
-        "Which columns fail for a December deposit left off the list?",
-        "Why does a cleared item leave the ending column alone?",
-        "Would a bank error show the same patterns?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

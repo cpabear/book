@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00966.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of RSI as the bread of a sandwich: MD&A is the top slice, the required schedules after the notes are the bottom slice, and the basic financial statements are the filling. Supplementary information, such as combining statements, is served on the side, after the sandwich.\n\nCombining statements only break the nonmajor column of the fund statements into its individual funds. That extra detail sits outside the RSI bread, as supplementary information.\n\nThe trap is the pension schedule, which looks like optional detail but is RSI.",
-      "followups": [
-        "Which budgetary comparisons are required as RSI?",
-        "Is the letter of transmittal RSI?",
-        "What goes in the statistical section?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00650.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run every item through a two-by-two grid: will it ever even out, and which way does it push book income?\n\n| | Add back | Subtract |\n|---|---|---|\n| **Permanent** | Interest to carry tax-exempt bonds | Life insurance proceeds |\n| **Temporary** | Warranty accrual over payments | |\n\nState income tax stays off the grid: the books and the return both deduct it in the same year.\n\nThe trap is that two wrong choices each get half the grid right. The warranty accrual is in the right column but the wrong row, because the costs become deductible once paid. The life insurance proceeds are in the right row but the wrong column, because they are income on the books, not an expense.",
-      "followups": [
-        "Which permanent differences are subtracted on Schedule M-1?",
-        "Are life insurance premiums also a permanent difference?",
-        "Why is federal income tax added back but not state?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

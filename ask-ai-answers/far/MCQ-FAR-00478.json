@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00478.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **free in, all to APIC out.**\n\n| Shares came back by | Cost recorded | On resale, credit APIC for |\n|---|---|---|\n| Purchase (cost method) | The price paid | Only the excess over cost |\n| Donation | Nothing: memo entry | The whole proceeds |\n\nBecause a donation has no cost, every dollar of the resale is above cost, so all of it goes to APIC (Donated Capital).\n\nThe trap is a gain. Reselling shares that cost nothing looks like pure profit, but no gain is ever recognized on a company's own shares. A second trap is crediting Common Stock: the shares were issued long ago, and their par is already there.",
-      "followups": [
-        "What if the resale price were below the donation-date value?",
-        "Do donated shares receive dividends while held?",
-        "Can treasury stock transactions ever credit retained earnings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

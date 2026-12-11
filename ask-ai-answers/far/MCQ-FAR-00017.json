@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00017.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the defect to the component it fails:\n\n| Defect | Component it fails |\n|---|---|\n| Something left out | Complete |\n| A thumb on the scale | Neutral |\n| A mistake in the number or its description | Free from error |\n\nKodiak puts a thumb on the scale: it reports accurate estimates but chooses among them for a reason that has nothing to do with the liability.\n\nThe trap is freedom from error, which sounds right because estimates are involved. An honestly labeled estimate made with a sound process is free from error. Choosing which one to report in order to hit a bonus is bias.",
-      "followups": [
-        "Is conservatism consistent with neutrality?",
-        "What are the two components of relevance besides materiality?",
-        "Why did the FASB stop using the term reliability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

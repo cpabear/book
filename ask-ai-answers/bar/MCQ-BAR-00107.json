@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00107.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To place an activity, ask what makes it happen one more time:\n\n- One more **unit**? Unit-level (machine time to shape it).\n- One more **batch** or run? Batch-level (a setup).\n- One more **product line**? Product-sustaining (keeping its design current).\n- Only because the **plant** exists? Facility-level (insurance, heat).\n\nA setup is triggered by starting a run, not by making a unit, so a run of 50 and a run of 5,000 cost the same to set up.\n\nThe trap is the machine-running choice. It involves the same machines as a setup, but it happens for every unit, so it belongs in a unit-level pool.",
-      "followups": [
-        "Where does a final inspection of each unit belong?",
-        "What driver would a batch-level pool use?",
-        "Why does a volume-based rate miss batch-level costs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01139.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two rules, one line each:\n\n1. **No limit agreed: report everything.** Users draw their own conclusions, so every finding goes in.\n2. **Limit agreed: report what is above it, and say so.** A filter is fine only if readers can see it.\n\nIn short, nothing in an AUP report is filtered silently.\n\nThe trap is the choice with the three larger differences and no mention of the limit. It gets the list right but hides the filter, which leaves readers thinking only three differences turned up.",
-      "followups": [
-        "Can findings include the CPA's judgment about the balances?",
-        "When must the materiality limit be agreed?",
-        "Is the AUP report restricted to Kodiak Bank?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

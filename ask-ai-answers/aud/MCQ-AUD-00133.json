@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00133.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Retention has four tests, and the file must pass all of them every day of the period:\n\n1. **Whole:** nothing deleted.\n2. **Safe:** confidential and protected from unauthorized change.\n3. **Readable:** still retrievable after any move to a new system.\n4. **Long enough:** seven years from release for an issuer, five for a nonissuer.\n\nEach wrong choice fails one test. Year 7 fails \"long enough.\" Keeping only the completion document and the report, or moving only the opinion workpapers, fails \"whole.\"\n\nThe trap is that the move sounds like an opportunity to clean house. During retention, it is only an obligation to carry everything across intact.",
-      "followups": [
-        "Is an engagement completion document required for nonissuers?",
-        "What may be removed before the file is locked?",
-        "Do the same rules apply to paper files?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00144.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The letter answers four questions, in order:\n\n1. **What do the words mean?** The definitions.\n2. **What did we find, and what could it do?** The descriptions and potential effects.\n3. **What was the audit not designed to do?** The context about its limits.\n4. **Who may read this?** The restricted-use alert.\n\nQuestion 3 is the answer here. Read it as the letter's built-in modesty: the audit looked at controls only to plan its own work, so it cannot promise the list is complete.\n\nThe trap is the reassuring sentence, \"no other significant deficiencies were found.\" It sounds helpful, but it is the one thing the letter may never say.",
-      "followups": [
-        "Can the letter suggest fixes for the deficiencies?",
-        "Does the restricted-use alert cover regulators?",
-        "What if management is involved in the deficiencies?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

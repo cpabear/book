@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00009.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of OCI and AOCI the way you think of net income and retained earnings:\n\n| Flow for the period | Running balance |\n|---|---|\n| Net income, in the income statement | Retained earnings, on the balance sheet |\n| OCI, in the statement of comprehensive income | AOCI, on the balance sheet |\n\nThe \"A\" in AOCI stands for accumulated: it is the total since the start, and totals live on the balance sheet. When a question says \"cumulative\" or \"since they were bought,\" look to AOCI. When it says \"during the year,\" look to OCI.",
-      "followups": [
-        "Where does AOCI appear in the statement of changes in equity?",
-        "Is AOCI part of total stockholders' equity?",
-        "Which items go to OCI instead of net income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

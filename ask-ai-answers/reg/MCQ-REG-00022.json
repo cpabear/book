@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00022.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the act to its weight:\n\n- **Falsify** a return: **felony, 3 years** (§7206(2)).\n- **Leak** a return: **misdemeanor, 1 year** (§7216).\n\nFalsifying corrupts the return itself, so it carries the heavier crime; leaking misuses information on a return that may be perfectly true.\n\nThe trap in this question is the clients' ignorance. It is tempting to think a crime needs a guilty taxpayer, but §7206(2) turns on the preparer's willfulness, not the taxpayer's knowledge. Casey's clients not knowing about the fictitious deductions does nothing to help her.",
-      "followups": [
-        "What civil penalty applies to disclosing return information?",
-        "Would selling client data be a §7216 crime?",
-        "Is a §7206(2) conviction disreputable conduct under Circular 230?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

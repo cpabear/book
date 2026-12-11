@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00688.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Relevance asks about the activity. Met asks about the control.**\n\n- Does Panda do the thing A1.3 is about (keep a recovery plan that should be tested)? Yes, so A1.3 is relevant.\n- Does Panda have a control for it (testing)? No, so A1.3 is likely not met.\n\nA smoke detector with dead batteries does not make fire \"not relevant\" to the house. It makes the house unprotected.\n\nThe trap is the honest-sounding reason. \"Panda performs no such testing\" is true, and DC8 does ask for a reason, so the draft looks compliant. But the reason describes a missing control, which is exactly what a \"not met\" finding is for.",
-      "followups": [
-        "Is outsourcing ever a valid not-relevant reason?",
-        "What does criterion A1.3 address?",
-        "Why is the DC8 statement itself a misstatement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

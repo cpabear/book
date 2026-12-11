@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00905.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each error: did it reach one record, or both?\n\n| The error reaches | The reconciliation | What finds it |\n|---|---|---|\n| One record only | Shows a difference | The reconciliation |\n| Both records the same way | Agrees | Evidence outside the books, such as shipping records |\n\nKeep the chapter's line in mind: \"Agreement is not proof.\" Two records can agree because both are right or because both are wrong.\n\nThe trap here is assuming every error shows up in a reconciliation. A cutoff error recorded in both records, or a transaction missing from both, slips through. On the exam, a fact pattern that mentions shipping dates is pointing at cutoff.",
-      "followups": [
-        "Which outside records pair with a cash reconciliation?",
-        "Is a sale missing from both records also undetectable?",
-        "Why is a manual control account entry easy to spot?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

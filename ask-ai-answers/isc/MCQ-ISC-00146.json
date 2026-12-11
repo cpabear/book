@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00146.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a cash drawer. It holds dollars and cents, exactly, and it is counted by value. Only one type behaves the same way:\n\n- **Whole numbers** (`INTEGER`) have no coin tray: the cents have nowhere to go.\n- **Floating point** (`FLOAT`, `REAL`) counts coins approximately: fine for measuring a mountain, not for a ledger that has to balance to the penny.\n- **Text** (`VARCHAR`) files the bills alphabetically: \"900\" ahead of \"4500\".\n- **Exact decimal** (`DECIMAL(12, 2)`) is the drawer itself: exact, with two places for cents.\n\nThe trap is `FLOAT`'s \"very wide range,\" which sounds like room to grow. Range is not the issue; twelve digits already cover any payment under $10 billion. Exactness is.",
-      "followups": [
-        "Should a bank routing number use DECIMAL too?",
-        "Would storing amounts in cents make INTEGER acceptable?",
-        "Why does a text amount field break totals?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

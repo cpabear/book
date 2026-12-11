@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00203.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A partner's old debts walk out the door with him. Only the creditor can take them off his hands.\n\nSort each fact by what it can actually do for Ben:\n\n| Fact | What it does |\n|---|---|\n| The buyout, and his partners' promise to pay | Gives him a right to be repaid by the partnership |\n| Notice to Polar of his withdrawal | Protects him from debts incurred after he left |\n| Polar's agreement to release him | Would end his liability for the March debt, but it never happened |\n\nThe trap is that two facts sound like protection. They are real protections, but neither reaches a debt incurred in March, before Ben withdrew. Only the creditor's release does.",
-      "followups": [
-        "How long is a departed partner liable for new debts?",
-        "Does the 90-day rule help Ben here?",
-        "What if Polar had agreed to release Ben?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00551.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the costs by what encryption protects: **the data, not the device.**\n\n- **Costs tied to the device or the incident:** investigating, replacing the laptop, disabling its accounts. These come with any theft, encrypted or not.\n- **Costs tied to readable data:** notifying 20,000 customers and paying for credit monitoring. These can disappear when the thief has only ciphertext and no key.\n\nThe trap is the investigation. It feels like something encryption should spare Polar, but it is how Polar confirms that the key stayed safe, which is what earns the relief from notification in the first place.",
-      "followups": [
-        "Do state laws treat encrypted data the same way?",
-        "Does Polar still need to document the loss?",
-        "How would ALE capture the savings from encryption?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

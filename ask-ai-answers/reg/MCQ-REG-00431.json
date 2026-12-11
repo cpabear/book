@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00431.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a one-way door. From separate to joint, it stays open for 3 years, timed from the original April 15 due date. From joint to separate, it shuts on the due date.\n\nTwo details set the traps:\n\n- **Extensions do not move the clock.** Gil and Hana filed on October 15, 2027, but their 3 years run from April 15, 2027, to April 15, 2030.\n- **The one-year rule belongs to someone else.** Only a decedent's personal representative gets one year, including extensions, to undo a joint return, and it does not help living spouses.\n\nThe trap is counting from the date the returns were actually filed, which leads to October 15, 2030.",
-      "followups": [
-        "What if they had filed jointly on March 1, 2027?",
-        "When can a representative replace a joint return?",
-        "What events close the 3-year window early?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

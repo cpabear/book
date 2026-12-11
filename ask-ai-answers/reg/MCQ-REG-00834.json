@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00834.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Where moves ordinary business income; whether moves line 18.**\n\n- *Where* an item sits (page 1 or Schedule K, line 7 or line 8) changes ordinary business income at most. Line 18 counts every income and deduction item wherever it sits.\n- *Whether* an item counts at all (deductible or nondeductible) changes line 18, and so shows up in the Schedule M-1 reconciliation.\n\nThe trap is that all four choices are real errors of the same $6,000. Three are errors of where. Only the penalty is an error of whether, so it is the only one Schedule M-1 can catch.",
-      "followups": [
-        "Which nondeductible items besides penalties go on line 16c?",
-        "Would deducting distributions also create an M-1 difference?",
-        "How should the reviewer fix the other three errors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

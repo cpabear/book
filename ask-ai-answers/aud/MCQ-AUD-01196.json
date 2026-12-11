@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01196.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three roles, three sentences in the report:\n\n| Who | What the report says about them |\n|---|---|\n| Sun Bear (responsible party) | It is responsible for its cash and receivables |\n| First Den Bank (engaging party) | It agreed the procedures are appropriate for its purpose |\n| Every user | Each decides whether the procedures meet its needs |\n\nThe practitioner's own role is to perform the procedures and report the findings, never to judge them sufficient.\n\nThe trap is the restriction choice. It describes the old rule, which made restriction automatic; under AT-C 215 as revised by SSAE 19, a restriction is the practitioner's option.",
-      "followups": [
-        "Does Sun Bear have to sign anything for the engagement?",
-        "Why does the report avoid saying the procedures are sufficient?",
-        "What does \"had we performed additional procedures\" warn readers about?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00497.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The rhythm is **test, skip, skip, test**.\n\nOne test buys two audits of reuse, as long as the control stays unchanged and does not address a significant risk. Count it out: Year 1 test, Year 2 skip, Year 3 skip, Year 4 test.\n\nTwo traps sit on either side. Year 2 is the PCAOB habit of testing every year, which does not apply to a nonissuer. Year 3 and Year 5 come from miscounting \"every third audit\": one skip is too few, three is too many.",
-      "followups": [
-        "Why can Year 3 still rely on the Year 1 test?",
-        "What resets the rhythm before Year 4?",
-        "After a Year 3 test, when is the next one due?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

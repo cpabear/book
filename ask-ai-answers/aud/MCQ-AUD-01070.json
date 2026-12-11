@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01070.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Statements get opinions; information gets checked.\n\n- **Comparative financial statements:** each year is a complete set, and each gets the opinion.\n- **Comparative information:** the prior year is a set of amounts inside this year's statements. Only this year gets the opinion, and the prior amounts get checked for presentation and agreement.\n\nTwo choices fail one half of that: one skips the check, and one adds an opinion that does not exist. And who audited Year 1 is beside the point; the form of presentation decides.",
-      "followups": [
-        "What does the auditor compare the prior amounts against?",
-        "Would the answer change for an issuer?",
-        "What if Year 1 had not been audited at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

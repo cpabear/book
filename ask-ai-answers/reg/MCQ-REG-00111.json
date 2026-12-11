@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00111.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**When the agent has skin in the game, the principal can't take the game away.**\n\nAn agency coupled with an interest means the agent holds a property interest in the very thing the agency is about, like a lender's security interest in collateral it may sell. Two consequences follow, and both run against the usual rules:\n\n- The principal **cannot revoke** it.\n- It **survives** the principal's death or incapacity.\n\nThe trap is the familiar rule that a principal always has the power to revoke. It is true for ordinary agencies, and Morgan's written notice looks like a textbook revocation. But the bank's authority protects the bank's own loan, so the notice has nothing to end.",
-      "followups": [
-        "What counts as an interest in the subject matter?",
-        "Why doesn't the duty of loyalty stop the bank from selling?",
-        "Would an ordinary agent's authority survive revocation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

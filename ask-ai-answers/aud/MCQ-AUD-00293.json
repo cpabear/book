@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00293.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each category a verb:\n\n- **Operations:** run and protect. Work efficiently and keep assets from being lost.\n- **Reporting:** tell it right. Make internal and external reports reliable.\n- **Compliance:** obey. Follow the laws that apply.\n\nLocks, badges, and cameras protect, so they belong to operations.\n\nThe trap is reporting. The auditor studies this control because it protects the existence of inventory, so it feels like a reporting control. But the auditor's interest does not change COSO's category: safeguarding assets sits under operations. And there is no fourth category; \"strategic\" comes from COSO's risk management framework.",
-      "followups": [
-        "Does a monthly reconciliation serve reporting or operations?",
-        "Which objective category matters most to the auditor?",
-        "Is a voluntary nonfinancial report part of reporting?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

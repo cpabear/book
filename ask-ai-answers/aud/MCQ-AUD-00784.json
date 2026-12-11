@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00784.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a signature and a witness. Management signs the statement that it has disclosed every known actual or possible claim. The lawyer is the independent witness who confirms the matters the lawyer handles. A signature without a witness leaves the evidence incomplete, and so does a witness without the signature.\n\nThe trap is using the representation as a replacement if the lawyer does not respond. It sounds like a practical fallback for a slow lawyer, but management's word cannot fill a gap in independent corroboration. The auditor follows up with the lawyer, and a refusal to furnish the information is a scope limitation.",
-      "followups": [
-        "Does the representation cover matters no lawyer handled?",
-        "What makes a lawyer's refusal a scope limitation?",
-        "What if the lawyer reports a suit management left out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

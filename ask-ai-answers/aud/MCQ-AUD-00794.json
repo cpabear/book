@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00794.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Gone in consolidation, gone from the note.\"\n\nThe disclosure exemption follows elimination. If a transaction disappears when the parent and subsidiary are combined, the consolidated notes have nothing to explain. If it survives, and it is material, it is disclosed.\n\nThe trap is the equity method investee. Polar is a related party, just like Cub, so it is tempting to treat the two alike. But Polar is not consolidated, its transactions are not eliminated, and material ones are disclosed.\n\nA smaller trap: \"normal selling prices\" sounds like the reason the Cub sales are exempt. It isn't. Price never decides the exemption.",
-      "followups": [
-        "What is the other disclosure exception?",
-        "Is an officer's travel reimbursement disclosed?",
-        "Why does a loan to an officer fall outside the exception?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

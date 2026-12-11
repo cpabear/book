@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00063.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the prefix. **Syn**chronous means \"together in time\": the transaction and the copy finish together, so the transaction waits. **A**synchronous means \"not together\": the copy trails a moment behind, so the transaction is fast but the newest changes can be lost.\n\n| Technique | Transaction waits? | Can lose recent changes? |\n|---|---|---|\n| Synchronous | Yes | No |\n| Asynchronous | No | Yes |\n\nThe trap is the mixed pair, asynchronous with \"each transaction waits.\" The two drawbacks trade off, so a technique has one or the other, never both. The one Kodiak avoided, the wait, tells which one it accepted, the loss.",
-      "followups": [
-        "Which one suits a system that cannot lose data?",
-        "Where does mirroring fit in this table?",
-        "Do both kinds copy a mistaken deletion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

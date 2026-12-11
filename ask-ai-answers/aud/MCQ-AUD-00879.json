@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00879.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fair, not safe. The opinion says the statements are fairly presented, with reasonable assurance. It does not say the loan is safe, the business is well run, or the numbers are guaranteed.\n\nTwo phrases carry the whole answer: **reasonable** assurance, not absolute, and **fairly presented**, not a good credit risk.\n\nThe trap is the loan officer's reading. An unmodified opinion makes Bear's statements more reliable as a basis for the bank's own credit decision; it does not make that decision for the bank.",
-      "followups": [
-        "Is reasonable assurance a high level of assurance?",
-        "Does rising net income affect the opinion?",
-        "What inherent limitations keep assurance from being absolute?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

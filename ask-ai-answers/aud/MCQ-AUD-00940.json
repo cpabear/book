@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00940.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A picture to keep: the client may hold the pen, but the auditor holds the envelope, both going out and coming back.\n\n- **Pen (fine for the client):** writing the request, its letterhead, its signature.\n- **Envelope (the auditor's alone):** choosing which balances go out, mailing them, and receiving every reply.\n\nThe trap is the letterhead. A request on Bear's letterhead, signed by Bear, looks like the weak spot, so the choice that moves it onto the auditor's letterhead is tempting. But signatures are not where confirmations go wrong. Replies that detour through the client are.",
-      "followups": [
-        "Can the auditor send confirmations by email?",
-        "What makes a blank confirmation form stronger evidence?",
-        "Who signs the audit inquiry letter to the lawyer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

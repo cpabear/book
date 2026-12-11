@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00479.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Least privilege is **how much** you can do; need to know is **what** you can see.\n\nA hotel key card shows both. Least privilege decides whether the card opens doors at all, or also the safe in the office. Need to know decides which rooms it opens: your room, not every room on the floor.\n\nPanda's generalists already have the right kind of key (view and update, no pay approval). Panda now wants each key to open only the rooms for the departments that generalist supports.\n\nThe trap is that any limit on access sounds like least privilege. When the rights stay the same and only the set of records shrinks, it is need to know.",
-      "followups": [
-        "Which principle stops a clerk from approving payments?",
-        "Can a user follow least privilege but violate need to know?",
-        "Where does allowlisting fit among these principles?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

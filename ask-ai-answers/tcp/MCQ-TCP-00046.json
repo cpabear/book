@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00046.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each extra coverage: does it pay ordinary medical bills before the deductible? If yes, the HSA is out. The exceptions are narrow and easy to list:\n\n| Allowed beside an HSA | Ends eligibility |\n|---|---|\n| Limited-purpose FSA (dental and vision only) | General-purpose health FSA |\n| Telehealth before the deductible | Medicare |\n| Direct primary care up to $150 a month ($300 for more than one person) | |\n\nThe trap is that two choices are FSAs. The word in front decides it: \"limited-purpose\" stays away from general medical bills, while \"general-purpose\" pays them from the first dollar. Read the adjective before the acronym.",
-      "followups": [
-        "Why does a limited-purpose FSA not count as other coverage?",
-        "Does the $150 direct primary care limit change after 2026?",
-        "Which plans count as HDHPs starting in 2026?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

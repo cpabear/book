@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00780.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Tell the client, not the auditor.\"\n\nFor an unasserted claim management has not listed, the lawyer's duty runs to Panda: if a claim needs disclosure, the lawyer advises Panda and consults with it. The letter only asks the lawyer to confirm that understanding.\n\nThe trap is the choice that sounds most thorough: asking the lawyer to list each claim with a loss estimate. That is close to what the letter asks about pending litigation, and it is exactly what it does not ask about unasserted claims, because naming a claim no one has made could breach confidentiality and invite the claim.",
-      "followups": [
-        "What does the letter ask about pending litigation?",
-        "Which unasserted claims does management list itself?",
-        "What if the lawyer disagrees with management's list?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

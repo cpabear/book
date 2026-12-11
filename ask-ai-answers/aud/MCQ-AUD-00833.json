@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00833.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Here is the irony to hang it on: the issuer is the one that does not count from the issue date.\n\n- **Issuer (PCAOB):** count from the balance sheet date, up to one year. December 31, Year 1, becomes December 31, Year 2.\n- **Nonissuer (AICPA, under GAAP):** count from the date the statements are issued or available to be issued. Here that would be March 10, Year 3.\n\nAnd no one counts from the report date, so February 28 of either year is out.\n\nThe trap is March 10, Year 3. It is a real period, the one Grizzly's own management uses under GAAP, but the question asks about the auditor under PCAOB standards.",
-      "followups": [
-        "Why is the report date never the starting point?",
-        "How would a June 30 year-end change the answer?",
-        "Which period applies when the framework sets none?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

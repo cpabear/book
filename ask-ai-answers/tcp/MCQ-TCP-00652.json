@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00652.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When the government takes real estate, it gives back more: a broader test and a longer clock.\n\n- **Condemned business or investment real property:** any like-kind real property, **3 years**.\n- **Everything else** (fire, storm, theft, or condemned property that is not business or investment real estate): property that does the same job, **2 years**.\n\nBoth clocks start at the close of the tax year the gain is first realized, never on the date of the event.\n\nThe traps here are borrowed rules. February 10 is §1031's 180-day deadline, which has nothing to do with §1033. August 14, 2029, counts from the event instead of from year-end.",
-      "followups": [
-        "When does the 4-year replacement period apply?",
-        "Does a sale under threat of condemnation get 3 years?",
-        "Would condemned machinery get the 3-year period?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

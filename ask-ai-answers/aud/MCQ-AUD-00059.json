@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00059.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Preapproval never leaves the committee room. The committee can hand the pen to one of its own members, but not to anyone outside it: not management, not internal audit, not the auditor.\n\nOne quick test for any delegate: does this person sit on the audit committee? If not, the answer is no, however senior the person is or however the reporting lines run.\n\nThe trap is the head of internal audit. A reporting line to the committee makes the role sound independent, but the head of internal audit is still part of management.",
-      "followups": [
-        "Does the delegated member need to report to the full committee?",
-        "Can preapproval be given for a whole year's tax services?",
-        "Why can't management approve the auditor's services?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

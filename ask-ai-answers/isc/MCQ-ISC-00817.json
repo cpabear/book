@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00817.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Remember the SOC 2®-only items as promises and problems:\n\n- **Promises:** the principal service commitments and system requirements, what the provider has promised customers and what the system must do to keep those promises.\n- **Problems:** relevant system incidents, the times the system may have failed to keep them.\n\nA SOC 1® report makes no such promises to measure. It is built on control objectives tied to user entities' financial reporting.\n\nEverything else in the question's choices appears in both descriptions: the controls, the CUECs, and the subservice organizations with their CSOCs. The trap is that these sound SOC 2®-flavored, especially CSOCs, but both reports need them, because both kinds of users must know what others are assumed to do.",
-      "followups": [
-        "What criteria evaluate the SOC 2® controls?",
-        "Does a SOC 1® description list system incidents?",
-        "What does management assert in a SOC 2® report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

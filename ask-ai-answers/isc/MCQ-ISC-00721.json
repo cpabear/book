@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00721.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Carved out is not cut out.** A carve-out moves who performs the control, not whether the criterion applies.\n\nThen remember the ladder of consequences for a refusal, from mild to severe:\n\n1. Confined misstatement: qualified.\n2. Pervasive misstatement: adverse.\n3. An applicable criterion missing: disclaimer, or walk away.\n\nThe trap is Kingfisher's own SOC 2® report. It sounds like the physical access question is handled, so dropping CC6.4 feels harmless. But Polar's report must still cover the criterion, pointing to Kingfisher's CSOC.",
-      "followups": [
-        "Which criteria did Polar's description say Kingfisher meets?",
-        "What if Polar had refused to disclose Sun Bear?",
-        "Does withdrawal depend on law or regulation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

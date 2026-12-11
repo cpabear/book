@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00047.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Nobody can skip a step that was never written down.\n\nThat one line separates the two choices that are easiest to confuse:\n\n- **Deviation:** the flowchart shows a control, and someone did not do it.\n- **Design gap:** the flowchart and the process agree, and the control is in neither.\n\nThe fix tells the classes apart, too: a deviation calls for doing the documented step, a design gap for adding a new one.\n\nThe trap is the shipment to a customer with no credit history. It feels like a lapse by whoever shipped it, which suggests a deviation. But the shipping clerk did exactly what the flowchart said; the flowchart just never asked for a credit check.",
-      "followups": [
-        "How would a documented but skipped credit check be classified?",
-        "What fix does out-of-date documentation call for?",
-        "Which AIS process includes credit approval?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

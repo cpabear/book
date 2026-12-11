@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00864.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The salesperson may talk, and the truck may deliver; nobody may pick up a tool.\n\nP.L. 86-272 protects a narrow pattern: asking for orders of goods (in person or by advertising), approving them outside the state, and shipping them in from outside. Anything done to the goods once they arrive, such as installing or repairing them, is a service, and services fall outside the statute.\n\nThe trap is that every choice happens in Indiana. Location alone does not decide it; what decides it is whether the activity is soliciting orders for goods or something more.",
-      "followups": [
-        "Would a warehouse in Indiana end the protection?",
-        "How do sales taxes reach remote sellers?",
-        "What happens to protected sales under a throwback rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

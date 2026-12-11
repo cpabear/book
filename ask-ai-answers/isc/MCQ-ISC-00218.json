@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00218.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Watch for one word in a dictionary entry: **\"copied.\"** A copied value gives a fact a second home, and second homes drift: Polar's buyer 31 became \"D. Cole\" on one PO.\n\nThen ask the keep-or-drop question: does the copy say anything about this row that the row's own fields do not already say?\n\n- The price charged on an invoice line: yes, it can differ from the list price. Keep it.\n- A buyer's name on a PO that already holds BuyerID: no. Drop it and look it up.\n\nThe traps give BuyerName a role it does not have: a foreign key (that is BuyerID's job), a calculated field (copying is not calculating), or an alternate key (a buyer has many POs).",
-      "followups": [
-        "How does Panda look up the name after dropping it?",
-        "Is a copied value ever acceptable as deliberate redundancy?",
-        "Which normal form does a copied name usually break?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

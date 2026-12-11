@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00078.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the name as a recipe: **normal costing = actual direct costs + applied overhead.**\n\nThe other systems each change one ingredient:\n\n- **Actual costing** swaps applied overhead for actual overhead, which no one knows until the year ends.\n- **Standard costing** swaps actual materials and labor for standard amounts.\n\nA memory hook: \"Trace what you can, apply what you can't.\" Materials and labor can be traced to a job from requisitions and time records, so they go on at actual cost. Overhead can't be traced, so it goes on at the predetermined rate.\n\nThe trap in this question is the word \"actual.\" Two choices start with actual direct costs, and only the overhead term separates them. Under normal costing, the overhead term is always \"applied.\"",
-      "followups": [
-        "How is applied overhead computed for one job?",
-        "What does standard costing charge for direct labor?",
-        "Is overhead a product cost or a period cost?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

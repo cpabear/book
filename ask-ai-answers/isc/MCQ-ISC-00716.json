@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00716.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Known problems get a verdict; unknowns get a caveat.**\n\n- Found a misstatement: qualified or adverse.\n- Could not look: qualified \"for the possible effects\" or a disclaimer.\n\nAdverse needs a known misstatement, so it never answers a scope limitation.\n\nThen scale by reach, the same way for both: confined means qualified; pervasive means the stronger response.\n\nThe trap is the refusal. Management blocking access feels like it deserves the harshest result, but the refusal sends the service auditor to the withdrawal question, not to a stronger opinion. Here it chose to stay, and the effects are confined.",
-      "followups": [
-        "Why can't a scope limitation lead to an adverse opinion?",
-        "What wording does a qualified opinion for possible effects use?",
-        "When should the service auditor withdraw instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

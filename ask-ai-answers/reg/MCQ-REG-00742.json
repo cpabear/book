@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00742.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the test as a gate, not a command.\n\n- **The gate opens on an average.** Add the three prior years and divide by 3: ($22 + $30 + $41) million ÷ 3 = $31 million. No single year decides it.\n- **An open gate is optional.** A corporation that passes may walk through to the cash method or stay on accrual.\n\nThe question sets a trap on each side. The $41 million year tempts a candidate to shut the gate on one big year, and the \"only the cash method\" choice treats the open gate as a push. Average first, then remember it is a choice.",
-      "followups": [
-        "What if the average were exactly $32 million?",
-        "What happens if Polar's average later exceeds the threshold?",
-        "Does the test use gross receipts or taxable income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

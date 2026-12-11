@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00972.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Uncertainty is not a flaw. Keep two kinds of finding apart:\n\n| What the auditor finds | What the report does |\n|---|---|\n| A problem with the statements or the evidence (a misstatement or a scope limitation) | Modifies the opinion |\n| An unknown outcome that the statements disclose properly | Leaves the opinion alone, and may point to the note in an emphasis-of-matter paragraph |\n\nThe trap is the phrase \"cannot predict the outcome.\" It sounds like the auditor lacks evidence, which pulls toward a disclaimer. But the auditor has all the evidence that exists; the future simply has not happened yet. Kodiak's attorneys being unsure is exactly what Note 9 discloses.",
-      "followups": [
-        "Can an emphasis paragraph appear with a qualified opinion?",
-        "How do I tell emphasis of matter from other matter?",
-        "Is a properly disclosed catastrophe handled the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

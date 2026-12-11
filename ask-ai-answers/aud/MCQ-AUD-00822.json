@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00822.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the later date as a sticky note on Note 14. It stretches the auditor's responsibility for what it is stuck to, and nothing else.\n\n- **Dual date:** two dates, two scopes. March 5 for everything; March 19 for Note 14 only.\n- **Single later date:** one date, one scope. Everything moves to the new date.\n\nThe trap is the release date. March 24 is the latest date in the stem, so it looks like the end of the auditor's responsibility. But release is just permission to use the report. Responsibility follows the dates printed on the report, never the day it is handed over.",
-      "followups": [
-        "What does the report's dating line look like?",
-        "Does the auditor update its legal letter for dual dating?",
-        "Why would an auditor choose a single later date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

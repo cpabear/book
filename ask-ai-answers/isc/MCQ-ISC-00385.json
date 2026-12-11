@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00385.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the incident as three moments, each with its own Function:\n\n1. **During:** stop the bleeding. Disconnecting servers is Respond.\n2. **After:** get back on your feet. Restoring from backups is Recover.\n3. **Looking ahead:** learn the lesson. Improvements are Identify.\n\nA hook for the third: you improve where you understand your risks, and understanding risks is Identify's job.\n\nThe trap is memory of CSF 1.1, which put improvements inside Respond and Recover. That makes \"Respond; Respond\" feel right. In CSF 2.0, improvement has one home, and it is Identify.",
-      "followups": [
-        "What are the other Categories in Identify?",
-        "Is reporting an incident to police Respond or Recover?",
-        "How does Govern relate to the other five Functions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

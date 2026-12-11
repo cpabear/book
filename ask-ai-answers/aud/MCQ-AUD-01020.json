@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01020.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A sieve built to catch boulders cannot promise there is no sand.\n\nThe audit of ICFR is sized to catch material weaknesses. Smaller deficiencies it happens to catch get communicated, but anything finer may pass through, so the auditor cannot certify that none are left.\n\nThe trap is the restricted-use letter. Limiting who reads a statement fixes nothing when the statement itself is one the auditor is not allowed to make.",
-      "followups": [
-        "Does an unqualified opinion mean there are no deficiencies?",
-        "Who receives communications about lesser deficiencies?",
-        "Can the auditor list every deficiency it did find?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

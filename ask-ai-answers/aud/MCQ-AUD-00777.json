@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00777.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Book a loss when it's likely; book a gain when it's yours.\"\n\nPanda's $2,000,000 is not yet Panda's while the competitor's appeal is pending.\n\nThe trap is that the question stacks up the two facts that would settle the matter for a loss: the lawyer calls the outcome probable, and the verdict came before the statements were issued. For a gain, neither fact matters. Only realization does.\n\nThe opposite trap is leaving the award out of the statements altogether. \"Not recognized\" does not mean \"not mentioned.\" Panda discloses the award, worded so that it does not promise collection.",
-      "followups": [
-        "Is a gain contingency ever recorded before realization?",
-        "How does this compare with a probable loss contingency?",
-        "What does the auditor check in Panda's disclosure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

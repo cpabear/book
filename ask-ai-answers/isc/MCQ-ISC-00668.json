@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00668.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **who pressed the button?**\n\n| Someone pressed it | Nobody pressed it |\n|---|---|\n| A transaction, described under item 2 | An event or condition, described under item 4 |\n| A purchase, a redemption, a fee payment | A price change, an interest accrual, a rate reset |\n\nPrices move because the market moves, not because a fund or a shareholder asked for anything. That puts the daily update to market prices on the right side of the table.\n\nThe trap is the monthly management fee. It recurs on a schedule and may feel automatic, but it is still a payment the fund makes, so it is a transaction.",
-      "followups": [
-        "Is an adjustable-rate reset an event or a transaction?",
-        "What must the description say about item 4 events?",
-        "Why does item 4 matter to user auditors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

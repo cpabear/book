@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00907.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Uncertain is not wrong, and uncertain is not unknowable.\n\n- **Not wrong:** a properly accrued and disclosed lawsuit is not a misstatement, so no qualified or adverse opinion.\n- **Not unknowable:** the auditor has the evidence it needs about the lawsuit; only the outcome is unknown, so no disclaimer.\n\nWhat is left is a clean opinion, with an optional pointer to the note. Mind the vocabulary: for an issuer, that is an **unqualified** opinion with an **emphasis paragraph**; the AICPA says unmodified and emphasis-of-matter.\n\nThe trap is the disclaimer, which mistakes an unknown outcome for missing evidence.",
-      "followups": [
-        "How does an emphasis paragraph differ from a CAM?",
-        "What if the accrued estimate were clearly unreasonable?",
-        "Would a nonissuer in Polar's position get the same report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

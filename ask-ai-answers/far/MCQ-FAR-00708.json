@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00708.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie each approach to the question a buyer asks:\n\n- **Market:** \"What are similar things selling for?\" Quoted prices, matrix pricing, multiples.\n- **Cost:** \"What would it cost to replace?\" Replacement cost less obsolescence.\n- **Income:** \"What is its future worth today?\" Discounted cash flows, option pricing models, excess earnings.\n\nThe trap is the P/E ratio. \"Earnings\" sounds like income, but a multiple comes from comparable companies' market prices, so it belongs to the market approach. Option pricing models, which can sound like market tools, belong to the income approach because they convert future payoffs to a present value.",
-      "followups": [
-        "Can a DCF model be a Level 2 measurement?",
-        "How are results from several techniques combined?",
-        "When is the cost approach typically used?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00999.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same matter, same modification. If the matter that qualified the opinion on the statements shows up in the schedule, the schedule's opinion gets the same \"except for.\"\n\nKeep the three outcomes straight:\n\n- Qualified, and the matter reaches the schedule: a qualified \"in relation to\" opinion.\n- Qualified, but the matter stays out of the schedule: no carry-through.\n- Adverse or a disclaimer: no opinion on the schedule at all.\n\nThe trap is the word \"modified.\" The no-opinion choice treats every modified opinion like an adverse one, but a qualification still leaves a base to build on.",
-      "followups": [
-        "What happens to the schedule if the opinion is adverse?",
-        "What if only the schedule were misstated?",
-        "When is a separate report on the schedule withheld?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

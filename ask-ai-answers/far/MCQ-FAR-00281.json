@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00281.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Amortized cost needs two keys, and only held-to-maturity has both:\n\n1. **Debt:** something that matures. Stock never does.\n2. **Commitment:** the positive intent and ability to hold it until then. \"Might sell\" or \"bought to trade\" fails.\n\nThe Treasury notes have both keys. The trap is the stock \"held for at least ten years\": a long holding period feels like held-to-maturity, but stock has no maturity, so without significant influence it is measured at fair value through net income. The issuer does not matter either; corporate and municipal bonds can be held-to-maturity too, given the commitment.",
-      "followups": [
-        "Are held-to-maturity bonds current or noncurrent assets?",
-        "What if Bear elected the fair value option for the notes?",
-        "How are trading bonds' interest and gains reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

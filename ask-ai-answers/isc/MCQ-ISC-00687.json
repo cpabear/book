@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00687.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Type 1 is a photo; Type 2 is a video.** A photo shows what is in the frame on its date. It cannot show what changed, because it has no \"before.\" A video covers time, so DC9 asks it to note each significant change: when it happened, and what things looked like before and after.\n\n| | Type 1 | Type 2 |\n|---|---|---|\n| Covers | One date | A period |\n| DC9 changes | None; a change before the date is just part of the system | Date, plus before and after |\n\nThe trap is the March 1 date. A change and a precise date make DC9 sound required, but DC9 needs a period, and a Type 1 description has none.",
-      "followups": [
-        "Is a software change ever a system incident?",
-        "What if the change happened on July 15 instead?",
-        "Which other criteria differ between Type 1 and Type 2?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

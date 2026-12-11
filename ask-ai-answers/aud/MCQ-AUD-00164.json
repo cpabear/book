@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00164.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The partner is the messenger; the firm is the decision-maker.\n\n- **Partner (AU-C 220):** tell the firm, promptly.\n- **Firm (SQMS 1 policies):** consult, consider any requirement to continue, talk with management and those charged with governance, and then decide, possibly to withdraw.\n\nThe trap is the withdrawal choice. It sounds decisive, and withdrawal may well be where this ends, but a partner who jumps straight to it skips the firm's policies, including the consultation and discussion that come first. The opposite error, finishing the audit because acceptance is already decided, ignores that the decision rested on information Panda concealed.",
-      "followups": [
-        "What other discoveries would trigger this duty?",
-        "Does the firm have to report a withdrawal to anyone?",
-        "Why can't the partner decide to withdraw alone?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

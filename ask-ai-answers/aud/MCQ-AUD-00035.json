@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00035.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep two words apart: **notice** and **permission**.\n\n| Word | What it means here | When it is required |\n|---|---|---|\n| Notice (inform) | Telling Bear that a provider will have access | Always, before the provider gets the data |\n| Permission (specific consent) | Bear agreeing to the disclosure | Only when there is no confidentiality contract |\n\nWith a contract in place, Bear needs notice, not permission.\n\nThe trap is consent. It sounds like the most careful answer, but it is the substitute for a contract the firm already has. The step the firm skipped is the simpler one: telling Bear.",
-      "followups": [
-        "Would the answer change without the contract?",
-        "Does the same rule apply to generative AI tools?",
-        "What if the provider could keep Bear's data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

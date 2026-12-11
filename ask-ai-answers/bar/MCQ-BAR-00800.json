@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00800.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**New to the list? Back-fill the past.** When a segment first becomes reportable through the 10% tests, it is shown separately in the prior years presented too, unless that is impracticable, so the years line up.\n\nAnd before deciding Training is new to the list, count its revenue the way the test does: intersegment sales in, on both sides. $1,300,000 against $1,200,000 passes.\n\nThe trap is testing external revenue alone. Training's $1,000,000 of outside sales fails, which points toward \"all other,\" but the 10% revenue test counts the $300,000 of intersegment sales too.",
-      "followups": [
-        "What if Training's revenue had been exactly $1,200,000?",
-        "What does the chapter's Outdoor segment example show?",
-        "Could Training be reported if it met no test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

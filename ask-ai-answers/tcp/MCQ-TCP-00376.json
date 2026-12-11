@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00376.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a two-year shadow cast by every contribution. Cash that comes back to the contributing partner inside the shadow looks like the price of the property.\n\n| Cash comes back | Presumed | Overcome only if the facts clearly show |\n|---|---|---|\n| Within 2 years | Sale | It is not a sale |\n| After 2 years | Not a sale | It is a sale |\n\nThis question sets two traps. One shrinks the shadow to a year, so 20 months looks safe. The other flips the burden, as if the IRS had to prove the link inside the 2 years. Inside the window, the presumption does that work, and Jordan has no facts to overcome it.",
-      "followups": [
-        "Does the 2-year window start on the contribution date?",
-        "What if the cash came 30 months after the contribution?",
-        "Does §721 still cover the part of the land not sold?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

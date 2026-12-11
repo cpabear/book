@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00536.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each supplemental series one question:\n\n| Series | Its question |\n|---|---|\n| CC6 | Who can get into our system, and how is data protected? |\n| CC7 | What is happening in our system right now? |\n| CC8 | What is changing in our system? |\n| CC9 | Who else holds our risk, and what if we are disrupted? |\n\nBear's finding is a \"who else\" question: a provider outside Bear holds its customers' data, and Bear has never checked the provider's controls. That is CC9.\n\nThe trap is CC6. The finding is about protecting data, which sounds like access, but CC6 asks about Bear's own system, and this data now lives in someone else's.",
-      "followups": [
-        "Which series would cover an unencrypted email to the vendor?",
-        "Why are CC6 through CC9 called supplemental criteria?",
-        "Which series covers discarding unwiped drives?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

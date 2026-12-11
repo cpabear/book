@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00660.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a ladder the service auditor climbs only as far as it has to:\n\n1. Talk with management.\n2. Decide whether the report would have changed.\n3. Inform users together with management, and consider a revised report.\n4. If management refuses, act alone, usually with a lawyer's help.\n\nBear Co.'s case reaches the top rung: the opinion would have been qualified, and management will not tell its customers.\n\nThe trap is treating management's refusal as the end of the road. Informing users is management's job first, but the refusal hands it to the service auditor, who does not wait for next year's report or for customers to ask.",
-      "followups": [
-        "What if the opinion would not have changed?",
-        "Who normally informs the users of the report?",
-        "Would a Type 1 report follow the same steps?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

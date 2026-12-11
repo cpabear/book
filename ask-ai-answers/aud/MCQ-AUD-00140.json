@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00140.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a target:\n\n- **Magnitude is the size of the target:** how much is exposed. Balances, transaction totals, and volume all make the target bigger.\n- **Likelihood is how easy the target is to hit:** judgment-heavy amounts, assets that tempt fraud, complex calculations, frequent exceptions, and weak neighboring controls all make it easier to hit.\n\nA judgment about future claim rates makes the warranty reserve easy to hit, so it is likelihood.\n\nThe trap is the 40% rise in claims. More activity feels riskier, but it makes the target bigger, not easier to hit, so it is magnitude.",
-      "followups": [
-        "Is susceptibility to fraud a likelihood factor?",
-        "Would a larger reserve make an error more likely?",
-        "Do the exceptions found in testing affect likelihood?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

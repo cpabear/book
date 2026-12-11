@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00795.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each test to a verb, and ask who is holding the pen:\n\n- **Inquiry:** ask. The team talks.\n- **Observation:** watch. The team works; the auditor looks on.\n- **Inspection:** read. The team's records are examined.\n- **Reperformance:** redo. The auditor does the team's job itself.\n\nIf the service auditor produced the result with its own hands, it is reperformance.\n\nThe trap is the phrase \"obtained both lists.\" Pulling the records sounds like inspection, but the auditor did not stop at reading them; it used them to run the comparison independently.",
-      "followups": [
-        "What would inspecting this control involve instead?",
-        "Is reperformance possible for a guard's badge check?",
-        "Why is inquiry alone never enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

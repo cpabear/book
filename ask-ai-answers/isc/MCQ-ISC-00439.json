@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00439.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The phone goes quiet; the number has moved.\n\nA SIM swap steals the phone number, not the phone. So the sign is a phone that loses service in its owner's hand, and the damage is that every text, login codes included, now lands with the attacker.\n\nContrast it with the attack it is most often mixed up with:\n\n- **Smishing:** a fake text tricks the victim into acting.\n- **SIM swapping:** a real text goes to the wrong person, and the victim never sees it.\n\nThe fix follows from the cause: move login codes off the phone number, to an authenticator app or a hardware security key.",
-      "followups": [
-        "Why is a text-message code tied to a phone number?",
-        "How would smishing have looked in this scenario?",
-        "Which attack steals a session that is already signed in?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

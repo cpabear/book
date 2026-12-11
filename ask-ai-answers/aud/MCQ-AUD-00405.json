@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00405.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A control conclusion has three parts: **what** (the control, the risk, and the assertion), **how we know** (the procedures and the items examined), and **so what** (the conclusion and its effect on the audit plan). Polar's workpaper jumps straight from \"what\" to \"so what.\"\n\nThe conclusion on operating effectiveness is the distractor. It sounds like the missing piece because the workpaper says nothing about the rest of the year, but a design and implementation conclusion needs none unless the auditor tests the control to rely on it.",
-      "followups": [
-        "What specific evidence would fill the gap here?",
-        "Why wouldn't a management representation help?",
-        "Does documentation differ for an automated control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

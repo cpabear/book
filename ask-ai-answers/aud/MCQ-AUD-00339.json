@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00339.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the application as a locked machine with a key and a set of knobs.\n\n- **Packaged software:** the vendor welded the machine shut, so nobody at Kodiak can rewire it. What Kodiak can touch is the key (who gets in) and the knobs (the settings). Watch the keys and the knobs: access and configuration.\n- **Custom software:** Kodiak's own people can open the case and rewire it, so program change controls move to the front.\n\nThe trap is the word \"change.\" Kodiak's controller really can change things, which pulls attention toward program change controls. But changing a setting is configuration, not a change to the source code, and controlling who can turn those knobs is the point.",
-      "followups": [
-        "What are the three IT processes general IT controls cover?",
-        "Why aren't backups the main concern here?",
-        "How does a cloud application change this focus?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

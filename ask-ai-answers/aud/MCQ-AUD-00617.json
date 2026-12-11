@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00617.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A bigger net in the wrong pond catches nothing more. Sample size fixes only sampling risk; when the procedure points the wrong way, the fix is a different population, not more items.\n\n- **Right population, too few items:** sampling risk, and a larger sample helps.\n- **Wrong population** (recorded payables, to test completeness): nonsampling risk, and a larger sample does not help.\n\nThe trap is the senior's proposal. Doubling the sample sounds like the careful, experienced move, and it would be if the problem were sampling risk. Here it only adds 40 more items that cannot hold the missing liability.",
-      "followups": [
-        "When does a larger sample reduce risk?",
-        "What if the auditor sampled receiving reports instead?",
-        "Is overlooking a missing approval also nonsampling risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

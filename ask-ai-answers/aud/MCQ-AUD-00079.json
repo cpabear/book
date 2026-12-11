@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00079.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who is doing the review before you ask what kind of review it is.\n\n- **Panda's own auditor reviews the quarter:** the review stays in the auditing family, AU-C 930, a SAS.\n- **Any other accountant reviews a nonissuer's statements:** SSARSs, AR-C 90.\n- **An issuer's quarter:** PCAOB, AS 4105.\n\nA hook: same auditor, same standards. The firm that audits Panda under the SASs reviews Panda's quarters under the SASs too.\n\nThe trap is the word \"review.\" Reviews of nonissuer statements usually mean the SSARSs, so that choice looks right at a glance. The facts that the firm is Panda's auditor and that the quarter uses the same framework are what move the review into AU-C 930.",
-      "followups": [
-        "Is an interim review by the auditor still limited assurance?",
-        "Who issues the SSARSs, and what do they cover?",
-        "When would AR-C 90 apply to Panda's quarter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00830.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Extending the search is not extending the audit.\n\n| Extending the search (yes) | Extending the audit (no) |\n|---|---|\n| Read the entire prospectus and pertinent parts of the filing | Audit the first-quarter statements |\n| Read the latest interim statements and minutes | Audit transactions after March 5 |\n| Inquire of officers and get written representations | Send new year-end confirmations |\n\nA short way to hold the left column: read, ask, get it in writing.\n\nThe trap is the interim statements. The auditor does read them, so \"audit the first-quarter statements\" sounds like a natural next step. But the Year 1 opinion is the only opinion in play.",
-      "followups": [
-        "Through what date does the S-1 review run?",
-        "Who provides the written representations?",
-        "Is the filing date or effective date the cutoff?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

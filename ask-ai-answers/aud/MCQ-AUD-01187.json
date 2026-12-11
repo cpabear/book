@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01187.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The new rule in four words: read it, judge it.\n\nAny reader may read an agreed-upon procedures report unless the practitioner chose to restrict it, and each reader judges for itself whether the procedures suit its purpose. Only the engaging party had to agree to them in advance.\n\nThe trap is the first choice, which states the old rule. It sounds right because restriction to the parties who agreed was the rule under older standards. Under AT-C 215 as revised by SSAE 19, restriction is optional.",
-      "followups": [
-        "What could lead the firm to restrict a report's use?",
-        "Must the second bank agree to anything?",
-        "What other changes did SSAE 19 make?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

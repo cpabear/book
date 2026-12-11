@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00415.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To find what is missing, start from where it exists. Missing sales are not in the books, so a control that looks only at the books will never find them. Start from the warehouse, where every shipment is recorded, and look for its invoice.\n\nDirection check:\n\n- **From shipments to invoices:** completeness.\n- **From invoices to shipments:** occurrence.\n\nDon't be drawn to the receivables reconciliation, which sounds like a catch-all. Two records that both lack the sale agree perfectly.",
-      "followups": [
-        "Which direction would test the occurrence of sales?",
-        "How large were Bear Co.'s unbilled shipments?",
-        "How is the report itself tested?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

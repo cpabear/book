@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00161.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A family tree has one rule for everyone except the founders. Every child names a parent from inside the same tree; the founders name no one.\n\nTranslated into constraints:\n\n- **Inside the same tree:** a foreign key to the same table.\n- **Founders name no one:** NULL allowed.\n- **Parents have many children:** no `UNIQUE`.\n\nThe trap is `NOT NULL`. \"Every other account must roll up to an account in the table\" sounds like a required field, but the stem carves out the top-level accounts, and `NOT NULL` would leave Total Assets nowhere to go. Referential integrity, not `NOT NULL`, is what makes every named parent real.",
-      "followups": [
-        "Would a CHECK on ParentAccount let the NULL pass?",
-        "How is ManagerID in Employees the same idea?",
-        "Can a foreign key be NULL in other tables too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

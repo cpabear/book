@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00795.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split a two-part question and answer each half on its own:\n\n| Half | Question to ask | Here |\n|---|---|---|\n| Fund | What may the money be spent on? | Road maintenance, a restricted operating purpose: special revenue fund |\n| Amount | Was it collected within the availability period? | The December share came in 20 days after year-end: $1,200,000 |\n\nFor the fund, remember that special revenue covers restricted purposes **other than** building capital assets and paying general debt. Maintaining roads is operating; building roads would be a capital project.\n\nThe trap in this question is that three choices are half right. Two have the right amount in the wrong fund, and one has the right fund with a cash-basis amount. Check both halves before choosing.",
-      "followups": [
-        "Which fund would a property tax for general purposes use?",
-        "What if the law let the city spend the tax freely?",
-        "Would a 30-day availability period change the amount?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

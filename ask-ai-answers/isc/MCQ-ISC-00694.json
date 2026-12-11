@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00694.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Follow the money.** A company may forget to log an outage, but it rarely forgets to pay for one. Grizzly's contract turns every missed month into a credit, and every credit into a payment someone recorded.\n\n| To test the log | Use | Why |\n|---|---|---|\n| Not | The SLA, or management's representation | They show the promise, or repeat management's view |\n| Yes | The service credit schedule | Kept for another purpose, and it records every shortfall |\n\nThe trap is management's representation. It speaks directly to completeness, so it sounds like the best evidence. But a record that comes from the same source as the log cannot catch what the log missed.",
-      "followups": [
-        "Would customer complaints also help test the log?",
-        "What must the description say about a disclosed outage?",
-        "Which record reveals a provider missing from the vendor list?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00159.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Many-to-many always needs a third table. Count the tables in each design: one that keeps only Employees and Projects cannot be right.\n\nA sorting rule for the three cardinalities:\n\n| Cardinality | Where the link lives |\n|---|---|\n| One-to-many | A foreign key on the many side |\n| One-to-one | A foreign key that is also the primary key |\n| Many-to-many | A junction table keyed on both IDs |\n\nThe trap is the facts about the pairing. Hours worked belong to an employee and a project together, so they need a row for each pairing. Numbered columns like Project1 and Project2 look like a shortcut but are a repeating group, with no room for the hours.",
-      "followups": [
-        "What is a junction table also called?",
-        "Why does a foreign key in Employees fail here?",
-        "How does CustomerTax show a one-to-one design?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

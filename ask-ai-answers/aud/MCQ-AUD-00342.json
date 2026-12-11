@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00342.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**When people leave the building, their accounts should leave with them,** and the trigger should come from the office that always knows: HR.\n\nSort the choices by the question each control answers:\n\n| Control | Question it answers |\n|---|---|\n| Passwords and multi-factor authentication | Is this really the user signing in? |\n| Badge readers | Who can touch the hardware? |\n| Removal driven by HR records | Should this user still have an account at all? |\n\nThe trap is that the wrong choices all sound like security. But a former employee is the real owner of the account, with the right password, signing in from home. Only removing the account answers Polar's risk.",
-      "followups": [
-        "Could periodic access reviews alone have caught this?",
-        "Why does it matter that two were payables clerks?",
-        "What is least privilege?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

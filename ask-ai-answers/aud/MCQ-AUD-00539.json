@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00539.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Same lens, different picture.** The overall review often uses the same trends and ratios as planning. What changes is the picture in front of the lens: unaudited figures at the start, audited figures at the end.\n\n- At the start, the question is \"where should we look?\"\n- At the end, it is \"does the whole thing make sense?\"\n\nThe trap is the choice about data broken down by month and location. Disaggregation belongs to substantive analytical procedures, where precision matters. The overall review reads the statements as a whole, so no such breakdown is required. And because it is required in every audit, earlier substantive analytics never make it optional.",
-      "followups": [
-        "Which analytical procedures are optional in an audit?",
-        "Can the overall review lead to more audit work?",
-        "Why do substantive analytics need disaggregated data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

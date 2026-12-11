@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00533.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what never reaches the reviewer.\n\nA reviewer can only judge what is put in front of them. Picture a ticket checker at a stadium who inspects every ticket at the main gate perfectly, while a side door stands open. Better checking at the main gate will never cover the side door.\n\nKodiak's managers are the checkers, the department lists are the main gate, and the administrator and program accounts walk in through the side door. That is a design gap.\n\nThe trap is the on-time review with two removals. It shows the checkers working, which is real, but says nothing about the door no one watches.",
-      "followups": [
-        "Why can't sampling department reviews reveal this gap?",
-        "Is a missing control always a design deficiency?",
-        "How should the CPA describe this gap's cause in a finding?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00782.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The results grade the control; the opinion grades the criterion.**\n\n- The results entry speaks only for the control that was tested. If it did what it was built to do, the entry reads \"No exceptions noted.\"\n- The opinion speaks for the criterion as a whole, so it notices what is missing.\n\nA missing control has no results entry to put an exception in. It shows up in the opinion instead, in the paragraph explaining the qualification, and a problem confined to one criterion makes that opinion qualified.\n\nThe trap is \"Exception noted.\" It feels wrong to call the results clean when something went wrong, but the exception would be in a control that did nothing wrong.",
-      "followups": [
-        "Why can't a missing control be an operating deviation?",
-        "Is a design deficiency ever adverse?",
-        "What if the missing control caused incidents during the period?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

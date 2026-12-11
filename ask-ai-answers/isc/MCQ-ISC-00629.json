@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00629.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Under carve-out, test the watcher, not the watched.\n\n- **The watched:** Kingfisher's physical access and environmental controls. They are listed as CSOCs and left untested, and users look to Kingfisher's own report.\n- **The watcher:** Bear Co.'s review of Kingfisher's report and follow-up of its exceptions. That is Bear Co.'s own control, so it is tested.\n\nThe trap is \"Kingfisher's CSOCs, through inquiry of its data center manager.\" Inquiry sounds like a light touch that might be allowed where full testing is not. It is not: carved-out controls get no testing of any kind, and inquiry alone would not be enough to test a control anyway.",
-      "followups": [
-        "Does Bear Co.'s report cover Kingfisher's data center at all?",
-        "Who chooses the carve-out method for Kingfisher?",
-        "Does the carve-out method require independence from Kingfisher?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

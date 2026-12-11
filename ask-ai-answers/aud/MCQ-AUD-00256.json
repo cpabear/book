@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00256.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rank by who can hide it best: an error is not hidden at all, an employee hides a fraud from the controls, and management can hide one by setting the controls aside.\n\n| Misstatement | How hard to detect | Why |\n|---|---|---|\n| Error | Least | Unintentional, so not concealed |\n| Employee fraud | Harder | Concealed, but the controls still apply to the employee |\n| Management fraud | Hardest | Management can override controls and direct others |\n\nThe trap is \"Management fraud usually involves amounts too small to be material.\" It reverses reality: management fraud tends to be large. What makes it hard to detect is power, not size.",
-      "followups": [
-        "Why does the risk of override exist in every entity?",
-        "How does collusion make fraud harder to detect?",
-        "Can misappropriation by employees ever be material?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

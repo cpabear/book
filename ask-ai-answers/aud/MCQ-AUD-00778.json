@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00778.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Lawyers send bills even when management forgets to mention them.\"\n\nTo test a list for missing items, start from a source management did not prepare:\n\n| Procedure | Starts from | Finds an unlisted firm? |\n|---|---|---|\n| Examining legal expense invoices | The firms' own bills | Yes |\n| Letters to the listed lawyers | Management's list | No |\n| Representation letter, draft litigation note | Management's own information | No |\n\nThe trap is the letter of audit inquiry. It is the auditor's primary evidence about legal matters, so it sounds like the strongest choice, but it goes only to the lawyers on the list. A firm that was left off never gets one.",
-      "followups": [
-        "Does the auditor send a letter to in-house counsel too?",
-        "What other procedures find unlisted legal matters?",
-        "Why is the letter still the primary evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

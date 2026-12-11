@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00138.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture slices of Swiss cheese. One slice with a hole is not a disaster if the next slice covers it. Trouble comes when the holes line up and something passes straight through.\n\nAt Grizzly, one hole lets the clerk create a vendor, and the next lets a check go out without anyone looking at the invoice. Lined up, a fake vendor can be paid. So the auditor classifies the **combination**, and it is a material weakness.\n\nTwo rules to keep with the picture:\n\n- **Judge the holes, not the traffic.** No misstatement found does not mean none could get through.\n- **Material weakness means writing,** to those charged with governance and to management.",
-      "followups": [
-        "Can a material weakness exist with no misstatement found?",
-        "Would a manager's invoice review change the answer?",
-        "Do significant deficiencies also need written communication?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00567.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each method through Kingfisher's three filters:\n\n| Method | Defeats a lab? | Works on SSDs and tapes? | Works without prior encryption? |\n|---|---|---|---|\n| Clearing | No | No, unreliable on SSDs | Yes |\n| Crypto-shredding | Yes | Yes | No |\n| Degaussing | Yes | No, tapes only | Yes |\n| Destruction | Yes | Yes | Yes |\n\nOnly destruction passes every filter. The short version: magnets miss SSDs, shredding keys needs keys, and zeros don't stop a lab.\n\nThe trap is degaussing. It is a strong method, and it would fully purge the 60 tapes, so it looks right until you remember the 300 solid-state drives.",
-      "followups": [
-        "Which level does cryptographic erase belong to?",
-        "Why can't overwriting reach every block of an SSD?",
-        "When would degaussing alone be enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00494.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the software does for Bear, and send the amortization there.\n\n| Software | What it does for Bear | Amortization line |\n|---|---|---|\n| Expense-reporting system | Runs the office | Selling and administrative expense |\n| Tax product | Is the thing Bear sells | Cost of sales |\n\nThe trap is research and development. It feels like a natural home for anything to do with software, but R&D holds only a seller's costs before technological feasibility, the ones that were never capitalized. Once a cost is capitalized, it has left R&D for good, and its amortization goes to the function the software serves or to the product sold.",
-      "followups": [
-        "When does amortization of each kind begin?",
-        "How is each kind of software amortized?",
-        "Is the expense-reporting system ever tested for impairment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00024.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Private is about who is inside, not whose building it is.**\n\nPicture a private office suite in a shared office tower. The landlord owns the tower and runs the elevators, but the suite belongs to one company alone. That is a hosted private cloud.\n\n| Where a private cloud runs | Still private? |\n|---|---|\n| On the organization's own premises | Yes |\n| In a hosting company's data center, dedicated to the organization | Yes |\n\nThe trap is \"the hosting company's data center,\" which pulls toward public cloud. Count the tenants instead: Bear is the only one.",
-      "followups": [
-        "What if a second company shared Bear's environment?",
-        "Does multi-cloud apply to Bear's arrangement?",
-        "How does a hosted private cloud differ from IaaS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00958.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No reply, no evidence: follow the cash.**\n\nA positive request that comes back empty proves nothing, so the auditor looks for the customer's own footprints instead. The best footprint is money: January payments matched to the December invoices. For invoices still unpaid, shipping documents and the signed order fill in.\n\n| Procedure | Shows Sun Bear owed the amount? |\n|---|---|\n| Matching January payments to the invoices | Yes |\n| Asking Bear's credit manager | No: inside evidence |\n| Recomputing the aging | No: tests arithmetic |\n| Treating silence as agreement | No: wrong kind of request |\n\nThe trap is \"did not object,\" which borrows negative-request logic for a positive request.",
-      "followups": [
-        "Which documents support unpaid invoices?",
-        "How is a negative request's silence treated?",
-        "Does a reply that agrees settle the balance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

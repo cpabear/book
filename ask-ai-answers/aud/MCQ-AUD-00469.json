@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00469.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A thermometer reading versus a weather forecast. Both come from the same weather service, but one reports what is, and the other predicts with a model.\n\n- **Observed** (a listed stock's closing price): trust the source, and little more is needed.\n- **Modeled** (a rarely traded bond's price): look under the hood at the method and inputs, and consider a second opinion.\n\nThe trap is \"same service, so same reliability.\" Reliability follows how each figure was produced, not whose letterhead it is on.",
-      "followups": [
-        "When is a model-based price acceptable evidence?",
-        "Why doesn't agreeing to the service's report settle it?",
-        "How does this apply to AI-generated estimates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

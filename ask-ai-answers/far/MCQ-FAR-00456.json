@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00456.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"must\" versus \"may.\"**\n\n| Wording | Who controls it | Classification |\n|---|---|---|\n| Panda **must** redeem on a date | No one; it will happen | Liability |\n| Panda **may** call | Panda | Equity |\n| Holders **may** convert into common | Holders, and settled in shares | Equity |\n\nA liability needs an obligation to pay assets that the company cannot escape. \"Must\" and a date create one; \"may\" never does.\n\nThe trap is the cumulative dividends. \"Cumulative\" sounds like something owed, and the arrears do have to be paid before any common dividend. But they are not a liability until the board declares them, so they go in the notes.",
-      "followups": [
-        "Are dividends on the redeemable stock still dividends?",
-        "Where does puttable preferred stock go for SEC registrants?",
-        "Does the call price affect book value per share?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00748.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two clocks and a wall.\n\n- **Clock 1, 45 days:** identify the replacement in writing.\n- **Clock 2, 180 days:** receive it.\n- **The wall:** the due date of the return for the year of the transfer, with extensions. Clock 2 stops at the wall if the wall comes first.\n\nAfter a transfer in the spring, the wall is far away and never matters. After a transfer late in the year, the unextended due date can come before day 180: April 15, 2027, is only day 151 after November 15. Extending the return to October 15 moves the wall out of the way, and day 180, May 14, 2027, controls.\n\nThe trap: picking the 45-day date, which is only for identification, or the extended due date, which is the limit only when it comes first.",
-      "followups": [
-        "What if the transfer had been on June 1, 2026?",
-        "Does an individual's extension work the same way?",
-        "What happens if the replacement arrives on day 181?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00781.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"'I can't tell' is an answer. 'I won't tell' is a scope limitation.\"\n\n| Response | What it means | Scope limitation? |\n|---|---|---|\n| Too early to evaluate | The lawyer can't predict the outcome | No: disclose the uncertainty |\n| Agreed threshold, or matters given substantive attention | Normal bounds on a response | No |\n| Declines to give information | The lawyer won't tell | Yes |\n\nThe trap is the \"too early to evaluate\" choice, which sounds as if the auditor lacks evidence. It doesn't: the evidence is that the outcome is uncertain, and the remedy is adequate disclosure, not a modified opinion for scope.",
-      "followups": [
-        "What if management refuses to send the letter?",
-        "What if the lawyer's evaluation is unclear instead?",
-        "What opinion follows a refusal with pervasive effects?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

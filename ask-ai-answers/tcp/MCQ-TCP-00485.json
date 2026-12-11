@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00485.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An acknowledgment answers **who, where, and what**: the sponsor's name and logo, its address or website, and a neutral list of what it sells. Advertising answers **why and how much**: why it is better (\"the best bank in town\") and how much the buyer saves (20% off a latte).\n\nThen check two traps that ignore the banner entirely: a payment tied to attendance or other exposure, and an acknowledgment in a regularly published periodical. Either one disqualifies the payment.\n\nThe trap in this question is Kodiak Air. Its banners could be perfectly neutral, but a payment that rises with attendance is never a qualified sponsorship payment.",
-      "followups": [
-        "Does a bigger banner turn thanks into advertising?",
-        "Why can't a magazine acknowledgment be a qualified sponsorship?",
-        "Would listing Panda's product prices be advertising?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

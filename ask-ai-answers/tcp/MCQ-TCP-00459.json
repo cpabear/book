@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00459.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the filing test as \"any, 600, or abroad\": any taxable income, $600 of gross income, or a beneficiary who is a nonresident alien. Any one is enough.\n\nThe trap is to stop at the $600 test. Every trust here has only $500 of gross income, so that test clears all four, and it is tempting to conclude that none must file. The taxable income test is the one that catches small trusts: a trust that keeps more than its exemption has taxable income, and any taxable income requires a return.\n\nCompare the trust that keeps $50. Its $100 exemption absorbs the $50, so nothing is taxable, and it does not file.",
-      "followups": [
-        "Would the $450 trust file with $700 of interest?",
-        "What exemption does a simple trust get?",
-        "Does one nonresident alien beneficiary always require a return?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

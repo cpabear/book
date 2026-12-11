@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00049.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "EBITDA counts the money a truck earns but not the truck wearing out. For a company that runs on trucks, that is a large gap; for one that runs on people and content, it is a small one.\n\nA short rule: **the more a business depends on long-lived assets, the more EBITDA flatters it.**\n\nTo check, put depreciation next to capital spending. Bear's $12 million of depreciation and $14 million of capital spending say the wear is real and must be paid for. Cub's $2 million and $1 million say there is little to ignore.\n\nThe trap is reading equal EBITDA as equal performance. Once depreciation comes out, Bear's operating income is about $8 million and Cub's about $18 million.",
-      "followups": [
-        "What other costs does EBITDA leave out?",
-        "Is EBITDA useful for comparing companies in the same industry?",
-        "Does adjusted EBITDA have the same weakness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00066.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two checks, two separate answers. Do not let one decide the other.\n\n1. **What is already there?** Everything ready to run: hot. Hardware only: warm. An empty room: cold.\n2. **Is it fast enough?** Compare the recovery time with the RTO, not with the MTD.\n\nTo keep the two time limits straight, picture the RTO as the **target** and the MTD as the **cliff edge**. A plan has to hit the target; stopping just short of the cliff is not success.\n\nThe trap is the 72-hour MTD. Two days fits under it, so \"warm site; yes\" looks reasonable, but the plan is judged against the 8-hour RTO.",
-      "followups": [
-        "Can an RTO ever be longer than the MTD?",
-        "Which site would meet 8 hours at the lowest cost?",
-        "Where do these objectives come from?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

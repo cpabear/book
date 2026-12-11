@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01009.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A recorded balance caps overstatement, never understatement.\n\nPicture an $80,000 jar of accrued liabilities. At most, the whole $80,000 could be in the jar by mistake, so an overstatement is capped there. But the jar tells you nothing about the bills that never went into it, and those could total far more than $400,000.\n\nThe trap is the controller's argument, which sounds like careful arithmetic: $80,000 is far below $400,000. It is the right test for existence and the wrong one for completeness. When a question is about what is missing, ignore the recorded balance.",
-      "followups": [
-        "Which assertion does a search for unrecorded liabilities address?",
-        "Does the overstatement cap work the same way for assets?",
-        "Does the conclusion change if a misstatement was actually found?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00829.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the customer. An internal service fund has no column of its own, so it moves in with whoever buys most of its services.\n\n| Who mainly buys the services | Where the fund is reported |\n|---|---|\n| General fund departments and other governmental funds (most funds) | Governmental activities |\n| Enterprise funds | Business-type activities |\n\nThe trap is habit. \"Internal service funds go with governmental activities\" is true so often that it feels like the rule. It is only the usual result of the real rule. Read the billing split in the stem first: here 80% goes to the water and sewer funds, so the fleet fund follows them to business-type activities, all in one column, not split.",
-      "followups": [
-        "Are the fleet fund's internal billings eliminated?",
-        "Which funds are never in the government-wide statements?",
-        "Which funds make up business-type activities?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00486.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before, during, after:\n\n- **Before** the event: preventive. A lock on the door.\n- **Finding** the event: detective. The alarm.\n- **After** the event, cleaning up: corrective. The firefighters.\n\nThe alarm has already rung here: the anti-malware software flagged the files. Whatever the team does next to contain them is the firefighters' work.\n\nThe trap is \"Quarantining; detective.\" Because the same anti-malware tool both detects and quarantines, the two actions blur together. Split them: flagging the files was detective; locking them away is corrective.",
-      "followups": [
-        "Is restoring from backups corrective too?",
-        "Can one control be both preventive and detective?",
-        "Why is a firewall only preventive?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00509.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "However low the risk, the statements must still tie to the books.\n\nThink of the closing process as the last mile: the accounting records can be perfect, and the statements can still be wrong if the numbers change on the way. So every audit, low-risk or not, walks that mile: agree or reconcile the statements and notes to the records, and examine material journal entries and adjustments.\n\nEach wrong choice sounds like something an audit \"always\" does but is not: confirmations have a low-risk exception, controls are tested only when relied on, and tests of details are mandatory only for a significant risk.",
-      "followups": [
-        "What adjustments made at closing would the auditor examine?",
-        "How do effective controls reduce substantive work?",
-        "Why do significant risks require tests of details?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

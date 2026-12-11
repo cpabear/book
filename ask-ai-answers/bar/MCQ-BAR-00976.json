@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00976.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Explain once, point back after.\n\nThe first time a cause appears, MD&A explains it in full. Every later place it matters gets a short pointer: \"as discussed in the government-wide analysis.\" That pointer still counts as the explanation for that fund.\n\nThe question sets two traps at opposite ends. Repeating word for word over-explains, which GASB calls unnecessary duplication. Leaving the general fund out under-explains, and the general fund, always major, must be covered. The pointer sits right between them.",
-      "followups": [
-        "Can MD&A refer readers to the notes for detail?",
-        "Is the general fund ever a nonmajor fund?",
-        "Where does the letter of transmittal sit in the ACFR?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01197.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of GAGAS as a layer, not a replacement: GAAS on the bottom, the Yellow Book on top. Who has to add the layer depends on the paperwork, not the entity. If a law, regulation, contract, grant agreement, or policy says \"Government Auditing Standards,\" the layer goes on, whether the entity is a city or a foundation.\n\nThe trap is \"GAAS only, since the foundation is not a government.\" The word \"nongovernmental\" in the stem invites it, but GAGAS follows the money and the agreement, not the entity's legal form.",
-      "followups": [
-        "Do federal awards matter for whether GAGAS applies?",
-        "What does GAGAS add on top of GAAS?",
-        "When does an auditor use GAGAS without GAAS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

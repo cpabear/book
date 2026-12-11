@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00264.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Plain preferred stock is left out because it acts like a loan: no vote, a fixed return, a capped payout. Ask one question of each term: \"Does this let the holder share in the upside?\"\n\n- A fixed 6% dividend: no. The holder gets 6% however well Den Builders does.\n- Liquidation or redemption at issue price plus a reasonable premium: no. The payout is capped.\n- Conversion into common: yes. The holder can trade into the growth.\n\nThe trap is that the first three terms sound like generous rights, while the conversion right sounds harmless. For the 80% test, generosity within a cap is fine; a door into the common stock is not.",
-      "followups": [
-        "What are all four tests for plain preferred stock?",
-        "Would voting rights alone make the preferred count?",
-        "How much value must Bear Co. hold to keep Den Builders?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

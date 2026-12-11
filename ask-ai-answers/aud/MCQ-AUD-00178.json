@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00178.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Planning is a loop, not a line. Each time a new fact arrives, ask two questions:\n\n| Question | If yes, revise |\n|---|---|\n| Does it change what is covered, when, or who does the work? | The strategy |\n| Does it add or change procedures on balances or transactions? | The plan |\n\nA foreign acquisition answers yes to both, so both documents change.\n\nThe trap is in the word \"only.\" Two choices each sound reasonable because they pick one document and give a plausible reason: the strategy is \"fixed once set,\" or the plan \"follows from it.\" Neither reason holds. No planning document is frozen, and a revised strategy still has to be carried into the procedures.",
-      "followups": [
-        "Is the strategy always set before the plan?",
-        "Would the acquisition change materiality too?",
-        "Who on the team decides how to revise the strategy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

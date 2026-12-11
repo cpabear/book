@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00833.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two musts, one never, and the rest is choice.\n\n- **Must** split long-term liabilities into due within one year and due later.\n- **Must** show net position in its three components.\n- **Never** include fiduciary activities.\n- **Choose** the format (net position or balance sheet) and the order (liquidity, or current and noncurrent).\n\nThe trap is that the right answer sounds loose. GASB questions often reward the strictest-sounding choice, but here each wrong choice is permission to skip a must or break the never. Listing by liquidity is the one real freedom on offer.",
-      "followups": [
-        "Which liabilities count as due within one year?",
-        "How is net investment in capital assets computed?",
-        "What does the net position format look like?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

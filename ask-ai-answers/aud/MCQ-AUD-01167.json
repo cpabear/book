@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01167.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The warning goes wherever the accountant has a voice.**\n\n- **Preparation:** no report, so the statements themselves carry the disclosure, on their face or in a note.\n- **Compilation:** a report but no conclusion, so a separate paragraph.\n- **Review:** a conclusion, so it is modified.\n\nEach wrong choice puts the departure somewhere this engagement does not have, or nowhere at all.\n\nThe trap is the last choice. \"No assurance is provided\" describes the accountant's work, not the statements, and it does not let a known $300,000 overstatement go unmentioned.",
-      "followups": [
-        "Does the CPA's lack of independence get disclosed here?",
-        "Could the CPA withdraw instead of disclosing?",
-        "What if a compilation CPA found the same departure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

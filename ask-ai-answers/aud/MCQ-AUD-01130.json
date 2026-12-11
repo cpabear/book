@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01130.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask whom the statements are meant for.\n\n- **Only the other party to a contract, or only a regulator:** the report restricts its use.\n- **Anyone:** no restriction. That covers the cash, tax, and other bases, and regulatory-basis statements distributed to the public.\n\nThe trap runs both ways. A bank receiving cash-basis statements does not make the report restricted, and a regulatory basis loses its alert once the statements are meant for general use. Here, only Panda's franchise agreement makes the statements meant for specific parties.",
-      "followups": [
-        "What does general use mean for regulatory statements?",
-        "Does the alert modify the auditor's opinion?",
-        "Would a loan agreement's basis also need an alert?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

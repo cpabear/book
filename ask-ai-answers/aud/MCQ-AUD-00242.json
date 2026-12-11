@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00242.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**No test, no credit.** A walkthrough proves the control is there; only a test of operating effectiveness proves it works. Until the auditor tests, control risk sits at the maximum and the RMM is simply inherent risk.\n\nTwo more limits keep the assessment honest:\n\n- It is never zero, even after a clean test, because every control has inherent limitations.\n- It is always separate: SAS 145 assesses control risk apart from inherent risk.\n\nThe trap is the walkthrough. \"Suitably designed and implemented\" sounds like a passing grade, so it tempts you to assess control risk as low. Design and implementation are necessary for reliance, but they are not evidence that the control operated throughout the year.",
-      "followups": [
-        "What would the auditor need to assess control risk low?",
-        "Why must control risk be assessed apart from inherent risk?",
-        "How does inherent risk get assessed on a spectrum?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

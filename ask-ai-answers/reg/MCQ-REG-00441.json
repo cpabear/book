@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00441.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two clocks decide it: the spouse's six months away, and the child's half year at home.\n\n- **Spouse gone for the last six months:** not in the home at any time from July 1 through December 31. Out by June 30 passes; out on August 15 fails.\n- **Child at home for more than half the year:** and the taxpayer can claim the child, or could but for a release.\n\nRobin's Form 8332 is the trap. A release hands Casey the child tax credit, but it does not take the home with it, and head of household stays with the parent the child lives with.",
-      "followups": [
-        "Who is the custodial parent when nights are split?",
-        "Does Robin keep the child and dependent care credit?",
-        "Can a considered-unmarried taxpayer ever file as single?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

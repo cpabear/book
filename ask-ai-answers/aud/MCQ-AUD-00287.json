@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00287.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short chant for ASC 450: probable and estimable, book it; reasonably possible, footnote it; remote, skip it.\n\nThen link the accounting to the opinion: a missing footnote is still a misstatement. If management will not add it, the auditor modifies the opinion, qualified when the effect is not pervasive and adverse when it is.\n\nThe trap is the unmodified choice that starts with a true statement. A reasonably possible fine really is not accrued, so \"not accrued\" sounds like the end of the analysis. But the rule has two halves, and Panda skipped the second one, the disclosure.",
-      "followups": [
-        "Why isn't the uncertain outcome a scope limitation?",
-        "Is a probable fine that can't be estimated accrued?",
-        "Would a much smaller possible fine change the answer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

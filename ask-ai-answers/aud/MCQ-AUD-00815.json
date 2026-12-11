@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00815.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A subsequently discovered fact is an old fact with new news: the fact was already there on the report date, and only the auditor's knowledge of it is new.\n\n| | The fact | The auditor's knowledge |\n|---|---|---|\n| Subsequently discovered fact | Old (existed at the report date) | New |\n| New event after the report date | New | New |\n\nThe trap is that all four matters are material and all were learned in April, so they feel alike. Sort them by when the fact itself began. Three of them began in April. Only the inventory error was sitting in the year-end balances when the auditor signed.",
-      "followups": [
-        "Is the auditor responsible for searching after the report date?",
-        "What happens if the report hadn't been released yet?",
-        "How is this different from an omitted procedure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

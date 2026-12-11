@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00592.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Withholding reaches back; estimates cannot.\"\n\nAn estimated payment lands on the day it is made, so it cannot reach back to April, June, or September. Withholding, unless the taxpayer elects otherwise, is spread across the whole year, so tax withheld from a December paycheck is treated as paid in equal parts on all four due dates, including the ones already past.\n\nThe trap is the December or January payment. It feels like catching up, but the penalty is figured installment by installment, and each earlier installment stays short until a payment actually reaches it. Only withholding reaches backward.",
-      "followups": [
-        "Does a December estimate reduce the penalty at all?",
-        "What if Gus had no job with withholding?",
-        "When are the four installments due?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

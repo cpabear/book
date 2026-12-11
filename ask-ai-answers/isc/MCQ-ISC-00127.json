@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00127.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A legal hold locks the shredder; it does not change the calendar.**\n\n- **Locked shredder:** while the hold lasts, nothing it covers may be destroyed, whatever the schedule says.\n- **Same calendar:** the hold sets no new retention period. When it is released, the original dates still apply, so a contract already past its date can then be destroyed.\n\nThe company's own legal function locks the shredder once litigation is pending or reasonably anticipated; no court order is needed.\n\nThe trap is the April date. The schedule's deadline arriving feels decisive, but a hold already in place outranks it.",
-      "followups": [
-        "Who is told about a hold, and how?",
-        "Can an expected lawsuit trigger a hold before it is filed?",
-        "Does a hold cover only the contract or all their records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

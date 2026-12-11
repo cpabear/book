@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00333.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture each risk as a storm:\n\n- **Velocity:** how fast it hits.\n- **Persistence:** how long it stays.\n- **Recovery:** whether the entity can rebuild afterward at all.\n\nA fire and a strike that both stop the plant overnight hit equally fast. The fire stays for a year; the strike is gone in weeks. Grizzly rebuilds either way.\n\nThe trap is recovery. It is natural to think, \"The fire takes longer to recover from, so recovery explains it.\" But COSO puts the time recovery takes under persistence. Recovery asks only whether the entity can get back to tolerance at all, and Grizzly can after both.",
-      "followups": [
-        "Can a risk have high velocity but low persistence?",
-        "What would adaptability look like in an exam question?",
-        "Why can't the heat map alone rank these two risks?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

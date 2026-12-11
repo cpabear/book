@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01229.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Test with the bigger number, report the smaller one.**\n\n- **Test:** do known or likely questioned costs exceed $25,000 for a type of compliance requirement? Likely questioned costs include the known ones, so they are the number to check: $38,000.\n- **Report:** if the test is met, the finding reports the known questioned costs: $12,000.\n\nThe traps run both ways. Testing with only the $12,000 known amount misses the finding. Adding $12,000 + $38,000 = $50,000 double-counts, because the likely figure already contains the known one. And \"not material\" is no excuse: the $25,000 test is a trigger of its own.",
-      "followups": [
-        "What if likely questioned costs were only $24,000?",
-        "Are the $25,000 tests added across requirements?",
-        "Must a fraud finding pass the $25,000 test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

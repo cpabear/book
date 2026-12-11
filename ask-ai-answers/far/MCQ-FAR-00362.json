@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00362.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"A risk is not a contingency until something has happened.\" No event at year-end means no accrual, no allowance, and no ASC 450 disclosure.\n\n| Tool | Allowed for future risks? |\n|---|---|\n| Expense and liability, or allowance | No |\n| Appropriation of retained earnings | Yes, but only within equity, and no losses charged to it |\n\nThink of the appropriation as a label on part of retained earnings, not a bucket that losses can be poured into.\n\nThe trap is the choice that appropriates retained earnings and then charges later losses against it. The first half is fine; the second half turns the appropriation back into a forbidden reserve.",
-      "followups": [
-        "Which future risks count as general business risks?",
-        "Does an appropriation affect total stockholders' equity?",
-        "Is a tariff increase ever a contingency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

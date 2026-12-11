@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00449.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "If a device cannot defend itself, fence it in.\n\nMany controls are installed on the device itself: security software, encryption, patches. IoT sensors often have no room for any of them. So the protection moves to the network around them: a segment of their own, with a gate that opens only to the systems they need.\n\nThe trap is the vulnerability scan. It sounds diligent, but a scan only lists weaknesses, and with few firmware updates, Kingfisher could fix few of them. A fence works whether the weaknesses are fixed or not.",
-      "followups": [
-        "What should happen to default passwords on new devices?",
-        "How do IoT devices end up in botnets?",
-        "Why can't many IoT devices encrypt their traffic?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00472.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Signature-based detection works like a wanted poster: it recognizes only faces already on file. Anomaly-based detection works like a doorman who knows the regulars: anyone who does not fit draws attention, including the occasional regular in a new coat.\n\n- New attacker, no poster yet: only the doorman notices.\n- More false alarms: the price of a doorman who notices everything unusual.\n\nThe trap is the choices that print more posters faster (hourly updates), hang them in more places (a second sensor), or give the poster-checker the power to block (an IPS). None of them helps with a face no one has seen.",
-      "followups": [
-        "When is signature-based detection the better choice?",
-        "What does an IPS add over an IDS?",
-        "Is anomaly-based detection preventive or detective?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

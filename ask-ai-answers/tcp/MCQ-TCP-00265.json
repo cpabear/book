@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00265.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie each form to a calendar:\n\n- **Form 851 is the annual roll call.** Every consolidated return lists who is in the group, so it goes with every year's return.\n- **Form 1122 is a one-time signature.** Each subsidiary signs once, in the group's first consolidated year, to agree to be included.\n\nThe parent never signs a Form 1122. It is the one asking the others to come along, and filing the return is its consent.\n\nThe trap in this question is the extra form for Bear Co. A choice that gives all three corporations a Form 1122 looks complete, but the consent form is for subsidiaries only.",
-      "followups": [
-        "Which forms go with the group's 2027 return?",
-        "Why doesn't a later-joining subsidiary need to consent?",
-        "Does every member have to use Bear Co.'s tax year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

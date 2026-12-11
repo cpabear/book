@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00051.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions: **is it a piece of the business, and is leaving it a big deal?**\n\n- A piece of the business is a component, with its own operations and cash flows.\n- A big deal is a strategic shift with a major effect, such as leaving a major line of business or a major geographical area.\n\nThe traps are actions that feel significant but change nothing strategic: selling a building (an asset, not a component), closing a handful of stores in markets the company stays in, or moving production. A quick check: after the disposal, is the company in a different business or place than before? For Polar, only selling the European business passes.",
-      "followups": [
-        "Does selling a whole product line always qualify?",
-        "When must the component be held for sale?",
-        "How are discontinued operations presented on the income statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

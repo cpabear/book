@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00189.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the day-one test: a primary key must be known on the day the record is created, and stay the same forever after. A TIN fails both halves: it can be missing until the W-9 arrives, and it can change if the vendor reorganizes. A surrogate VendorID passes both, because the system creates it on day one and it never needs correcting.\n\nThe trap is expecting the database to be helpful, by assigning a temporary value or accepting the row with a flag. It does neither. It refuses the row, and clerks then invent placeholders to get around it.",
-      "followups": [
-        "Where should the TIN rule live instead?",
-        "Why do placeholders turn missing data into wrong data?",
-        "How does an SSN as a key cause similar problems?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

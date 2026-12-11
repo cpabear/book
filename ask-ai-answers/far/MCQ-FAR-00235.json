@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00235.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A gift is measured at what you got, and it is income because no owner gave it.\n\n| Question | Answer | Not |\n|---|---|---|\n| Measured at? | Fair value on the date of donation | Donor's carrying amount, assessed value |\n| Credited to? | Contribution revenue (or a gain) | Additional paid-in capital |\n\nThink of it as a purchase at a price of zero: the asset is still worth what it is worth, so fair value stands in for cost.\n\nThe question sets two traps. The first is the three values in the stem: only the $500,000 fair value counts, and the foundation's $300,000 carrying amount and the $420,000 tax assessment are there to tempt. The second is the credit: equity is for owners, and the foundation is not one.",
-      "followups": [
-        "What is the building's depreciable basis afterward?",
-        "When would a business record a gain instead?",
-        "What rule covers government grants to businesses?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

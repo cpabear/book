@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00640.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Last season's record does not count in this season's standings.\n\nA Type 2 report is one season. However well Bear Co.'s access review played in Year 1 and Year 2, the Year 3 report needs Year 3 evidence from all four quarters.\n\nThe contrast to keep straight:\n\n- **Financial statement audit:** evidence from earlier audits may help for some unchanged controls.\n- **SOC examination:** prior-period evidence never reduces current testing, even mixed with current evidence.\n\nThe trap is the blend. Testing one quarter now and leaning on two clean years sounds like a fair compromise, but adding current evidence does not make prior evidence count.",
-      "followups": [
-        "Does a clean Year 2 report lower the assessed risk?",
-        "What if one quarterly review was skipped in Year 3?",
-        "How is an automated control tested each year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

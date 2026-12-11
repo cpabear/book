@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00024.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a significant conflict, the firm needs **both a wall and a yes**:\n\n- **The wall:** safeguards, such as separate teams and information barriers, that bring the threat to an acceptable level.\n- **The yes:** disclosure to every affected client and their consent.\n\nNo wall possible: decline or end the service. A wall but no yes: not enough.\n\nThe trap is that the safeguards in the stem sound complete. A firm that has built good information barriers may feel it has done its job, but both clients still have to be told and have to agree.",
-      "followups": [
-        "Must the firm tell clients about an insignificant conflict?",
-        "Is advising both sides of a deal ever banned outright?",
-        "Which Code rule covers conflicts of interest?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

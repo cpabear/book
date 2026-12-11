@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00596.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A control that never had a turn neither passed nor failed. It simply was not tested.\n\n| Result | Meaning |\n|---|---|\n| Deviation | It had a turn and did not work |\n| Operated effectively | It had turns and worked |\n| Not tested | It never had a turn |\n\nTwo traps sit on either side. \"No notice was missed\" sounds like success, but nothing was due. \"The control never operated\" sounds like failure, but it was never called on. And borrowing Year 1's incidents fails because a Type 2 report speaks only to its own period.",
-      "followups": [
-        "Must the auditor still check for unrecorded incidents?",
-        "How does the auditor word this in the report?",
-        "What gets tested in place of the notice control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

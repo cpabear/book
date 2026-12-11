@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00384.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of Govern as the rulebook for everyone, inside and outside: if the activity sets expectations or oversees someone, it is Govern, even when the someone is a supplier.\n\n| | CSF 1.1 | CSF 2.0 |\n|---|---|---|\n| Supply chain risk management | Identify | Govern |\n| Risk management strategy | Identify | Govern |\n\nThe traps in this question are two. Identify is the right answer for the old version, so a candidate who learned CSF 1.1 lands there. And the word \"monitors\" pulls toward Detect, but Detect watches networks and systems for attacks, not suppliers for contract compliance.",
-      "followups": [
-        "What are the six Functions in order?",
-        "Why did CSF 2.0 add a Govern Function?",
-        "Does Detect ever involve third parties?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

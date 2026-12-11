@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00597.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A TSC security event needs an intruder, even a failed one.\n\nThe general definition asks only whether something may be relevant to security, so it takes in nearly everything. The TSC's definition asks a narrower question first: did this arise from someone trying to get in or misuse something without authorization?\n\n- Employee using her own password: authorized, so no.\n- Disk failure, power outage: no one tried anything, so no.\n- Rejected password guesses: someone tried, so yes.\n\nThe trap is the outages. They hit availability, which is in the definition, but the TSC test starts with the cause, and these have no intruder behind them.",
-      "followups": [
-        "Is a blocked port scan a TSC security event?",
-        "Does an attempt need to succeed to count?",
-        "How would a SIEM flag repeated guesses?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

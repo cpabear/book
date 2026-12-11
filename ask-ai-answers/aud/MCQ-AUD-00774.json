@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00774.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The clock starts at the injury, not at the courthouse.\n\n| Event | Date | Decides the period? |\n|---|---|---|\n| Product sold | November, Year 1 | Yes, together with the injury |\n| Customer injured | December, Year 1 | Yes: this is the cause |\n| Suit filed | February 10, Year 2 | No: it only brings the matter to light |\n\nTwo traps sit in this question. The first is the filing date: a suit filed after year-end feels like a Year 2 event, but it is evidence about a Year 1 liability. The second is the $600,000 demand. A plaintiff's claim is not the measure of the loss; the accrual is the reasonable estimate, $250,000.",
-      "followups": [
-        "When would a suit filed after year-end need disclosure only?",
-        "Does the lawyer's estimate settle the amount for the auditor?",
-        "What procedures turn up suits filed after year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

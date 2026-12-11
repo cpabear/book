@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00418.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two filters: first when, then what.\n\n1. **When does it act?** Before recording means preventive, so it is out. After recording means detective, so it stays.\n2. **What risk?** Hours and amounts are out. Who gets paid stays.\n\nOnly the managers' review gets through both filters.\n\nThe trap is HR's exclusive control of the master file. It addresses exactly the right risk, so it feels like the answer, but it works before the fact, and the question's word \"detective\" rules it out.",
-      "followups": [
-        "Is a limit check ever detective?",
-        "What else detects former employees still being paid?",
-        "Which preventive control stops paying terminated employees?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

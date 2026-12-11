@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00854.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Internal control has no middle ground. An audit of internal control offers no qualified opinion, so a scope limitation there, including a refused representation, can end only one of two ways: withdraw or disclaim.\n\nThe traps run in both directions. Clean test results tempt an unmodified opinion, but tests cannot show what management knows and will not disclose. And a refusal sounds damning enough for an adverse opinion, but an adverse opinion answers a material weakness, not a gap in the auditor's evidence.",
-      "followups": [
-        "What if a nonissuer refused a responsibility representation?",
-        "What does management represent about earlier deficiencies?",
-        "Why is a refusal a limitation on the scope?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

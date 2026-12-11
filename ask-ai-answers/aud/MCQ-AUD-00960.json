@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00960.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Two gates, in order: \"Will they sue?\" then \"Could we lose?\"**\n\n| Gate | Needed |\n|---|---|\n| 1. Will someone assert the claim? | Probable |\n| 2. If so, could Bear lose? | At least reasonably possible |\n\nThe first gate sets the higher bar. That is the trap: choices that put \"probable\" on the outcome look strong, because a likely loss sounds serious. But a claim nobody is likely to bring never reaches the second gate, so a probable loss on an unlikely claim stays off the list.",
-      "followups": [
-        "Can a listed claim be left off if it is small?",
-        "Does the lawyer confirm the tent pole evaluation?",
-        "Must the lawyer say whether management's list is complete?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

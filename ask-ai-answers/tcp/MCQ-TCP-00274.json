@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00274.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Consolidation is a package deal: whatever it does for an intercompany gain, it does for an intercompany loss, and once the group signs on, it stays.\n\n- **Current losses:** in, now. Kodiak Realty's loss offsets Bear Co.'s income this year.\n- **Intercompany results:** deferred, gain or loss alike. Bear Co.'s $50,000 loss on the land waits.\n- **Limits:** one set, on group income.\n- **Exit:** only with IRS permission.\n\nThe trap is the land sale. Deferral of intercompany gains is a selling point of the election, so it is easy to forget that the same rule holds back an intercompany loss.",
-      "followups": [
-        "Does one member's capital loss offset another's capital gain?",
-        "Is the §163(j) limit also computed on group income?",
-        "Must Kodiak Realty use Bear Co.'s tax year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00211.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A walkthrough is a snapshot, not a video.\n\nA snapshot of one sale shows what the process looks like and that the controls are there: design and implementation. A video of the whole year, many transactions over many periods, is what shows that the controls worked every time: operating effectiveness. And neither picture of the controls proves the sales themselves happened; that takes substantive procedures.\n\nThe trap is operating effectiveness. The walkthrough watches a control in action, so it feels like a test of whether it works. But seeing it work once is not evidence that it worked all year.",
-      "followups": [
-        "How is a walkthrough different from a test of controls?",
-        "Would a walkthrough be enough if the auditor relies on controls?",
-        "Which procedure would test occurrence of sales instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

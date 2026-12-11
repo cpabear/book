@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00655.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Write the interval as a fraction and read it like one:\n\nInterval = Tolerable misstatement ÷ Reliability factor\n\n- **Top goes up** (more tolerable misstatement): the interval widens.\n- **Bottom goes up** (more confidence): the interval narrows.\n- **Expected misstatement** comes off the top, so it narrows the interval too.\n- **The recorded balance** is not in the fraction at all.\n\nThe trap is the recorded balance. A bigger population feels as if it should change the spacing, but it only changes how many steps the auditor takes. The interval sets the step; the balance sets the count.",
-      "followups": [
-        "How does sample size relate to the interval?",
-        "Is the interval the same as basic precision?",
-        "What reliability factor applies at 80% confidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

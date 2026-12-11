@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00252.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The entity owns the RMM; the auditor owns detection risk. Assess what the auditor cannot change, and set what it can.\n\nA quick check on the choices: any statement that has the auditor setting inherent or control risk, or that pins the auditor's own failure on the risk of material misstatement, has the roles swapped.\n\nThe trap is \"Detection risk can be reduced to zero by testing larger samples of items.\" Bigger samples do lower detection risk, which makes it sound right, but the choice of procedures and human error always leave some. Lower, yes; zero, never.",
-      "followups": [
-        "What does a lower detection risk require of the auditor?",
-        "Can control risk ever be assessed at zero?",
-        "Which risk do larger samples actually reduce?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

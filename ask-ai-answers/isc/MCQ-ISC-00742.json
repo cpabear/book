@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00742.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask of each finding: **is it a control, does it watch the same thing, and is it fast enough?**\n\n- No breach: not a control, just luck.\n- Quarterly access review: a control, but watching who has access, four times a year.\n- Backup reviewer named since: a control, but it did not exist during the period.\n- SIEM alert: a control, watching failed sign-ins, in real time, all year.\n\nOnly one finding clears all three questions.\n\nThe trap is \"no security breach occurred.\" It feels like the strongest reassurance, but outcomes never stand in for controls.",
-      "followups": [
-        "Is a SIEM alert a redundant or compensating control?",
-        "Would a weekly sign-in review be fast enough?",
-        "What if the SIEM alert failed one month?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

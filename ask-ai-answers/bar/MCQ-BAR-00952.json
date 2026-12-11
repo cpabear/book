@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00952.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Past mistakes fix the past; new estimates change the future.**\n\n| What changed | Direction | Where it shows |\n|---|---|---|\n| Error in prior statements | Backward | Restated beginning balances, with a reconciliation table |\n| Change in estimate | Forward | Current and future amounts |\n\nThen ask which statements the error lived in. Depreciation lives only in the accrual-based statements, so the restatement reaches governmental activities' net position and leaves the general fund's fund balance alone.\n\nThe trap is the general fund choice, which gets the method right (restate and reconcile) but the place wrong. On the exam, depreciation never reaches a governmental fund, so neither does an error in it.",
-      "followups": [
-        "What if the error had overstated depreciation?",
-        "How is a change in estimate disclosed?",
-        "When would a fund balance need restating?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00250.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No fix, no limit.\n\nAn exclusive repair remedy is a trade: the buyer gives up its other remedies, and the seller promises to make the goods work. While the repairs work, the limit holds. When they cannot make the goods work within a reasonable time, the limit falls away and the full UCC remedies return.\n\nThe trap is the word \"exclusive.\" It sounds permanent, but it lasts only as long as the remedy does its job. Five visits in three months and a freezer that still fails every few days means the job is not getting done.",
-      "followups": [
-        "Is a limited remedy exclusive unless the contract says so?",
-        "What remedies come back once the repair remedy fails?",
-        "Can a seller exclude consequential damages for a business buyer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

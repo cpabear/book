@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00103.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the wash sale window as a 61-day fence centered on the sale: 30 days before, the sale day, and 30 days after. Then ask three questions about each purchase:\n\n1. **Inside the fence?** December 28 is; January 12 is not, because the fence closed January 9.\n2. **The same security?** The same fund is; an index fund from another sponsor is not.\n3. **The seller's side?** The seller, the spouse, the seller's IRA, or a controlled corporation counts; an adult child does not.\n\nThree yeses make a wash sale. Only the IRA purchase scores three.\n\nThe trap is treating the IRA as a separate pocket. It counts, and it is the worst place for a wash sale: a loss disallowed by a taxable purchase moves into the new shares' basis, but one disallowed by an IRA purchase is gone for good.",
-      "followups": [
-        "What if Morgan's spouse made the December 28 purchase?",
-        "How is a deferred wash sale loss recovered later?",
-        "Would buying the fund on November 20 also count?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

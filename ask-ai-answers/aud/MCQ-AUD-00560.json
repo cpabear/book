@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00560.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Two labels and a count make a heat map. Two measures make a scatter plot.**\n\n- Heat map: a grid of categories (user by hour), shaded by how much happens in each cell.\n- Scatter plot: each point placed by two numbers (amount and days to pay).\n\nUser and hour are categories, and the question is how many entries land in each pairing, so the heat map fits.\n\nThe trap is the scatter plot. It names the user, which makes it look relevant, but a user ID is a label, not a measurement, and the plot has no place for the hour of posting.",
-      "followups": [
-        "What kind of data is a user ID on the measurement scales?",
-        "Which chart suits a frequency distribution of amounts?",
-        "When would a bar chart be the right choice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00885.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**\"Rare goes last, and never netted.\"**\n\n| Question | Answer |\n|---|---|\n| Qualifies if | Unusual in nature **or** infrequent in occurrence |\n| Where | After other financing sources and uses, just before the net change in fund balances |\n| How | Inflows and outflows on separate lines |\n\nA picture to hold: the operating statement tells the ordinary story first (revenues, expenditures, financing), and the storm comes in at the very end, carrying its own bill and its own grant check, side by side.\n\nThe trap is \"As one net outflow of $1,800,000, after other financing sources and uses.\" It gets the placement right, so it looks finished. But netting the $1,200,000 grant against the $3,000,000 cleanup hides both amounts, and each must be shown.",
-      "followups": [
-        "What did special and extraordinary items become?",
-        "Could a refunding be reported in this position?",
-        "Is \"unusual or infrequent\" one test or two?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

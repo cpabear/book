@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00743.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count, then weigh.** The deviation rate counts the failures; the qualitative factors weigh them.\n\n| Weighs on the conclusion | Does not weigh |\n|---|---|\n| Privileged access or sensitive data | Later fixes |\n| How long the failure lasted | No harm resulting |\n| Whether it was intentional | The fact that it is reported |\n| Whether a commitment actually failed | |\n\nOne administrator account left live for 5 days can outweigh a passing rate.\n\nThe trap is the reassuring choices, especially \"never signed in.\" They sound like they help Bear, but none of them is on the list of things that count.",
-      "followups": [
-        "Is a rate within tolerance usually enough?",
-        "What does \"how long the failure lasted\" add here?",
-        "Where does the automation fix go in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

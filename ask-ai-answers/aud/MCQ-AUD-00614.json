@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00614.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the big ones, project the random ones.\n\n- The 12 big balances were picked for their size. Whatever they hold is counted as is, because they stand only for themselves.\n- The 60 random balances were picked to stand in for the 3,000. Whatever they hold is projected, but only to those 3,000.\n\nThe trap is the tidy total of 72. Adding the two groups into one sample looks natural, but the 12 were never drawn to represent anything, so they cannot be projected. The opposite trap, projecting nothing, throws away a real sample because part of the test was deliberate.",
-      "followups": [
-        "What makes the 60 balances representative of the 3,000?",
-        "Is there sampling risk for the 12 large balances?",
-        "Could the large balances be sampled instead of tested in full?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

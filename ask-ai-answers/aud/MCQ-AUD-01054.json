@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01054.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fixing the numbers fixes the opinion, not the control.\n\nPicture two separate scorecards:\n\n- **The statements' scorecard** counts only what is still wrong. The $700,000 was corrected, the rest is immaterial, so it reads \"unmodified.\"\n- **The controls' scorecard** counts what the controls missed. They missed a misstatement bigger than materiality, so it reads \"indicator of a material weakness.\"\n\nThe distractors each read only one scorecard: one lets the original error drive the opinion, and the other two let the correction erase the control failure. The answer keeps both.",
-      "followups": [
-        "Which other findings indicate a material weakness?",
-        "How is a material weakness communicated?",
-        "Does management's correction help the control evaluation at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

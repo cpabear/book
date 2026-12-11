@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00663.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A cross-reference is a staple. When the description says \"see Section IV,\" it staples the controls in that table to the description, wherever they are printed.\n\nThen sort the table by author:\n\n- **The controls:** written by management, so they are part of the description.\n- **The tests and results:** written by the service auditor, so they are not.\n\nThe trap is the neighborhood. Because Polar's controls sit beside the service auditor's tests, they look like the auditor's work. Ask who wrote each column, not which page it is on, and the controls stay management's, covered by the opinion on the description.",
-      "followups": [
-        "Where is other information placed in a SOC report?",
-        "How detailed can a description be without helping attackers?",
-        "Can management leave out processes that do not matter to users?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

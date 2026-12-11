@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00779.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count shares, not votes. \"More than half of everything outstanding.\"\n\n| Action | Who must agree |\n|---|---|\n| Making the S election | Every shareholder (and every earlier shareholder that year) |\n| Revoking the election | Holders of more than 50% of all shares, voting and nonvoting |\n\nGetting in takes everyone; getting out takes a majority of the shares.\n\nThe trap here is the 64% the group holds of the voting shares. Voting control decides most corporate matters, but the revocation test ignores voting rights. Out of 1,000 shares, the group's 450 fall short of the more than 500 needed, so the filing has no effect and no date in the choices applies.",
-      "followups": [
-        "Does exactly 50% of the shares count as enough?",
-        "When does a valid revocation filed in March take effect?",
-        "How does nonvoting stock fit the one-class rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

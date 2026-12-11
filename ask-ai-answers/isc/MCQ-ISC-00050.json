@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00050.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A master record is a rubber stamp. Carve a typo into the stamp, and every page stamped afterward carries it.\n\nOne wrong price in the product master file is not one error. It is one error repeated in every order that uses it, until someone fixes the stamp, and the ERP system carries each copy into invoices, receivables, and revenue.\n\nThe trap is \"never posted to the ledger.\" Master data changes are not journal entries, so the idea that an unposted change does no harm sounds technical and plausible. It is the opposite: the change works through every transaction from the moment it is saved.",
-      "followups": [
-        "How is master data different from transaction data?",
-        "Who should review the master data change report?",
-        "Why are vendor bank account changes so risky?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00347.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The little \"e\" in ePHI belongs to the Security Rule.\n\n- **Security Rule:** ePHI only. Screens, servers, and backups.\n- **Privacy Rule:** PHI in every form. Paper files, spoken words, and electronic records alike.\n\nSo when a question says the records \"have never been scanned or stored electronically,\" cross the Security Rule off at once, and look to the Privacy Rule's general safeguard requirement.\n\nThe trap is vocabulary. \"Facility access controls\" is a real Security Rule phrase, and it fits an unlocked storage room perfectly. But a safeguard listed in a rule does not bring the rule's scope with it. Check the form of the information before matching the safeguard.",
-      "followups": [
-        "Does the Breach Notification Rule cover paper records?",
-        "Is a locked filing cabinet a physical safeguard?",
-        "What else does the Privacy Rule require besides safeguards?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

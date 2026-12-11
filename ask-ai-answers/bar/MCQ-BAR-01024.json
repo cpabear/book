@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01024.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two roads lead to a component unit, and each needs a second fact to finish the trip:\n\n| Road | Plus |\n|---|---|\n| Appoints a voting majority | Impose will, or a financial benefit or burden |\n| Fiscally dependent | A financial benefit or burden |\n\nA short way to say it: \"control plus cash.\" The first column is the control; a benefit or burden is the cash. Imposing will is an extra option only on the appointment road.\n\nThe trap here is the elected board. It points toward a separate primary government. But an elected board that needs the council's approval for its budget and tax levy is fiscally dependent, and the duty to fund deficits supplies the cash. Then test blending separately: dependence makes the district a component unit, not a blended one.",
-      "followups": [
-        "Is approval of the tax levy alone enough for fiscal dependency?",
-        "What counts as a financial benefit or burden?",
-        "What's the third road to component unit status?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

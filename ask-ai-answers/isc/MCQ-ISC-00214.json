@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00214.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Documents show what can happen; data shows what did happen.\n\n| Source | Answers |\n|---|---|\n| Schema and dictionary | What does the design allow? |\n| Sample rows | What has already gone wrong? |\n\nRead each choice for its verb. \"Are kept in two numbered fields\" describes the design, so the schema alone shows it. \"Is issued to,\" \"appears under two names,\" and \"share one taxpayer number\" describe events, and events live in the rows.\n\nThe trap is that the buyer names and the shared TIN each have a design flaw the documents reveal. But those choices state what happened, not what could.",
-      "followups": [
-        "Which finding needed the data even as a design flaw?",
-        "What would a CHECK on Quantity have prevented?",
-        "How do the six findings map to integrity rules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

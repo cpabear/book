@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00350.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Each total guards one field, so the total that is off names the field with the error.**\n\n- Count off: a whole document went missing or doubled.\n- Hours or dollars off: an amount was keyed wrong.\n- Hash off, everything else in agreement: an identifier was keyed wrong.\n\nThen a second clue: when the difference divides evenly by 9, think of swapped digits. Here 27 ÷ 9 = 3.\n\nThe trap is reading any difference as a lost or duplicated time card, the most familiar batch error. Check the count first: 40 and 40 rules both of those out at once.",
-      "followups": [
-        "Why sum a meaningless field like employee numbers?",
-        "What would a missing time card change?",
-        "How does a hash total differ from a dollar total?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

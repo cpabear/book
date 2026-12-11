@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00631.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Discovery sampling is a smoke detector, not a thermometer. It does not measure how hot things are; it goes off if there is any fire at all.\n\n- **Thermometer** (ordinary attribute sampling): estimate the deviation rate and compare it with the tolerable rate.\n- **Smoke detector** (discovery sampling): the expected rate is near zero, and one deviation is enough to act on.\n\nThe trap is the 4% control. It is an attribute test, so discovery sampling might seem to fit, but a control that fails 4% of the time would set the detector off in almost any sample.",
-      "followups": [
-        "What sample size fits a 2% critical rate?",
-        "Why stop sampling after one deviation?",
-        "What sampling method fits the inventory pricing test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

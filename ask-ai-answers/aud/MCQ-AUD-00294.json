@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00294.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The external auditor is a visiting inspector, not part of the alarm system.\n\nThe question is whether Grizzly's own alarm went off. It did not: the duplicate payment sailed through, and an outsider spotted it. The catch belongs to the inspector, and it counts against the alarm.\n\nA rule of thumb: an error found only by the external auditor is a control deficiency to be evaluated, never proof that controls worked.\n\nThe trap is \"caught in time.\" The statements were fixed before they were issued, which sounds like success. But fixing the numbers is not the same as the controls catching them.",
-      "followups": [
-        "Would it differ if Grizzly's internal auditors had found it?",
-        "Is every error the auditor finds a material weakness?",
-        "What kind of control should have stopped a duplicate payment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

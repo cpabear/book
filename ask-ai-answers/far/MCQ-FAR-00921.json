@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00921.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two separate questions of any unsupported entry:\n\n1. **Is the balance right?** No support means reverse it, against the accounts it hit: revenue and receivables.\n2. **How did it get there?** An entry by someone outside accounting to a control account and to revenue is a control finding, reported whatever the amount.\n\nA short way to hold it: fix the number, then report the door it came through.\n\nThe trap is materiality. $600 against $40,000 looks trivial, but the size of the error says nothing about the size of the control gap that let it in.",
-      "followups": [
-        "Would a $60 unsupported entry be treated differently?",
-        "Why not charge the $600 to credit loss expense?",
-        "How does this differ from a timing difference?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

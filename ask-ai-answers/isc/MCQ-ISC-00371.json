@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00371.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Careful talk, accidental listener: incidental.**\n\n| Situation | What it is |\n|---|---|\n| Overheard despite reasonable safeguards, during a permitted conversation | Incidental disclosure: permitted |\n| Listing her in the directory, or telling family involved in her care | Disclosure with an opportunity to agree or object |\n\nThe two are easy to blur because both are permitted without authorization. But \"agree or object\" means someone asked the patient first. Nobody asks a patient whether her roommate may overhear; the safeguards are what make it acceptable.\n\nThe trap is the breach choice. An outsider learned a diagnosis, which feels like a breach. But a breach is an impermissible disclosure, and this one is permitted.",
-      "followups": [
-        "What safeguards are reasonable in a semi-private room?",
-        "Would the roommate's overhearing require notice to HHS?",
-        "Does HIPAA use \"consent\" or \"authorization\" for patients?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

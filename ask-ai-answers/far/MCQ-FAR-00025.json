@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00025.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three tests in order as \"define, measure, depict\":\n\n1. Does it meet the **definition** of an element?\n2. Is it **measurable** with a relevant attribute?\n3. Can it be **depicted** and measured with faithful representation?\n\nThree tests, not four. A list that adds relevance as a fourth is the superseded SFAC No. 5.\n\nThe wrong choices borrow terms from nearby parts of the framework: \"probable\" from the old SFAC No. 6 element definitions, and \"verifiable\" from the enhancing characteristics. Neither is a recognition test.",
-      "followups": [
-        "What does faithful representation require of an amount?",
-        "How does the cost constraint limit recognition?",
-        "Is a collected receivable still an asset?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

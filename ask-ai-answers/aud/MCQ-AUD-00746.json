@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00746.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count how long the lender's hands are tied. The note stays noncurrent only if the lender cannot demand repayment for more than 12 months from the balance sheet date.\n\n- **Waiver for more than 12 months:** hands tied long enough, noncurrent.\n- **Waiver for 12 months or less:** the lender can act within the year, current.\n- **Plans, promises, or disclosure:** hands not tied at all, unless the agreement gives a grace period for a probable cure.\n\nThe trap is management's plan. Issuing stock in March to fix the ratio sounds responsible, and a cure does count when there is a grace period. But Grizzly's agreement has none, so the lender can call the note today, and a plan does not take that right away.",
-      "followups": [
-        "Does paying interest on time ever protect the note?",
-        "Is the note current even though it matures in Year 5?",
-        "What if Grizzly's ratio had been exactly 1.5 to 1?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

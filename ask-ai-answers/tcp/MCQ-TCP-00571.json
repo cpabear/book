@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00571.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of deferred pay as a matched pair: the employee's income and the employer's deduction land in the same year. Whatever year the officer reports the bonus, Bear deducts it.\n\n| Year-end bonus | Accrual-method employer deducts it |\n|---|---|\n| Paid within two and a half months, to an unrelated employee | In the year accrued |\n| Paid later, under a deferred compensation plan | In the year the employee includes it |\n\nThe trap is the accrual method. \"Fixed on December 31, 2026\" tempts a 2026 deduction, but a payment years away is deferred compensation, and the officer's 2029 inclusion sets Bear's 2029 deduction. \"Nonqualified\" delays the deduction; it does not deny it.",
-      "followups": [
-        "What if Bear paid the bonus during 2027 instead?",
-        "What if the deferred bonus were unreasonably large?",
-        "When does the officer owe tax on the bonus?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

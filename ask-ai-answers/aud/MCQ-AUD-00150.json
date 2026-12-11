@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00150.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Board-worthy means letter-worthy.** Once the auditor decides a deficiency merits the attention of those charged with governance, it is a significant deficiency, and significant deficiencies always go in writing.\n\nThen use the compensating control to set the ceiling. The payroll manager's review is what keeps this below a material weakness: without a reasonable possibility of a material misstatement, the classification stops at significant deficiency.\n\nThe trap is the oral board discussion. Getting the classification right feels like most of the work, but the form is part of the answer, and an oral discussion never replaces the written communication.",
-      "followups": [
-        "What if the payroll manager's review were removed?",
-        "Can lesser deficiencies be reported orally?",
-        "Is a remediated significant deficiency still reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00046.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the paycheck. Whatever the formula rewards is what the firm will get more of, so the fix for a bad incentive has to be in the formula itself.\n\nTwo lookalike wrong answers share a flaw: the pledge and the \"standards don't cover pay\" argument both leave the money exactly where it was. The bonus for finishing under budget is worse; it changes the money in the wrong direction.\n\nRemember the SQMS No. 1 phrase: personnel are held accountable or recognized through evaluations, compensation, promotion, and other incentives. Pay is squarely inside the standard.",
-      "followups": [
-        "Do these rules apply to staff as well as partners?",
-        "How does deadline pressure affect audit quality?",
-        "What is the firm's role versus the individual auditor's?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

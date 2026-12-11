@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00598.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Muni interest is reported to be counted, not to be taxed.\n\n| Excluded item | On Form 1040? |\n|---|---|\n| Municipal bond interest | Yes, line 2a, because it counts in provisional income |\n| Gifts, inheritances, life insurance paid at death, physical injury damages | No |\n\nThe trap is the word \"excluded.\" It is true of all four choices, so the question turns on its second half, \"must still be reported.\" Ask which excluded item feeds a computation somewhere else on the return. Only tax-exempt interest does, through the taxation of Social Security benefits.",
-      "followups": [
-        "Does the line 2a amount count toward AGI?",
-        "Is an inheritance reported anywhere on Form 1040?",
-        "Why would a reviewer check line 2a for a retiree?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

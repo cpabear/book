@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01186.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Write findings like a thermometer, not a doctor. A thermometer reads 101 degrees; a doctor says \"you have a fever.\" The agreed-upon procedures report gives the reading, and the bank makes the diagnosis.\n\nEach wrong choice slips in a diagnosis: \"nothing came to our attention\" (a review's verdict), \"in our opinion\" (an examination's), and \"appeared reasonable ... small\" (a personal judgment).\n\nThe trap is the last choice. It mentions the two differences, so it looks honest, but \"reasonable\" and \"small\" are conclusions the engagement cannot draw.",
-      "followups": [
-        "What test must every finding pass?",
-        "Does an agreed-upon procedures report ever give an opinion?",
-        "What if the bank asked whether the inventory was accurate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

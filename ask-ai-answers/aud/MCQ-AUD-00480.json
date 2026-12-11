@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00480.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Pennies add up.\"\n\nA thief who takes $99 a thousand times never trips a $100 alarm. A tolerance works like that alarm: it looks at each difference alone, so only the auditor's own total of everything cleared shows what passed underneath.\n\nTwo checks to remember for any automated match:\n\n1. Read the rule (and who can change it).\n2. Total what the rule cleared.\n\nThe trap is asking about a large difference. The setting makes a large single write-off impossible, so the question cannot find the risk the setting creates.",
-      "followups": [
-        "How did Cub's small differences add up to $61,000?",
-        "What else besides tolerances can hide differences?",
-        "Do the same risks apply to payables reconciliations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

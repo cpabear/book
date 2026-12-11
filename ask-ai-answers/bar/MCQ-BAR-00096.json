@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00096.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of weighted average as mixing two buckets of paint: last month's (beginning work in process) and this month's. The mix looks different from this month's paint only if both are true:\n\n- **There is a lot of last month's paint:** a large beginning inventory.\n- **It is a different color:** costs that have changed since last month.\n\nA thimble of a different color, or a full bucket of the same color, leaves the mix looking like this month's paint, and FIFO and weighted average agree.\n\nThe trap is to pick a choice with only one of the two conditions. Rising costs alone, or a large beginning inventory alone, is not enough. The methods diverge materially only when both appear together.",
-      "followups": [
-        "Does the choice of method change total costs?",
-        "Which method values ending inventory at current costs?",
-        "Why is FIFO preferred for evaluating a month's performance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

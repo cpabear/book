@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00558.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Dates subtract, but they don't divide.** You can count the days between two dates; you cannot say one date is twice another. Subtract-only is the mark of interval data.\n\nThen keep two questions apart:\n\n- **What does the field measure?** The scale: dates are interval.\n- **How is the field stored?** The data type: text must become a date before any subtraction.\n\nThe trap is the standardize choice. It sounds like the right kind of cleanup, and it is the right fix when dates are written in mixed formats. But these already match, and matching text is still text.",
-      "followups": [
-        "What is an example of ratio data in this file?",
-        "Which ETL stage can truncate records during import?",
-        "Should every transformation be documented?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

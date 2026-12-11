@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00828.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the notes the way a 401(k) participant would. Their questions are about their own account:\n\n- How does money get into my account? (How employer contributions are allocated.)\n- Who decides how it is invested? (How participants direct their investments.)\n- What happens to money left behind when someone quits early? (Forfeitures.)\n\nA defined contribution plan's own disclosures answer those questions. Actuarial assumptions and PBGC guarantees deal with another question, \"Will the promised benefit be paid?\", which only a defined benefit plan has to answer.\n\nThe trap is the breakdown of net appreciation by type of investment. It sounds like a routine investment disclosure, and older materials list it, but it is no longer required.",
-      "followups": [
-        "What do the forfeiture disclosures include?",
-        "Which disclosures apply to both kinds of plan?",
-        "Does a defined benefit plan disclose its funding policy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

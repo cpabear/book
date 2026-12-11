@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00642.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Consolidate everything; set apart what is fenced off.\n\nMemory aid: \"In, but in its own lane.\" Cub's equipment and loans come onto Polar's balance sheet in full, because Polar consolidates. They sit on their own lines because the equipment serves only Cub's banks, and Cub's banks can reach only Cub.\n\nContrast the three ways an interest in another entity can show up:\n\n| Relationship | Balance sheet |\n|---|---|\n| Primary beneficiary of a VIE | All the VIE's assets and liabilities, with fenced-off items on separate lines |\n| Significant influence | One line: the equity method investment |\n| Variable interest, not the primary beneficiary | Only its own interest, plus disclosure of its involvement and maximum exposure to loss |\n\nThe trap is the \"combined\" choice: it gets consolidation right and presentation wrong.",
-      "followups": [
-        "What if the equipment could also pay Polar's debts?",
-        "Does this presentation apply to ordinary subsidiaries too?",
-        "How often is Polar's status as primary beneficiary reassessed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

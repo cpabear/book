@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00736.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the money to its door. A fake vendor's payments have to land at an address or in a bank account that the employee controls, so look for vendors who \"live\" with employees.\n\nPair each scheme with its fingerprint:\n\n- **Duplicate payment:** same vendor, same amount, same invoice number.\n- **Fictitious vendor:** same address or bank account as an employee.\n\nThe trap is the duplicate-payment scan. It is also a data analytic test of disbursements, so it sounds like the right tool, but a fake vendor sends fresh invoices that never repeat. Match the test to the scheme, not to the word \"analytics.\"",
-      "followups": [
-        "When does a monthly expense comparison flag a problem?",
-        "How are prepaid expenses tested along with expenses?",
-        "How would a duplicate payment appear in payables?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

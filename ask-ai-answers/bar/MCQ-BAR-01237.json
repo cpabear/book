@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01237.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each choice through three filters, and record only what passes all three:\n\n1. **Adopted?** Only what the council has passed is law. Requests are drafts.\n2. **Annual operating?** The yearly spending plan for services goes in the ledger. A multiyear capital plan does not.\n3. **Governmental fund?** General fund and special revenue funds record budgets. Enterprise funds generally do not.\n\nA short phrase holds it: **\"Only the law goes in the ledger.\"** The adopted annual operating budget is the law that limits the general fund's spending.\n\nThe trap is the capital improvement plan. It sounds official, but it is a long-term planning tool, not this year's legal limit on the general fund's spending.",
-      "followups": [
-        "What are the budgetary accounts called?",
-        "Do proprietary funds ever record budgets?",
-        "What happens to the recorded budget at year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

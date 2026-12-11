@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00036.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a dial with three settings:\n\n- **Accept:** the system made it, or the controller vouches for it. Too little.\n- **Test:** agree it to the ledger and check a sample. Just right.\n- **Reject:** management controls the system, so nothing counts. Too much.\n\nSkepticism lives at the middle setting. A report is evidence only after the auditor has some basis to believe it is complete and accurate.\n\nThe trap here pulls toward the first setting twice over: the report comes from a system, which feels objective, and the controller says it has worked for years. Neither is evidence of reliability. Ask of a report exactly what you would ask of a person's explanation.",
-      "followups": [
-        "Is a management representation ever enough evidence?",
-        "How does skepticism differ from assuming management is dishonest?",
-        "What makes information relevant and reliable as evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

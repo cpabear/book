@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00077.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "GAGAS swaps two of the AICPA's threats for two of its own: out go **adverse interest** and **advocacy**, in come **bias** and **structural**. A short way to hold it: GAGAS cares about the auditor's beliefs (bias) and the auditor's place in government (structural).\n\nBias is about what the auditor believes; it does not need money, pressure from outside, or the auditor's own earlier work.\n\nThe trap is advocacy. \"Campaigned publicly\" sounds like advocacy, but advocacy is an AICPA category about promoting a client, and GAGAS does not use it.",
-      "followups": [
-        "Is a bias threat ever too significant to fix?",
-        "Would a team member's party loyalty create a bias threat?",
-        "Which GAGAS threat covers placement in the reporting line?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

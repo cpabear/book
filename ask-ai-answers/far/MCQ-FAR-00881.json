@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00881.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask \"Who owns what?\" Bear cannot own a piece of itself, so its own shares are never an asset or an investment. And buying them is a deal with owners, not a cost of doing business, so it is never an expense.\n\n| Debit-balance account | What it is |\n|---|---|\n| Investment in Polar Inc. shares | Asset: another company's stock |\n| Treasury stock (Bear's own shares) | Contra-equity: reduces Bear's equity |\n\nThe trap is the debit balance. Assets and expenses have debit balances too, and Bear's plan to reissue the shares makes them sound like a resource. Treasury stock carries a debit only because it reduces equity, which has credit balances.",
-      "followups": [
-        "What other accounts are contra-equity?",
-        "Where does treasury stock appear in the equity section?",
-        "How would Bear record buying Polar Inc. shares instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

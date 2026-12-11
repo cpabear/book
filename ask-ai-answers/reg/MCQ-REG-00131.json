@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00131.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The rule guards the writing from its past, not its future.\n\n- **Past** (before or at signing): side deals that add to or contradict the final writing are barred. The driveway promise, made the day before, is one.\n- **Future** (after signing): modifications can always be proved. The door color change is one.\n\nSome evidence from the past still comes in because it does not add a term: proof that the deal was tainted, such as fraud, and help reading an ambiguous term.\n\nThe trap is the word \"parol,\" which sounds like \"oral.\" The rule turns on timing, not form. It bars an earlier written side deal too, and it never bars a later one, oral or written.",
-      "followups": [
-        "How is this different from the Statute of Frauds?",
-        "What counts as a contemporaneous agreement?",
-        "Can fraud evidence contradict a final writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

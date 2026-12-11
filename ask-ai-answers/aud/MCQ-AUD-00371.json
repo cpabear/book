@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00371.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A flowchart is a list of questions, not a list of answers.\n\nWhen the chart shows a gap, the move is always the same: ask, don't assume. A missing branch is a missing answer, and the walkthrough is where the auditor gets it.\n\nTwo of the wrong choices begin with \"Conclude,\" and that word is the trap. A chart with a hole in it cannot support any conclusion about the control's design, good or bad, and it cannot change what type of control the match is. Only the answer to \"What happens to the ones that fail?\" can.",
-      "followups": [
-        "Is the three-way match preventive or detective?",
-        "What does a dead-end document on a flowchart suggest?",
-        "Which walkthrough step compares results with the flowchart?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

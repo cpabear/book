@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00238.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a sorting table at a fish market:\n\n1. `WHERE` throws back the fish nobody wants, one at a time.\n2. `GROUP BY` piles what is left by customer.\n3. `HAVING` throws back whole piles that are too small.\n\nEach step sees only what the step before it left. So the count in `HAVING COUNT(*) > 1` is a count of open invoices, not of all invoices: customers 101 and 103 have two invoices each in the table, but only one each survives the `WHERE`.\n\nThe trap is counting from the original table. Count from what is left after `WHERE`, and only customer 102 has a pile of two.",
-      "followups": [
-        "What would the piles look like without the WHERE?",
-        "Why does WHERE run before GROUP BY?",
-        "What total does customer 102's pile come to?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

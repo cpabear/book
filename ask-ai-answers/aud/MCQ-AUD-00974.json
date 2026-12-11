@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00974.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: could a reader find this matter in the notes?\n\n- **Yes:** emphasis of matter. The paragraph points inward, to a note.\n- **No:** other matter. The paragraph tells readers something from outside the statements, about the audit, the auditor's responsibilities, or the report.\n\nA cue that sticks: **O**ther matter covers what is **O**utside the statements.\n\nThe trap is MD&A. It sits right beside Bear City's statements and the GASB requires it, so it feels like part of them. But required supplementary information accompanies the basic financial statements without being part of them, which puts it on the other-matter side.",
-      "followups": [
-        "Is a restricted-use alert emphasis or other matter?",
-        "Is a restatement emphasis or other matter?",
-        "Does either paragraph ever change the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

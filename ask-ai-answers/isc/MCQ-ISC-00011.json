@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00011.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Hybrid mixes kinds; multi counts providers.**\n\n- Hybrid: public plus private. Ask, \"Is there a private cloud?\"\n- Multi-cloud: two or more providers. Ask, \"How many providers?\"\n\nKodiak: no private cloud, three providers. Hybrid, no. Multi-cloud, yes.\n\nThe trap is that \"hybrid\" sounds like any mixture, and Kodiak's setup is certainly mixed: virtual servers from one provider, SaaS from another, an archive with a third. But mixing service models or providers is not hybrid. Only a mix of public and private clouds is.",
-      "followups": [
-        "Is Kodiak's general ledger on IaaS or PaaS?",
-        "What makes a cloud a community cloud instead?",
-        "Could multi-cloud help Kodiak meet data location rules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

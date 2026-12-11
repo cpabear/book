@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00445.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as a map and a shovel. Risk assessment procedures draw the map: they show where misstatements could be buried. Further audit procedures are the shovel: tests of controls and substantive procedures dig where the map points. A map alone never proves what is underground.\n\nTwo add-ons keep the rule straight:\n\n- A low risk means a smaller hole, not no digging.\n- A material account always gets some substantive digging, even when controls are effective.\n\nThe trap here is the true-sounding premise. Risk assessment procedures do produce evidence, so \"they already gave us evidence\" feels like enough. It is evidence for planning, not for the opinion.",
-      "followups": [
-        "Which procedures can serve as risk assessment procedures?",
-        "Why isn't a representation letter enough for payroll?",
-        "When does evidence collection actually end in an audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

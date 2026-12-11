@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01100.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short rules, one for each half of the entry:\n\n- **Which account is credited:** a rainy day amount is committed only when it has a **rare trigger plus formal action** by the board. A declared disaster is rare; a budget gap is not. Fail either test and it stays unassigned, never assigned.\n- **Which account is debited:** a set-aside is a **relabel, not a purchase**. Money moves between fund balance accounts, so Expenditures never appears and total fund balance does not change.\n\nThe trap is the expenditure choice. Committing money feels like spending it, but nothing has been spent: the $2,000,000 is still in the general fund, just with a label on it. It becomes an expenditure only when the county actually spends it after a disaster is declared.",
-      "followups": [
-        "Is a declared emergency enough for a commitment?",
-        "What entry records an increase in supplies inventory?",
-        "Can the finance director release the committed amount?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00006.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the name literally. **Scope and Nature of Services** is the principle about services: which ones to offer, and how far to go. When a question asks which principle governs deciding what to provide a client, look for \"Services\" in the name.\n\nA quick sort of the other five:\n\n- **Integrity, Objectivity and Independence:** the member's honesty and stance.\n- **Due Care:** the quality of the work.\n- **Responsibilities, The Public Interest:** the general duties behind everything.\n\nThe trap is Objectivity and Independence, which matters a great deal when consulting for an audit client. But it is one ingredient of the decision. Scope and Nature of Services is the principle that says to weigh all the ingredients.",
-      "followups": [
-        "Who is included in the public the Code serves?",
-        "Can a member be disciplined for breaking a principle alone?",
-        "What does Due Care ask of members?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

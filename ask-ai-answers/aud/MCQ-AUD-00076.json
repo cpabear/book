@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00076.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Before a tax service is preapproved, the firm owes the committee the three Ds: **describe** (scope and fee structure, in writing), **discuss** (the effects on independence), and **document** (the discussion).\n\nThen label the distractors by where they come from:\n\n| Distractor | Where it really belongs |\n|---|---|\n| 5% of total fees | De minimis exception to preapproval |\n| Engagement quality reviewer approval | Nowhere in preapproval |\n| Management oversight of the service | GAGAS nonaudit services |\n\nThe trap is the 5% test. It appears in the same part of the chapter as preapproval, so it feels related, but it is relief for missed services, not a condition for planned ones.",
-      "followups": [
-        "Does Rule 3524 apply to all nonaudit services?",
-        "Who must receive the written description?",
-        "Is the fee structure part of the written description?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

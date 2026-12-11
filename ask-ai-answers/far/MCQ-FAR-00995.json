@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00995.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Look for a line that is both owner-related and cash. Transactions with owners settled in cash show up twice: once in the equity statement, as a change in a component, and once in financing activities.\n\n| Item | Own line in the equity statement? | In the statement of cash flows? |\n|---|---|---|\n| Dividends declared and paid | Yes | Yes, financing |\n| OCI | Yes | No |\n| Gains, deferred taxes | No, only inside net income | Only as operating adjustments |\n\nThe trap is that the gain and the deferred taxes really do appear in the statement of cash flows, as adjustments in operating activities. They just never get a line of their own in the equity statement. And the dividends match only because Bear paid them in the same year it declared them.",
-      "followups": [
-        "Why doesn't the gain get its own line in equity?",
-        "How does OCI reach the balance sheet?",
-        "Are dividends paid ever an operating outflow?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00377.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The exit must be as wide as the entrance.**\n\nIf a person can walk in with one click, they must be able to walk out with about one click. A tick box in and a mailed, signed letter out is a wide door in and a narrow door out.\n\nThe full list has five conditions, and the last one is the one people forget: freely given, specific, informed, unambiguous, and **as easy to withdraw as to give**.\n\nThe trap is the box. The best-known consent failure is a pre-ticked box, which fails the \"unambiguous\" condition, so it is tempting to look there first. Sun Bear's box starts empty and is fine; its problem is at the exit.",
-      "followups": [
-        "What if the unsubscribe link required logging in?",
-        "Is silence or inactivity ever valid consent?",
-        "Which lawful bases exist besides consent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

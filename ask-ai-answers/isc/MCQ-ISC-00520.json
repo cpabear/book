@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00520.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "You cannot sample what is not there.\n\nA departure IT never heard about leaves no ticket. Picking from the tickets is like checking whether every invited guest got a seat by looking only at the seats: guests who never got one are not at any table. To find them, start from the guest list.\n\nFor access removal, HR's list of departures is the guest list. Each departure must appear there whether or not IT ever acted on it.\n\nThe trap is IT's tickets. They look like the natural record of access removal, and they are, but only of removals that happened.",
-      "followups": [
-        "What population would find accounts no one owns?",
-        "Why can't the active-user list test timeliness?",
-        "Does this logic apply to testing training completion too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

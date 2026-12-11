@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00286.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Build the group from the top, one floor at a time, and let only members carry stock up the stairs.\n\n- **A corporation that is in brings its stock with it.** Cub Supply's 65% of Honey Supply counts, and with Bear Co.'s 15% it reaches 80%.\n- **A corporation that is out leaves its stock behind.** Polar is only 50% owned, so its 70% of Den Builders counts for nothing.\n\nExactly 80% passes, which is why Honey Supply is in.\n\nThe trap is adding up everything in the family tree. Polar's 70% plus Bear Co.'s 15% makes Den Builders look 85% owned, but the 70% is held by a corporation that never got in.",
-      "followups": [
-        "Does Bear Co. need to own Honey Supply stock directly?",
-        "Why can't Polar's stock count toward the test?",
-        "Do individuals' shares ever count toward the 80%?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

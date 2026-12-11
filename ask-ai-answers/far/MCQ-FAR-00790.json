@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00790.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions in order:\n\n1. **Whose money is it?** Someone else's means a fiduciary fund (CIPPOE).\n2. **Is there a qualifying trust?** No trust means a custodial fund. A trust means one of the trust funds: pension, other employee benefit, investment, or private-purpose.\n\nThink of a custodial fund as a mailbox: the money comes in, sits briefly, and goes out to its owner. Nothing in it is the government's.\n\nThe trap in this question is the private-purpose trust fund, whose definition includes benefiting other governments. The deciding phrase is \"no trust agreement covers the money.\" Without a trust, it is custodial.",
-      "followups": [
-        "What does each letter in CIPPOE stand for?",
-        "Which fund reports an investment pool for other governments?",
-        "Can a custodial fund hold money for private parties?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

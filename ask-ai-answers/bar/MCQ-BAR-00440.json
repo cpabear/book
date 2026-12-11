@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00440.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Few and footloose.\" Power goes to whichever side has a few big players who can walk away cheaply.\n\n| Side | Kodiak's facts | Power over Kodiak |\n|---|---|---|\n| Buyers | 3 chains, 85% of output, cheap to switch | High |\n| Suppliers | Dozens of them | Low |\n\nCount the parties on each side of Kodiak. Three customers can each walk away with a large slice of its sales; dozens of suppliers cannot each hurt it much.\n\nThe trap is the threat of substitutes. A retailer switching away sounds like substitution, but switching to another maker of the same product is buyer power. Substitution means switching to a different product that meets the same need.",
-      "followups": [
-        "Why do retailers' own brand names add to buyer power?",
-        "What would a high threat of substitutes look like?",
-        "Which force covers price wars among existing makers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

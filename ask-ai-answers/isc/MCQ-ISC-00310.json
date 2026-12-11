@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00310.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Think of the documented control as a lock on a door.\n\n| Finding | The lock |\n|---|---|\n| Control gap | The lock was never installed, or it would not hold even when locked |\n| Deviation | A good lock is on the door, but someone left it unlocked |\n\nAsk, \"Is there a working control here for someone to perform?\" If the answer is no, it is a gap, however carefully people behave.\n\nThe trap in this question is the clean change log. It shows no one has walked through the open door yet, not that the door is locked. Unused access is still a design problem, because nothing stops it from being used tomorrow.",
-      "followups": [
-        "What would make this same situation a deviation instead?",
-        "Is a review that cannot detect errors a gap too?",
-        "Where does a documentation update fit in this picture?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

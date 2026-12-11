@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00893.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Votes may differ; dollars may not.\"\n\nThat line is the one-class-of-stock rule. Shares can carry different voting rights, but every share must have the same rights to distributions and liquidation proceeds. Preferred stock changes the dollars, so it is a second class even when a U.S. citizen buys it.\n\nFor the buyer, remember \"people, estates, and certain trusts and exempt organizations,\" with the people limited to U.S. citizens and residents. No corporations, no partnerships, no nonresident aliens.\n\nThe trap is checking only one side of the sale. The preferred stock goes to an eligible buyer, and the two voting common stock sales go to ineligible buyers. Only one choice passes both the stock test and the buyer test.",
-      "followups": [
-        "Can a trust hold S corporation stock?",
-        "What ends an S election besides an ineligible shareholder?",
-        "Why do venture funds rarely invest in S corporations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

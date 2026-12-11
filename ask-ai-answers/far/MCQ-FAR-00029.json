@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00029.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"One year from issuance, not from year-end.\"\n\n| Year measured from | Look-ahead ends |\n|---|---|\n| Balance sheet date (wrong) | December 31, Year 2 |\n| Issuance date (right) | March 10, Year 3 |\n\nThe trap is the December 31, Year 2, choice, which counts the year from the balance sheet date, as many other one-year tests do. For going concern, the clock starts when the statements are issued, so the horizon always reaches past the next year-end.",
-      "followups": [
-        "Does this horizon apply to quarterly statements too?",
-        "What must the notes say if doubt remains?",
-        "When are management's plans considered probable of implementation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

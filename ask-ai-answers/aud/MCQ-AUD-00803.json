@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00803.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Over 10% brings the family along.\"\n\nFamily ties count only when they run through someone who is already a related party: a principal owner or a member of management. So check the anchor first, then the family:\n\n- 12% investor: a principal owner, so the spouse is related.\n- 6% investor: below the line, so the brother is not.\n- Warehouse clerk: not management, so the cousin's employer is not.\n\nThe trap is the 45% distributor, the most important party on the list. Importance is a concentration, not influence.\n\nAnd watch the wording: \"more than 10%,\" so a holder of exactly 10% is not a principal owner.",
-      "followups": [
-        "Is a company owned by an officer's spouse related?",
-        "What other parties fall within ASC 850's definition?",
-        "How would the auditor learn of the spouse's dealings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

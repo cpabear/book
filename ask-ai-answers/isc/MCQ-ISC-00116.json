@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00116.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A file can't vouch for itself.** Completeness evidence always has two sides: the extract, and an independent figure from the source.\n\n| Check | Two sides? |\n|---|---|\n| File totals agreed to the general ledger's Year 2 totals | Yes: file and source |\n| No blank or repeated entry numbers; every month present | No: file and file |\n| IT's statement that the query got everything | No: file and the people who made it |\n\nThe trap is the tidy-looking checks. Clean entry numbers and all twelve months present feel like completeness, but a query that dropped one journal source would pass both. Look for the choice that brings in the source.",
-      "followups": [
-        "What totals would show a sales extract is complete?",
-        "Why does it matter that the auditor didn't watch the query?",
-        "Does the same check apply to data from an ETL load?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

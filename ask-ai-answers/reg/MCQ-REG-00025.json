@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00025.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Give back theirs; keep a record of yours.\"\n\nThe retention periods in this chapter look alike but cover different things:\n\n| Period | What is kept | Rule |\n|---|---|---|\n| 3 years | A copy or list of the returns prepared | §6695(d) |\n| 3 years | Form 8867, the credit computations, and the record of inquiries | §6695(g) due diligence |\n| 36 months after the engagement ends | Written conflict-of-interest consents | Circular 230 |\n| 36 months after last sent or used | Copies of direct mail and electronic solicitations | Circular 230 |\n\nThe trap is the 36-month choice. It sounds like the right length, but it belongs to conflict consents, and it adds Kodiak's records, which the Code never requires the CPA to keep.",
-      "followups": [
-        "Does the 3-year rule cover the client's source documents?",
-        "What happens if the CPA keeps only a list of returns?",
-        "Is returning records required even if Kodiak owes fees?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00650.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short phrase: **stratify to shrink the spread.** Stratification works on variability, and variability drives the size of a classical sample. Sort the accounts into groups of similar size, and each group's spread is small, so fewer items give the same precision.\n\nThen run the three false promises past it:\n\n| Claim | True? |\n|---|---|\n| Sampling risk disappears | Only in the stratum tested in full |\n| Small balances go untested | No; they are sampled as their own stratum |\n| No projection is needed | No; each sampled stratum is projected |\n\nThe trap is that stratification feels as if it makes the job smaller in every way. It makes the sample smaller, not the rules lighter.",
-      "followups": [
-        "Which sampling methods gain the most from stratifying?",
-        "Could Sloth use PPS instead of stratifying?",
-        "What does a smaller spread do to precision?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

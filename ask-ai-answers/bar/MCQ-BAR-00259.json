@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00259.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a smoke alarm's sensitivity setting. Turn it up and it still catches every real fire it caught before, plus fainter ones: recall up. But it also goes off over burnt toast more often: precision down. Turn it down and it stays quiet more, at the risk of missing a real fire.\n\nLowering the cutoff is turning the sensitivity up.\n\nThe trap is moving both measures the same way, both up or both down. A lower cutoff never loses a catch, so recall cannot fall, and precision rarely keeps pace.",
-      "followups": [
-        "Which error does a lower cutoff reduce?",
-        "How did Bear Co.'s lower cutoff pay off?",
-        "Is a lower cutoff always worth its false alarms?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00059.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Always ask \"direct to what?\" A cost is never simply direct or indirect; it is direct or indirect to a particular cost object. Zoom out to a wider object and more costs become direct. Zoom in to a narrower one and more become indirect, because more of them are shared.\n\n| Cost object | Mixing supervisor's salary |\n|---|---|\n| Mixing Department (wide) | Direct: all of it belongs there |\n| One flavor (narrow) | Indirect: shared by every flavor |\n\nThe trap here is the factory rent. It sounds like the classic indirect cost, and it is, but it is indirect to the department too, so it fails the \"direct to the Mixing Department\" half. Test every choice against both halves of the question.",
-      "followups": [
-        "Would the plant manager's salary be direct to anything?",
-        "Is direct material always a direct cost?",
-        "When is a cost too costly to trace?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

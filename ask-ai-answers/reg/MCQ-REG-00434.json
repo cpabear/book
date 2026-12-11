@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00434.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the parent as holding a right of first refusal.\n\n- **If the parent claims the child,** the parent wins, whatever anyone else earns.\n- **If the parent passes,** a non-parent may step in, but only with a higher AGI than the parent.\n\nSo AGI never beats a parent head to head. It only decides whether a grandparent or other relative can take a claim the parent declines.\n\nThe trap is using AGI in a contest between a parent and a non-parent. Hank's higher AGI does not let him win when Rosa also claims Leo; it only makes him eligible when she does not.",
-      "followups": [
-        "How do the tiebreakers work between two parents?",
-        "What if Hank's AGI equaled Rosa's?",
-        "Can Hank file as head of household if he claims Leo?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

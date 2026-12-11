@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01036.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Follow the money, not the board.** For a foundation, GASB 39 asks three money questions, and all three must be yes:\n\n- **For** the government? Almost entirely for its direct benefit.\n- **Reachable** by the government? It can access a majority.\n- **Big** to the government? Significant.\n\nThree yeses make it a discretely presented component unit, never blended.\n\nThe trap is the empty board. With no appointments, the appointment road is closed, so \"not at all\" is tempting. But GASB 39 is a separate road, and it does not need a single board seat.",
-      "followups": [
-        "What if only two of the three were met?",
-        "Does the city report the foundation in its fund statements?",
-        "Is the Arts Foundation a component unit too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

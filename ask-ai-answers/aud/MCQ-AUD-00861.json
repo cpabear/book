@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00861.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pass on the accusation, not just the verdict. The allegation representation covers every allegation management received, from employees, former employees, regulators, or others, whatever management's own investigation found.\n\n| Representation | Covers |\n|---|---|\n| Knowledge of fraud or suspected fraud | What management itself knows or suspects |\n| Allegations of fraud | What others have told management, proven or not |\n\nThe trap is the CFO's clean investigation. It makes the matter look closed, as if there were nothing left to disclose. But the representation is about the allegation reaching management, not about whether it proved true.",
-      "followups": [
-        "Who counts as a source of a fraud allegation?",
-        "What other fraud representations does management make?",
-        "Should the auditor now doubt management's other representations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

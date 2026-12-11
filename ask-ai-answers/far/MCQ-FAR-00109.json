@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00109.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the cash is really for, and let that pick the section:\n\n| If the cash relates to... | Section |\n|---|---|\n| Borrowing: principal, lease principal, prepayment penalties | Financing |\n| A long-term asset: buying it, selling it, insurance on its loss | Investing |\n| Selling to customers and buying to resell, trading securities included | Operating |\n\nThink of trading securities as inventory in disguise: bought to sell soon, so operating.\n\nThis question sets two traps. The word \"securities\" sounds like investing, but the trading purpose makes it operating. And the prepayment penalty reduces net income like an expense, but it is part of the cost of retiring debt, so it is financing. Remember too that only the interest piece of a finance lease payment is operating; the principal is financing.",
-      "followups": [
-        "How does the indirect method treat a loss on extinguishment?",
-        "Are crypto assets received from customers operating?",
-        "Is interest received on a loan operating or investing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

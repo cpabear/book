@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00237.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"how much it moves the NPV, times how far it can really move.\" The 10% table measures only the first part; the tornado ranking measures both.\n\n| Table | Moves each assumption | Ranks by |\n|---|---|---|\n| 10% sensitivity table | The same 10% | Effect of an equal move |\n| Tornado ranking | Across its own plausible range | Swing in NPV, widest on top |\n\nVerify first the assumption at the top of the tornado, above all if its range crosses zero. The trap here is selling price: it leads the 10% column, but a three-year contract pins it down, so its real swing is only $90,000, against $220,000 for unit sales.",
-      "followups": [
-        "Which assumption should management verify second here?",
-        "What is a flip value, and how does it help?",
-        "When is a 10% table good enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

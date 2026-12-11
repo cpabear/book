@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00952.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Describe, don't dollarize.** The letter explains what the deficiency could let happen, in words; a dollar figure is optional, not required.\n\nA quick contrast keeps the two ideas apart:\n\n- **Required:** what could go wrong, and where (mispriced inventory could misstate inventory and cost of sales).\n- **Not required:** how much, in dollars.\n\nThe trap runs in two directions. \"No misstatement was found\" makes omitting the effects look reasonable, and \"they can't be measured\" makes a conversation look like enough. Neither works: severity rests on what could happen, and a significant deficiency goes in writing.",
-      "followups": [
-        "What other parts must the written communication include?",
-        "Who may read the internal control letter?",
-        "Can the auditor also discuss the deficiency orally?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

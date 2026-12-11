@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00287.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory line: no process, no flow. Data cannot walk on its own, so every arrow in a DFD needs a process at one end or the other.\n\nPicture the vendor dropping an invoice into the payables file with no one there to open it, check the vendor, and key or capture it. That is what the draft shows. Add the process that does the work, such as \"1 Record invoice,\" and the illegal arrow becomes legal flows: vendor to process, and onward from the process.\n\nThe trap is the black hole. Data going in and nothing coming out sounds like one, but a black hole is always a process, never a data store.",
-      "followups": [
-        "What would balancing check in this diagram?",
-        "Where do the input controls over invoices belong?",
-        "Can a process send data straight to an external entity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

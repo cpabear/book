@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00253.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the five factors into two kinds of question:\n\n- **Is the number hard to get right?** Complexity, subjectivity, change, and uncertainty.\n- **Would someone want to make it wrong, and could they?** Susceptibility to management bias or other fraud risk factors.\n\nKodiak's numbers are easy: fixed prices, countable stock, nothing changed. Its assets are tempting: cash, and jewelry small enough to pocket and easy to resell. That is the second kind.\n\nThe trap is reading \"easy to count\" as low risk overall. Easy to count means little complexity or uncertainty, but the same small, valuable items are easy to steal.",
-      "followups": [
-        "Which assertion does asset theft threaten most?",
-        "Is inherent risk assessed before or after controls?",
-        "What makes cash especially open to misappropriation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

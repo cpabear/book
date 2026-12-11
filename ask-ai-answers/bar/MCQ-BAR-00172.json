@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00172.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Labor cost has two dials, and each variance reads one of them:\n\n| Dial | Measures | Variance |\n|---|---|---|\n| Dollars per hour | What each hour cost | Labor rate |\n| Hours per bed | How fast the crews worked | Labor efficiency |\n\nA layout change turns the second dial; a union contract turns the first. Each variance holds the other dial at standard, which is why the raise cannot muddy the efficiency answer.\n\nThe trap is the labor rate variance, which the stem invites by mentioning the $1.50 raise in the same month. Whenever a question asks \"faster\" or \"how long,\" the answer is a quantity variance, priced at the standard rate.",
-      "followups": [
-        "What are the two dials for materials?",
-        "Does variable overhead have the same two dials?",
-        "Which variance shows paying more for power per hour?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

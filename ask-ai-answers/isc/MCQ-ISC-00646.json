@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00646.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Points of focus are signposts, not toll gates. They point toward what is often relevant to a criterion; nothing has to pass through each one.\n\n- **Criterion, such as CC6.1:** must be met.\n- **Point of focus:** guidance; a point that does not fit the system can be left aside.\n\nThe trap is reading the list under a criterion as a checklist where one blank box sinks the criterion. The test is whether Polar's controls, taken together, meet CC6.1, and with every relevant point addressed and no deviations, they can.",
-      "followups": [
-        "What does CC6 cover besides logical access?",
-        "Would the answer change if the point fit Polar's system?",
-        "Which category's criteria are always in scope?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00086.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each tool one verb:\n\n- Ticketing **tracks** the request and its approvals.\n- Version control **keeps** every version of the code.\n- A test library **stores** the tests.\n- Build automation **ships** the code.\n- Monitoring **watches** the system afterward.\n\n\"Which lines changed?\" and \"give us the old code back\" are both about keeping versions, so the answer is version control.\n\nThe trap is the ticketing system, because it is also a record of changes. But it records the paperwork around a change, the request and the approvals, not the code itself.",
-      "followups": [
-        "What is Git an example of?",
-        "Does a ticketing system show who approved a change?",
-        "When would a test library be the right answer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

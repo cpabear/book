@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00361.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of any control: does it touch the transaction?\n\n- **Hands on the data:** an edit check, a three-way match, a comparison of shipping documents with invoices. Each acts on an order, invoice, or payment, so each is an information-processing control.\n- **Hands on the people or the controls themselves:** a code of conduct message, audit committee oversight, internal audit's annual review. These shape behavior or check the controls from above, so they are entity-level.\n\nThe trap is that every wrong choice is a real and important control. Importance is not the test. The test is whether the control works directly on the completeness, accuracy, and validity of the data in individual transactions.",
-      "followups": [
-        "Which COSO component does internal audit's evaluation belong to?",
-        "Why does the tone at the top still matter to the auditor?",
-        "Is a credit check on sales orders transaction-level too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

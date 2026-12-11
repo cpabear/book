@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00149.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the painting on Kodiak's wall: holding the collateral does double duty.\n\n| Step | Usual way | With possession |\n|---|---|---|\n| Attachment | Value, rights, and a **signed** security agreement | Value, rights, and possession; an oral deal is enough |\n| Perfection | **Filing** a financing statement | Possession itself |\n\nSo when a question says the creditor holds the goods, stop looking for a signature or a filing.\n\nThe trap is the order. Perfection never comes before attachment, so \"perfected but not attached\" is never right. When the creditor takes possession, both steps can happen at once.",
-      "followups": [
-        "Is possession the only way to perfect in money?",
-        "What three things does attachment require?",
-        "Does possession work for a deposit account?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

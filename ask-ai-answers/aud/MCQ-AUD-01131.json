@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01131.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the criteria as the ruler. A reader who cannot see the ruler cannot judge the measurement, so the ruler's audience caps the report's audience.\n\n| Who can see the criteria? | Who may use the report? |\n|---|---|\n| Anyone (published, or set out in the report) | General use |\n| Only specified parties, such as Bear and Grizzly | Those parties only, through a restricted-use alert |\n\nSuitability (relevant, objective, measurable, complete) decides whether the engagement can happen at all. Availability decides who may read the result.\n\nThe trap is the word \"public.\" The rule asks whether the intended users have the criteria, not whether the public does, so confidential terms lead to a restricted report, not a declined engagement.",
-      "followups": [
-        "Do criteria the users helped develop also restrict the report?",
-        "Does the restricted report still give an opinion?",
-        "What happens if the criteria are not complete?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

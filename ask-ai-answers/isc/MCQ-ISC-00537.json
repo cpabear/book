@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00537.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a mailbox with a slot. Anyone can drop a letter through the slot (the public key), but only the owner has the key that opens the box (the private key). To send Polar something secret, Bear drops it into Polar's mailbox: Polar's public key.\n\nThe confusing cousin runs the other way:\n\n- **Secret for the recipient:** the recipient's public key locks, the recipient's private key opens.\n- **Signature from the sender:** the sender's private key signs, the sender's public key verifies.\n\nThe trap is Bear's private key. It sounds secure because it is \"private,\" but anything it encrypts can be opened with Bear's public key, which everyone has. Encrypting with your own private key proves who you are; it hides nothing.",
-      "followups": [
-        "How does Polar check that a message came from Bear?",
-        "Can Polar's public key be sent by ordinary email?",
-        "What happens if Polar's private key is stolen?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

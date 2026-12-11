@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00017.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort each duty by asking who is in a position to do it:\n\n- **Only the provider can see inside its own layers,** so it operates them, keeps them available, and tells customers about incidents there.\n- **Only Bear knows its people and its data,** so it grants access, classifies data, and performs the user entity controls.\n\nPrompt incident notification is the provider's because Bear has no view into the provider's environment. It learns of an incident only if the provider tells it.\n\nThe trap is the CUECs. They appear in the provider's SOC report, which makes them look like the provider's controls, but the \"user entity\" in the name is Bear.",
-      "followups": [
-        "What should Bear do with the CUECs the report lists?",
-        "Does the provider patch the operating system under SaaS?",
-        "What does handling data lawfully require of the provider?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

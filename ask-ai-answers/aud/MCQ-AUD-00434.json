@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00434.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A team can win while one player has a bad night.\n\nThe service auditor's opinion is the final score: did the controls, together, achieve the objective? An unmodified opinion says yes. The description of tests and results is the box score, showing how each control did. If the user auditor is counting on one particular player, the second approval of new employees, it has to read that player's line, not just the score.\n\nHere the box score shows 3 misses in 40. Panda's auditor asks why they happened and whether they were isolated, then decides how much reliance the control can still bear.\n\nThe trap is stopping at \"unmodified.\" A clean opinion on the objective never closes the question for the specific control being relied on.",
-      "followups": [
-        "Can other controls make up for one that failed?",
-        "What does a deviation mean in a Type 2 report?",
-        "Does a deviation ever count as a misstatement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

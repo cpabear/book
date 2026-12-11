@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00034.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three verbs, in order: **Report, Recuse, Return.**\n\n- **Report** the offer to the firm.\n- **Recuse:** step off the engagement while considering it.\n- **Return** only if the offer is rejected or she stops seeking the job.\n\n\"Considering\" is the trigger, not \"accepting.\"\n\nThe trap is waiting. \"She may stay on until she accepts\" sounds fair, since nothing has been decided, but the threat starts as soon as she is weighing the job, so the step-off starts then too.",
-      "followups": [
-        "Does the offer alone impair the firm's independence?",
-        "What if she joins Panda as controller?",
-        "Can she work for Panda while still at the firm?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

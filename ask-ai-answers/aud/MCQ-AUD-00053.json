@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00053.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the rules as layers of paint, not replacement panels. Each one that applies goes on top of the others, and the result has every coat.\n\n- The AICPA Code is the primer for AICPA members.\n- GAGAS adds a coat for a government or federal award audit.\n- DOL adds a coat for an ERISA plan audit.\n- SEC and PCAOB add coats for an issuer.\n\nStart with the client and the engagement: a city audited under Government Auditing Standards brings in GAGAS, but a city is not an issuer, so SEC and PCAOB rules stay out.\n\nThe trap is \"GAGAS only.\" A specialized rulebook sounds like it should take over, but it never removes the Code.",
-      "followups": [
-        "How do I tell which rulebooks apply to a client?",
-        "Is a city ever subject to SEC independence rules?",
-        "Which GAGAS threats differ from the AICPA Code's?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

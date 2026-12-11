@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00436.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Bait is left out for someone to take. That is the whole attack: no message, no phone call, no conversation, just an infected drive with an irresistible label, waiting.\n\nA quick sort for the choices in this question:\n\n- Something left behind to be picked up: **baiting**.\n- A story told to win trust: **pretexting**.\n- An email aimed at one person: **spear phishing**.\n- A person slipping through a door behind someone: **tailgating**.\n\nThe trap is tailgating, because the drive ended up inside the building. But the attacker never went in. The clerk carried the bait in herself.",
-      "followups": [
-        "What should an employee do with a found USB drive?",
-        "Is pretexting always done in person?",
-        "Which social engineering attacks use the phone?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

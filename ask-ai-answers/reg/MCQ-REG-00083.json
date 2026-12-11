@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00083.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the names do the work:\n\n- **Contributory:** if the client **contributed** anything, it **collects** nothing.\n- **Comparative:** **compare** the two parties' fault, and the client collects the CPA's share.\n\nThe trap is habit. Comparative negligence is the rule in most states, so it is easy to reach for \"reduced by its percentage of fault\" without reading which rule the question names. Read for the rule first: here the stem says contributory, so a blameworthy client gets nothing, no matter how careless the CPA was.",
-      "followups": [
-        "How would comparative negligence change this result?",
-        "What counts as the client's own fault?",
-        "What must Grizzly prove before this defense matters?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

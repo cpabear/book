@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00345.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A limited data set loses the **who**. De-identified data also loses the **when** and the **where**.\n\n- **Who:** names, street addresses, phone numbers, Social Security and account numbers. Remove these and you have a limited data set: still PHI, shareable for research, public health, or operations under a data use agreement.\n- **When and where:** dates (other than the year) and geography smaller than a state, including full ZIP codes. Remove these too, with the rest of the safe harbor list, and the data can be de-identified: no longer PHI.\n\nThe trap is the word \"removed\" in the stem. Bear removed a long list of identifiers, which feels like de-identification. But the dates of birth and service and the five-digit ZIP codes are still there, and those are what keep the file PHI.",
-      "followups": [
-        "Can the year of birth stay in de-identified data?",
-        "What if Bear kept only three-digit ZIP codes?",
-        "Why is a limited data set still PHI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

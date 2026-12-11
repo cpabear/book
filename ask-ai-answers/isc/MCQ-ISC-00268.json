@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00268.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every column in `GROUP BY` is one more thing two payments must share to count as duplicates. More columns, stricter match, fewer duplicates found.\n\n- Vendor, invoice, and amount: the same bill paid twice.\n- Add the date: the same bill paid twice on the same day, which is not how duplicates usually happen.\n\nTo show a detail without tightening the match, put it in an aggregate instead: `MIN(PaymentDate)` and `MAX(PaymentDate)` show the first and last payment of each group.\n\nThe trap is that an empty result looks like a clean test. Here no rows means the test is broken, not that nothing was paid twice.",
-      "followups": [
-        "What if the analyst grouped by PaymentID too?",
-        "Which columns belong in a duplicate payment key?",
-        "How does UPPER(TRIM()) change which payments group together?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

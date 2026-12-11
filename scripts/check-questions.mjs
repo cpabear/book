@@ -1,6 +1,7 @@
 // Lints the book's practice questions (<MultipleChoice>, see "Practice
-// Questions" in AGENTS.md). Run `npm run check-questions`, or pass files or
-// folders: `node --no-warnings scripts/check-questions.mjs docs/far`.
+// Questions" in AGENTS.md), in the chapters (docs/) and the practice sets
+// (practice/). Run `npm run check-questions`, or pass files or folders:
+// `node --no-warnings scripts/check-questions.mjs docs/far`.
 //
 // 1. Compiles each chapter as MDX with the book's remark plugins, including
 //    plugins/remark-multiple-choice.ts, so syntax errors and broken question
@@ -14,13 +15,15 @@
 //    "choice A". Also flags the characters the AI Agent Policy bans, and a
 //    question that does not close its section or makes a run of three. The
 //    chapter's review set (a closing "## Review Questions" section with the
-//    ID review-questions) is the one place a longer run is allowed.
+//    ID review-questions) is the one place a longer run is allowed in a
+//    chapter. A practice set is all questions, so it may run any number in
+//    a row, but each group still follows a line of text under its heading.
 // 4. Prints each chapter's question count, how many are in its review set,
 //    and where the answers sit (A-D).
 //
 // It needs a Node.js that runs TypeScript directly (22.18 or later), because
 // it imports the remark plugin's source.
-import { readFileSync, statSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, statSync, readdirSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
@@ -80,10 +83,19 @@ function report(file, line, message) {
 }
 
 const args = process.argv.slice(2);
-for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
+const defaults = ["docs", "practice"].map((dir) => join(ROOT, dir)).filter((dir) => existsSync(dir));
+for (const file of files(args.length ? args : defaults)) {
   const source = readFileSync(file, "utf8");
   const short = relative(ROOT, file);
-  const exam = short.split("/")[1];
+  // The exam section is the folder under docs/ or practice/. A practice set
+  // (practice/), kept apart from the book, may run any number of questions
+  // in a row. Read from the path's last docs/ or practice/ folder, so a
+  // copy outside the repository, such as a set being written, checks the
+  // same way.
+  const folders = short.split("/");
+  const root = folders.findLastIndex((folder) => folder === "docs" || folder === "practice");
+  const exam = folders[root + 1];
+  const practiceSet = folders[root] === "practice";
 
   try {
     await compile(source, {
@@ -197,7 +209,7 @@ for (const file of files(args.length ? args : [join(ROOT, "docs")])) {
     run = inRun ? run + 1 : 1;
     const inReview = review >= 0 && start > review;
     if (inReview) reviewCount++;
-    else if (run > 2) report(file, at, "three questions in a row: at most two may close a section");
+    else if (run > 2 && !practiceSet) report(file, at, "three questions in a row: at most two may close a section");
     let next = end + 1;
     while (next < lines.length && lines[next].trim() === "") next++;
     if (next < lines.length && !/^#{2,6} /.test(lines[next]) && lines[next].trim() !== "---" && !MCQ_OPEN.test(lines[next].trim()))

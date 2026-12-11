@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00116.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A hidden principal can't create an appearance.**\n\nApparent authority needs a third party who saw the principal's words or conduct. When the principal is undisclosed, the third party saw nothing of it, so only actual authority can bind the principal. That leaves a short checklist:\n\n1. Is the principal undisclosed? The agent is liable, always.\n2. Did the agent have actual authority? If yes, the principal is bound too, and the third party elects one. If no, the agent stands alone.\n\nThe trap is the election rule. \"Both liable, elect one\" is the familiar undisclosed-principal answer, but it applies only when the agent stayed within his actual authority. Here he went $15,000 over the limit.",
-      "followups": [
-        "Is the agent liable for the full $65,000?",
-        "Does Kodiak's later discovery of Polar matter?",
-        "How did the chapter's Honey Security example differ?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

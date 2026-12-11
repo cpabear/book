@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00369.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the risk word to the input, then pick the control that touches that input.\n\n- **Incomplete or inaccurate** describes data. Control: agree the data to the ledger.\n- **Unreasonable or biased** describes assumptions. Control: an informed review that can challenge them.\n- **Wrong technique or broken formula** describes the method. Control: approve and protect the model.\n\nThe trap is the controller's ratio review. It feels like a catch-all because it looks at the final allowance, but a result can look normal even when the report behind it is missing customers.",
-      "followups": [
-        "What makes the aging report reliable enough to use?",
-        "Why does each input need its own control?",
-        "What does management's look-back at past estimates show?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

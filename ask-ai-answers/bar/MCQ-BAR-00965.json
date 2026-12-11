@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00965.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Same front door, different house. Every government's report, whether a county or a water authority, opens its financial statements with MD&A, and MD&A is always RSI. Only the rooms behind the door change: a business-type special-purpose government has the three enterprise fund statements and notes instead of government-wide and fund statements.\n\nTwo traps sit on either side of the answer. One says a special-purpose government needs no MD&A. The other moves MD&A to the back with the other RSI. MD&A is required, and it always comes first.",
-      "followups": [
-        "Which RSI comes after a government's notes?",
-        "Is MD&A ever part of the basic financial statements?",
-        "Does a component unit's own report include MD&A?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

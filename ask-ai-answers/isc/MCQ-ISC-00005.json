@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00005.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where each protection lives:\n\n- **Encryption lives in the data.** It goes wherever the drive goes.\n- **Remote wipe lives on the network.** It needs the laptop to connect and receive the command.\n- **Screen lock and EDR live in the running system.** A restart or a removed drive gets past them.\n\nA thief with the laptop in hand controls the network connection and the power button, so only the protection that travels with the data still works.\n\nThe trap is remote wipe, which sounds like the strongest response to a theft. It is, if the thief ever goes online. The stem rules that out with \"whether or not the thief ever connects it to a network.\"",
-      "followups": [
-        "Why isn't a screen lock enough on its own?",
-        "How does a phishing email make a laptop an entry point?",
-        "Should personal phones that reach company data be encrypted too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00509.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short rule: a skipped rule is an operating deviation; a missing rule is a design deficiency.\n\n- Kodiak has a training rule, and 9 people skipped it. The rule exists and broke in practice: operating.\n- Kodiak has no rule for testing employees at all. Nothing exists to break: design.\n\nThe trap is the wording \"runs no phishing simulations.\" It sounds like something Kodiak failed to do, which pulls toward \"operating deviation.\" But you can only deviate from a control that exists. When the program never called for a test, the gap is in how the program was built.\n\nRead the answer pairs carefully too: \"respectively\" means the order matters.",
-      "followups": [
-        "Is a control performed late an operating deviation?",
-        "How does a walkthrough reveal design problems like this?",
-        "What if Kodiak had simulations but skipped two quarters?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

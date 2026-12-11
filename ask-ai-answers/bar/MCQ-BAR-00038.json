@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00038.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a non-GAAP measure as allowed to use scissors but not a pen. It can cut whole amounts out of a GAAP figure, or tape them back in, as long as each cut shows in the reconciliation. It cannot rewrite how an amount was recognized or measured.\n\nThe three rewrites the C&DIs name:\n\n1. Ratable revenue treated as earned at billing.\n2. Gross revenue shown net, or net shown gross.\n3. Accrual amounts switched to cash.\n\nThe trap is that excluding a restructuring charge or amortization feels more aggressive, because the amounts are big and the exclusions are common. But those are cuts. Recognizing three years of subscription revenue at billing is a rewrite, and it is the one the staff would object to.",
-      "followups": [
-        "Is excluding stock-based compensation a cut or a rewrite?",
-        "What does presenting revenue gross versus net mean?",
-        "Can a cut still make a measure misleading?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

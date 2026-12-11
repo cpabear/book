@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00128.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each integrity rule a question the row asks about itself:\n\n- **Entity:** \"Am I the only one with my key?\" (unique, never NULL)\n- **Referential:** \"Does the record I point to exist?\" (a foreign key matches a parent)\n- **Domain:** \"Is each of my values allowed?\" (type, format, range)\n\nTwo invoices both answering to 5003 fail the first question, so this is entity integrity.\n\nThe trap is domain integrity. 5003 looks like the value under suspicion, but it is a perfectly allowed number. The problem is not the value; it is that two rows share it.",
-      "followups": [
-        "Which rule would an orphaned invoice break?",
-        "Does normalization help prevent duplicate keys?",
-        "How are integrity rules enforced in the database?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

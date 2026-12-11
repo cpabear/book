@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01249.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Negative assurance rides on the opinion.** If the opinion is unmodified or qualified, it can carry the comfort. If the opinion is adverse or disclaimed, there is nothing for the comfort to ride on.\n\nA two-line memory:\n\n- **Unmodified or qualified:** comfort available.\n- **Adverse or disclaimer:** no comfort, in any form, on any covenant.\n\nThe wrong choices try to rescue the request with a different format (a separate report or an other-matter paragraph) or a narrower scope (covenants the misstatement does not touch). Neither works, because the condition is about the opinion as a whole. Panda's compliant balance sheet is a decoy.",
-      "followups": [
-        "What if the opinion had been qualified instead?",
-        "Where can AU-C 806 assurance appear when it is available?",
-        "Which covenants can AU-C 806 cover at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

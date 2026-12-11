@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00769.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A repurchase option passes only if it is **\"fair and replaceable\"**: priced at fair value when exercised, and for an asset with substantially similar ones readily available. Fail either word, and the sale fails.\n\n| Option | Fair? | Replaceable? | Sale? |\n|---|---|---|---|\n| Fair value at exercise, similar assets available | Yes | Yes | Yes |\n| Fixed $1,300,000, similar assets available | No | Yes | No |\n\nThen apply the mirror: whatever Polar records, Kodiak records the other side. Polar's liability is Kodiak's receivable.\n\nThe trap is the operating leaseback, which makes the sale look safe. A sale must clear both tests, and the option alone can sink it.",
-      "followups": [
-        "Which other feature makes a sale and leaseback fail?",
-        "Why is the liability not $1,300,000?",
-        "What would Polar's gain have been as a sale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

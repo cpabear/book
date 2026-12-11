@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00744.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Seen beats sampled.** A sample tells the service auditor about failures it has not seen; it has nothing to say about failures already on its desk.\n\n| Evidence | What it does |\n|---|---|\n| A clean sample of 25 changes | Estimates the rate of unseen failures |\n| Bear's October report of 3 unapproved changes | Proves 3 failures happened |\n\nProven failures are investigated, followed wherever their cause could reach, weighed in the conclusion on CC8.1, and reported.\n\nThe trap is \"none of them was in the sample,\" which invites the idea that only sampled items count. Two other choices tempt too: extending the sample answers a question nobody asked, and management's response is for management's words, not the service auditor's findings.",
-      "followups": [
-        "Does the service auditor have to read internal audit reports?",
-        "What if the October report listed only one change?",
-        "How does this compare to the firewall upgrade example?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

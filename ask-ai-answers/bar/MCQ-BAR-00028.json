@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00028.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture a letter in the mail:\n\n- **Structure** is the shape of the envelope: how the contents are laid out.\n- **Format** is the handwriting: how each value is written.\n- **Source** is the return address: who sent it.\n\nTwo subsidiaries writing 03/04 to mean different days is a handwriting problem, so it is format.\n\nThe question sets two traps. \"Two subsidiaries\" points at source, but having two senders is normal; the trouble is how each one writes. And \"timeliness\" sounds right because the problem involves dates, but timeliness asks how current the data is, and it is not one of the three attributes at all.",
-      "followups": [
-        "Can two files share a format but differ in structure?",
-        "When would the data's source be the real problem?",
-        "How would the analyst spot a date format clash?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

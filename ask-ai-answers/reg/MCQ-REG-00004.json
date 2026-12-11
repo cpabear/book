@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00004.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Consent cures conflicts; study cures skill gaps.\"\n\n| Problem | What fixes it |\n|---|---|\n| A conflict of interest | Each affected client's informed consent, confirmed in writing |\n| A lack of competence | Study, or consulting someone who is competent |\n\nA client can waive a conflict, because the conflict affects the client's own interests. No one can waive competence, because the return still has to be right.\n\nThe trap is the written waiver, which borrows the conflict rule's cure. The CPA-license choice sets a second trap: unlimited rights to practice tell you who may do the work, not whether it will be done well.",
-      "followups": [
-        "When does a conflict of interest exist?",
-        "Must Ava be competent before signing the engagement letter?",
-        "Can a client waive any other Circular 230 duty?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

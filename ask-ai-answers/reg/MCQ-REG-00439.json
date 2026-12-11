@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00439.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a qualifying child, support is about what the child pays, and a student child's scholarship is invisible.\n\n| Test | Support question |\n|---|---|\n| Qualifying child | Did the child provide more than half of his own support? |\n| Qualifying relative | Did the taxpayer provide more than half? |\n\nErase the $16,000 scholarship from Tom's picture entirely, and he provides $4,000 of $9,000.\n\nThe trap is mixing the two rows. Ada provides only a third of Tom's support, which would sink a qualifying relative, but Tom is a qualifying child, so all that matters is that he did not pay for more than half himself.",
-      "followups": [
-        "What if Tom provided exactly half of his support?",
-        "When is a student too old to be a qualifying child?",
-        "How is lodging valued in a support computation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

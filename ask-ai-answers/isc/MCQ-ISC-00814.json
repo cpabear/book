@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00814.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Say what you found, not what you did.\n\nA disclaimer works like a match called off for rain: no final score is posted and nobody publishes the plays run before the stoppage, but a foul already called stays on the record. Kodiak's users hear about the change management design deficiency; they do not get a list of procedures that might look like a partial clearance.\n\nThe trap runs in both directions. \"Show the work\" sounds transparent, and \"no opinion, so say nothing\" sounds consistent. The rule drops the procedures and keeps the deficiencies.",
-      "followups": [
-        "Does a disclaimer still have a paragraph explaining why?",
-        "Which opinion would documented pervasive failures get?",
-        "Does a disclaimer use the \"except for\" wording?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

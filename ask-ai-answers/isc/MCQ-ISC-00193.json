@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00193.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the field, not the family tree. A cascade copies the changed value into every row that holds that value as a foreign key. CustomerID lives in Invoices, so invoice 5006 changes. It does not live in InvoiceLines, so the lines, though they belong to Kodiak's invoice, have nothing to change.\n\nAnd read each clause by its verb: `ON DELETE` handles deletes, `ON UPDATE` handles updates. The trap is seeing `RESTRICT` in the declaration and stopping there. Here it applies only to deletes, and a renumbering is an update.",
-      "followups": [
-        "What does SET NULL do when a customer is deleted?",
-        "Does InvoiceLines cascade anything on delete?",
-        "Why keep surrogate keys from ever changing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

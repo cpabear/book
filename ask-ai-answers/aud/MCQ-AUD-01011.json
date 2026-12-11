@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01011.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Report one level up. A finding about a group goes to whoever oversees that group:\n\n- Problems in management's controls go to management and up to the audit committee.\n- A problem with the audit committee's oversight goes up to the board of directors.\n\nThe trap is reflex. In most questions about the auditor's communications, \"the audit committee\" is right, so candidates pick it without reading who the finding is about. When the audit committee is the subject, it cannot be the only audience.",
-      "followups": [
-        "What must go to the audit committee in writing?",
-        "Why does management hear about every deficiency?",
-        "Who hears about deficiencies that are not significant?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

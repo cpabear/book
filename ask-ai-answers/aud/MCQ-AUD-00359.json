@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00359.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Check the answers, not just the machine.**\n\nThe four choices split into two groups:\n\n- **Guarding the tool:** encryption (keeps data secret), backups (keeps the model alive), limited access (keeps strangers out). All useful, none asks whether the output is right.\n- **Checking the output:** comparing the estimates with actual losses before they are recorded.\n\nA black box can still be graded. Bear does not need to know how the tool reached a number to see whether its past numbers matched what really happened.\n\nThe trap is the access restriction, because it is a genuine AI control from the chapter's list. It just answers a different risk: unauthorized changes, not wrong answers.",
-      "followups": [
-        "Which AI risk does restricted access address?",
-        "Is reviewing the outputs a manual control?",
-        "What makes an AI output hard to explain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00622.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, in order:\n\n1. **Was it done for profit?** No: a hobby, line 8j.\n2. **Is it a regular business?** Yes: Schedule C, with self-employment tax. No: line 8z.\n\nTia: for profit, yes; regular, no. So line 8z.\n\nAnd one phrase for the form: \"A 1099-NEC names the payee, not the business.\" It says only that Tia was not an employee.\n\nThe trap is letting the form decide. A Form 1099-NEC looks like a Schedule C document, and software often routes it there, but one paid task is income, not a business.",
-      "followups": [
-        "Does a one-time fee ever bear self-employment tax?",
-        "What kind of income goes on line 8j?",
-        "What if the business had issued Tia a Form W-2?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

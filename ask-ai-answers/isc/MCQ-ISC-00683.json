@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00683.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A promise is not a check.** Sort each item by who acts and what they learn:\n\n| Item | Who acts | Does Panda learn anything? |\n|---|---|---|\n| Contract clause | The operator promises | No |\n| CSOC | Panda assumes | No |\n| Service auditor's tests | The service auditor | Not Panda's control |\n| Quarterly site visits with log inspection | Panda checks | Yes |\n\nOnly the site visits are Panda doing something that tells it whether the operator's controls work.\n\nThe trap is the contract clause. It is in writing, it is specific, and it covers exactly the right control, so it feels like oversight. But it only says what the operator should do. Monitoring is how Panda finds out whether it did.",
-      "followups": [
-        "Why can't the service auditor test the operator's controls here?",
-        "Would an annual questionnaire with evidence also count?",
-        "What makes a monitoring control testable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

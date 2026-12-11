@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00117.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as \"the warehouse hides fixed overhead.\" Under absorption costing, every unit built and not sold carries some of this year's fixed overhead onto a shelf instead of into expense. Under variable costing there is nothing to hide: all of the year's fixed overhead is expensed, however many units are made.\n\n| Action | Absorption income | Variable income |\n|---|---|---|\n| Build inventory | Up | No change |\n| Draw inventory down | Down | No change |\n| Cut a real cost | Up | Up |\n\nThe trap is the cost cuts. They raise absorption income, but they raise variable income too, and the question asks for an action that leaves variable income alone.",
-      "followups": [
-        "Why can't a manager inflate variable costing income this way?",
-        "Is the gain from overproducing permanent?",
-        "What happens when production equals sales?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00094.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A post-implementation review is the project's report card, handed out after the term is over.\n\nIt grades three subjects:\n\n- **Value:** did we get the costs and benefits the business case promised?\n- **Controls:** do they work the way they were designed?\n- **Lessons:** what should the next project do differently?\n\nThe other choices are all tests taken before or during the term. UAT is the entrance exam before go-live, a parallel run is practice alongside the old system, and regression testing is a retest after a change.\n\nThe trap is user acceptance testing, because users and the business are involved in both. Timing settles it: six months after go-live is too late for acceptance.",
-      "followups": [
-        "How long after go-live is a review usually held?",
-        "Why does control work continue after go-live?",
-        "Which test is usually the last before deployment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

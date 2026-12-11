@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00794.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Report what the CODM sees; reconcile to what the books say.**\n\nThe segment note speaks the CODM's language: here, inventory at FIFO. The reconciliation translates it into the consolidated balance sheet's language, one labeled line at a time.\n\nTwo lines never merge in that reconciliation:\n\n- **All other** holds the operating segments that are not reportable.\n- **Reconciling items** hold the consolidation adjustments, such as the LIFO reserve.\n\nThe trap is that three choices start with \"At FIFO.\" The measure is settled; the question is where the $400,000 LIFO reserve goes. It is neither dropped nor tucked into all other: it gets its own reconciling line.",
-      "followups": [
-        "What else commonly appears as a reconciling item?",
-        "Does segment profit also follow the CODM's measure?",
-        "Is all other ever combined with reconciling items?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

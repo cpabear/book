@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00459.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"To find what's missing, start outside the books.\"\n\n- Testing for **extra** items (existence or occurrence): start in the books and vouch back to the documents.\n- Testing for **missing** items (completeness): start with the documents and trace forward to the books.\n\nA quick check for any procedure: ask where the sample is drawn. If it is drawn from the journal or the ledger, it can never find an unrecorded item.\n\nThe trap is the vouching choice, which uses the right documents (receiving reports) in the wrong direction. Same paper, opposite assertion.",
-      "followups": [
-        "Which direction would catch fictitious sales?",
-        "Is vouching ever the right test for liabilities?",
-        "What makes receiving reports a good starting point?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

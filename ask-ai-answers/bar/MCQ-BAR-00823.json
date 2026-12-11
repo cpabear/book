@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00823.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"Any room, one room.\" The benefit information may go in any of three rooms (a separate statement, the net asset statements, or the notes), but all of it goes in the same room.\n\nThe rule is about the split, not the location. That is the trap in the choices: two say yes because the notes are allowed or because a total is shown, and one says no for the wrong reason, that a separate statement is required. Only \"all in one place\" names what Kodiak's presentation breaks.\n\nThe same rule applies, separately, to the changes in accumulated plan benefits: they too may go in any room, as long as they all go in one.",
-      "followups": [
-        "What factors change accumulated plan benefits during a year?",
-        "Must the benefit date be the end of the year?",
-        "How does the funded status come out of these statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

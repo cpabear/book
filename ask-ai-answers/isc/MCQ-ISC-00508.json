@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00508.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of any loss: who was fooled, and by what?\n\n| | Ordinary phishing | This fraud |\n|---|---|---|\n| Who | Any employee | Accounts payable clerks |\n| What | A link or attachment | A request to change a supplier's bank details |\n| What catches it | The general course and simulations | Training for the payment role |\n\nWhen the victims share a role and the trick fits that role, the gap is role-specific content.\n\nThe trap is the click rate falling from 18% to 4%. It measures how staff handle links, and the clerks were never asked to click anything.",
-      "followups": [
-        "Would more phishing simulations have stopped this fraud?",
-        "How often should accounts payable staff get refreshers?",
-        "What makes a payment role higher risk than others?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00348.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The accounting lists the surprises.**\n\nAsk one question about each disclosure: would the patient already know about it?\n\n- She **expects** it: treatment, payment, operations. Out.\n- She **agreed** to it: the directory listing, family members in her care. Out.\n- She **signed** for it: an authorization. Out.\n- It would **surprise** her: a court order, a public health report, a law enforcement request. In.\n\nThe trap is size. Sending records to a health plan feels like a big disclosure, so it seems as if it should be listed. But the accounting is not about how much was shared. It is about what the patient had no way of knowing.",
-      "followups": [
-        "Would an impermissible disclosure appear in the accounting?",
-        "Are limited data set disclosures listed?",
-        "Who can request an accounting of disclosures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

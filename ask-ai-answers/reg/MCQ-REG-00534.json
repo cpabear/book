@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00534.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Horses get the longer leash.** Everyone else: 3 of 5. Horses: 2 of 7. The horse test asks for fewer profitable years over a longer stretch, and it covers only horses: breeding, training, showing, or racing them.\n\nThe trap is Ben. His dog-breeding record (2 of 7) is the horse number, but show dogs are not horses, so he falls back to 3 of 5. Cal's trap runs the other way: the right window, but 2 profitable years in 5 is one short.\n\nA business plan, like Dee's, is evidence under the nine factors, not a way into the presumption. The presumption counts profitable years and nothing else.",
-      "followups": [
-        "Does showing horses count for the 2-of-7 test?",
-        "What if Cal shows a profit next year too?",
-        "Is a written business plan one of the nine factors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

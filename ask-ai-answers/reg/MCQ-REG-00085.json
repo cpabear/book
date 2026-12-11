@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00085.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words to carry from *1136 Tenants*: **noting is not notifying.**\n\nA working paper talks only to the CPA. The duty she picks up when she notices a problem is a duty to tell the client, so a note in her own file does not meet it.\n\nFor the damages, draw a line on a timeline at the moment she should have spoken up:\n\n| Thefts | Caused by her silence? |\n|---|---|\n| Before that moment | No: they had already happened |\n| After it, for the next six months | Yes: a warning would have stopped them |\n\nThe question sets two traps, one on each side: excusing her because the engagement was limited or because she wrote the checks down, and blaming her for thefts her silence could not have prevented.",
-      "followups": [
-        "Does a limited engagement letter remove this duty?",
-        "What if she had never looked at the bank statements?",
-        "What must Kodiak prove to recover in negligence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00001.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions, in this order:\n\n1. **Is the fee for a tax return or refund claim?** Then no contingent fee, for anyone.\n2. **Is the client an attest client?** Then no contingent fee and no commission, for anything.\n\nOnly when both answers are no is a contingent fee allowed, along with a commission once it is disclosed.\n\nThe first trap is the matching pair of 25% savings fees. They look identical, so the client decides: Bear gets an audit, and Polar does not. The second trap is the amended return. Because Polar is not an attest client, it is tempting to allow every contingent fee from Polar, but tax returns and refund claims are off limits for every client.",
-      "followups": [
-        "How is a referral fee treated differently from a commission?",
-        "Could Polar pay a commission if Honeycomb discloses it?",
-        "What kinds of engagements make a client an attest client?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

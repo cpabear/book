@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01247.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a **seesaw**, with the risk of material noncompliance on one end and detection risk on the other. When one end goes up, the other must come down to keep audit risk where the auditor wants it.\n\n- High inherent risk plus weak controls: risk of material noncompliance goes **up**.\n- So detection risk goes **down**, and testing goes **up**: larger samples, more persuasive evidence.\n\nThe trap is \"rely on the controls.\" Controls lower the risk only when they are well designed; poorly designed ones push the seesaw the other way. Financial statement materiality is a second trap: it has no say in a compliance opinion.",
-      "followups": [
-        "What if Bruin's controls were well designed?",
-        "Which risks does the auditor assess for each requirement?",
-        "How is materiality set in a compliance audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

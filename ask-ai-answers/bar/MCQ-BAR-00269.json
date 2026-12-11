@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00269.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two reasons, a tax bill and a line at the exit:\n\n- **The government chips in.** Interest is deductible, so tax savings pay part of it. Dividends get no deduction.\n- **Lenders stand first in line.** They are paid before owners and have a claim on assets in liquidation, so they accept a lower return.\n\nThen attach the price tag: cheap money comes with fixed payments, and piling it on raises the risk of financial distress.\n\nThe trap choices each borrow a feature from the wrong source. Payments that can be skipped belong to dividends, a share in growth belongs to common shareholders, and lower distress risk belongs to less debt, not more.",
-      "followups": [
-        "Why do common shareholders demand the highest return?",
-        "Are preferred dividends ever tax-deductible?",
-        "What happens to WACC as debt keeps rising?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

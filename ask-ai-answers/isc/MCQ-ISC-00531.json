@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00531.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A survey map shows a border around the area surveyed. Blank space outside the border means \"not surveyed,\" not \"nothing there.\"\n\nThe scope section is that border. Writing that the HR system was not tested tells readers that the blank space where HR findings would be means unknown, not clean.\n\nThe trap is treating an untested system as a finding. Findings describe what testing observed, and here testing observed nothing, so there is nothing to rate high or low.",
-      "followups": [
-        "What should the scope section list besides systems?",
-        "Can a finding exist without a condition?",
-        "Where do management's responses appear in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

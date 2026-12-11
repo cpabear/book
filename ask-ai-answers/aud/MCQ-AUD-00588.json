@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00588.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory hook for the four agreed matters: what, who, how, hush.\n\n- **What:** the nature, scope, and objectives of the work\n- **Who:** the roles and responsibilities of auditor and specialist\n- **How:** the nature, timing, and extent of communication, including the form of the report\n- **Hush:** confidentiality, for a specialist from outside the firm\n\nThe trap is the two choices that sound like formal agreements: accepting part of the responsibility and consenting to be named. Both echo making reference to another auditor in a group audit, not working with a specialist, who is never named in an unmodified report and never shares responsibility.",
-      "followups": [
-        "Does \"hush\" apply to a specialist on the firm's staff?",
-        "Who sets the scope of an auditor's specialist's work?",
-        "Can a specialist ever be named in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

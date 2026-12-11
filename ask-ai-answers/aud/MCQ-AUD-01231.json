@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01231.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Two alarm clocks; whichever rings first.**\n\n- **The 30-day alarm** is set when the auditee **receives** the reports.\n- **The nine-month alarm** is set at **year-end**.\n\nEach wrong choice sets an alarm at the wrong moment or ignores one. July 30, Year 1, starts the 30 days at year-end. December 15, Year 2, starts the nine months at receipt. April 14, Year 2, forgets the nine-month alarm entirely.\n\nThe trap in this question: in many examples the 30-day alarm rings first, so it is easy to stop there. When the reports arrive late, the nine-month alarm wins, here on March 31, Year 2.",
-      "followups": [
-        "Does late filing affect low-risk auditee status?",
-        "Are the 30 days calendar days or business days?",
-        "What if the reports had arrived in December?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

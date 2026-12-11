@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00958.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Private deal, separate line.**\n\nDebt that skips the public market, a bank loan or a direct placement, is disclosed apart from the publicly sold bonds, and its tougher terms are disclosed with it:\n\n| Term | What it means here |\n|---|---|\n| Event of default | What puts the loan in default, here a missed payment |\n| Acceleration clause | The bank can then demand the whole balance at once |\n\nThe trap is the contingency choice. The bank's right to accelerate sounds like a possible future obligation, but the $6,000,000 is owed now. Acceleration changes when it is due, not whether it is owed, so the loan stays in the rollforward and its terms are disclosed with it.",
-      "followups": [
-        "Does the bank loan appear in the debt service schedule?",
-        "Must unused lines of credit be disclosed too?",
-        "How is a significant covenant violation disclosed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

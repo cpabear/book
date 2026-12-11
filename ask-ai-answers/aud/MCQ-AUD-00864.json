@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00864.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The rule travels with the report. Whether the engagement is an audit or a review, the representation letter is dated as of the date of the CPA's report on the statements.\n\n| Date | Why it is not the letter's date |\n|---|---|\n| Balance sheet date, or the date management finished the statements | Too early: leaves a gap before the report |\n| Date the statements went to the bank | Too late: past the period the report covers |\n\nThe trap is assuming that a review, with its lighter procedures, follows lighter rules. It provides assurance, so it needs a letter, and the letter takes the report's date. Only a compilation or a preparation engagement skips the letter.",
-      "followups": [
-        "Does an attestation examination use a representation letter?",
-        "Why does a review need a letter but a compilation not?",
-        "Does the date the bank got the statements matter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00167.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the cost upstream. A variance lands where the cost is recorded, but it belongs where the cost was caused.\n\n- **Landed:** purchasing, which paid the express price.\n- **Caused:** production, whose late schedule forced the rush.\n\nPurchasing is the usual owner of a price variance, so the trap is to stop at the report. Ask one question instead: who could have avoided this cost? Purchasing could not, once the request came a day before the fabric was needed. Production could, by finishing its schedule on time.\n\nThe facts that the fabric met specifications and the market price was unchanged close off the other explanations, quality and market prices, and leave the rush.",
-      "followups": [
-        "Who owns a price variance from buying lower-grade material?",
-        "Who answers for idle capacity caused by weaker demand?",
-        "Can one decision create variances in several departments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

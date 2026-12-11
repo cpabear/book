@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00996.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Explanations live at the schedule's address. The schedule's address is RSI, so its explanations go in the notes to RSI, for both variance columns.\n\nOnly one thing climbs a floor, to the notes to the basic statements: a significant violation of finance-related legal provisions, with what the government is doing about it. An amendment the council approved is the opposite of a violation.\n\nThe trap is the idea that only final-to-actual variances need words. Under GASB 103, a large change in the budget itself needs an explanation too.",
-      "followups": [
-        "What counts as a violation of the budget?",
-        "Which columns does GASB 103 require in the schedule?",
-        "Does the auditor give an opinion on the notes to RSI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

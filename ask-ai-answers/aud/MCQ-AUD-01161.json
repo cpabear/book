@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01161.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each phrase to its rung:\n\n- **\"Present fairly\":** an audit. Positive assurance.\n- **\"Not aware of any material modifications\":** a review. Negative assurance.\n- **\"No opinion, conclusion, or any assurance\":** a compilation. None at all.\n\nA review report sits in the middle, so it shares a little with each side. Like a compilation report, it says no opinion is expressed; unlike one, it still gives a conclusion.\n\nThe trap is the compilation wording. \"We do not express an opinion\" is true of a review, but \"or any form of assurance\" is not.",
-      "followups": [
-        "Does a review report state that the accountant is independent?",
-        "Why does Polar's signed representation letter matter here?",
-        "What date goes on Polar's review report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

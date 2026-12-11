@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00680.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort by whose hands do the work:\n\n- **Bear Co.'s hands:** its own control, under DC5.\n- **The vendor's hands (carved out):** a CSOC, under DC7.\n- **The customer's hands, and the system depends on it:** a CUEC, under DC6.\n- **The customer's wallet:** not a control at all.\n\nThe \"C\" in both CUEC and CSOC stands for complementary: someone else's control that completes Bear Co.'s. The words after it say whose: user entity or subservice organization.\n\nThe trap is Kingfisher's physical access control. It is outside Bear Co. and complements Bear Co.'s controls, so it looks like a CUEC, but Kingfisher is a vendor, not a customer.",
-      "followups": [
-        "Is supplying accurate hours a CUEC or a responsibility?",
-        "Would Kingfisher's control change under the inclusive method?",
-        "What happens if a client never disables departed staff?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

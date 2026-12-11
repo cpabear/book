@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00070.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Add the peaks, then tell FinCEN.\"\n\n- **Add:** the $10,000 test is for all foreign accounts together, never one at a time.\n- **The peaks:** use each account's highest value during the year, not its year-end balance.\n- **Tell FinCEN:** the FBAR goes electronically to FinCEN, on its own. It never rides along with Form 1040.\n\nEach wrong choice breaks one of those three words. Testing each account alone forgets \"add.\" Using year-end balances forgets \"peaks.\" Attaching the FBAR to the return forgets \"FinCEN.\"",
-      "followups": [
-        "When is the FBAR due?",
-        "Does a 60% owner report the company's accounts?",
-        "Who enforces the FBAR rules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

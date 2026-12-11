@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00797.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Follow the customer.** An internal service fund's balances join the activities it serves.\n\n| An internal service fund that mainly serves... | Goes to, government-wide |\n|---|---|\n| Governmental departments (police, fire, parks) | Governmental activities |\n| Enterprise funds (utilities, airports) | Business-type activities |\n\nThe trap in this question is the shortcut \"proprietary means business-type.\" That is true for enterprise funds, but internal service funds sit with the proprietary funds only in the fund statements. Government-wide, they usually sit with governmental activities, because that is who their customers are.",
-      "followups": [
-        "Does the warehouse depreciate its equipment?",
-        "Is a central IT department an internal service fund?",
-        "Is a police motor pool folded in the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

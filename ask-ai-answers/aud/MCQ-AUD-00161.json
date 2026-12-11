@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00161.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a ladder that only goes up, and only inside the firm:\n\n1. The engagement partner.\n2. The people the firm's policies name, told that the review **cannot be completed**.\n\nEvery wrong choice steps off the ladder: sideways into the team's work (testing the data and revising the reserve), outside the firm (Bear's board), or down, by signing off with a dissent.\n\nThe trap is the dissent note. It sounds professional and leaves a paper trail, but completing the review is what frees the report for release, so signing off with an objection on file would let Bear's report go out over it.",
-      "followups": [
-        "Does the report wait until the disagreement is resolved?",
-        "How does AS 1220 handle the same situation?",
-        "Who resolves a disagreement between the team and the reviewer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

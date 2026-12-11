@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00494.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The model says **what**; account restrictions say **when** and **how**.\n\nPolar's role-based model already settles what a clerk may do. Its worry is the clock: a stolen password used at 2 a.m. on a Saturday. Only a control that knows the time can stop that.\n\nQuick check on the other choices: an ACL asks \"is this a clerk?\", and an attacker with a clerk's password says yes. A badge reader asks \"are you at the door?\", and a VPN user never is.\n\nThe trap is the ACL. It sounds like the most direct access control on the list, but it has no way to tell a clerk from a thief holding the clerk's password.",
-      "followups": [
-        "What does an access control list actually check?",
-        "Is an account restriction preventive or detective?",
-        "Why does Polar use role-based access control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

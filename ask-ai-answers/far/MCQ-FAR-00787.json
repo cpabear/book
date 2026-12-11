@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00787.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Follow the majority of the customers.**\n\n| Who buys most of the services? | Fund |\n|---|---|\n| The government's own departments | Internal service fund |\n| Outside customers, including other governments | Enterprise fund |\n\n\"Internal\" means mostly in-house. Once outsiders buy most of the output, the activity is a business serving outside customers, even if it prices at cost.\n\nThe trap in this question is the phrase \"cost-reimbursement basis,\" which sounds like an internal service fund. Pricing does not decide between the two proprietary funds; the customer mix does. Here the towns bought 70%, so the department is an enterprise fund.",
-      "followups": [
-        "Is a motor pool an internal service fund?",
-        "Can an internal service fund sell to the general public?",
-        "Do both proprietary funds depreciate their equipment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

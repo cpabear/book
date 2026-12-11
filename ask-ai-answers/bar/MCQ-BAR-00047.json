@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00047.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each type to where Bear looks:\n\n- **Internal: look in the mirror.** Bear's own plants, regions, or past years.\n- **External: look across the street.** Bear's direct rivals or the industry average.\n- **Functional: look for the champion.** Whoever is best at one task, in any industry.\n\nA quick test: if the other company could steal Bear's customers, it is external. If it could not, and the comparison is about one process, it is functional.\n\nThe trap is the EBITDA margin comparison. It also looks outside Bear, but at a rival in Bear's own industry and at overall results, which makes it competitive benchmarking, not functional.",
-      "followups": [
-        "Is comparing with an industry median external benchmarking?",
-        "Which type is comparing regions' response times?",
-        "Can internal benchmarking reveal what a company average hides?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00601.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four words set the four levels:\n\n| Level | Key word |\n|---|---|\n| Critical | Confirmed |\n| High | Likely |\n| Medium | Suspicious |\n| Low | Handled |\n\nKingfisher's transfers are suspicious, with an innocent explanation still possible, so they are medium.\n\nThe trap is the sensitive data. Customer contracts make the situation feel serious, which pulls toward high. But the scheme rates what is known about a compromise, and so far nothing is confirmed or even likely. Sensitivity matters if the facts change, not before.",
-      "followups": [
-        "What would push this incident up to high?",
-        "Does a medium incident go to the cyber insurer?",
-        "Is malware quarantined by antivirus an incident?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

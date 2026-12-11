@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01058.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who vouches for the new principle.\n\n| Kind of change | Who vouches for preferability |\n|---|---|\n| Voluntary, like Bear's | Management, with the auditor evaluating its reasons |\n| Required by a new standard | The standard setter |\n\nThe auditor never fills that role itself. Its job is to test management's justification, not to supply a preference of its own.\n\nThe effect on income is a decoy. A change that lowers income may sound prudent, and one that raises it may sound suspicious, but neither direction makes a principle more or less preferable.",
-      "followups": [
-        "What counts as a valid reason for preferability?",
-        "Does a required change still get an emphasis paragraph?",
-        "What happens if management's justification fails?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

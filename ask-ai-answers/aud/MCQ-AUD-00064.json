@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00064.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rule 3523 in one line: no personal tax work for the people who shape the statements, or their families, but the board seat alone does not count.\n\nPicture the boardroom door. Someone who walks in only for board meetings is not in the oversight group for this rule. Someone who works down the hall in finance is, and so is that person's spouse.\n\nThe trap is the research credit claim. Research credit work sounds like ordinary tax compliance, and it could be, but a fee based on the tax saved is a contingent fee, and that alone impairs independence.",
-      "followups": [
-        "Is a contingent fee ever allowed from an issuer audit client?",
-        "Why is a listed transaction always off-limits?",
-        "Could the firm prepare the CFO's spouse's return?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

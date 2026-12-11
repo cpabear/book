@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00107.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Issuers get the letter on a calendar; nonissuers get it on a trigger.\n\n- **Issuer, AS 1301:** every year, to the audit committee, changed or not.\n- **Nonissuer, AU-C 210:** a new or revised letter when something changes or management seems confused; otherwise, the existing terms carry on.\n\nThe trap is the \"respectively\" format. The stem lists the same facts for both companies, which invites the same answer for both. Split them by standard first, then apply the facts: the facts decide Grizzly's half, and nothing decides Bear's except the calendar.",
-      "followups": [
-        "Is the issuer's letter addressed to management or the audit committee?",
-        "What counts as a significant change in a nonissuer's business?",
-        "Does a nonissuer ever need a reminder of existing terms?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

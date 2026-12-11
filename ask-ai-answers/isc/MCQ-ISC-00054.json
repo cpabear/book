@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00054.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A smoke alarm set to sound only at 1,000 degrees passes every test run on it and never warns anyone. It works; it is just set wrong. That is a design deficiency.\n\nThe quick sort:\n\n- **Set wrong, or missing:** design deficiency, even if it runs flawlessly.\n- **Set right but not run:** operating deviation.\n\nThe trap is the clean test result. \"Rejected every rate above $5,000\" sounds like an effective control, and \"$650 got through\" sounds like a failure to operate. But the control never failed to operate; it was never capable of stopping a $650 rate.",
-      "followups": [
-        "Would this be a deficiency even without any $650 errors?",
-        "What makes a control suitably designed?",
-        "Why don't the tests of operation settle the question?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

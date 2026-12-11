@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00064.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Discontinued in one column means discontinued in every column.**\n\n| Situation | Treatment |\n|---|---|\n| Component sold in Year 3 | Year 3 and every earlier year presented show it in discontinued operations |\n| Criteria met after Year 2 ends, before issuance | Year 2 statements keep it in continuing operations, with a note |\n\nThe traps borrow the treatment of something else: a note (the rule for criteria met after year-end) or a retained earnings adjustment (the rule for correcting an error). Reclassifying moves the division's results between sections of Year 2's income statement, so Year 2 net income and retained earnings do not change.",
-      "followups": [
-        "Why must comparative years be reclassified?",
-        "What if Kodiak presented three years?",
-        "What if Kodiak issued only Year 3 statements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

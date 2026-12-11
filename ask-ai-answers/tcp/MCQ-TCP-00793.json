@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00793.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the buyer into one of three boxes:\n\n- **Spouse, or former spouse within 1 year (or as part of ending the marriage):** §1041. No loss, and the buyer takes the seller's basis. Think \"same pocket.\"\n- **Other related party (sibling, more-than-50% corporation):** §267. No loss, and the buyer takes its cost. Think \"loss locked away.\"\n- **Anyone else, including a former spouse years later:** a normal sale. Loss deducted, cost basis.\n\nThe trap is the former wife 3 years later. A former spouse feels like family, but §267's list has no former spouses, and the 1-year window for §1041 has closed.",
-      "followups": [
-        "When does the 1-year window start to run?",
-        "What basis does Blake take in the stock?",
-        "Can the former wife later deduct the full decline?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

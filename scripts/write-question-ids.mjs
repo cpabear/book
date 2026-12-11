@@ -3,14 +3,16 @@
 // section, and the next number free for that kind and section, such as
 // MCQ-REG-00426. Run `npm run write-question-ids` after adding questions. It
 // never changes an existing ID, and it never hands out a number that is in
-// use anywhere in the book or retired in retired-refs.json.
+// use anywhere in the book or its practice sets (practice/), or retired in
+// retired-refs.json. Book chapters and practice sets share one set of IDs.
 //
 // Like scripts/check-questions.mjs, it needs a Node.js that runs TypeScript
 // directly (22.18 or later), because it imports the plugin's source.
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
+  QUESTION_DIRS,
   QUESTION_ID,
   findQuestions,
   isQuestionRef,
@@ -20,22 +22,31 @@ import {
 } from "../plugins/question-ids.ts";
 
 const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
-const DOCS = join(ROOT, "docs");
 
-const files = readdirSync(DOCS, { recursive: true })
-  .filter((entry) => /\.mdx?$/.test(entry))
-  .filter((entry) => !entry.split("/").some((part) => part.startsWith("_")))
-  .map((entry) => join(DOCS, entry))
-  .sort();
+// Each file with the folder it is in (docs/ or practice/), whose exam
+// section folders give its questions their section. The book's chapters
+// come first, so a run numbers new chapter questions before new practice
+// set questions.
+const files = QUESTION_DIRS.flatMap((dir) => {
+  const base = join(ROOT, dir);
+  if (!existsSync(base)) return [];
+  return readdirSync(base, { recursive: true })
+    .filter((entry) => /\.mdx?$/.test(entry))
+    .filter((entry) => !entry.split("/").some((part) => part.startsWith("_")))
+    .sort()
+    .map((entry) => ({ base, file: join(base, entry) }));
+});
 
 // Every ID in use or retired, so a new one is never a repeat.
 const taken = new Set();
 const retired = JSON.parse(readFileSync(join(ROOT, "retired-refs.json"), "utf8"));
 for (const id of Object.keys(retired)) if (isQuestionRef(id)) taken.add(id);
 const sources = new Map();
-for (const file of files) {
+const bases = new Map();
+for (const { base, file } of files) {
   const lines = readFileSync(file, "utf8").split("\n");
   sources.set(file, lines);
+  bases.set(file, base);
   for (const question of findQuestions(lines)) {
     if (question.id) taken.add(question.id);
   }
@@ -44,7 +55,7 @@ for (const file of files) {
 let added = 0;
 let malformed = 0;
 for (const [file, lines] of sources) {
-  const section = sectionOf(relative(DOCS, file));
+  const section = sectionOf(relative(bases.get(file), file));
   const missing = [];
   for (const question of findQuestions(lines)) {
     if (question.id !== null) {

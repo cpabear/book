@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01025.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "If it says **critical**, it is issuer-only:\n\n- Critical accounting policies and practices\n- Critical accounting estimates\n- Critical audit matters, which reach the committee in the draft auditor's report\n\nEverything else in this question sits in the shared core that AU-C 260 and AS 1301 both require: disagreements with management, significant difficulties, and uncorrected misstatements above clearly trivial.\n\nThe trap is assuming that anything serious must be a PCAOB extra. Disagreements and difficulties sound weighty, but a nonissuer's audit committee hears about them too. So do significant unusual transactions and difficult or contentious consultations, which appear on the issuer list but are not extra.",
-      "followups": [
-        "Is the cutoff for uncorrected misstatements the same for both?",
-        "Who receives the communications in an owner-managed company?",
-        "Must these communications be made in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

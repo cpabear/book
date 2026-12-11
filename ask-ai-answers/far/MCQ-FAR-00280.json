@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00280.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short rules:\n\n- **20% is a presumption, not a line.** Look past the percentage for the indicators: board seats, policy-making, material transactions, shared managers, and technological dependency.\n- **Dividends follow the method.**\n\n| Method | Dividends received |\n|---|---|\n| Fair value through net income | Dividend income |\n| Equity method | Reduce the investment |\n\nThe trap is the 15%. It pulls toward fair value, but Grizzly's board seats and Kodiak's dependence on its technology give it significant influence. Once the equity method applies, a dividend is not income, because Grizzly already counted its share of Kodiak's earnings as they were earned.",
-      "followups": [
-        "What entry records Grizzly's share of Kodiak's income?",
-        "What if Grizzly had no board seats?",
-        "Why does counting dividends as income double-count earnings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

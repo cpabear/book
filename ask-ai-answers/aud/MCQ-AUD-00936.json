@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00936.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The PCAOB changes the sign on the door only when there's no opinion inside.**\n\n- Qualified, adverse: the door still says \"Opinion on the Financial Statements,\" because there is an opinion behind it, good or bad.\n- Disclaimer: the door says \"Disclaimer of Opinion on the Financial Statements.\"\n\nNonissuer reports are the opposite habit: they relabel the door for every modification (Qualified Opinion, Adverse Opinion, Disclaimer of Opinion).\n\nThe trap is carrying the nonissuer habit into an issuer question. If you expect a new heading for every modification, three choices look right. Under PCAOB standards, only one is.",
-      "followups": [
-        "What is the issuer disclaimer's opening sentence?",
-        "Does the issuer adverse report keep critical audit matters?",
-        "Why does the issuer disclaimer omit the description of the audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

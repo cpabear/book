@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00266.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie each word to one direction of error:\n\n| Problem | Breaks |\n|---|---|\n| Extra rows that do not belong | Relevance |\n| Missing rows that do belong | Completeness |\n\nHere the query has extra rows, November's 5002 and January's 5008, and no missing ones, since all five unpaid December invoices are there. So: not relevant; complete.\n\nThe trap is assuming that a flawed query must have lost something. A missing condition does the opposite: with no date test, nothing in the period is filtered out, and rows from outside it are let in.",
-      "followups": [
-        "Can a query be incomplete and not relevant at once?",
-        "Which conditions most often make a query incomplete?",
-        "How would the fixed query change the control total?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

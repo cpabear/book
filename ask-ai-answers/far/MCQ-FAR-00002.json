@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00002.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the question's wording to the statement:\n\n- **What it owns and owes at a date:** the balance sheet.\n- **What it earned during the period:** the income statement.\n- **What bypassed net income:** the statement of comprehensive income.\n- **Where cash came from and went:** the statement of cash flows.\n- **How each equity account changed during the period:** the statement of changes in stockholders' equity.\n\nThe contrast to keep straight is between the last row and comprehensive income. Comprehensive income covers only the changes in equity from nonowner sources. The statement of changes in stockholders' equity covers every change, transactions with owners included, so stock issued, treasury stock, and dividends show up only there.",
-      "followups": [
-        "What counts as a transaction with owners?",
-        "Where do dividends appear besides retained earnings?",
-        "Is treasury stock an asset?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

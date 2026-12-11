@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00364.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two gates: \"Will someone sue?\" and then \"Will they win?\"\n\n| Gate | Question | If no |\n|---|---|---|\n| 1 | Is a claim probable of being asserted? | Stop: no accrual, no disclosure |\n| 2 | How likely is a loss once claimed? | Usual test: probable accrues, reasonably possible is disclosed |\n\nPolar clears the first gate and lands on \"reasonably possible\" at the second, so it discloses.\n\nThe trap is the word probable. It appears in the question, but attached to the assertion of claims, not to the loss. Read which gate each word belongs to before deciding to accrue.",
-      "followups": [
-        "What happens if gate 1 fails but losing is likely?",
-        "Is the range required in the note?",
-        "How is the accrual measured if both gates say probable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

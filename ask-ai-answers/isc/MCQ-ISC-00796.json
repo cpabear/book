@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00796.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use a fill-in-the-blank template for every exception:\n\n\"Exception noted. For [deviations] of the [every item tested], [what went wrong].\"\n\nFill the middle blank with the total, extension included: 30 + 20 = 50. Then stop. Nothing about whether the deviation was acceptable goes in the sentence; that is opinion territory.\n\nTwo traps live in this question. One counts only the first sample, as if the extension were a separate test. The other drops the exception once the extension comes back clean. Facts go in the results, every deviation and every item tested; judgment goes in the opinion.",
-      "followups": [
-        "What does a \"No exceptions noted\" entry still need?",
-        "Where does a reviewer-on-leave explanation belong?",
-        "What if the extension had found another missed day?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

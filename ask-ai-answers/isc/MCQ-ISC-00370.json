@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00370.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One vendor, three name tags.** Learn the pairs as couples, client first:\n\n- **HIPAA:** covered entity and business associate.\n- **GDPR:** controller and processor.\n- **PCI DSS:** merchant and service provider.\n\nCub is always the second partner. Grizzly Health is always the first.\n\nThe trap is mixing couples. \"Business associate\" is correct vocabulary for Cub, which makes that choice feel safe, but it belongs to HIPAA, not the GDPR. When a question names two sources and says \"respectively,\" check that each label comes from the source in its position.",
-      "followups": [
-        "Is Ursa Cloud a processor for Grizzly Health too?",
-        "Does the GDPR cover Grizzly Health's U.S. patients?",
-        "What does a processor contract under Article 28 require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

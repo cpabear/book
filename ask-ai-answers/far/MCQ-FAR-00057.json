@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00057.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The face stays the same; the note breaks it down; selling gets its own total.**\n\n| Required | Not required |\n|---|---|\n| Five categories in each caption, in a note | A by-nature income statement |\n| Total selling expenses and their definition | A total for general and administrative expenses |\n| Purchases of inventory | Purchases of property and equipment |\n\nFor the five categories, think of what an expense caption is built from: inventory bought, people paid, and assets used up (depreciation, intangible amortization, and depletion).\n\nThe traps here swap each required item for a near neighbor: a note becomes the face, selling becomes general and administrative, and inventory becomes property and equipment.",
-      "followups": [
-        "Which entities must give these disclosures?",
-        "Is freight-out part of selling expenses?",
-        "Is depreciation on delivery trucks a selling expense?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

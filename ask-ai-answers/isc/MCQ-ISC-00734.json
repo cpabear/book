@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00734.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question about any cluster of failures: **would a perfect run of this control have caught them?**\n\n| Pattern | Perfect run catches them? | Classification |\n|---|---|---|\n| An administrator covering the help desk skips approvals he did not know about | Yes, if he had followed the control | Operating deviations, systematic within his window |\n| Contractors never reach the HR system that triggers removal | No, the control never sees them | Design deficiency |\n\nBoth patterns are systematic, so \"systematic\" alone does not settle it. What settles it is whether the gap lives in how the control was run or in how it was built.\n\nThe trap is \"three operating deviations with a systematic cause,\" which gets the cause right and the classification wrong.",
-      "followups": [
-        "Is a systematic cause always a design problem?",
-        "What if contractors were in HR but entered late?",
-        "How is a design deficiency described in the results?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

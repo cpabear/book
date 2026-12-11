@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00248.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the futures each tool looks at:\n\n| Tool | Futures examined | Output |\n|---|---|---|\n| Sensitivity analysis | One assumption moved at a time | How far the NPV moves; flip values |\n| Scenario analysis | A few chosen stories | A few NPVs and their expected value |\n| Monte Carlo simulation | Thousands of random draws | A whole distribution of NPVs |\n\nMore futures give a finer picture of risk, not a different kind of answer: the inputs are still estimates, and the decision is still management's. The traps in this question promise more than that, an NPV free of estimates or a decision free of judgment.",
-      "followups": [
-        "What can be read from a distribution of NPVs?",
-        "Why might a simulation look more precise than it is?",
-        "What did Bear Co.'s 10,000 trials show?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

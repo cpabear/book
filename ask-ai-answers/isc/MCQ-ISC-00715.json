@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00715.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Fixing the page does not fix the trust.**\n\nTwo separate repairs follow a deliberate misstatement:\n\n1. The description: restore the disclosure. Done.\n2. The evidence: everything management supplied now gets a harder look. Not done.\n\nThe trap is \"restored.\" It closes the first repair and tempts you to treat the whole matter as closed, or even to reward management's cooperation with less testing. The removal was found, not confessed, which is a reason for more skepticism.",
-      "followups": [
-        "Which evidence from management gets the hardest look?",
-        "Is a deliberate misstatement always material?",
-        "Can the service auditor still use management's written representations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

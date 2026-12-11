@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00447.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Whoever holds the keys to a house can burn the diary kept in it. So keep a copy of every entry in someone else's house, written down the moment it happens.\n\nThat is the control: forward each log entry as it is written to a server the system's own administrators do not control. The three tempting alternatives all leave the only copy in the attacker's hands:\n\n- Keeping it longer: still deletable.\n- Encrypting it: unreadable, but still deletable.\n- Reading it more often: nothing to read once it is gone.\n\nThe trap is thinking the problem is how the logs are kept. The problem is where they are kept.",
-      "followups": [
-        "Should log forwarding happen in real time?",
-        "What does write-once storage add to forwarding?",
-        "How did the Bear Co. example catch the cleared log?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01193.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Sort each matter into one of two boxes before you look at the choices.\n\n| Matter | Box | What it does to the report |\n|---|---|---|\n| Inventory without overhead | Departure from GAAP | Changes the conclusion: qualified, since not pervasive |\n| Going concern doubt, adequately disclosed | Not a departure | Adds a going concern section; changes nothing |\n\nThe two boxes never mix. A departure never earns a going concern section, and adequately disclosed doubt never earns a qualification. The trap is letting the more alarming matter, the going concern doubt, decide the conclusion; it is the quieter inventory problem that does.",
-      "followups": [
-        "What does an adverse review conclusion state?",
-        "Is adequately disclosed doubt ever a departure from GAAP?",
-        "Can a review report ever disclaim a conclusion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

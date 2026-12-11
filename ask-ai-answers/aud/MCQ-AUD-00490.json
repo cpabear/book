@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00490.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the footprints. Ask what the control leaves behind:\n\n- **A signature or approval:** inspect it.\n- **A result the auditor can recompute:** reperform it.\n- **Nothing at all:** watch it happen.\n\nInquiry goes along with each one, never alone.\n\nSegregation of duties is the standard \"nothing at all\" control, so it is observed. The trap is the initials on the check listing. They are a footprint, but of the wrong step: they show who listed the checks, not that someone else recorded them. And because people are on their best behavior while watched, one visit proves only one moment.",
-      "followups": [
-        "What if the system logged who recorded each receipt?",
-        "Why is inquiry never sufficient on its own?",
-        "Which procedure suits a monthly bank reconciliation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

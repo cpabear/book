@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00925.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Owed is recorded.\" Under the accrual basis, the date a benefit is due decides its year, not the date the check clears.\n\n| | Deduction this year? | Liability at year-end? |\n|---|---|---|\n| Benefits paid by June 30 | Yes | No |\n| June benefits paid in July | Yes | Yes: benefits payable |\n\nTwo traps sit in the choices. One is the cash basis: waiting until July. The other is charging net position directly, which skips the statement of changes, where every deduction belongs. The pension expense choice borrows the employer's accounts, which never appear in the plan's books.",
-      "followups": [
-        "What does the July payment entry look like?",
-        "Which accounts does the employer use instead?",
-        "Do refunds owed at year-end follow the same rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

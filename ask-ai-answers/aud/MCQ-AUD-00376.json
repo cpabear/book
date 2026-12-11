@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00376.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words: **current, forward, real.**\n\n- **Current:** a transaction from this year, so the process is the one running now.\n- **Forward:** from the customer's order to the statements, in the order the work happens.\n- **Real:** an actual sale, with the entity's own documents and systems, not a talk-through of a chart.\n\nEach wrong choice fails one word. A prior-year sale is not current, tracing from the revenue account runs backward, and reviewing the flowchart with the sales manager is not a real transaction.\n\nThe trap is the prior-year sale. A finished transaction feels complete, but completeness is not the goal; seeing today's process is.",
-      "followups": [
-        "Which documents does the auditor use in a walkthrough?",
-        "What gets updated after the walkthrough?",
-        "How many transactions does a walkthrough usually follow?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

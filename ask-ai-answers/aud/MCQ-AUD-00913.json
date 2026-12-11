@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00913.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The auditor will copy a fact, but it won't write a statement.**\n\n| What is missing | Does the report supply it? |\n|---|---|\n| A disclosure whose facts sit in the client's records, such as debt maturities | Yes, if practicable |\n| A whole financial statement, such as cash flows | No: that would make the auditor the preparer |\n\nThe opinion is the same either way: qualified for a material omission that is not pervasive. The trap is the sentence \"Polar's accounting records contain everything needed.\" It invites you to think the auditor should fill the gap. Having the data does not change the auditor's role.",
-      "followups": [
-        "What wording does the qualified opinion use here?",
-        "Why isn't a disclaimer right for an incomplete presentation?",
-        "Could a missing statement ever lead to an adverse opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

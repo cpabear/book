@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00187.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture three narrow doors out of a broad prohibition, and give each a one-word key:\n\n- **Grease:** a payment that only speeds up a routine action the official must take anyway.\n- **Law:** the payment is lawful under the country's **written** laws.\n- **Promotion:** reasonable, bona fide costs, such as travel and lodging, directly tied to promoting products or performing a contract.\n\nGrease, Law, Promotion. If a payment does not fit through one of those doors, it is barred.\n\nThe trap is the customary gift. \"Everyone does it here\" sounds like the law of the country, but the defense needs written law, and custom is not enough.",
-      "followups": [
-        "Does the FCPA cover offers that are never paid?",
-        "Can a large payment ever be a facilitating payment?",
-        "What penalties can an FCPA violation bring?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

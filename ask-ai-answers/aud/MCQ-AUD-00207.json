@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00207.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Find the pressure, then follow its direction.\n\nThe covenant needs the current ratio, current assets ÷ current liabilities, to stay at 1.5 or above. Under pressure, management wants the ratio up, so look for the misstatement that pushes it up:\n\n- Raise the top: overstate current assets.\n- Shrink the bottom: understate current liabilities, for example by reporting current debt as long-term.\n\nAny choice that pushes the ratio down can be crossed off, however familiar it looks.\n\nThe trap is the sales cutoff choice. Cutoff is a classic risk, but pressure to look stronger pulls sales into the current year, not out of it. Pushing Year 2 sales into Year 3 lowers current assets and the ratio, so the covenant gives management no reason to do it.",
-      "followups": [
-        "Why is a ratio of 1.52 a warning sign here?",
-        "Would pulling Year 3 sales into Year 2 help Panda?",
-        "Can a nonfinancial measure like safety ever create misstatement risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

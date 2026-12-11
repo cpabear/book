@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00334.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Nobody buys a $200,000 lock for a $15,000 drawer. When the control costs more than the risk, the entity skips it on purpose: cost versus benefit.\n\nThe limitations split by whether a control exists:\n\n| Is there a control? | Limitation |\n|---|---|\n| Yes, and people beat or bypass it | Collusion, management override |\n| Yes, but someone slips or decides badly | Human error, faulty judgment |\n| No, by a sensible choice | Cost versus benefit |\n\nThe trap is management override, because management made the call. But override needs an existing control that management goes around, and here there is none.",
-      "followups": [
-        "How is override different from declining a control?",
-        "Could accepting the shortages ever be faulty judgment?",
-        "What does an accepted risk mean for the auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

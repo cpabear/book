@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01225.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two rules cover every amendment:\n\n1. **Record the change, not the new budget.** The original is already in the ledger.\n2. **Raise an account on its own side; lower it on the other side.** Estimated Revenues lives on the debit side, so a decrease is a credit. Appropriations lives on the credit side, so an increase is a credit.\n\nThen let Budgetary Fund Balance balance the entry. Anything that makes the plan worse, lower revenues or higher appropriations, pushes Budgetary Fund Balance toward a debit.\n\nThe trap is the revenue decrease. It is easy to debit Estimated Revenues out of habit because it is debited in the original budget entry, but a decrease reverses that direction.",
-      "followups": [
-        "How is a decrease in appropriations recorded?",
-        "What if estimated revenues rose by $100,000 instead?",
-        "Does an amendment affect the GAAP fund balance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

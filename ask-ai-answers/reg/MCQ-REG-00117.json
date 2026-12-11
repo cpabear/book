@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00117.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Liability goes out to the victim; the loss comes home to the wrongdoer.**\n\nTwo steps, two different answers:\n\n1. **Outward:** the cyclist can collect from Bear (vicarious liability) or the driver (his own tort).\n2. **Inward:** between Bear and the driver, the one at fault pays. Bear was not at fault, so the driver repays all of it.\n\nThe trap is \"both were liable,\" which suggests splitting the loss 50-50. Vicarious liability makes an employer answer to the victim, but it puts no fault on the employer. The other trap flips the indemnity duty: a principal covers an agent's losses from authorized acts, never the agent's own negligence.",
-      "followups": [
-        "How would an independent contractor change this?",
-        "Would Bear be liable for the driver's crimes?",
-        "Does the driver's purpose matter for scope of employment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

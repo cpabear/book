@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00212.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Pierce for misconduct, not misfortune.**\n\n| Misconduct: can pierce | Misfortune or ordinary structure: no piercing |\n|---|---|\n| Commingling funds, ignoring formalities | Years of losses and unpaid suppliers |\n| Treating the corporation as an alter ego | One owner who is also the only director and officer |\n| Inadequate capital from the start | An S corporation election |\n| Using the corporation to commit fraud | |\n\nThe trap is the failing business. Unpaid creditors are why the supplier is in court, so losses feel like the reason to pierce. But shielding owners from the business's losses is the whole point of limited liability. The court looks for something the owners did wrong, such as paying personal bills with Polar's money.",
-      "followups": [
-        "What if Polar started with almost no capital?",
-        "Do S corporation shareholders have limited liability?",
-        "Can using the corporation for fraud alone justify piercing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

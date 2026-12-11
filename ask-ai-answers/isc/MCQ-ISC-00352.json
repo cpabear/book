@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00352.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Inside the EU, the GDPR travels with you. Outside it, the GDPR waits at the border for you to come in.**\n\n- An EU company carries the GDPR to every server and every customer, in Virginia or anywhere else.\n- A non-EU company comes under it only by reaching in: offering goods or services to people in the EU, or monitoring them there.\n\nThe trap is borrowing the second test for the first case. \"The people are in the United States\" is a good reason a U.S. company might escape the GDPR. It is no reason at all for a company in Dublin.",
-      "followups": [
-        "Do the six principles apply to Sun Bear's U.S. data?",
-        "Would a Dublin sales office bring a U.S. company in?",
-        "Does citizenship ever decide the GDPR's reach?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

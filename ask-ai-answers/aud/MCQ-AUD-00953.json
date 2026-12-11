@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00953.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line the letters up on a timeline with four words: **before, near, on, after.**\n\n- **Before:** the engagement letter, before the audit begins.\n- **Near:** the lawyer's response, effective close to the report date.\n- **On:** the representation letter, as of the report date.\n- **After:** the internal control letter, within 60 days after the release date (for a nonissuer).\n\nThe trap is having two anchor dates, the report date (March 6) and the release date (March 13). Only the internal control letter counts from the release date. Everything else hangs on the report date.",
-      "followups": [
-        "Which of the letters does the auditor sign?",
-        "Can the internal control letter be sent before release?",
-        "Does the lawyer's response ever need an update?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

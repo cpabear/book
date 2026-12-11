@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00318.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Calls and puts are mirror images: a call wins when the stock rises, a put when it falls. Almost every input that helps one hurts the other.\n\nVolatility is the one input with no mirror. Picture a coin flip where heads pays big and tails costs only a small, fixed ticket. Wilder flips make heads bigger without making tails worse. A call holder and a put holder each hold such a ticket, just betting on opposite sides, so both want wilder flips.\n\nThe trap is the risk-free rate, which feels \"neutral\" but helps the call and hurts the put.",
-      "followups": [
-        "Which inputs move a put opposite to a call?",
-        "Why does the exercise price matter for each option?",
-        "What makes a put out of the money?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

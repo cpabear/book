@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00436.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two numbers, one for the group and one for the claimant: over 50 together, over 10 alone.\n\n- **Over 50% together:** the group's combined support must be more than half.\n- **Over 10% alone:** whoever claims the relative must have given more than 10%.\n\nAnn's 45%, Ben's 30%, and Carl's 18% each clear 10%. Dee's 7% does not.\n\nThe trap is treating the biggest contributor as the automatic winner. Ann gave the most, but 45% is not more than half, so she has no claim on her own. She is one of three eligible claimants, and the group decides which one claims their mother.",
-      "followups": [
-        "Which form does the claiming sibling file?",
-        "Is the support test different for a qualifying child?",
-        "What if Dee had given 11%?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

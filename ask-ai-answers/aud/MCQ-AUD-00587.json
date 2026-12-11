@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00587.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the engagement letter: whoever hired the specialist decides the rules.\n\n- **Hired by the client** (management's specialist): the auditor checks the specialist and the work, but does not set the scope. Think \"inspect.\"\n- **Hired by the auditor** (auditor's specialist): the auditor checks the specialist, agrees on the scope, roles, and communication, and evaluates the work. Think \"inspect and instruct.\"\n\nThe trap is the scope agreement. It is a real requirement, but only for a specialist the auditor engages. Polar hired this actuary, so the auditor inspects; it does not instruct.",
-      "followups": [
-        "What makes someone a specialist rather than a team member?",
-        "Does checking a management's specialist include objectivity?",
-        "Which standard covers management's specialists?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

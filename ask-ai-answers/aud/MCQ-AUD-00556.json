@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00556.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Silence is not proof if the alarm was never wired.** A test that cannot ring for a problem will stay quiet whether the problem is there or not.\n\nFor any clean ADA result, run three checks: good design, good data, and a technique that could have caught the misstatement. Panda's ADA has the data but fails the other two for cutoff.\n\nA quick contrast for revenue matching:\n\n- **Matched at all?** Occurrence.\n- **Matched in the same period?** Cutoff.\n\nThe trap is the tested shipping data. Reliability sounds like the last box to tick, but good data run through the wrong test still answer the wrong question.",
-      "followups": [
-        "What would a cutoff error look like in the data?",
-        "Does a full-population ADA always replace a sample?",
-        "Can an ADA with no exceptions ever be sufficient evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

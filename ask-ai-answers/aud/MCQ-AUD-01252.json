@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01252.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Quarantine the problem.** Each major program sits in its own room with its own opinion, so a disclaimer on the research program stays in that room. The other two programs, tested and clean, keep unmodified opinions.\n\nInside the room, ask what went wrong:\n\n- **Found noncompliance:** qualified, or adverse if pervasive.\n- **Could not get evidence:** qualified, or **disclaimer** if the possible effects could be pervasive.\n\nLost case files are missing evidence, so the research program gets a disclaimer, never an adverse opinion.\n\nThe two traps are the spill-over (a disclaimer for all three programs) and the leap from \"no evidence\" to \"noncompliance\" (an adverse opinion).",
-      "followups": [
-        "What opinion fits pervasive noncompliance the auditor found?",
-        "Can one single audit include different opinion types?",
-        "Would a qualified opinion ever fit lost records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

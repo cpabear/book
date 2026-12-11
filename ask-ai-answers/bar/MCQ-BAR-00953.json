@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00953.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of GASB 102 as a smoke alarm with three sensors, all of which must go off:\n\n1. **Known:** the government is aware of it before issuing the statements.\n2. **Big:** a concentration or constraint that could cause a substantial impact.\n3. **Soon:** an event has occurred, has begun, or is more likely than not to begin within 12 months of issuance.\n\nThe mall trips all three. The tax cap and the single utility are real exposures with no event in sight. The 2% employer has an event but is too small to matter.\n\nThe trap is the closing employer. An announced plant closing sounds like a disclosure trigger, but without a concentration behind it, the event alone triggers nothing.",
-      "followups": [
-        "What if the tax cap were about to be lowered?",
-        "Must the event have already happened?",
-        "What actions does the note describe?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

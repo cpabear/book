@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00350.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Presumed a breach until the four W's say otherwise:**\n\n- **What** was disclosed, and how identifiable is it?\n- **Who** received it?\n- **Was** it actually viewed or acquired?\n- **What** was done to mitigate it?\n\nIf all four point to a low probability of compromise, and the covered entity documents that, there is no breach.\n\nThe trap is the third choice, which borrows the inadvertent disclosure exception and stretches it. That exception covers a mix-up between authorized people at the **same** organization. A fax to an outside dental office, even one that is a covered entity, has to go through the risk assessment instead.",
-      "followups": [
-        "Does the presumption apply to paper and spoken PHI?",
-        "What counts as mitigation after a misdirected fax?",
-        "What is the good-faith exception for workforce members?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

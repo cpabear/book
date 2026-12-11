@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00893.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Going concern has its own home, so the KAM section only gives directions to it.\n\nTwo matters are always KAMs by nature but never described in the KAM section:\n\n- **Going concern** lives in its own section.\n- **A qualification** lives in Basis for Qualified Opinion.\n\nThe KAM section simply refers the reader there and moves on.\n\nThe trap is the emphasis-of-matter choice. It feels like the natural place for something the auditor wants readers to notice, but under current AICPA standards substantial doubt gets a separate going concern section, not an emphasis-of-matter paragraph.",
-      "followups": [
-        "Where does the going concern section sit in the report?",
-        "How do KAMs differ from critical audit matters?",
-        "Can law or regulation require KAMs in a report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

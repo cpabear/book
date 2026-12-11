@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00811.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the note as a form with two required boxes:\n\n| Box | Polar's entry |\n|---|---|\n| 1. What happened | A fire destroyed the largest distribution center on February 9, Year 2 |\n| 2. What it costs | An estimate, or \"cannot yet be estimated\" |\n\nThe second box is never left blank, and it never holds up the form. \"Cannot yet be estimated\" is a complete answer.\n\nThe trap is waiting for the insurer. Uncertainty about the amount feels like a reason to say nothing, but the rule already allows for it. The other trap is the auditor's report: an emphasis-of-matter paragraph can point to a note, but it cannot stand in for one.",
-      "followups": [
-        "Would the fire ever be accrued in Year 1?",
-        "Does the auditor add a paragraph about the fire?",
-        "What if the fire happened after the report date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

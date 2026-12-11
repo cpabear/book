@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00306.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Ask what the activity does with information:\n\n| If it... | Component |\n|---|---|\n| Makes or moves it (captures sales, sends the daily report) | Information and communication |\n| Uses it to catch and fix errors | Control activities |\n| Uses it to judge whether controls work, or reports deficiencies for correction | Monitoring activities |\n\nMake it or move it: information and communication. Act on it: look elsewhere.\n\nThe trap is internal audit's report to the audit committee. It is a communication, so it looks like this component, but reporting deficiencies to those responsible for fixing them is Principle 17, part of monitoring.",
-      "followups": [
-        "Is a monthly bank reconciliation preventive or detective?",
-        "What does the CRIME mnemonic stand for?",
-        "Which principle covers assessing a planned system change?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

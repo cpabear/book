@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00018.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think in three age bands, all measured at year end:\n\n- **Under 18:** in, whatever the child earns.\n- **18, or a full-time student 19 through 23:** in only if not self-supporting, meaning earned income does not exceed half of the child's support.\n- **19 or older and not a full-time student, or 24 and older:** out.\n\nThen two exits at any age: no living parent, or a joint return.\n\nThe trap is the support test. It sounds like a general rule, but it applies only in the middle band. Under 18, a child who pays her own way is still subject to the kiddie tax on her investment income.",
-      "followups": [
-        "Are a child's wages ever taxed at the parent's rate?",
-        "What is the unearned income threshold for 2027?",
-        "How are the 17-year-old's layers taxed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

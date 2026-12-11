@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00476.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: who is the software for?\n\n| If the software is for... | Guidance | Capitalization starts at |\n|---|---|---|\n| Grizzly's own operations, with no plan to market it | ASC 350-40 | The funding commitment, after the preliminary stage |\n| Customers, by sale, lease, or other marketing | ASC 985-20 | Technological feasibility |\n\n\"Lease\" and \"a substantive plan to market\" both put a project on the customer side, however internal it sounds. The trap here is the ERP system: an ERP is the textbook example of internal-use software, but the marketing plan moves it to ASC 985-20. A subscription Grizzly buys stays on the internal side, because implementing it serves Grizzly's own payroll.",
-      "followups": [
-        "What if the marketing plan comes after development ends?",
-        "Which costs does ASC 350-40 capitalize?",
-        "How is internal-use software amortized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

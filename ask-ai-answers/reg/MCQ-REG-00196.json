@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00196.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the chain: \"Good offer, no credit; no credit, no payment.\"\n\nAn affordable, minimum-value offer from the employer blocks the employee's premium tax credit. And the employer's payment is set off only by an employee who receives a credit. So one good offer settles both parts of this question at once.\n\nThe trap is Ben's income. At 250% of the poverty line, he looks like the person the credit was made for, which pulls toward \"yes\" on the first part. But income is only one gate. The offer of good coverage closes another, and declining the offer does not reopen it.",
-      "followups": [
-        "What if Bear had made Ben no offer at all?",
-        "Does an employee's refusal ever expose the employer?",
-        "What is the income floor for the premium tax credit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

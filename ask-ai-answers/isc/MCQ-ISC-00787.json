@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00787.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a two-key safe deposit box: the bank turns one key and the customer turns the other. Bear Co.'s controls are the bank's key, and the payroll reconciliation is Grizzly's. The SOC 1® report proves only that the bank's key works.\n\nSo the user auditor's first question is not \"Is the opinion clean?\" but \"Is my client turning its key?\" If not, the box stays shut: no reduced control risk from the report, and more substantive work on payroll.\n\nThe trap is the word \"unmodified.\" It describes Bear Co.'s side only, and it tempts a reader to blame Bear Co. or its service auditor for a lapse that happened at Grizzly.",
-      "followups": [
-        "How would Grizzly's auditor check the reconciliation?",
-        "Do CSOCs at a subservice organization work the same way?",
-        "Why don't CUECs make the opinion qualified?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

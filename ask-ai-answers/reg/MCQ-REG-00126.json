@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00126.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"attached and limited.\"\n\n- **Attached:** the promise rides along with a legitimate deal, the sale of a business or a job.\n- **Limited:** it is reasonable in time and area for what it protects.\n\nCub's owner: attached to the bakery sale, limited to 5 miles and 3 years. Enforceable.\n\nDee: attached to nothing, limited by nothing. Not enforceable.\n\nThe trap is the $20,000 Grizzly paid Dee. Payment makes her promise look like a fair bargain, but paying a competitor to leave the market is exactly the restraint of trade the rule forbids.",
-      "followups": [
-        "What is a bare restraint of trade?",
-        "How do licensing statutes affect whether a contract is enforced?",
-        "Can a lawful contract still be against public policy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

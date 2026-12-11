@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00224.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture three separate dials, and match each fact to the dial it turns:\n\n| Dial | Turned by |\n|---|---|\n| Benchmark: what to measure | Who the users are (a not-for-profit's donors look at expenses) |\n| Figure: which amount to apply it to | An odd year (normalize a one-time hit to earnings) |\n| Cushion: performance materiality | Expected misstatements (a history of errors) |\n\nNormalizing only ever turns the middle dial. It answers one question: \"Is this year's number a fair picture of the usual year?\" A lawsuit settlement that sharply cuts one year's income says no.\n\nThe trap is the not-for-profit. It also changes what materiality is based on, but by switching the benchmark, not by smoothing the figure.",
-      "followups": [
-        "Does normalizing raise or lower materiality here?",
-        "Which benchmark fits a bank or investment fund?",
-        "Why do expected misstatements lower performance materiality?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

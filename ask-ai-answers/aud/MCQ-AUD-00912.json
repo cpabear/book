@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00912.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, in order: **how bad, then can I fill the gap?**\n\n1. **How bad?** Material but not pervasive: qualified. Pervasive: adverse. An omission never earns a clean opinion, even if the report fills the gap.\n2. **Can I fill the gap?** If the information is sitting in the client's records and copying it is not preparing financial statements, the report supplies it.\n\nPolar's maturities pass both: one note is missing, and the loan agreements already list the payments. The trap is the unqualified choice. Supplying the maturities in the report feels like it cures the problem, but the report is not the financial statements, and the statements are still incomplete.",
-      "followups": [
-        "What counts as \"reasonably obtainable\" information?",
-        "Does the auditor need evidence about what it supplies?",
-        "Is omitting a disclosure different from a scope limitation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00937.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**On the exam, issuers get modified opinions. In a 10-K, they almost never do.**\n\nKeep two questions apart:\n\n1. **What opinion fits?** The standards decide: a material, not pervasive misstatement means a qualified opinion.\n2. **What happens next?** Practice decides: the SEC staff generally does not accept a modified opinion in a filing, so the company usually fixes the problem and gets an unqualified report.\n\nThe trap is the first choice. The exam shows complete qualified issuer reports, so it is natural to assume one could simply be filed. The question asks for the most likely practical consequence, which is the second question, not the first.",
-      "followups": [
-        "Do critical audit matters appear in a qualified issuer report?",
-        "Which opinion would fit a pervasive misstatement instead?",
-        "Where does the issuer report explain a qualification?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

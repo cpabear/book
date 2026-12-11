@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00546.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The names come from a doctor's visit:\n\n- **Descriptive:** describe the symptoms. What happened?\n- **Diagnostic:** make the diagnosis. Why did it happen?\n- **Predictive:** give the prognosis. What is likely to happen?\n- **Prescriptive:** write the prescription. What should we do?\n\nGrizzly's margin drop is the symptom. Finding the region and the rebates behind it is the diagnosis.\n\nThe trap is descriptive. Breaking a number down by product line, region, and month looks like summarizing, but when the breakdown is aimed at explaining a change already known, the work is diagnostic.",
-      "followups": [
-        "Is forecasting next year's margin predictive?",
-        "Which category fits estimating a refund liability?",
-        "Does a summary of revenue by month count as diagnostic?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

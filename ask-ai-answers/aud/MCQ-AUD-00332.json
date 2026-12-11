@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00332.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Nature is what kind and from whom, timing is when, and extent is how much.\n\nA quick sorting test for any change:\n\n- Can you say it as \"more of X\"? **Extent.**\n- Can you say it as \"X closer to year-end\" or \"X without notice\"? **Timing.**\n- Can you say it as \"a different kind of X\" or \"X from someone outside\"? **Nature.**\n\nThe trap is \"sending confirmations to more customers.\" The word \"confirmations\" pulls toward nature, but \"more\" makes it extent. Read the verb of the change, not the name of the procedure.",
-      "followups": [
-        "Is adding unpredictability a change in nature or timing?",
-        "Which change in the Bear example is timing?",
-        "How does unpredictability apply to journal entry testing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

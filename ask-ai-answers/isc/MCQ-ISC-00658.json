@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00658.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every late discovery has two clocks: **when it happened** and **when it was found**.\n\n- When it happened decides the effect. During the period, it can change the description and the opinion. After the period, it can at most call for disclosure.\n- When it was found decides the label. Before the report date, it is a subsequent event. After the report date, it is a subsequently discovered fact.\n\nPolar's outage happened in October, during the period, and was found on January 20, before the report date: a subsequent event that is evidence about the period.\n\nThe trap is reading only the discovery clock. \"Found after the period\" sounds like \"arose after the period,\" and it is not.",
-      "followups": [
-        "How would a data center move in February be treated?",
-        "Does a Type 1 report use the same windows?",
-        "Who discloses an after-period event if management will not?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

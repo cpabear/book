@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00360.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**No paper, no purely substantive shortcut.**\n\nThe usual rule is a seesaw: weak controls push the auditor toward substantive work, strong controls let it reduce substantive work. The exception breaks the seesaw. When transactions are high volume and fully electronic, the substantive side can't carry the load alone, because every record it would examine was produced by the system the controls protect.\n\nWatch the extreme words in the choices: \"always,\" \"must disclaim,\" \"without being tested.\" Each overstates a rule that holds only most of the time, or not at all.\n\nThe trap is the auditor's stated preference. Wanting a substantive approach doesn't make one sufficient.",
-      "followups": [
-        "What would make substantive procedures enough for revenue?",
-        "Why can't Panda's electronic records simply be vouched?",
-        "What does a pervasive GITC weakness mean for Panda?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

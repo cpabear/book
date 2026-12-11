@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00420.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Nesting dolls.** IG3 holds IG2, and IG2 holds IG1. Open any doll and the smaller ones are inside.\n\nSo the answer to \"which safeguards\" always includes every group up to the organization's own:\n\n- An IG1 organization: IG1.\n- An IG2 organization: IG1 and IG2.\n- An IG3 organization: IG1, IG2, and IG3.\n\nThe trap is \"IG2 safeguards only.\" It names the right group but forgets the doll inside. Then check the IG3 markers, security specialists and regulated data, to make sure the organization does not need the biggest doll.",
-      "followups": [
-        "What two features mark an IG3 organization?",
-        "Are IG1 safeguards ever optional?",
-        "Which framework scales through baselines instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

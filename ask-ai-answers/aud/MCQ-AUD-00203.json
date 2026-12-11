@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00203.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the strategy to the account it touches, then ask what could go wrong there.\n\nSelling to riskier customers on longer terms touches receivables, and the thing that goes wrong with risky receivables is collection. Collection is a valuation question, so the risk is an allowance for credit losses that is too low.\n\nThe trap is the 120-day classification choice. It mentions the same receivables and the same 120 days, so it looks like it is about the strategy. But 120 days is well within a year, so the receivables are current either way. The risk is not where they sit on the balance sheet; it is whether Grizzly will get paid.",
-      "followups": [
-        "How does a shrinking customer base affect the allowance?",
-        "What business risks come with rapid expansion?",
-        "How would a recession add to Grizzly's collection risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

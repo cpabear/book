@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00249.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the question twice:\n\n1. **When?** Past: descriptive (what) or diagnostic (why). Future: predictive. Action: prescriptive.\n2. **What shape is the answer?** A number calls for regression. A category calls for classification.\n\nMoon Bear's question is about the future and has a leave-or-stay answer for each dealer: classification.\n\nThe trap is regression. It is predictive, so it passes the first sort, but it answers \"how many?\", not \"which ones?\"",
-      "followups": [
-        "What kind of analytics explains why dealers left?",
-        "Is forecasting next year's unit sales regression or classification?",
-        "How did Bear Co. use its dealer classification model?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

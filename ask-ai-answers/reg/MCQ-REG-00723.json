@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00723.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Limited means locked out.\"\n\n| Owner of rental real estate | The $25,000 allowance |\n|---|---|\n| Direct owner or general partner, 10% or more, actively participating | Available, phasing out between $100,000 and $150,000 of modified AGI |\n| Limited partner | Never: the Code says a limited partner does not actively participate |\n\nThe question loads Dana with facts that would qualify a direct owner: a 25% interest, monthly tenant reviews, and modified AGI under $100,000. None of them unlocks the allowance for a limited partner.\n\nThe second trap runs the other way. Passive does not mean lost: the $9,000 waits for passive income or a fully taxable sale of her entire interest.",
-      "followups": [
-        "What counts as active participation for a direct owner?",
-        "What frees a suspended loss when the interest is sold?",
-        "Does the allowance disappear completely at $150,000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

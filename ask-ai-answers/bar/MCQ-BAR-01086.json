@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01086.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of unassigned as the General Fund's private account:\n\n- **General Fund:** the only fund that can hold a positive unassigned balance, because it is the catch-all for unconstrained money.\n- **Every other governmental fund:** unassigned appears only in red, as a deficit.\n\nSo when a special revenue, capital projects, or debt service fund overspends, the answer is always \"negative unassigned.\" The constrained classifications (restricted, committed, assigned) stop at zero; they describe money the fund has, not money it lacks.\n\nThe trap here is the $1,400,000 in the General Fund. It invites netting the deficit against it, but each fund reports its own fund balance. Nothing moves between funds without an actual transfer.",
-      "followups": [
-        "What is the residual classification in a capital projects fund?",
-        "Why can't an assignment push unassigned below zero?",
-        "How is a transfer to cover the deficit recorded?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

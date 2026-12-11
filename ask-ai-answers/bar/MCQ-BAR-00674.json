@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00674.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short chain: **indicators pick the currency, the currency picks the method, the method picks the exposure.**\n\nThen one line for each method:\n\n- **Translate the whole:** every asset and liability at the current rate, so the exposure is net assets, and the effect goes to OCI.\n- **Remeasure the money:** only monetary items at the current rate, so the exposure is the net monetary position, and the effect goes to net income.\n\nGrizzly Canada is local in every way, so it is translated. Positive net assets in a weaker currency give a loss in OCI, and net income is untouched.\n\nThe trap is the sentence about monetary liabilities exceeding monetary assets. It is written to pull you into remeasurement thinking, where it would flip the answer to a gain.",
-      "followups": [
-        "What does net monetary position mean?",
-        "Is the exposure ever net liabilities under translation?",
-        "What if Grizzly Canada operated in a highly inflationary economy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

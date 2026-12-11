@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00296.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the paper, and pick the model that follows paper.\n\n| If the question follows | Use |\n|---|---|\n| Copies of a form among departments, to their files | Document flowchart |\n| Data through the computer | System flowchart |\n| Data between processes and stores | DFD |\n| Work through each role, and messages between participants | BPMN |\n\nClue words in the stem point the way: \"copy,\" \"departments,\" \"filed,\" and \"in what order\" all belong to the document flowchart, whose offline files are marked A, N, or D.\n\nThe trap is the system flowchart. The choice names the receiving system, so it sounds on point, but a system flowchart follows data through the computer, not paper copies between departments.",
-      "followups": [
-        "What does an offline file marked N mean?",
-        "How would a DFD show the receiving report?",
-        "Which model shows what crosses the company's boundary?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

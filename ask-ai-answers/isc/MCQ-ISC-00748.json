@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00748.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**People vary; machines repeat.** That one fact decides the testing:\n\n- A manual control is sampled, because each instance depends on someone doing it right that day.\n- An automated control gets one test per condition, because each instance is a copy of the last, as long as no one changed the setting.\n\nThe \"as long as\" is the part to remember: the test of one leans on effective change management and access controls over the system. Here the stem says both were effective, so one trace is enough.\n\nThe trap is the number 210. A big population makes a sample of 25 feel necessary, but population size only matters for controls that can vary from item to item.",
-      "followups": [
-        "When does an automated control need more than one test?",
-        "Who must be unable to change the setting?",
-        "Is a test of one ever enough for a manual control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

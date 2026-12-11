@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00422.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Assigned versus actual.\n\n| Where the performer problem sits | Kind of deficiency |\n|---|---|\n| In the design: the control is assigned to someone with incompatible duties | Design |\n| In the person actually doing it: no authority or competence | Operation |\n\nPanda's design assigns the review to someone expected to judge obsolescence; the person actually doing it cannot. That is operation.\n\nThe trap is the monthly signature. A signed review looks like a working control, but a signature records that someone looked, not that she could see.",
-      "followups": [
-        "What evidence would expose an unqualified reviewer?",
-        "How does this affect testing of inventory valuation?",
-        "Why is Sloth's cash clerk finding a design deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

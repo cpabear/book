@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00005.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three tests, three words: **Majority, Active, All.**\n\n- **Majority:** CPAs hold most of the financial interests and most of the votes.\n- **Active:** every non-CPA owner serves the firm's clients as his or her main occupation.\n- **All:** \"Members of the AICPA\" only if all CPA owners are members.\n\nPast owners' names are fine, so a founder's name can outlast her time at the firm.\n\nThe trap is the 30% equity sale. It passes the majority test, which makes it look safe, but it fails \"active,\" because the buyers would not work in the firm. Check every test, not just the percentage.",
-      "followups": [
-        "Can a deceased partner's name stay in the firm name?",
-        "Could a non-CPA employee own 10% of the firm?",
-        "Must a CPA oversee the firm's attest work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

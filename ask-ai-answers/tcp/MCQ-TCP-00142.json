@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00142.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rent is passive unless it finds a way out. There are three ways out, and the house uses none of them:\n\n1. **Short stays.** Average customer use of 7 days or less: not a rental at all, so material participation decides.\n2. **Self-rental.** Net rent from property used in the owner's own active business: nonpassive.\n3. **Real estate professional.** Qualifies and materially participates in the rental: nonpassive.\n\nPortfolio income never enters the passive basket in the first place.\n\nThe trap is the tenant choice. Choosing the tenant sounds like participation, and it is: active participation. But that only unlocks the $25,000 allowance for losses. It never moves rental income out of the passive basket.",
-      "followups": [
-        "What if the house were rented by the night?",
-        "Does a real estate professional's rent ever stay passive?",
-        "Can the house rent absorb other passive losses?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

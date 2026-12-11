@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00922.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Don't describe the work you couldn't finish.**\n\nA normal issuer report tells readers what the audit included: assessing risks, examining evidence on a test basis, evaluating principles, estimates, and presentation, and a reasonable basis for the opinion. A disclaimer says the auditor never got that far, so the whole description comes out.\n\nTwo sentences stay in Basis for Disclaimer of Opinion, because they are true however the audit went: the statements are management's responsibility, and the firm is registered with the PCAOB and independent.\n\nThe trap is the reasons paragraph. Because a disclaimer cuts so much, it is tempting to think the explanation goes too. It is the opposite: the reasons must be stated, and the issuer report puts them up front, right after the disclaimer.",
-      "followups": [
-        "Where would the nonissuer report put the reasons?",
-        "What triggers a disclaimer rather than a qualified opinion?",
-        "Why does the issuer disclaimer drop the reasonable basis sentence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

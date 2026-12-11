@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01013.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two switches, in order:\n\n1. **A qualifying trust?** Yes means a net OPEB liability; no means total.\n2. **A required contribution (actuarial, statutory, or contractual)?** For a trust plan, yes means a contribution schedule.\n\nA way to hold it: a trust earns a deduction and, when someone has set what the employer should pay, a scorecard. The trust's assets are deducted from the liability, and the contribution schedule keeps score.\n\nThe trap is deciding one switch and guessing the other: two of the wrong choices get exactly one half right. In a \"respectively\" question, settle each half on its own facts.",
-      "followups": [
-        "How does a pay-as-you-go plan's RSI differ?",
-        "Does every trust plan present a contribution schedule?",
-        "Is the pension contribution schedule built the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00677.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For cash in someone else's hands: an issuer's auditor must go to the source; a nonissuer's auditor, for now, may.\n\n- **Must (PCAOB AS 2310):** confirm, or directly access the holder's records, for cash and cash equivalents held by third parties.\n- **May (AICPA AU-C 505, until SAS 150):** confirm as a matter of judgment.\n\nTwo traps sit in this question. The judgment rule is real, but it belongs to nonissuers. And the money market fund counts: \"cash equivalents held by third parties\" reaches the broker's fund as surely as the banks' accounts.",
-      "followups": [
-        "When does SAS 150 take effect for nonissuers?",
-        "Do lines of credit need separate confirmation letters?",
-        "What makes a confirmation more reliable than a statement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

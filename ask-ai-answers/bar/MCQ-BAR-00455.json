@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00455.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat the annual test as a yearly physical and indicators as symptoms:\n\n| | Annual test | Interim test |\n|---|---|---|\n| Like | A yearly physical | A visit for new symptoms |\n| Happens | Every year, on the same date | Only when indicators arise |\n\nFeeling fine never cancels the yearly physical; it only means no extra visit. Panda's strong year rules out an interim test, not the October 1 test. The physical can still be quick: the qualitative assessment may end it without measuring fair value.\n\nThe trap is reading \"no indicators\" as \"no test.\" For a public business entity, nothing excuses the annual test. Only the private company alternative drops it, in exchange for amortization and testing on triggering events.",
-      "followups": [
-        "Which indicators apply to goodwill but not a trade name?",
-        "Is a sustained drop in share price always an impairment?",
-        "How does a private company's testing schedule differ?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

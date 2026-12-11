@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00410.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "If editing the data changes what the system will allow, editing is authorizing.\n\n| Looks like | Really is |\n|---|---|\n| Typing a new credit limit | Authorizing more credit |\n| Typing a new price | Authorizing a price |\n| Typing a new vendor bank account | Authorizing where money goes |\n\nThe trap is \"none, both are recordkeeping.\" It is tempting because the clerk is just keying in what the credit manager emailed. But with no one checking the change against her email, the keyboard holds the authority.",
-      "followups": [
-        "Who should be able to change credit limits?",
-        "What is the classic custody and recordkeeping risk?",
-        "Why does this make the customer master file unreliable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

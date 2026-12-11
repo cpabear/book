@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00739.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**25 has room for none; 40 has room for one.**\n\nA clean 25 supports the control. One deviation in 25 does not, but if its cause is isolated, 15 more items can rescue it: 1 in 40 still fits under a 10% tolerable rate. A second deviation in the 40 does not fit.\n\nThe trap is the arithmetic behind \"only 4%\": 1 ÷ 25 = 4%, comfortably below 10%. But the sample rate is not the population rate. What matters is how high the population rate could be, and after 1 in 25 it could be about 14.7%.\n\nThe other trap is examining every ticket the technician handled. That is the move for a systematic cause tied to a person, and a fire drill is not a habit.",
-      "followups": [
-        "Why can't a monthly control's sample absorb a deviation?",
-        "What would make this cause systematic instead?",
-        "Would a later fix to the reset process matter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

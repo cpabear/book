@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00484.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run every activity through three gates, then look for an exit:\n\n1. A trade or business?\n2. Regularly carried on?\n3. Not substantially related?\n\nIf all three say yes, check the exits. For activities, remember \"**V**olunteers **C**ollect **D**onations for **S**ponsored **B**ingo\": volunteer labor, the convenience of members or students, donated merchandise, qualified sponsorships, and legal bingo. Passive income, such as rent from real property, is an exit of its own.\n\nThe trap is the scholarship. Spending the profits on exempt programs never makes a business related. The paid weekly car wash passes all three gates and finds no exit, while each other choice is stopped at a gate or leaves through an exit.",
-      "followups": [
-        "Is a university cafeteria for students taxed?",
-        "When does a sponsorship payment become advertising?",
-        "Do bingo games ever produce unrelated business income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

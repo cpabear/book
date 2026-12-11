@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00058.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four tests, four verbs: **talk, rehearse, run beside, run instead.**\n\n- Tabletop exercise: talk through the plan.\n- Simulation: rehearse the response to a staged scenario.\n- Parallel test: run the recovery site beside production, on current data.\n- Full interruption test: run the recovery site instead of production.\n\nOnly the last one stops production. The word \"parallel\" is the clue: parallel lines run side by side, and neither replaces the other.\n\nThe trap is the full interruption test. It is the most realistic, so it sounds like the strongest evidence, but Bear has ruled out interrupting orders. When a stem asks for real evidence without disruption, the answer sits one step below the top: the parallel test.",
-      "followups": [
-        "What does each type of test leave unproven?",
-        "Which test risks a real outage if it fails?",
-        "Should the plan be tested again after systems change?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

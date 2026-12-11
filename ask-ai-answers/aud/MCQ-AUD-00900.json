@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00900.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The basis section is the full list, not just the headline. Once the opinion is modified, every matter that would have required a modification goes in, whatever its kind or size.\n\n| Matter | Drives the opinion? | Described in the basis section? |\n|---|---|---|\n| Consolidation failure | Yes | Yes |\n| Unverified investment | No | Yes |\n\nThe trap is describing only the matter that causes the adverse opinion. It seems efficient, since the investment no longer changes the opinion, but readers would never learn about it. One pervasive problem does not excuse the auditor from reporting the others.",
-      "followups": [
-        "What heading does the opinion section get here?",
-        "Must the auditor warn those charged with governance first?",
-        "What makes the consolidation failure pervasive?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

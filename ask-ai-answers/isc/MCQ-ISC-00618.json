@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00618.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Management holds the pen; the service auditor checks the aim. Management writes the control objectives, but they have to point at the services that drive user entities' financial statements.\n\nA one-line test: would an insurer's auditor learn anything about claims expense from this report? Objectives on visitor sign-in and statement formatting fail it, so Honeycomb & Hollow declines unless Kodiak adds the claims decisions and payments.\n\nThe trap is \"Accept, since management specifies the control objectives.\" It states a true rule, which is what makes it tempting, but it stops halfway. Management's right to choose the objectives comes with the condition that the scope not be so limited that the report is unlikely to be useful.",
-      "followups": [
-        "Which Kodiak services should reasonable objectives cover?",
-        "Can the service auditor accept now and fix the scope later?",
-        "Why must objectives cover services relevant to ICFR?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

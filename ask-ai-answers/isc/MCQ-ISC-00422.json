@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00422.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a restaurant:\n\n- **EDM:** the owner decides what kind of restaurant it will be and checks the results.\n- **APO:** the manager plans the menu and the budget.\n- **BAI:** the crew builds and equips the kitchen.\n- **DSS:** the staff cook and serve every night, handle complaints, fix what keeps breaking, and keep a plan for when the power goes out.\n- **MEA:** management inspects how well it is all going.\n\nPolar's operations team is the nightly kitchen staff, so DSS.\n\nThe trap is the continuity plan. \"Plan\" sounds like APO, but keeping a running data center's continuity plan current is part of running the service.",
-      "followups": [
-        "Is the service desk DSS or BAI?",
-        "Which domain is the board's?",
-        "What does APO include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

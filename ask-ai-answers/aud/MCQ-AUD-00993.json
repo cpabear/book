@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00993.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the no-phone-call test: could the licensor get the audited statements tonight without contacting Honey?\n\n- Website: yes, so they are readily available.\n- On request: no, the licensor has to ask.\n- At the bank: no, they are not the licensor's to get.\n- Auditor's report only: no, the report is not the statements.\n\nThe trap is \"if asked.\" It sounds generous and nearly automatic, but any step Honey must take, even a willing one, means the statements are not readily available.",
-      "followups": [
-        "Does the auditor need management's written promise here?",
-        "What does a separate report refer to?",
-        "Can the separate report be dated before the procedures end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

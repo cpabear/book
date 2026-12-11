@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00435.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Measure the half against the child's life, not the calendar, but only when birth or death cuts the calendar short.\n\n- **Born or died during the year:** did the child live with the taxpayer for more than half of the time he or she was alive?\n- **Alive all year:** did the person live with the taxpayer for more than half of the year?\n- **Never alive:** a stillborn child never qualifies.\n\nThe trap is stretching the short-life rule to anyone who lived with the taxpayer for part of the year. Cy's nephew and Di's son each spent 5 months there while alive for all 12, so they fail.",
-      "followups": [
-        "What counts as a temporary absence from the home?",
-        "What if Ari's daughter had died in December?",
-        "Does the same rule apply for head of household?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

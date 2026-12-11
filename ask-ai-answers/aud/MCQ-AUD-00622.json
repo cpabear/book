@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00622.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Voided is out; missing is a miss.\n\n- A properly **voided** voucher was never covered by the control, so it leaves the sample and a replacement takes its place.\n- A **missing** voucher was covered by it, and with no document there is no evidence of approval, so it counts against the control.\n\nThe trap is the second half of the first choice. Swapping out the missing voucher feels as harmless as swapping out the voided ones, but it would let the one item the auditor cannot support disappear from the evaluation.",
-      "followups": [
-        "What is the deviation rate with one deviation in 60?",
-        "Is a missing document ever a sign of fraud?",
-        "How is a missing voucher treated in a nonstatistical sample?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

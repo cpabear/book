@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00574.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort each sentence into one of two bins: does it protect the bank, or doubt the data?\n\n- **Protects the bank:** \"as a courtesy,\" \"without liability,\" \"solely for your audit,\" \"no responsibility for decisions.\" Common and ordinarily harmless, so the auditor can rely on the reply.\n- **Doubts the data:** \"may not include all accounts,\" \"not guaranteed to be accurate or current,\" \"may not rely on this information.\" These go to what the auditor is trying to learn, so it follows up.\n\nThe trap is that the liability wording can sound more alarming. \"No responsibility\" feels stronger than \"may not include,\" but only the second weakens the evidence.",
-      "followups": [
-        "How does the auditor follow up on doubtful wording?",
-        "Is \"not guaranteed to be current\" a data concern?",
-        "Does a disclaimer change the auditor's risk assessment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

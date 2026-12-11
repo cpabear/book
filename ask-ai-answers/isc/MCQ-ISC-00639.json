@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00639.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a relay race. The opinion covers the whole race, so each runner is timed for the leg they ran:\n\n- First leg, January to June: the change advisory board.\n- Second leg, July to December: the automated pipeline.\n\nTiming only the runner who crossed the finish line says nothing about the first half of the race.\n\nThe trap is the pipeline's test of one. An automated control can be tested with a single instance, which makes it tempting to stretch that test back to January 1. But one instance supports the pipeline only for the months it existed; it cannot vouch for a weekly meeting it replaced.",
-      "followups": [
-        "Why isn't last year's testing enough for the board's approvals?",
-        "How does sample size depend on how often a control runs?",
-        "What must Polar's description say about the switch?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

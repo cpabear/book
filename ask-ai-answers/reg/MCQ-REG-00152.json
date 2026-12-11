@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00152.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Attach to bind the debtor; perfect to bind the world.\n\n| Step | Whom it binds | When it happened here |\n|---|---|---|\n| Attachment | Bear, the debtor | March 10: the last of value, rights, and a signed agreement |\n| Perfection | Third parties | March 25: the filing |\n\nTo date attachment, look for the latest of the three requirements, not the first. The trap is March 5: the signature feels like the moment the deal was made, but Polar Bank gave no value until it committed and lent on March 10. (A binding commitment would have been value on its own, which is why the stem rules one out.) The second trap is automatic perfection, which only a PMSI in consumer goods gets; a business machine is equipment and needs a filing.",
-      "followups": [
-        "Is a promise to lend always value for attachment?",
-        "How does possession replace a signed security agreement?",
-        "What if Bear bought the machine with Polar Bank's loan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

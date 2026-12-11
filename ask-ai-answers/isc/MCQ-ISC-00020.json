@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00020.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name each server by what it hands out:\n\n- **Documents** (workpapers, spreadsheets, drafts): file server.\n- **Data** for applications (ledger balances, records): database server.\n- **Running applications** (ERP, CRM): application server.\n- **Web pages:** web server.\n- **Email:** mail server.\n\nBear's shared folders hand out documents, so they live on a file server.\n\nThe trap is the database server, because the stem mentions another computer that holds general ledger balances. That computer is the database server. Documents people save go to the file server; data an application uses goes to the database server.",
-      "followups": [
-        "Where would Bear's ERP software run?",
-        "Can a server be a program rather than a machine?",
-        "Who decides who may open each shared folder?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00134.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Share the map, not the route.** The audit committee sees where the audit is going: which risks it targets, how it approaches controls, whom it will rely on, and when the work happens. It does not get the turn-by-turn directions: sample sizes, testing thresholds, and specific materiality amounts.\n\nThe reason fits in one sentence: a route someone knows in advance is a route someone can avoid.\n\nThe trap is the negative wording. \"Least likely\" flips the question, so the three items that sound like solid planning content are the wrong answers, and the one detailed procedure is the answer.",
-      "followups": [
-        "Does the auditor share the materiality factors it considered?",
-        "Is the use of component auditors part of the overview?",
-        "When should the planned scope and timing be communicated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

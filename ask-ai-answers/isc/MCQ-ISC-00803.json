@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00803.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A SOC 2® Type 2 report is a rear-view mirror: it shows the road Polar already traveled, the year ended December 31, Year 1. It cannot show what is ahead.\n\nThe report even prints the warning on the mirror. The inherent limitations section says that projecting conclusions to future periods is risky, because conditions change and compliance can slip.\n\nThe trap is the word \"unmodified.\" A clean opinion feels like a standing certificate, but it is a statement about one past period. Every month after the period ends is a month the report does not cover.",
-      "followups": [
-        "Which part of the report limits who can read it?",
-        "Why might Polar's controls slip after the period?",
-        "What limits does internal control always have?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

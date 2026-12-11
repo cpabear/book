@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00996.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the ACFR as a sandwich. **The bread is read:** the introductory section in front and the statistical section in back are other information, so the auditor reads and considers them.\n\nThe filling, the financial section, has three layers:\n\n- basic statements and notes: audited\n- MD&A, budgetary comparison, pension, and OPEB schedules: RSI, limited procedures\n- combining statements: supplementary information, usually an \"in relation to\" opinion\n\nThe trap is the combining statements. They look like financial statements and sit right beside the basic ones, but they are not part of them, so they get their own \"in relation to\" opinion, not the audit opinion.",
-      "followups": [
-        "What does \"read and consider\" actually involve?",
-        "Do individual fund schedules get the same treatment?",
-        "What does the auditor's report say about the MD&A?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

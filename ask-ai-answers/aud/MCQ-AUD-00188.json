@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00188.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each document: \"Will I open this again next year?\"\n\n- **Yes:** permanent file. The debt agreement and its covenants, the bylaws, the organizational chart.\n- **No:** current file. Anything with \"Year 2\" in its description, such as this year's confirmations, lead schedules, and representation letter.\n\nThe trap is the representation letter. It is signed by management and looks formal and lasting, so it can feel like a permanent document. But it speaks for one year's statements only, and a new one is obtained every audit. Formality does not decide the file; continuing significance does.",
-      "followups": [
-        "Do articles of incorporation belong in the permanent file?",
-        "Why keep a permanent file at all?",
-        "Are audit programs kept in the current file?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

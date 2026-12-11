@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00107.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Pair each of the five properties of a sound change with the record that proves it:\n\n| Property | Record |\n|---|---|\n| Authorized | Change request and its approval |\n| Tested | Test results in the ticket |\n| Documented | Ticketing records |\n| Segregated | Deployment by someone other than the developer |\n| Reversible | Rollback procedure |\n\n\"Reversible\" and \"rollback\" both mean going back, which makes the pairing easy to keep.\n\nThe trap is the baseline configuration. \"Restore the approved settings\" sounds like undoing a change, but a baseline is a reference point for spotting drift. It does not lay out the steps to back out a database restructuring.",
-      "followups": [
-        "When would a baseline configuration be the right document?",
-        "What goes in a system component inventory?",
-        "Who should carry out a rollback if the change fails?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

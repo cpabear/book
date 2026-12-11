@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00183.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Consultation has a beginning, a middle, and an end, and the partner owns all three:\n\n- **Ask** the right people about the hard question.\n- **Agree** on the conclusion with the party consulted.\n- **Act** on it: see that the conclusion is implemented, and write it all down.\n\nThe trap is to think the national office, as the expert, takes the answer over. It does not. The office helps reach the conclusion, but the partner keeps overall responsibility and must see that the conclusion is carried into the audit. The client's approval is not a step at all.",
-      "followups": [
-        "Is consultation required for every judgment on the audit?",
-        "Why must the consultation be documented?",
-        "What if the partner and the office cannot agree?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

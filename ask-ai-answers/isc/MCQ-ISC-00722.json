@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00722.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**SOC 1® follows the money.** Trace each service forward: does it end up as an amount, a liability, or a record in a client's financial statements?\n\n- Claims paid, plan costs recorded: yes, so it is in.\n- Health tips emailed to employees: no, so it can stay out.\n\nA newsletter's paper trail ends in an inbox, not a ledger.\n\nThe trap is the 30%. A service bought by many clients feels important, but SOC 1® scope turns on financial reporting relevance, not on how many clients buy the service. The other trap is borrowing DC8, a SOC 2® device with no SOC 1® counterpart.",
-      "followups": [
-        "Would an advisory service ever need to be described?",
-        "Do changes to Kodiak's claims application need an objective?",
-        "Does SOC 1 have a not-relevant criteria section?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

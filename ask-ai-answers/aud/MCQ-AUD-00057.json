@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00057.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For issuer questions, tax is the famous survivor. Almost everything else that sounds like consulting on the books, the systems, or the numbers is on the prohibited list, but tax compliance and tax planning survive, subject to preapproval and the PCAOB's tax rules.\n\nA quick screen: would the auditor later audit something it built, valued, or recorded, run something for the client, or argue the client's case? Those are the prohibited categories. Tax compliance is not on the list, which is why it survives.\n\nThe trap is that every service here sounds routine. For an issuer, \"routine\" does not matter; only the list does.",
-      "followups": [
-        "Which tax services are still off-limits for issuers?",
-        "What are fairness opinions and why are they prohibited?",
-        "Does audit committee approval ever cure a prohibited service?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

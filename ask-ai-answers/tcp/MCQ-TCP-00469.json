@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00469.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the eight purposes as **CREST LAP**: **C**haritable, **R**eligious, **E**ducational, **S**cientific, **T**esting for public safety, **L**iterary, **A**mateur sports, **P**revention of cruelty to children or animals.\n\nThen ask one more question of any group: does it serve the public or its own members? Trade associations and social clubs serve their members, so they look to §501(c)(6) and §501(c)(7) instead.\n\nThe trap is the civic group. \"Civic\" sounds public-minded, but campaigning for or against candidates is the one activity a §501(c)(3) organization may never engage in, so it cannot be its purpose.",
-      "followups": [
-        "What else does \"charitable\" cover besides helping the poor?",
-        "How often may a charity endorse a candidate?",
-        "Is a country club ever exempt from tax?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

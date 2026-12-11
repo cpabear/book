@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00386.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Test the report before testing from it.\n\nA report has to pass two checks before it can carry other tests:\n\n- **Complete:** every receivable reached it. Check: agree the total to the receivables control account.\n- **Accurate:** each balance is aged correctly. Check: test how the report ages balances.\n\nThe trap is \"comes directly from the ERP.\" Coming from a system sounds like a guarantee, but the system only follows its data and logic. If either is wrong, the report is wrong in exactly the same way every time, and every test drawn from it inherits the error.",
-      "followups": [
-        "Can controls over the report replace direct testing?",
-        "What happens to the sample if the report is incomplete?",
-        "Which control over the allowance addresses data completeness?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

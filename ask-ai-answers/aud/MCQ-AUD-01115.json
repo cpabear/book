@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01115.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the board test. A framework set by a board the AICPA's Council designates (for the exam, the FASB, the GASB, and the IASB) is general-purpose and goes to AU-C 700, whatever entity uses it. FRF for SMEs comes from the AICPA itself, not one of those boards, and it sits in the other-basis category under AU-C 800.\n\nThere are two traps, one in each direction:\n\n- \"Not U.S. GAAP\" does not mean special-purpose: IFRS as issued by the IASB is general-purpose.\n- \"Written by a respected body\" does not mean general-purpose: FRF for SMEs is special-purpose.\n\nPrivate company alternatives are inside GAAP, so they never move a report out of AU-C 700.",
-      "followups": [
-        "What makes a framework general-purpose?",
-        "Which five frameworks does AU-C 800 cover?",
-        "What does an FRF for SMEs opinion refer to?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

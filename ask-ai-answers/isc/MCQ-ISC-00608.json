@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00608.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of copies handed out versus a copy pinned to the wall:\n\n| Report | Where it can go |\n|---|---|\n| SOC 1®, SOC 2® Type 1, SOC 2® Type 2 | Handed only to the readers it is meant for |\n| SOC 3® | Pinned on the website for anyone |\n\nA short way to hold it: SOC 3® is the SOC 2® subject with the details stripped out, and stripping out the description and the tests is exactly what frees it for general use.\n\nThe trap is the SOC 2® Type 2 report. It is the most thorough security report in the list, so it feels like the best choice, but more detail means a narrower audience, not a wider one. The public website decides it.",
-      "followups": [
-        "What does a SOC 3® report leave out?",
-        "Which other SOC report is general use?",
-        "Who counts as a specified party for a SOC 2® report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

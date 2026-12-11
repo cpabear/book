@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00595.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To find what is missing, start where it should have come from.\n\nThink of checking whether every guest on the invitation list got a seat. Walking around the room and checking each seated guest against the list shows that the seated guests were invited. It cannot show who never arrived. For that, start with the list and look for each name in the room.\n\nHere, the invitation list is the set of qualifying SIEM alerts, and the room is the incident log. The trap is the first choice, which uses the right two records but runs the trace backward.",
-      "followups": [
-        "Which direction would catch a fake ticket?",
-        "Does the same logic apply to notifications?",
-        "Why can't recomputing severity find missing incidents?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00018.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A four-word rule: **\"We draft, you decide.\"**\n\n| The firm may | Management must |\n|---|---|\n| Propose entries | Approve them |\n| Record entries already approved | Authorize transactions, such as paying invoices |\n| Recommend improvements | Decide whether to adopt them |\n| | Keep custody of its own assets |\n\nThe trap is the vacation. It makes approving invoices feel like a harmless favor for a week or two, but the rule has no exception for a short absence. Once the firm approves payments, it has stepped into management's role.",
-      "followups": [
-        "Does recommending controls ever cross into management's role?",
-        "Who must accept responsibility for the bookkeeping results?",
-        "Which threat arises when a firm makes management decisions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

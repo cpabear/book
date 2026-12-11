@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00082.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An article is advice, not authority. Set it beside the tier it is most often confused with:\n\n| | Interpretive publication | Other auditing publication |\n|---|---|---|\n| Examples | Auditing interpretations, Audit and Accounting Guides, auditing SOPs | Journal articles, textbooks, Audit Risk Alerts, checklists |\n| Issued under the ASB's authority? | Yes | No |\n| What the auditor does | Considers the applicable ones | Uses it if relevant and appropriate |\n\nThe question sets two traps at once. One promotes the article to an interpretive publication that must be considered. The other says \"no authoritative status\" and then jumps to \"may not use.\" No authority means the firm is free to use it or not, after judging it fits.",
-      "followups": [
-        "Which tier carries a documentation requirement when skipped?",
-        "Are continuing education materials authoritative?",
-        "Does using the article change the firm's GAAS duties?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

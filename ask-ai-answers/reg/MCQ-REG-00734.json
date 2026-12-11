@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00734.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Check the people, then the money.\n\n- **People:** every member must be an eligible shareholder. Corporations, partnerships, and nonresident aliens are out.\n- **Money:** every interest must carry the same rights to distributions and liquidation proceeds.\n\nKeep one line: votes can differ; dollars cannot. A preferred return changes who gets the dollars, so it creates a second class of stock. Different voting rights change only who decides, so they are fine.\n\nThe trap is the word \"different\" in the answer. Remembering \"one class of stock\" as \"identical interests in every way\" rules out the LLC with different voting rights, the only one that qualifies.",
-      "followups": [
-        "Can an estate be a member of an S corporation LLC?",
-        "How many members can an S corporation LLC have?",
-        "Can members have different management rights?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

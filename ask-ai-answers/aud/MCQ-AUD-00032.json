@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00032.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask **who is pushing**:\n\n- **Nobody is pushing, but the firm has something to gain:** self-interest.\n- **The client is pushing, with a carrot or a stick:** undue influence.\n\nA CFO who says \"drop the write-down or forget the consulting project\" is pushing, with the project as the stick, so the threat is undue influence.\n\nThe trap is self-interest, because the consulting fees are real and the firm wants them. But the question asks what the CFO's statement creates, and a statement that pressures an audit judgment is undue influence.",
-      "followups": [
-        "Is threatening to replace the firm the same threat?",
-        "Which threat comes from a long, close client relationship?",
-        "What safeguard could address the CFO's pressure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

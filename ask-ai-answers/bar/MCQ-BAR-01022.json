@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01022.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a primary government as one that answers only to its own voters. Ask three yes-or-no questions:\n\n1. **Elected?** Chosen by the citizens, not appointed by another government.\n2. **Separate?** Can sue, be sued, and hold property in its own name.\n3. **Independent?** Can adopt its budget, levy taxes or set rates, and issue debt with nobody's sign-off.\n\nOne \"no\" anywhere, and it is not a primary government.\n\nThe trap here is the elected board. Three of the four districts have one, and it is easy to read that as independence. But an elected board that needs another government's approval for its budget or its debt still answers to that government. Fiscal independence means all three powers, not just one or two.",
-      "followups": [
-        "What does a district that fails the tests usually become?",
-        "Does needing approval of tax rates also fail the test?",
-        "How is legal separation tested for a commission?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

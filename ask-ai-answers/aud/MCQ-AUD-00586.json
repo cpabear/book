@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00586.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two gates, then a dial.\n\n- **Gates:** competence and objectivity. Fail either and the work is out: the supervisor testing his own controls fails objectivity, and the untrained accountant fails competence.\n- **Dial:** risk. Among work that passes both gates, the higher the risk of the control, the more Honeycomb tests itself.\n\nThe trap is the internal audit choice. Internal auditors sound like the gold standard, and they may pass both gates, but complex, judgmental revenue estimates turn the dial up. Routine payroll controls tested by a compliance team are where the dial sits lowest.",
-      "followups": [
-        "Why can't high competence offset low objectivity?",
-        "Who normally brings the most competence and objectivity?",
-        "Could the payables supervisor's tests ever be used?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

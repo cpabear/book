@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00807.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "\"Check the math, or check the meaning.\" A validation check is about math: do two parts of the return agree? A diagnostic is about meaning: does this input belong where it was put?\n\n| Message | What it asks |\n|---|---|\n| Schedule L does not balance; K-1s do not add to Schedule K; percentages total 110% | Do two parts of the return agree? |\n| Partner draws in other deductions | Is this item in the right place? |\n\nA quick test: could the message appear on a return whose numbers all tie out? If yes, it is a diagnostic. The draws message can, because a deducted draw breaks no total.\n\nThe trap is assuming that a return that clears its validation checks is right. Agreeing with itself is not the same as being correct.",
-      "followups": [
-        "Do diagnostics have to be cleared before e-filing?",
-        "What other items do diagnostics commonly flag?",
-        "How does a reviewer fix a misclassified account?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

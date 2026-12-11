@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00498.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Benchmarking needs three keys, and a missing one locks the door:\n\n- **Automated:** a program, not a person.\n- **Guarded:** effective IT general controls over its system, tested this year.\n- **Untouched:** no change to its program since the baseline.\n\nEach wrong choice is missing exactly one key. The credit check was touched. The manager's review is a person. The late-fee calculation is the subtle one: its log says untouched, but a log is only as trustworthy as the change controls behind it, and the billing system's are not guarded.",
-      "followups": [
-        "Does benchmarking replace testing the IT general controls?",
-        "Why can't a manual control ever be benchmarked?",
-        "What happens to the baseline after a program change?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

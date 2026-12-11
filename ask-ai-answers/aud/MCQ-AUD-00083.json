@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00083.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture assurance as a ladder, and put each engagement on its rung:\n\n- **Absolute:** no engagement. It does not exist.\n- **Reasonable (high, not absolute):** audits and examinations, expressed as an opinion.\n- **Limited:** reviews, expressed as \"not aware of any material modifications.\"\n- **None:** compilations, preparations, and agreed-upon procedures.\n\nThen check what the opinion is about: an audit of the financial statements is about the statements, not internal control.\n\nThe trap is that two wrong choices each change one thing in the right answer. \"Limited\" swaps in a review's rung; \"internal control\" keeps the rung and swaps the subject.",
-      "followups": [
-        "Why is an agreed-upon procedures report on the \"none\" rung?",
-        "Does an examination give the same assurance as an audit?",
-        "What limits the assurance an audit can give?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00041.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Missing or useless is design; present but skipped is operation.\n\nThe three deviations sound worse, and that is the trap. They involve real lapses: a supervisor who skipped reviews, a check switched off against policy, a reviewer who did not follow up. The portal finding names no one doing anything wrong. That is the clue, not a reason to dismiss it: a design gap needs no one to fail, because there is nothing to fail.\n\n| Finding | Is there a suitable control? | Was it performed? |\n|---|---|---|\n| Portal count comparison | No | Nothing to perform |\n| Batch totals, edit check, exception review | Yes | Not always |",
-      "followups": [
-        "Can an existing control still be a design deficiency?",
-        "Which processing integrity criterion covers storage?",
-        "Does a walkthrough sort findings the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

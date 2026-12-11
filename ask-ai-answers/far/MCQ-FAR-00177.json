@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00177.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what changed, then match the treatment:\n\n| What changed | Treatment |\n|---|---|\n| Policy, one acceptable choice to another | Change in principle: restate earlier years (retrospective) |\n| Judgment about an uncertain amount | Change in estimate: from now on (prospective) |\n| Something that was wrong | Correction of an error |\n\nA short way to hold it: \"Policy means principle, and principle means restate.\" The cash equivalents policy is a choice of principle, so the comparative statements are restated and both years use one definition of cash.\n\nThe trap is the prospective choice. It names the right kind of change but the wrong method, and it would leave Year 1 and Year 2 on different definitions of cash and cash equivalents.",
-      "followups": [
-        "Is changing the three-month limit itself allowed?",
-        "What does the restated Year 1 balance sheet show?",
-        "How is a change in estimate different here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

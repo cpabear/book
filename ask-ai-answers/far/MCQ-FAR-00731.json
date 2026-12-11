@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00731.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One question decides the recipient's entry: does the gift belong to it?\n\n| Recipient has | Recipient records |\n|---|---|\n| Variance power, or a financial interrelationship with the beneficiary | Contribution revenue |\n| Neither | Cash and a liability to the beneficiary |\n\nMemory aid: \"No power, no tie, just a pass-through.\" Without variance power or a financial tie, the recipient is a mailbox: cash in, liability until it passes the cash on.\n\nThe trap is the restriction. Because the money is for scholarships, \"contribution revenue with donor restrictions\" looks right. But classification comes second. First ask whether the gift belongs to the recipient at all; here it does not.",
-      "followups": [
-        "What does variance power look like in a gift agreement?",
-        "How does the beneficiary report the gift here?",
-        "What if the donor kept the right to redirect the gift?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

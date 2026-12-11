@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00997.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The R in RSI stands for required. If GASB does not require a comparison, it cannot be RSI, however much it looks like the ones that are.\n\n| Comparison | Required? | Label |\n|---|---|---|\n| General fund; major special revenue fund with an annual budget | Yes | RSI |\n| Any other budgeted fund, by choice | No | Supplementary information |\n\nThe trap is the Library Fund's legally adopted annual budget. That is one of the two tests for a special revenue fund, and it tempts you to treat the Library Fund like the Road Fund. The other test, being major, is the one it fails.",
-      "followups": [
-        "Is a major fund without an annual budget treated the same?",
-        "Is the general fund comparison always required?",
-        "Where in the report do nonmajor fund schedules usually go?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00109.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the plantwide rate as a hidden subsidy. When overhead rides on labor hours, the big, simple product pays part of the bill for the small, fussy ones. ABC sends each product its own bill, so the subsidy ends:\n\n| Product | Under a volume-based rate | Under ABC |\n|---|---|---|\n| High volume, long runs (vanilla) | Pays for others' setups | Cost goes down |\n| Low volume, small batches (seasonal) | Is subsidized | Cost goes up |\n\nThe trap is the \"no change\" choices. ABC never changes total overhead, so if one product's cost moves, another's must move the opposite way.",
-      "followups": [
-        "Why are small batches so costly under ABC?",
-        "When would ABC barely change product costs?",
-        "What symptom shows a product is being subsidized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

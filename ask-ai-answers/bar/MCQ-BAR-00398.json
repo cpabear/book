@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00398.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of just-in-time as a bet that the supply chain will not fail. It pays only when two things are true:\n\n- **Supply is dependable:** reliable suppliers and short lead times.\n- **Demand is predictable:** no surprises that call for a buffer.\n\nAnything that makes holding inventory cheap or rewarding points the other way. Bulk discounts reward big orders, spare warehouse space makes storage nearly free, and volatile demand calls for safety stock.\n\nThe trap is that every wrong choice sounds like good business news. A bulk discount and empty warehouse space are advantages, but they are advantages of holding inventory, the strategy just-in-time abandons.",
-      "followups": [
-        "What costs rise when a company adopts just-in-time?",
-        "Why does the stockout estimate deserve the closest look?",
-        "How does just-in-time affect days inventory outstanding?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

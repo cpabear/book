@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00124.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One verb per role:\n\n- The **owner decides**: who gets access, how long data is kept (the controller, for the ledger).\n- The **steward tends**: definitions and quality, day to day.\n- The **administrator does**: carries out the owner's decisions in the database.\n- The **auditor checks**: tests the controls, independently.\n\nIf the question says \"accountable\" or \"approves\", look for the owner, and the owner of financial data is a business manager, not a technician.\n\nThe trap is the database administrator, who holds the keys to the system. Holding the keys is not the same as deciding who gets one.",
-      "followups": [
-        "Why can't internal audit also own the data?",
-        "What happens when no one owns a data set?",
-        "Is the data steward always a separate person?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

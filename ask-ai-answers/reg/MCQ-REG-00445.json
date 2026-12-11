@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00445.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A qualifying child has to be a child to the taxpayer: younger, unless disabled.\n\nThe age test has two parts:\n\n- Under 19, or under 24 as a full-time student, or disabled at any age.\n- Younger than the taxpayer, unless disabled.\n\nSam passes the first part and fails the second, since he is 23 and Tia is 22. But failing the qualifying child tests is a fork, not a dead end. The qualifying relative route has no age test at all, and Sam, a brother with $4,000 of income whom Tia supports, passes it.\n\nThe trap is stopping at the student rule, in either direction: calling Sam a qualifying child, or calling him no dependent at all.",
-      "followups": [
-        "Could Tia file as head of household because of Sam?",
-        "What if Sam lived elsewhere all year?",
-        "What if Sam were Tia's cousin instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

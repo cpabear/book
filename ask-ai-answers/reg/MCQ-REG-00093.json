@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00093.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Judge the CPA through the windshield, not the rearview mirror.**\n\nThe question is what a reasonably competent practitioner would have done looking ahead, with the authorities available at the time. It is not whether the position survived a court decision two years later. Here the CPA researched, found authority on both sides, warned Panda, and took a reasonable position. Looking ahead, that is careful work.\n\nThe trap is the later Tax Court decision. It makes the CPA look wrong, and every \"liable\" choice leans on that. But being wrong is not the same as being negligent. A second, smaller trap: even with a breach, the $25,000 of tax would not be damages, because Panda owed it anyway.",
-      "followups": [
-        "Are punitive damages ever available for negligence?",
-        "Does a negligence claim need actual damages?",
-        "What if the authorities had all pointed one way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

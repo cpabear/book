@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01040.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three kinds of component units, three addresses:\n\n| Kind | Fund statements? | Government-wide statements? |\n|---|---|---|\n| Blended | Yes | Yes |\n| Discretely presented | No | Yes |\n| Fiduciary | Yes (fiduciary funds) | No |\n\nA memory aid: blended is **both**, discrete is **government-wide only**, and fiduciary is the **mirror image** of discrete.\n\nThe trap is forgetting that the fiduciary fund statements are fund statements. The pension plan is left out of the government-wide statements, so it is easy to leave it out everywhere, but it is reported with the primary government's own fiduciary funds.",
-      "followups": [
-        "What is a fiduciary component unit, in plain terms?",
-        "How does blending change the Building Authority's general fund?",
-        "Are balances with the Building Authority eliminated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

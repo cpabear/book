@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00785.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: what will the money buy?\n\n- **A building or other capital asset:** capital projects fund.\n- **Payments on general long-term debt:** debt service fund.\n- **Any other restricted purpose, from a specific revenue source:** special revenue fund.\n- **A program funded by earnings only, principal kept:** permanent fund.\n- **Anything else:** General Fund.\n\nThe trap here is the restriction itself. A grant restricted to one purpose sounds like a special revenue fund, but special revenue covers restricted purposes **other than** debt service and capital projects, the two that have funds of their own. Building a library is a capital project, so the capital projects fund wins.",
-      "followups": [
-        "What does GRaSPP stand for?",
-        "Would a gas tax for road repairs go in special revenue?",
-        "When is a grant reported in a fiduciary fund?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

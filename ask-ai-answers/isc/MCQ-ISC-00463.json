@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00463.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two labels, two separate questions:\n\n1. **What was stolen?** The cloud administrator's credentials. Stolen administrator credentials are **account hijacking**.\n2. **Who used them?** Someone with no authorized access to Polar. The person, not the account, sets the label: **external**.\n\nA phrase to hold both: the account was hijacked, so the hijacker is an outsider. Nobody hijacks something that is already theirs.\n\nThe trap is the data center in another country, which hints at the data location risk. Where the servers sat made no difference to an attack through a stolen password.",
-      "followups": [
-        "What is the data location risk in cloud computing?",
-        "How do provider insiders threaten customer data?",
-        "Would MFA have stopped this attack?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

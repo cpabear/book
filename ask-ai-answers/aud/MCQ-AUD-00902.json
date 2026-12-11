@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00902.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An emphasis paragraph is a signpost, and a signpost needs something to point at.\n\n- **Disclosed properly:** unmodified, and a signpost (an emphasis-of-matter paragraph) is optional.\n- **Not disclosed:** a departure from the framework, so qualified if material, adverse if also pervasive.\n\nFor the accounting itself, keep the ASC 450 split in mind: probable and estimable is accrued; reasonably possible is disclosed only.\n\nThe trap is the \"no accrual\" fact. Cub is right not to accrue, which makes the statements feel correct. But no accrual is not no disclosure, and the missing note is the misstatement.",
-      "followups": [
-        "When is a loss contingency accrued rather than disclosed?",
-        "Is an emphasis-of-matter paragraph ever required here?",
-        "How could an omitted disclosure be pervasive?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

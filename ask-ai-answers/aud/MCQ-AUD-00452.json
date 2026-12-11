@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00452.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"No duty to authenticate, but a duty to notice.\"\n\n| When the document looks normal | When something looks off |\n|---|---|\n| The auditor may accept it as genuine without special testing | The auditor must investigate further, often by going to an outside source |\n\nThe trap is the first choice, which takes a true rule and stretches it. \"Auditors are not required to authenticate documents\" describes the ordinary case. A mismatched font and a payment that disagrees with the records take the document out of the ordinary case.",
-      "followups": [
-        "What counts as a condition that requires investigation?",
-        "Should this doubt change how other documents are viewed?",
-        "How does this connect to professional skepticism?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

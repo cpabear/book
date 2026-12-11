@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00060.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The base is the whole bill. The 5% test measures the unapproved services against everything the client paid the auditor for the year: audit, tax, and the unapproved work itself.\n\nThen three short checks: missed at the start? Within 5% of the whole bill? Brought forward promptly and approved before the audit is done? Three yeses mean the exception applies.\n\nThe trap is the base. Two wrong choices use a smaller one, the nonaudit fees or the audit fee alone, and both happen to flip the answer to \"No.\"",
-      "followups": [
-        "Do the unapproved services count in the total fees?",
-        "What happens if the services exceed the 5% limit?",
-        "Who must approve the services under the exception?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

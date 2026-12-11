@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00703.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run two gates, in order:\n\n1. **Is it a derivative?** Underlying and notional amount, little or no initial investment, net settlement.\n2. **Is it excluded anyway?** Normal purchases and normal sales, certain insurance contracts, contracts indexed to the entity's own stock and classified in equity, and underlyings specific to one of the parties.\n\nA contract is carried at fair value only if it passes the first gate and misses the second.\n\nMemory aid: \"If it feeds the ovens, it is a purchase, not a position.\" A bakery's wheat contract supplies production, not a trading book.\n\nThe trap is stopping at the first gate. The stem lists every characteristic of a derivative, so fair value through earnings looks right. The facts that turn the answer come at the end: Grizzly will take delivery, use the wheat, and has documented the contract as a normal purchase.",
-      "followups": [
-        "What would make Grizzly lose the normal purchase exception?",
-        "Are contracts on a company's own stock always excluded?",
-        "Which exception covers payments tied to EBITDA?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

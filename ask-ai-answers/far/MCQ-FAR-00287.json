@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00287.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **exposure, not loss.** A concentration of credit risk is disclosed because of what could happen, not because of what has happened.\n\n| Question | For Panda |\n|---|---|\n| Is there a loss to record? | No: Panda expects no credit losses |\n| Is there an exposure to disclose? | Yes: 40% of the portfolio in one issuer, $3,000,000 at risk |\n\nThe trap is the issuer's spotless record. It tempts you to skip the disclosure or wait for a default, but the rule looks ahead and tells readers about the risk before anything goes wrong. And do not overcorrect into a loss contingency: with no loss expected, there is nothing to accrue.",
-      "followups": [
-        "Does an allowance for credit losses replace this disclosure?",
-        "What does the note say about the maximum loss?",
-        "Which other investment details belong in the notes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

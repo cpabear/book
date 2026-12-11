@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00636.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate the two terms: a variable interest is something a party **holds**; a VIE is something an entity **is**.\n\nOrdinary owners have three things: the money (enough equity at risk), the say (power to direct the main activities), and the share (they absorb the losses and keep the residual returns). An entity whose equity holders lack any one of them, or whose votes are out of line with their economic stakes, is a VIE.\n\n| Choice | Missing piece? |\n|---|---|\n| Equity holders cannot direct the main activities | Yes: the say |\n| Subordinated loan from an equity holder | No: just another variable interest |\n\nThe trap is the first fact. Sufficient equity at risk clears only the money test, and equity holders without the say still make Kodiak a VIE.",
-      "followups": [
-        "What if the equity holders' returns were capped?",
-        "When is equity at risk presumed insufficient?",
-        "Does a 70% owner consolidate a VIE automatically?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00896.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For an evidence problem, a short line: **can't see a little, qualify; can't see a lot, disclaim.**\n\n\"A lot\" means pervasive: spread across the statements, or confined to one part that is a substantial portion of them. Panda cannot see 60% of its assets and revenue, which is a lot.\n\nKeep adverse out of this row entirely. Adverse is for what the auditor can see and knows is wrong.\n\nThe trap is the adverse opinion. Losing the records of 60% of the group sounds as if the statements must be badly wrong, but the auditor has found no misstatement. It cannot tell, and not being able to tell is a disclaimer.",
-      "followups": [
-        "Does a disclaimer mean the statements are wrong?",
-        "How is pervasive defined for a scope limitation?",
-        "Which section explains why the auditor disclaims?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

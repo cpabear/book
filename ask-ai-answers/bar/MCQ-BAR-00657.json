@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00657.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the dollar as home base:\n\n| Direction of the change | Nonmonetary assets | Short form |\n|---|---|---|\n| Toward the dollar (local to reporting) | Keep their last translated amounts | Freeze |\n| Away from the dollar (reporting to local) | Retranslated at the current rate, adjustment to OCI | Refresh |\n\nMoving home freezes; moving away refreshes. Neither direction restates earlier years.\n\nThe trap is \"No adjustment; the building stays at $600,000.\" That is the freeze rule, and it belongs to the opposite direction. The $0.18 year-end rate is a second trap: the change is measured on January 1, at $0.20.",
-      "followups": [
-        "Why does the CTA stay in AOCI when moving toward the dollar?",
-        "Is this like an economy becoming highly inflationary?",
-        "How is the building translated at December 31, Year 4?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

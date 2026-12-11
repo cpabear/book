@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00761.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Inclusive means included**: in the description, in the assertions, in the testing, and so in the results.\n\nOnce a vendor's control is in Bear's description, it is treated exactly like Bear's own control. Its failures are investigated, weighed against the criterion, and reported.\n\nThe trap is \"evidence only for testing Bear's monitoring of Kingfisher.\" That is the right answer to a different question, the carve-out version. Both kinds of question start with the same move: find the words \"inclusive\" or \"carve-out\" in the stem before deciding anything else.",
-      "followups": [
-        "Who signs an assertion under the inclusive method?",
-        "Are Kingfisher's deviations reported in Bear's results?",
-        "How is a CSOC different from a CUEC?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

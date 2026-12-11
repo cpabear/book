@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00336.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Must at the end, may for the rest.\n\n| Entries | What AU-C 240 asks |\n|---|---|\n| Made at the end of the reporting period | Select them for testing |\n| Made throughout the period | Consider the need to test them |\n\nThe trap is \"every month in every audit.\" It sounds thorough, but it turns a judgment into a rule. The other trap is a dollar line: no threshold, such as performance materiality, decides which entries get tested. The characteristics of fraudulent entries do.",
-      "followups": [
-        "What characteristics guide the auditor's entry selection?",
-        "Does a heightened override risk change the selection?",
-        "Must the auditor test adjustments outside the ledger too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

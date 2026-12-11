@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00438.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Count the doors to evidence: **report, visit, or own records.**\n\nIf the service organization has no SOC report, will not allow a visit, and the user entity has no records of its own to test, every door is shut. That is a scope limitation, and the opinion follows the reach of the possible effects:\n\n| Reach | Opinion |\n|---|---|\n| One area, material but contained | Qualified |\n| Material and pervasive | Disclaimer |\n\nThe trap is the adverse opinion. \"Pervasive\" pairs with adverse only when the auditor has found misstatements. When the auditor simply cannot find out, pervasive points to a disclaimer.",
-      "followups": [
-        "Is a missing SOC 1 report always a scope limitation?",
-        "What other evidence could Polar's auditor have used?",
-        "Does an emphasis-of-matter paragraph ever fix missing evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

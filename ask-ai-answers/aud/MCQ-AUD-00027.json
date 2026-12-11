@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00027.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two gates stand between client data and an outside tool:\n\n| Gate | What gets through it |\n|---|---|\n| Tell | The client is informed that a third-party provider will have access |\n| Lock | A confidentiality contract with the provider, or the client's specific consent |\n\nPolar's consent opens both gates at once, because asking for it tells Polar.\n\nThe trap is the output review. Checking an AI tool's work is required, so it sounds like the responsible answer, but it belongs to due care. Confidentiality is about what goes into the tool, not what comes out.",
-      "followups": [
-        "Is a provider's published privacy policy ever enough?",
-        "Does the Code treat AI differently from other outsourcing?",
-        "What does due care require when using AI tools?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

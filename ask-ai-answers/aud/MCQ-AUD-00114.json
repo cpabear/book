@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00114.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A limited response is a yellow light: not green, not red.\n\n- **Not green:** the inquiry was made, but gaps remain, so the successor cannot proceed as if the answers were complete.\n- **Not red:** a fee lawsuit explains the limit without proving anything about management, so the successor does not decline automatically.\n- **Yellow:** slow down and consider what the missing answers could mean before deciding.\n\nOne more rule keeps the last choice out: the workpaper review is an after-acceptance step and cannot fill a before-acceptance gap.\n\nThe trap is reading every limit as a client integrity problem. Here the client authorized a full response; the limit came from the predecessor's own lawsuit.",
-      "followups": [
-        "Should the predecessor say its response is limited?",
-        "Can the successor accept after a limited response?",
-        "What would make a limited response a stronger warning sign?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

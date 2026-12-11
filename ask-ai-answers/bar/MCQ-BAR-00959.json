@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00959.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Where did it hit, and was management at the wheel?** Those are the two things the notes disclose for each unusual or infrequent item: the program, function, or activity it relates to, and whether it was within management's control.\n\nKeep it apart from its neighbor in the chapter:\n\n| Item | Note disclosure |\n|---|---|\n| Unusual or infrequent item (GASB 103) | Program or function, and whether within management's control |\n| Error correction or change in principle (GASB 100) | Restatement table of beginning balances |\n\nThe trap is the old extraordinary item test. Under GASB 103, unusual **or** infrequent is enough, so the notes never have to prove an item is both.",
-      "followups": [
-        "What does GASB 100's restatement table show?",
-        "Is the marina loss displayed apart from other expenses?",
-        "Which disclosures did GASB 102 add?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00584.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For HHS, the number 500 decides between \"now\" and \"next year\":\n\n| People affected | HHS is told |\n|---|---|\n| 500 or more | With the individuals, within 60 days of discovery |\n| Fewer than 500 | In the annual log, within 60 days after the year ends |\n\nThe individuals' deadline never changes with size: within 60 days of discovery, always.\n\nThe trap is the 60-days-from-discovery choice. It is a real HIPAA deadline, so it looks right, but for HHS it applies only to big breaches. With 300 people, HHS waits for the year-end log.",
-      "followups": [
-        "What number triggers notice to the media?",
-        "Is 60 days a grace period or an outer limit?",
-        "Which regimes use a 30-day deadline?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

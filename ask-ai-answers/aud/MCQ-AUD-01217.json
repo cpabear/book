@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01217.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two facts, one short phrase: **\"the auditee prepares, the auditor relates.\"**\n\n- **The auditee prepares:** like the financial statements themselves, the SEFA is management's document.\n- **The auditor relates:** the opinion says whether the SEFA is fairly stated in relation to the financial statements as a whole, just as for supplementary information.\n\nEach wrong choice breaks one half. \"No report\" assumes that because the university prepares the schedule, nobody audits it. \"Negative assurance\" borrows the form of a review. A \"stand-alone opinion\" drops the words \"in relation to.\"",
-      "followups": [
-        "What other information gets an in-relation-to opinion?",
-        "Does the auditor prepare any single audit schedule?",
-        "Why does the SEFA opinion matter for low-risk status?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

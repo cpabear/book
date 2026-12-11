@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00673.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Everyone's promise is principal; one customer's promise is private.**\n\n| Promise made to | DC2 |\n|---|---|\n| Every customer, in the standard agreement | Must be presented |\n| One customer, in a negotiated contract | Need not be presented |\n\nTwo traps sit in this question. The first is weight: keeping data in Canada sounds like a serious commitment, so it feels like it must be disclosed, but DC2 asks how broadly a promise applies, not how serious it is. The second is the word \"respectively\": the first answer is about the breach notification commitment and the second about the Canadian data, so read the pair in that order.",
-      "followups": [
-        "What if the description omitted the breach commitment?",
-        "Would an availability promise to every customer be principal?",
-        "Is a system incident measured against these commitments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00506.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of training like a vaccine. The first-week course is the first dose, and refreshers are the boosters: at least once a year for everyone, and more often for high-risk roles. Without boosters, protection fades as people forget and attackers change tactics.\n\nThe trap is the quarterly phishing simulation. It runs often, so the program looks continuous. But a simulation is a test, not a lesson: it measures whether people recognize phishing rather than teaching them current tactics. Panda tests its staff four times a year and trains them once, in their first week.",
-      "followups": [
-        "What should happen to employees who fail a simulation?",
-        "Do short refreshers or newsletters count as training?",
-        "Why do refreshers matter more for accounts payable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

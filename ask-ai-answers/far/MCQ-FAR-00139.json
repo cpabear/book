@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00139.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **errors and principles look back; estimates look ahead.**\n\n| Looks back: adjusts opening retained earnings | Looks ahead: current and future net income |\n|---|---|\n| Error corrections | Changes in estimate (useful lives, settlements of accruals) |\n| Changes in principle (weighted-average to FIFO) | Changes in depreciation method |\n\nThe trap is the depreciation method. It sounds like a change in principle, but it is treated as a change in estimate effected by a change in principle, so it looks ahead with the estimates. The lawsuit is the second trap: settling for more than the accrual feels like fixing last year, but the accrual was a good-faith estimate, not an error.",
-      "followups": [
-        "Which periods does a retrospective change restate?",
-        "How is an error different from a change in estimate?",
-        "Where does the lawsuit difference appear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

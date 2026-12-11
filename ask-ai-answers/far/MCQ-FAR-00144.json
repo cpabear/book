@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00144.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **translate to AOCI, transact to net income.**\n\n| Foreign currency item | What happens | Column |\n|---|---|---|\n| Translation | The German subsidiary's euro statements are converted into dollars | AOCI |\n| Transaction | Bear's own euro payable changes in dollar value | Retained earnings, through net income |\n\nFor securities, only AFS debt securities send unrealized gains to AOCI; equity securities and trading securities go through net income.\n\nThe trap is that every choice is a gain, and two of them involve euros. Ask whether the item is on the OCI list, not whether it is unrealized or foreign.",
-      "followups": [
-        "Where do remeasurement gains and losses go?",
-        "Which securities send gains to AOCI?",
-        "Are pension adjustments in the AOCI column too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00733.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Flip the receivables rule. Receivables: \"Who owes us the most?\" Payables: \"Whom do we buy from all the time?\"\n\nThe zero balance is the clue, not the obstacle. A vendor that ships to Bear every month and shows nothing owed at December 31 is the most suspicious line in the file, because that is how a held-back invoice looks from the outside.\n\nThe trap is carrying the receivables habit over. \"Largest balances\" and \"random from the listing\" both start from what was recorded, and a completeness test has to start from somewhere else: the list of vendors Bear actually used.",
-      "followups": [
-        "What sources list every vendor the client used?",
-        "What if a zero-balance vendor confirms an amount owed?",
-        "How does this differ for an existence test of payables?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

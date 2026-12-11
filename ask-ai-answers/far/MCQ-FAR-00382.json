@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00382.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"Remote means silence, except for guarantees.\"\n\n| Remote matter | Disclose? |\n|---|---|\n| Lawsuits, claims, inquiries, assessments | No |\n| Guarantees of others' debts | Yes, always |\n\nA guarantee gets special treatment because the exposure is real and its size is known: the note shows the maximum Bear could have to pay, however unlikely that is.\n\nThe trap is the $400,000 employee suit. A big demand makes it feel disclosable, but size does not override likelihood; only the guarantee breaks the remote rule.",
-      "followups": [
-        "Do standby letters of credit follow the same rule?",
-        "Does a remote guarantee also get recorded?",
-        "What disclosure does a reasonably possible loss need?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

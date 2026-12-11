@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00026.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The first question is **\"Is it wrong, or just not my way?\"**\n\n- **Just not my way** (an acceptable alternative with no material misrepresentation): let it go. Nothing further is required.\n- **Wrong** (a material misrepresentation): start the sequence of discussing, escalating, and, if still unresolved, considering the exits.\n\nOnly \"wrong\" sets the sequence in motion.\n\nThe trap is that the escalation choices sound conscientious. Raising a preference with the CFO and the audit committee looks diligent, but the interpretation reserves escalation for material misrepresentations, and a choice between two acceptable GAAP methods does not qualify.",
-      "followups": [
-        "What happens once she finds a material misrepresentation?",
-        "When would she consider consulting legal counsel?",
-        "Does going along ever violate the Integrity and Objectivity Rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

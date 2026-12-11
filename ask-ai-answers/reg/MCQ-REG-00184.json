@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00184.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run every person through three gates, in order:\n\n1. **Exchange?** The coverage must be bought on an exchange.\n2. **Income in the band?** At least 100% of the poverty line, and for 2026 generally no more than 400%.\n3. **No good offer at work?** An offer of affordable, minimum-value employer coverage shuts the gate, even if declined.\n\nEach wrong choice fails a gate: Dee the first, Cy the second, Ben the third.\n\nThe trap is Ben. Declining his employer's plan looks like having no employer coverage, but the rule turns on the offer, not on whether he accepts it.",
-      "followups": [
-        "Is the premium tax credit refundable?",
-        "What if Cy's income were 120% of the poverty line?",
-        "Why does Ben's offer matter to his employer too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

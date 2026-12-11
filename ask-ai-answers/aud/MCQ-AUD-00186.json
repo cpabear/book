@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00186.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the odd transaction, not the big building.\n\n| What sets a location apart | Points to |\n|---|---|\n| Largest of many small locations | No more attention by itself |\n| Clean history, shared central system | Less attention |\n| Significant transaction unusual in timing, size, or nature | More attention, whatever the location's size |\n\nThe trap is size. \"The most inventory of the 20\" sounds like the natural pick, but it is still under 2% of the total, and AS 2101 asks the auditor to match attention to risk, not to size. A large, unusual sale in late December is a risk at that warehouse no matter how small the warehouse is.",
-      "followups": [
-        "When can a location be dropped from consideration?",
-        "Would internal audit visits change which warehouse is chosen?",
-        "Why does late-December timing make the sale riskier?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

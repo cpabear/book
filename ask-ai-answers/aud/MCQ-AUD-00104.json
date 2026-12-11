@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00104.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The predecessor holds the keys to its own files. It may:\n\n1. ask the client to sign a consent and acknowledgment letter;\n2. ask the successor for a letter on how the documentation will be used; and\n3. choose what to show and what, if anything, may be copied.\n\nNone of that is a red flag. It is the normal price of admission for an optional review.\n\nThe trap is borrowing the urgency of the required inquiry. Limits on the before-acceptance inquiry are a warning sign; conditions on the after-acceptance workpaper review are routine. Check which step the stem is describing before you react to the word \"conditions.\"",
-      "followups": [
-        "Is the workpaper review required for a first audit?",
-        "Can the predecessor refuse to let the successor copy anything?",
-        "What does the successor do with what it learns?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

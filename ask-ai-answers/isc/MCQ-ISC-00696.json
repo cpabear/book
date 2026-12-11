@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00696.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "DC7 has two keys, and price is not one of them:\n\n1. **Does the vendor do part of the system's work?**\n2. **Are its controls needed for Polar's commitments?**\n\n| Vendor | Key 1 | Key 2 |\n|---|---|---|\n| Advertising agency | No | No |\n| Law firm | No | No |\n| Website host | No | No |\n| Backup firm | Yes | Yes |\n\nOnly the backup firm turns both keys, so only it opens the DC7 door.\n\nThe trap is the dollar amounts. The question pairs the biggest contract with an irrelevant vendor and the smallest with the one that matters, to see whether size steers the answer. It never should.",
-      "followups": [
-        "Is Polar's own backup team a subservice organization?",
-        "Can a subservice organization's criteria be called not relevant?",
-        "What are CSOCs for a backup vendor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

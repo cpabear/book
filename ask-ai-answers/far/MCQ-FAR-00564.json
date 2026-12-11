@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00564.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Full for the test, shortfall for the books.\"\n\n| Step | The residual value guarantee counts at |\n|---|---|\n| 90% classification test | The full guaranteed amount ($30,000) |\n| Lease liability | The expected shortfall ($30,000 - $28,000 = $2,000) |\n\nThe trap is treating the guarantee the same way in both steps. Using only the shortfall in the 90% test makes the lease look like an operating lease (78% of fair value). The three wrong choices each leave the guarantee out of a step or use the wrong amount in it.",
-      "followups": [
-        "How is the $2,000 shortfall discounted?",
-        "What other OWNES criteria could make this a finance lease?",
-        "How would the 90% test look without the guarantee?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

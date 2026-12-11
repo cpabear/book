@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00987.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the cash buys. Panda pays $400,000 so that it can deliver fewer of its own shares, which is the same as buying those shares back. Cash spent on a company's own shares is financing.\n\n| Cash paid for | Section |\n|---|---|\n| Another company's shares | Investing |\n| The company's own shares, including shares withheld for an employee's taxes | Financing |\n\nThe trap is the word \"compensation.\" The awards are pay for employees, so the payment looks operating. But the expense for the awards is noncash and is added back in operating activities, and the cash that goes to the taxing authority settles shares, so it is financing, as on the first financing line of Apple's statement of cash flows.",
-      "followups": [
-        "Are dividends paid also financing outflows?",
-        "Why does Apple add back share-based compensation expense?",
-        "Where would buying another company's shares be reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

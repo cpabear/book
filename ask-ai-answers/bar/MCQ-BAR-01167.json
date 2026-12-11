@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01167.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: \"Rare changes the notes, not the statement.\"\n\n| Transfer | Face of the statement | Notes |\n|---|---|---|\n| Routine, every year | Transfer in or out, other financing sources and uses | General description of purposes |\n| One-time, such as a closing fund's leftover cash | Transfer in or out, other financing sources and uses | Described individually, with its amount, if significant |\n\nThe trap here is the story: a project finishes, the fund sends its \"remaining\" cash, and the fund closes. Those are the signals of the old residual equity transfer, which pull you toward a direct addition to fund balance. GASB 34 retired that category, so the $90,000 is a transfer in like any other.",
-      "followups": [
-        "What makes a transfer inconsistent with a fund's activities?",
-        "Does a one-time transfer change the net change in fund balance?",
-        "How would the capital projects fund report the transfer out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

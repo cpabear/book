@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00812.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture December 31 as a line on the page. Year-end tests look back at the line; subsequent events procedures look past it.\n\n- **Look back at the line:** confirmations, cutoff tests, and analytical procedures on the year's results. They ask whether the December 31 numbers are right.\n- **Look past the line:** ask management what has happened since, read the minutes of meetings held since, and read the latest interim statements. They ask what has changed.\n\nThe trap is that the year-end tests often use documents dated after December 31, such as confirmation replies or January shipping records. Ask what the procedure is trying to learn, not when its evidence is dated.",
-      "followups": [
-        "Which inquiries are on the standard subsequent events list?",
-        "Does reading minutes count as a subsequent events procedure?",
-        "Is the legal letter a subsequent events procedure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00472.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The alternative is a goodwill-only deal; its full name, the accounting alternative for goodwill, says so.\n\n| Asset | Annual test? | Why |\n|---|---|---|\n| Goodwill | No, only on a triggering event | It is amortized instead |\n| Trade name | Yes | Not amortized, so the annual test is its only regular check |\n\nA quick way to hold it: under the alternative, what gets amortized drops the annual test, and what is not amortized keeps it. Goodwill is amortized; the trade name is not.\n\nThe trap is assuming the election covers everything indefinite-lived. It covers goodwill alone, so a trade name acquired in the same business combination keeps its annual test.",
-      "followups": [
-        "Does a public company test the trade name the same way?",
-        "How often must Grizzly look for triggering events?",
-        "Can Grizzly test its goodwill at the entity level?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00179.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort each account with two questions:\n\n1. **Is it a Roth?** Then no lifetime RMDs, whether it is an IRA or, since 2024, a 401(k).\n2. **Is it the plan of the employer the owner works for now, and is the owner not a 5% owner?** Then RMDs wait until the owner retires from that employer.\n\nAn account that fails both questions needs RMDs from the applicable age: 73, or 75 for people born in 1960 or later.\n\nA short way to hold the second rule: the delay follows the paycheck. Only the plan of the employer paying Jamie today gets it. A former employer's plan and every IRA do not.\n\nThe trap here is the word \"401(k).\" Two of Jamie's accounts are traditional 401(k)s, and only the one at her current employer gets the delay.",
-      "followups": [
-        "Does the still-working delay apply to a SEP IRA?",
-        "What if Jamie retires from Polar Co. in 2027?",
-        "Would rolling the Bear plan into an IRA help Jamie?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

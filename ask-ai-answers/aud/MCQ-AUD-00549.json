@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00549.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three short lines for a full-population ADA in an issuer audit:\n\n- **Flagged? Investigate.**\n- **Not flagged? Still consider.**\n- **Several purposes? Meet each.**\n\nThen one contrast to keep separate:\n\n| | Sample | Whole population |\n|---|---|---|\n| Exceptions found | A few of many possible | All there are |\n| Project to the population? | Yes | No |\n\nThe trap runs both ways. One choice trusts every match blindly; another treats every flag as a misstatement. The rule sits in between: a flag is a question to answer, and a match is not a guarantee.",
-      "followups": [
-        "Is a match by order number enough to prove occurrence?",
-        "What if several flagged sales turn out to be misstatements?",
-        "Does the data need to be reliable for this to work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

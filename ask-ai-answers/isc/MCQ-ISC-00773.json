@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00773.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A gap needs a witness. In a sequence check, the witness is the next file: when file 142 shows up after file 140, it testifies that 141 is missing. If the bank goes quiet, there is no next file and no witness, so the gap is never seen.\n\nThree controls, three questions:\n\n- Trailer comparison: \"Does this file agree with itself?\"\n- Sequence check: \"Is this the next number?\"\n- Expected-file alert: \"Has the file I am waiting for arrived?\"\n\nOnly the last one asks about a file that is not there. The trap is assuming a sequence check catches every missing file. It catches only the ones followed by another file.",
-      "followups": [
-        "Does a sequence check catch a duplicate immediately?",
-        "What made one bank's files stop in Case 1?",
-        "Is an expected-file alert an automated control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00991.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An \"in relation to\" opinion stands on the opinion on the statements. If that foundation collapses (adverse or a disclaimer), nothing can be built on it:\n\n| Standard | Opinion on the supplementary information when the statements get an adverse opinion or a disclaimer |\n|---|---|\n| AU-C 725 (nonissuers) | None: the report says the auditor does not express one, unless it withdraws |\n| AS 2701 (issuers, brokers and dealers) | Adverse or a disclaimer |\n\nA memory line: the AICPA goes silent; the PCAOB mirrors.\n\nThe trap is the qualified choice, which carries the problem over the way a qualified opinion on the statements would. That carry-through works only for a qualification.",
-      "followups": [
-        "When does a qualification carry into the schedule's opinion?",
-        "What procedures support an \"in relation to\" opinion?",
-        "What is AS 2701 most often used for?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

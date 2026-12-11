@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00082.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Fraud breaks the cap and adds punishment on top.\"\n\nTwo parts, one for each trap in the choices:\n\n- **Breaks the cap.** A liability limit in an engagement letter generally does not protect a CPA who committed fraud, so Polar is not held to the $8,000.\n- **Adds on top.** Punitive damages come in addition to actual losses, never instead of them, so Polar gets its $90,000 and may get more.\n\nThe question's trap is the engagement letter. Because the relationship started with a contract, it is tempting to treat the case under contract rules, with the cap in force and no punishment. Once Polar proves fraud, it is a tort case, and both contract-style limits drop away.",
-      "followups": [
-        "Which elements of fraud does negligence not require?",
-        "What does scienter mean, exactly?",
-        "What if the CPA honestly believed the position would hold?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

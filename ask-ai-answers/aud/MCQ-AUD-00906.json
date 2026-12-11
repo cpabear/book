@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00906.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The source decides the steps; the size decides the opinion.**\n\n- **Source:** a limitation imposed by management sets off the routine of asking for its removal, telling those charged with governance, and trying alternatives.\n- **Size:** once those fail, possible effects that are material but not pervasive give a qualified opinion; pervasive ones give a disclaimer, or withdrawal where practicable.\n\nThe trap is the disclaimer. A client that blocks confirmations feels as if it deserves the harshest response, but receivables of 8% of total assets are not pervasive. The opinion follows the possible effects, whoever caused the limitation.",
-      "followups": [
-        "Is a limitation handled the same way in an issuer audit?",
-        "Must the auditor warn the board before qualifying?",
-        "Why isn't this an adverse opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00121.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the shapes. A **star** has a center and points, nothing more: every dimension is one step from the fact table. A **snowflake** has points that branch again: dimensions split into sub-tables.\n\n- Fewer branches, fewer joins: **the star is faster**.\n- More branches, less repetition: **the snowflake stores less**.\n\nSo each schema has one advantage, and it is the other's weakness. The trap is pairing a schema with its rival's advantage. Polar repeats the category on every product row, so it is a star, and repetition is the star's cost, not its benefit.",
-      "followups": [
-        "How many tables would a snowflake product dimension use?",
-        "Why does repetition make storage less efficient?",
-        "Does a star schema suit an operational database?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00099.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No acknowledgment, no audit.\n\nThe timing tells you the response:\n\n| When the problem appears | Response |\n|---|---|\n| Before acceptance: a precondition is missing | Decline, unless law or regulation requires the audit |\n| During the audit: evidence or misstatement problems | Modify the opinion as the facts require |\n\nEvery wrong choice here borrows a tool from the second row, a substantive approach, an emphasis-of-matter paragraph, or a qualified opinion, to fix a first-row problem. None of them can.\n\nThe trap is the bank. A user wanting audited statements feels like a reason to find a way to accept, but only a law or regulation overrides the rule.",
-      "followups": [
-        "Is a bank's request ever enough to require an audit?",
-        "Does refusing the internal control acknowledgment signal integrity concerns?",
-        "What must the engagement letter say about management's responsibilities?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

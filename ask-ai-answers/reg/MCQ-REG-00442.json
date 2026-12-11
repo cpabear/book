@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00442.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Decree first, clock second.\n\nStart by asking whether a final divorce or a decree of separate maintenance is in effect on December 31. If one is, the taxpayer is unmarried for the year, and the six-month clock never starts. Only a taxpayer who is still married with no decree has to show that the spouse was gone from July 1 on.\n\nThe trap is reaching for the six-month rule because the facts give a move-out date. Ray's September 1 move-out would sink a considered-unmarried claim, but Jo is not making one. Her November 15 decree makes her unmarried, and the home she keeps up for her daughter makes her head of household.",
-      "followups": [
-        "Which costs count toward keeping up Jo's home?",
-        "What if the daughter had lived with Ray instead?",
-        "When is a still-married parent considered unmarried?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

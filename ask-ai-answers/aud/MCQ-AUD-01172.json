@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01172.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Date the report when the accountant puts down the pen, not when anyone else acts.\n\n- Year-end is when the period stops.\n- Management's approval is the client's step.\n- Sending the report to the bank is delivery.\n- Completing the compilation is the accountant's step, and the only one that dates the report.\n\nThe trap is February 7. Management's approval sounds like the moment the statements become final, so it is tempting to date the report then. But Birch & Burrow was still reading the statements on February 7, and the report cannot be dated before the work it describes is done.",
-      "followups": [
-        "Would a later delivery to the bank change the date?",
-        "What are the other required elements of a compilation report?",
-        "Does a preparation engagement have a report to date?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

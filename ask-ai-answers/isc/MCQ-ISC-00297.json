@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00297.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fix the faucet, not the floor. Reviewing more invoices or hiring another clerk mops up errors; an interface turns off the step that makes them.\n\nA quick way to spot this pattern on a flowchart: a sloped-top manual input whose data already sits in another system. The checklist's answer is short: capture the data once.\n\nThe trap is the full review. It sounds thorough and would catch more errors, but it treats the symptom, adds cost, and leaves the keying in place. The question asks for the root cause, and only removing the keying reaches it.",
-      "followups": [
-        "How does duplicate data entry show on a diagram?",
-        "Why is keying from a screen no better than from a slip?",
-        "Is a supervisor's review business value-adding?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

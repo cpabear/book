@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00281.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the changes into two piles, **new spelling** and **new meaning**:\n\n- New spelling: `!=` for `<>`, `TOP` for `LIMIT`, `SUBSTR` for `SUBSTRING`. Same logic in a different product.\n- New meaning: `_` for `%`. Every database reads `%` as any number of characters and `_` as exactly one.\n\nA quick picture: `%` is a stretchy gap, and `_` is a single box to fill. `'P%'` fits Polar Inc.; `'P_'` fits only a two-letter name.\n\nThe trap is assuming every symbol swap is cosmetic, because the other three are.",
-      "followups": [
-        "What would LIKE 'P__' return from Customers?",
-        "What would LIKE '%Inc.' return from Customers?",
-        "Does LIKE 'P%' match a name that is just P?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

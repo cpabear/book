@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01033.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Considers, not concludes. In a financial statement audit, the auditor considers internal control to plan its work, but it does not conclude on whether the controls are effective. Only an integrated audit adds that conclusion.\n\nThe wrong choices sit on either side of that line:\n\n- **Too much:** an opinion on internal control, or a promise to report every deficiency.\n- **Too little:** no responsibility for internal control at all.\n\nThe trap is the committee member's hopeful question. The honest answer sets the expectation low on purpose.",
-      "followups": [
-        "Does a clean audit report mean the controls work?",
-        "Who is responsible for designing internal control?",
-        "Would an integrated audit change what the committee hears?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

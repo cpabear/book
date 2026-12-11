@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01211.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each entity through three gates. It needs a single audit only if it passes all three:\n\n1. **Who?** A government, tribe, college, or nonprofit, never a for-profit company.\n2. **What?** Federal awards, direct or passed through, never fees earned as a vendor.\n3. **How much was spent?** $1,000,000 or more expended in the year, never the award's face amount.\n\nEach wrong choice fails one gate: the for-profit company fails \"who,\" the vendor fees fail \"what,\" and the city fails \"how much was spent,\" since it spent only $900,000 of its $3,000,000 award.\n\nThe trap is the big numbers. $3,000,000 and $5,000,000 look as if they must trigger an audit, but neither passes every gate. Watch for older materials that use $750,000, too: the current threshold is $1,000,000.",
-      "followups": [
-        "Does a state government use the same threshold?",
-        "What if the city had spent exactly $1,000,000?",
-        "Which fiscal years does the $1,000,000 threshold cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

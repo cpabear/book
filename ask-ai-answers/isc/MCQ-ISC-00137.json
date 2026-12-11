@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00137.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A lake is untreated water: fine to study, not to drink.**\n\nData in a lake arrives as it is, from every source, and is shaped only when someone uses it. That is ideal for analysts exploring patterns. But a revenue report is something people rely on, so it needs treated water: data cleaned, integrated, and reconciled to the ledger before use, as in a warehouse or a finance mart.\n\nThe trap is the three choices that claim a lake can't do something: store structured files, keep detail, or run reports. A lake can do all three. The concern is reliability, not capability.",
-      "followups": [
-        "Where should the revenue report's data come from instead?",
-        "Can structured data be stored in a data lake?",
-        "What makes warehouse data reliable for reporting?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

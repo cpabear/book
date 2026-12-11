@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00638.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the factors into two piles: what the auditor can **live with**, and what it is **worried about**.\n\n- **Live with (more means a smaller sample):** tolerable misstatement and the acceptable risk of incorrect acceptance. The more misstatement or risk the auditor can accept, the less evidence it needs.\n- **Worried about (more means a larger sample):** expected misstatement, the assessed risk of material misstatement, and, for classical methods, variability.\n\nThe trap is that two of the choices raise a \"risk.\" A higher assessed risk of material misstatement is a worry, so it enlarges the sample. A higher acceptable risk of incorrect acceptance is risk the auditor chooses to live with: it lowers the confidence level from 95% to 90% and shrinks the sample.",
-      "followups": [
-        "Where does the risk of incorrect rejection fit in?",
-        "How does confidence level relate to the reliability factor?",
-        "Why does expecting more misstatement enlarge the sample?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

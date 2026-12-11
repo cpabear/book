@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01121.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every special-purpose report wears a label; only two wear a lock.\n\n- **The label** is the Basis of Accounting paragraph, saying the basis is not GAAP. Reports on all five frameworks get it, except regulatory-basis statements intended for general use.\n- **The lock** is the restricted-use alert. Only the contractual basis, and a regulatory basis not intended for general use, get it.\n\nTax-basis statements get the label and no lock. The trap is the named users, Kodiak's partners and its bank: a short list of readers makes a restriction feel natural, but the tax basis never needs one.",
-      "followups": [
-        "Does an FRF for SMEs report get the label too?",
-        "Where in the report does the alert go?",
-        "Why do general-use regulatory statements skip the label?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

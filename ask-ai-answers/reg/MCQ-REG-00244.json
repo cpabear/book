@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00244.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A repudiation can be taken back until one of three Cs locks it in:\n\n- **Cancel:** the other party cancels the contract.\n- **Change position:** it materially changes its position.\n- **Call it final:** it says it considers the repudiation final.\n\nNo C before performance is due, and the repudiating party may retract.\n\nThe trap is Kodiak's silence. Doing nothing feels like keeping its options open, and it does, but only until Polar retracts. Kodiak let the window close, so it is bound at $30 a case.",
-      "followups": [
-        "What should Kodiak have done on April 1?",
-        "Is a retraction effective after the delivery date?",
-        "Does failing to give adequate assurance count as repudiation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

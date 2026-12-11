@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00317.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Mining counts; walkthroughs talk.\n\n- **Mining** answers \"how often?\" for every case the system recorded.\n- **The walkthrough** answers \"how?\" and \"why?\" by watching and asking, including what happens off-system.\n\nA quick filter: if the question can be answered from events the system recorded, it is mining's. \"Issued before approval\" compares two recorded events on every order, so mining can count it. A reason, a spreadsheet, or an emailed approval leaves no event in the ERP.\n\nThe trap is the traveling manager: it sounds like a system question about approvals, but how an off-system approval is given never reaches the log.",
-      "followups": [
-        "Why can't mining replace the walkthrough?",
-        "What else could conformance checking flag in purchasing?",
-        "What is a case ID in a purchasing log?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

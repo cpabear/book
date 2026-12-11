@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00814.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run each sale through a three-question gate: **Gain? Depreciable to the buyer? Related under §1239?** One \"no\" and the gain keeps its normal character.\n\nThe third question has its own list, and it is not §267's. A handy contrast: §267 starts with the family; §1239 starts with entities and trusts. Brothers and sisters are on §267's list but drop off §1239's, while a trust for the seller's benefit is squarely on §1239's.\n\nThe trap is the 50% corporation: \"more than 50%\" means exactly half is not enough.",
-      "followups": [
-        "Is a parent selling to a child covered by §1239?",
-        "Does §1239 ever apply to land?",
-        "Can a son's shares make a corporation a controlled entity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

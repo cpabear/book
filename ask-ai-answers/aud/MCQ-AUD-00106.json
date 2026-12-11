@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00106.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The six required elements fit a sentence: \"Our Audit Must Include Fair Reporting.\"\n\n- **O**bjective and scope\n- **A**uditor's responsibilities\n- **M**anagement's responsibilities\n- **I**nherent limitations\n- **F**ramework\n- **R**eport's expected form and content\n\nAnything outside those six, fees, fieldwork dates, staffing, hours, is optional, and materiality amounts usually stay out.\n\nThe trap is that the draft looks finished because it already has extras like the fee schedule and fieldwork dates. Check the six first; optional terms do not make up for a missing required one.",
-      "followups": [
-        "Who must agree to the engagement terms?",
-        "Can the terms be in a form other than a letter?",
-        "What optional terms do letters commonly include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

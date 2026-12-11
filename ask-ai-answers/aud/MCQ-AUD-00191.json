@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00191.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the problem with the note to the assertion:\n\n| Problem with the notes | Assertion |\n|---|---|\n| Something required is missing | Completeness |\n| Something disclosed did not happen or is not the entity's | Occurrence |\n| A disclosed amount is wrong | Accuracy |\n| The note is there but unclear or poorly organized | Presentation |\n\nWords like \"do not mention,\" \"omitted,\" or \"left out\" point to completeness every time.\n\nThe trap is presentation, because the question is about the notes and presentation sounds like the \"notes\" assertion. But presentation judges disclosures that were made. You cannot judge the presentation of a guarantee that is not there.",
-      "followups": [
-        "Why can't the auditor vouch an omitted disclosure?",
-        "Which sources does the auditor search for missing disclosures?",
-        "Is accuracy the same as valuation for a disclosure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

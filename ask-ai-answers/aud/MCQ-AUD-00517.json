@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00517.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When risk goes up, upgrade the tool before adding more of it.\n\nPicture a rough ladder of evidence about existence, weakest first:\n\n1. Inquiry of the client's staff\n2. Analytical procedures\n3. Tests of details using internal documents\n4. Tests of details using external evidence, such as confirmations\n\nA higher risk means climbing the ladder, not standing longer on the same rung. Asking more people and slicing the analytics by month both stay on the rung Panda's plan started on. Moving earlier does not climb at all; it steps away from year-end.",
-      "followups": [
-        "Where does physical inspection fit on the ladder?",
-        "Does a larger sample ever add persuasiveness?",
-        "Why does timing matter more when risk is high?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

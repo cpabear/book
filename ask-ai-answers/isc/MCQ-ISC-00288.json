@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00288.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Logical names the verb; physical names the cast and the props.\n\n- **Logical:** what gets done, a verb and its object: \"Record invoice,\" \"Match invoice.\"\n- **Physical:** who does it and with what: \"AP clerk,\" \"ERP invoice entry screen,\" \"Invoice PDF by email.\"\n\nA quick test: if the label would have to change when the work moves to a new person or new software, it is physical.\n\nThe trap is \"Keyed invoice data.\" It sounds close to the activity, but it fails twice: it names data, which belongs on a flow or a store, and \"keyed\" describes how the data was entered, which is physical.",
-      "followups": [
-        "Who might perform \"Record invoice\" after a redesign?",
-        "How should a data store be named on a logical DFD?",
-        "Which DFD should a walkthrough be compared with?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

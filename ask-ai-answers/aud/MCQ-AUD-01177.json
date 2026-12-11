@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01177.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Look for the fingerprint. Each report has words the other never uses:\n\n- **Review:** \"analytical procedures ... and making inquiries,\" \"substantially less in scope than an audit,\" \"not aware of any material modifications.\"\n- **Audit:** \"audit evidence,\" \"audit opinion,\" \"in our opinion.\"\n\nManagement's responsibility and the independence statement appear in both, so they identify neither.\n\nThe trap is the audit evidence sentence. It is the one choice that appears in only one report, which makes it feel like the answer, but it is in the auditor's report, not the review report. Check the direction of the **not** before choosing.",
-      "followups": [
-        "Which sentence states the review's conclusion?",
-        "Does the review report have section headings like an audit's?",
-        "What does the compilation report say about procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00710.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Policy is not practice.** A control that lives only in a policy manual has never run, so it cannot have run badly.\n\n| What testing finds | What it is |\n|---|---|\n| An implemented control that was skipped some weeks | An operating deviation, reported in the results |\n| A described control that was never performed at all | A misstatement of fact in the description |\n\nThe trap is the word \"deviation.\" It sounds right because the review did not happen. But a deviation is a lapse in something real; describing something that was never real is a misstatement.",
-      "followups": [
-        "Where would a deviation be reported instead?",
-        "Does a never-performed control affect the controls opinions too?",
-        "Why isn't this inappropriate information?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

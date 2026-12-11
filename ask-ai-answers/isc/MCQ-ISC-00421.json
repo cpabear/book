@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00421.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Control 3 is the data's biography; Control 11 is its understudy.** The biography follows the data from birth to death: identify, classify, handle, retain, dispose. The understudy is the backup copy standing by in case the original is lost.\n\nThree words in a stem point to Control 3: **classify**, **retain**, and **dispose**. Two words point to Control 11: **backup** and **restore**.\n\nThe trap is that both Controls have \"data\" in their names and the stem mentions both practices. The question asks only about classification, retention, and disposal.",
-      "followups": [
-        "What does Control 11 aim to restore?",
-        "Are log retention rules part of Control 3?",
-        "Which Control inventories devices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00288.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One voice, many wallets.\n\n- **One voice:** the common parent speaks for every member in every matter about the group's tax: filing, extensions, examinations, notices, and refunds.\n- **Many wallets:** every member is liable for the whole tax.\n\nThe trap is following the deficiency to its source. Kodiak Realty's depreciation caused the adjustment, and Kodiak Realty has its own tax staff, so it seems natural for the IRS to deal with it. Who caused the adjustment decides nothing about who speaks for the group: Bear Co. does.",
-      "followups": [
-        "What if Kodiak Realty filed its own separate return?",
-        "Does Bear Co. act for members that joined midyear?",
-        "How long is Kodiak Realty bound to the consolidated return?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

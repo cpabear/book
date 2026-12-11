@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00365.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read the formula as a story about Sun Bear's money: DIO + DSO - DPO.\n\n- **The plus signs** are days Sun Bear's money waits: in inventory on the shelf (DIO) and in receivables from customers (DSO). Fewer days, shorter cycle.\n- **The one minus sign** is days the supplier waits for Sun Bear (DPO). More days, shorter cycle.\n\nSo every move that shortens the cycle either turns stock and receivables into cash faster or pays suppliers later. Paying suppliers sooner is the only move here that runs the other way.\n\nThe trap is that paying early sounds responsible. It may be, if a cash discount makes it worth it, but it still lengthens the cycle.",
-      "followups": [
-        "When is paying suppliers early worth the longer cycle?",
-        "What happens to the cycle if DSO rises?",
-        "How can a business end up with a negative cycle?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

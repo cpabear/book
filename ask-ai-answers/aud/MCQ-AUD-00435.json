@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00435.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a safe deposit box: it opens only with two keys, the bank's and the customer's. The custodian holds one key, its own controls. Kodiak holds the other, the CUECs, such as the monthly reconciliation. A perfect bank key does nothing if the customer's key is missing.\n\nSo a SOC 1 Type 2 report with no deviations proves only that the custodian turned its key. Kodiak's auditor must also check that Kodiak turned its own, and Kodiak stopped in March.\n\nThe trap is the clean full-year report. It answers the timing and test-result questions, which leaves the one question it cannot answer: whether Kodiak did its part.",
-      "followups": [
-        "Where in the SOC report are the CUECs listed?",
-        "Does the auditor test CUECs it doesn't plan to rely on?",
-        "What other evidence could cover Kodiak's investments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

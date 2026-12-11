@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00419.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Numbers expose gaps. A prenumbered document's job is to make an omission visible: when ticket 1047 is missing between 1046 and 1048, something happened that may not be in the books, and \"not in the books\" is completeness.\n\nPair it with its mirror image:\n\n- **Sequence of documents:** did everything that happened get recorded? Completeness.\n- **Count of goods against the records:** is everything recorded really there? Existence.\n\nExistence tempts because the control involves a warehouse and finished goods, and counts come to mind. But counting tickets is not counting goods.",
-      "followups": [
-        "What does a physical count test?",
-        "How do standard costs address valuation?",
-        "Where else does the chapter use prenumbered documents?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

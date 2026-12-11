@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00641.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Changes in the entity's structure reopen the VIE question; results and routine do not.\n\n| Reopens \"Is it a VIE?\" | Does not |\n|---|---|\n| Governing documents changed in a way that affects the equity at risk | Losses beyond expected losses |\n| Equity returned to investors | A new reporting date |\n| New activities or assets that add expected losses | Equity holders using the power they have |\n| More equity at risk, or curtailed activities | |\n| Equity holders losing power | |\n\nKeep the primary beneficiary separate: that question is watched continuously, so a new reporting date matters for it, not for the VIE label.\n\nThe trap is the losses choice, which feels like the biggest event of the four. A return of equity is a decision that changes Grizzly's structure; losses beyond expectations are results, and by themselves they reopen nothing.",
-      "followups": [
-        "Does adding equity at risk reopen the question?",
-        "Is a change in governing documents always a trigger?",
-        "What happens if Grizzly turns out to be a VIE?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00780.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask three questions in order, and stop at the first \"yes\":\n\n1. **Does the revocation name a future date?** Then that date.\n2. **Was it filed by the 15th day of the 3rd month?** Then January 1 of this year.\n3. **Otherwise?** January 1 of next year.\n\nBear stops at the first question: July 1, 2027.\n\nThe trap is the March 10 filing date. It sits inside the March 15 window, which pulls the eye toward January 1, 2027, and it looks like a termination date, which pulls toward March 10. But a named date comes first in the order, and only a disqualifying event, such as a sale to an ineligible shareholder, ends an election on the day it happens.",
-      "followups": [
-        "What if the revocation had named no date at all?",
-        "What share of stock must consent to revoke?",
-        "What is the S short year when the election ends July 1?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

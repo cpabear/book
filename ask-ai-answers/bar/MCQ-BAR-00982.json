@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00982.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the three fund balance limits that MD&A must discuss for a major fund, from the outside in:\n\n- **Restrictions:** set by outsiders, such as grantors or laws.\n- **Commitments:** set by the government's own council, such as by ordinance.\n- **Assignments:** an intended use, short of a commitment.\n\nAll three count when they significantly affect what the fund can spend. The trap is the idea that only outside restrictions matter. A council ordinance that ties up $1,800,000 of a $2,000,000 increase limits the general fund just as surely.",
-      "followups": [
-        "Where are fund balance policies disclosed?",
-        "Is the general fund always a major fund?",
-        "Does the statistical section show fund balance trends?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

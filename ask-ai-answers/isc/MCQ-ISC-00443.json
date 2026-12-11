@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00443.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where the attacker's code ends up running:\n\n- **In the database:** SQL injection.\n- **In visitors' browsers:** cross-site scripting.\n- **In the program's own memory:** buffer overflow, or return-oriented programming when it reuses code already there.\n\nThe \"cross-site\" in XSS is a reminder that the script crosses from the attacker, through the site, to someone else's browser.\n\nThe trap is SQL injection, because the forum comment was typed into an input field just as an injection string would be. The difference is the target: nothing here reached Polar's database; the script waited on the page for customers to open it.",
-      "followups": [
-        "How did the stolen tokens let the attacker act as customers?",
-        "Why does input validation help against all three?",
-        "What does a SQL injection login bypass look like?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00049.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Hand off the work, keep the responsibility.\n\nA SOC report works like a car warranty that says \"valid only with regular oil changes.\" The manufacturer's parts may be perfect, but skip the oil changes and the promise no longer holds. Kingfisher's report works the same way: its conclusions assume each user entity reviews its own change reports.\n\nThe trap is the reasoning in the stem, that outsourcing moved responsibility to Kingfisher. It sounds natural, and the Type 2 report showing Kingfisher's controls operated makes it sound safer. But the review is Polar's part of the deal, and only Polar can do it.",
-      "followups": [
-        "What are complementary user entity controls?",
-        "What should Polar look for in each change report?",
-        "What does a Type 2 report say about Kingfisher's controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01140.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Name the statements by their assumption, and the audience follows:\n\n- **Forecast:** \"what we expect.\" Anyone may read it.\n- **Projection:** \"what if.\" Only those at the table: the responsible party and third parties negotiating directly with it.\n\nA \"what if\" needs a reader who can ask about the \"if,\" which is why a projection stays with parties negotiating directly with Grizzly.\n\nThe trap is the extra comfort in the stem. Audited historical statements and reasonable assumptions sound as if they should widen the audience, but the hypothetical second plant makes these statements a projection, and that alone limits their use.",
-      "followups": [
-        "Is a forecast's examination report restricted too?",
-        "Which AT-C section covers examining prospective statements?",
-        "What makes an assumption hypothetical rather than expected?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

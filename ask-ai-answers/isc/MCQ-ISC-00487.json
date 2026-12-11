@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00487.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate logs are separate dots; a SIEM connects the dots.\n\nOne failed sign-in is a typo. One download is work. One forwarded email is routine. Lined up in order, across three systems, they are a stolen account emptying the file server.\n\nThe key word for SIEM questions is **correlate**: link events from different sources into one pattern. When a stem stresses that \"each step looked routine in its own log,\" the answer is the control that looks across logs.\n\nThe trap is doing the old thing harder: daily instead of weekly reviews, or longer retention. Neither connects anything.",
-      "followups": [
-        "What rule would flag this pattern in a SIEM?",
-        "Why is a log no one reads worthless?",
-        "Which systems should feed logs into the SIEM?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

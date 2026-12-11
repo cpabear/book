@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00828.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two rules, two words each:\n\n| Question | Rule |\n|---|---|\n| Which measures? | \"Complex means both\": any potentially dilutive security calls for basic and diluted EPS, with equal prominence |\n| Which lines? | \"Continuing and net\": both on the face of the income statement |\n\nA quick test for complexity: could anything turn into common stock? Options, warrants, convertible bonds, convertible preferred, and contingent shares can. Nonconvertible preferred stock cannot.\n\nThis question sets two traps. Nonconvertible preferred stock tempts you to think \"simple,\" but the options make the structure complex. And the discontinued operation tempts you to drop the continuing operations line, which is always required; only the discontinued line's own per-share amount may move to the notes.",
-      "followups": [
-        "Do contingently issuable shares make a structure complex?",
-        "Are warrants treated like options for EPS?",
-        "What goes in the numerator of basic EPS?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

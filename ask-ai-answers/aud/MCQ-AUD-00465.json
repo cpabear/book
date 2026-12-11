@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00465.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Opportunity plus incentive equals a list you don't take as given.\"\n\nThink of a guest list. Checking the ID of everyone at the door tells you the guests are who they say they are. It tells you nothing about who was left off the list, and if the host wrote the list with a reason to keep certain people out, that is where the problem is.\n\nThe trap is the claim-form choice. Agreeing each listed claim to its form sounds thorough, but it tests only the guests who got in. To deal with bias, the auditor writes its own guest list from the full population.",
-      "followups": [
-        "Does the same risk arise with an \"active customers\" extract?",
-        "Why is a representation weak evidence here?",
-        "What makes bias harder to spot than inaccuracy?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

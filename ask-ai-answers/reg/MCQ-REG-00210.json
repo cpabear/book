@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00210.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask **whose wallet** the wrong came out of.\n\n- **Polar's wallet** (the CEO took company funds): derivative. Lee sues on Polar's behalf, and Polar gets the recovery.\n- **Lee's own rights** (inspection, voting, a declared dividend): direct. Lee sues for himself.\n\nThe trap is that Lee is hurt in every case, including the CEO's taking, because his shares lose value. But a loss that reaches a shareholder only through the share price is the corporation's injury passed along, not his own. The declared dividend is the one that can feel corporate, but once declared, it is a debt owed to Lee personally.",
-      "followups": [
-        "Is a director's self-dealing a direct or derivative claim?",
-        "How long must Lee wait after making a demand?",
-        "What if the board accepts Lee's demand and sues?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

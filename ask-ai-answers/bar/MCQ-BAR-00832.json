@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00832.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Funds count the cash; government-wide counts the debt.\n\nAsk one question of each set of statements: does it carry long-term debt?\n\n| Statements | Carries long-term debt? | So bond proceeds are |\n|---|---|---|\n| Governmental fund | No | An other financing source |\n| Government-wide | Yes | A liability |\n\nThe question sets two traps. First, \"respectively\": the fund answer comes first, and the two doubled pairs catch anyone who applies one measurement focus to both sets of statements. Second, \"revenue\": bond proceeds raise a governmental fund's balance, which makes them look like revenue, but borrowed money is never earned, so it sits with the other financing sources.",
-      "followups": [
-        "Is a bond principal payment treated the same way?",
-        "What else does the current financial resources focus leave out?",
-        "Which component of net position does the bond debt reduce?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

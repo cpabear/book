@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00073.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each objective its own instrument:\n\n- **The RPO is a clock.** It says how often the data must be copied. A 4-hour RPO means the clock must strike at least every 4 hours.\n- **The RTO is a stopwatch.** It times the restore. A tested 6-hour restore against a 12-hour RTO passes.\n\nPanda's stopwatch is fine. Its clock strikes once a day.\n\nThe trap is a strategy full of good features. Encryption, off-site storage in another region, and tested restores all sound like strong controls, and they are, but none of them changes how often the data is copied. Only frequency fixes an RPO gap.",
-      "followups": [
-        "How often must backups run for a 1-hour RPO?",
-        "What does switching to differential backups change?",
-        "Where should the more frequent backups be kept?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

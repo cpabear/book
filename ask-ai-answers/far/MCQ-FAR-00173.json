@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00173.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A significant estimate needs a **\"yes\" to three questions: likely enough, soon enough, big enough.**\n\n| Question | Test |\n|---|---|\n| Likely enough? | A change is at least reasonably possible |\n| Soon enough? | Within one year of the statements |\n| Big enough? | The effect would be material |\n\nOne \"no\" and the estimate drops back to the general use-of-estimates statement that every set of statements includes.\n\nThe trap in this question is that every choice names an estimate the chapter lists as a common example. Being on the list does not decide it; the three tests do, and only the credit loss estimate passes all of them.",
-      "followups": [
-        "What if the credit loss change were immaterial?",
-        "Does \"near term\" run from the balance sheet date?",
-        "Are litigation accruals significant estimates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

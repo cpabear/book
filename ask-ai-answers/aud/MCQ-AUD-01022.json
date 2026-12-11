@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01022.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run two tracks, and do not let one steer the other.\n\n- **Statements track:** is a material misstatement left uncorrected? Not pervasive gives qualified; pervasive gives adverse; none gives unmodified.\n- **Controls track:** is there a material weakness at year-end? Yes gives adverse; no gives unqualified. There is no qualified stop on this track.\n\nKodiak lands at qualified on the first track and adverse on the second. The traps are symmetry (\"qualified; qualified\") and habit (\"unmodified; adverse\" is the combination candidates memorize, but it needs the misstatement to be corrected).",
-      "followups": [
-        "Why can't the ICFR opinion be qualified?",
-        "Which opinion does management's refusal to correct affect?",
-        "What must an adverse ICFR report include?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

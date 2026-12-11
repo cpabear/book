@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00095.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Firing at a target is not the same as hitting it. Grizzly fired the patch at 40 servers (deployed it) and closed the ticket without walking up to check the target.\n\nSplit the seven steps at deployment:\n\n| Before deployment | After deployment |\n|---|---|\n| Monitor, prioritize, test, schedule | Validate, document |\n\nEverything before deployment is about getting ready; everything after is about proving it worked. A procedure that closes the ticket at \"deploy\" has no after column at all.\n\nThe trap is testing in staging. It sounds like it should have caught the problem, but staging tests whether the patch breaks things, before it goes out. Only validation checks whether it actually landed on each server.",
-      "followups": [
-        "What evidence shows a patch installed on every server?",
-        "Why test a patch before deploying it?",
-        "What does the documenting step add after validation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00125.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the control to the moment in the invoice's life:\n\n- **Born:** validate it (input validation).\n- **Working:** watch it (audit trails, access controls).\n- **Retired but required:** keep it, and be able to find it (retention rules, tested retrieval).\n- **Expired:** destroy it properly (secure deletion, documented).\n\nBear's invoices are retired but required, so \"keep it and find it\" is the pair to remember.\n\nThe trap is secure destruction. It sounds like the strongest control in the list, but it belongs to the last stage, and using it now would break the seven-year rule.",
-      "followups": [
-        "Which stage comes after archival?",
-        "Do backups count as an archive for these invoices?",
-        "What controls apply at the storage stage?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

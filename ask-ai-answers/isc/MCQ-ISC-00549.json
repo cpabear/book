@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00549.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture three guards. One stands at the building's exit (network DLP), one rides along in each laptop bag (endpoint DLP), and one patrols the company's cloud services (cloud DLP). A file copied to a USB stick at a kitchen table at home passes only one of them: the one in the laptop bag.\n\nSo ask where the data leaves:\n\n- Through the network's exit: network DLP.\n- From the device itself, to a USB drive or a printer: endpoint DLP.\n- Inside a SaaS platform: cloud DLP.\n\nThe trap is adding network rules. They make the exit guard sharper, but this data never walks past the exit.",
-      "followups": [
-        "Which DLP type would catch a printed customer list?",
-        "Does endpoint DLP work off the corporate network?",
-        "What does cloud DLP watch for in sharing links?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

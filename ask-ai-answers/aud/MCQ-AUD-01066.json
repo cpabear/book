@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01066.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture the successor's report as holding three paragraphs about Year 1, each with one job:\n\n1. **Other-matter:** someone else audited Year 1, before the restatement.\n2. **Adjustments:** we audited the fix, and the fix is right.\n3. **Emphasis of matter:** Year 1 was restated to correct a material misstatement.\n\nShort version: the successor speaks for the fix, not for the whole year. Its assurance stops at the edge of what it audited, and the report says so in plain words.\n\nThe trap is the opinion on restated Year 1 as a whole. That is what a continuing auditor gives when it audited both years. A successor that audited only the adjustments has no basis for it.",
-      "followups": [
-        "Who asks the predecessor to reissue its report?",
-        "When may the successor name the predecessor?",
-        "What if the prior period had only been reviewed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

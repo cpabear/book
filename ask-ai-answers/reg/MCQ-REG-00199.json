@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00199.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question about each act: is this what this business does in its ordinary course?\n\n| Act | Ordinary course for a restaurant? | Binds Grizzly over the objections? |\n|---|---|---|\n| Buying produce | Yes | Yes, because the seller had no notice |\n| Selling the building, guaranteeing a loan, opening a car wash | No | No, not without the other partners' authorization |\n\nA short way to hold it: everyday business binds; big or unrelated moves need everyone.\n\nThe trap is the phrase \"over the objections of Ben and Cal.\" It makes every act sound unauthorized, but for an ordinary-course act the objections matter only if the third party knew about them. Here no one did.",
-      "followups": [
-        "Why does a majority vote decide ordinary matters?",
-        "What if Grizzly ran a real estate business instead?",
-        "Who bears the loss when a partner exceeds authority?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

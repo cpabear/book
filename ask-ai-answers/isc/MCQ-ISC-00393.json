@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00393.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two overlapping circles: one for security failures, one for harm to individuals from data processing. A cybersecurity-related privacy event sits only in the overlap.\n\nRun every event through two yes-or-no questions:\n\n1. Did a security control fail (confidentiality, integrity, or availability)?\n2. Was personal data affected?\n\nTwo yeses put it in the overlap. One yes puts it in a single circle.\n\nThe trap is the app that shares locations with advertisers. It feels like the most \"privacy\" of the four, and it is a privacy problem, but nothing failed. Working as designed means no security failure, so it sits outside the overlap.",
-      "followups": [
-        "Is a stolen laptop with payroll files an overlap event?",
-        "Which CSF Functions handle overlap events?",
-        "Can a system with strong security still create privacy risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

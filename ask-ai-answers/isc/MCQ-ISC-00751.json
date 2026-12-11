@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00751.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The auditor picks; the client fetches.**\n\n| Task | Who does it |\n|---|---|\n| Deciding which items to test | The service auditor, by a method that gives every item a chance |\n| Pulling the chosen tickets from the system | The service organization can help |\n\nBear's offer mixed the two: the IT manager did the fetching, which is fine, and the picking, which is not.\n\nThe trap is the word \"representative.\" It is the IT manager's description of her own selection, and only the selection method, not anyone's assurance, can make a set of items representative.",
-      "followups": [
-        "Why can't a representation turn the 25 tickets into a sample?",
-        "How many items would a monthly control need?",
-        "Which selection method spreads items evenly across the year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

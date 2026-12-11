@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01213.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: does the organization **run part of the program, or sell something to it**?\n\n- **Runs part of it (subrecipient):** decides who qualifies, is measured against the program's goals, follows the program's rules. The money is a federal award to it.\n- **Sells to it (contractor):** does what it does for every customer, at its usual rates, often after competing for the work. The money is just revenue.\n\nA shortcut: a subrecipient decides; a contractor delivers.\n\nThe trap is that all four organizations help the housing program, and three of them do real work for it. Helping is not the test. Carrying out the program's public purpose under its rules is. Payroll, repairs, and software are things these businesses sell to anyone.",
-      "followups": [
-        "Is a nonprofit always a subrecipient?",
-        "What does a contractor count toward its own threshold?",
-        "Who decides the classification, the county or the organization?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

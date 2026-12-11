@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00759.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Under carve-out, watch the watcher.** Polar's service auditor does not test Kingfisher; it tests Polar watching Kingfisher.\n\n| Vendor presented by | A failure at the vendor is | The service auditor |\n|---|---|---|\n| Carve-out | Outside the examination | Tests the service organization's monitoring of the vendor |\n| Inclusive | A deviation within the examination | Evaluates and reports it directly |\n\nSo the first question about any vendor failure is how the vendor is presented.\n\nThe trap is \"outside the examination, needing no further procedures.\" Half of it is right, which makes it tempting: Kingfisher's control is outside. Polar's monitoring is not.",
-      "followups": [
-        "Does a carved-out vendor provide its own assertion?",
-        "Is a user entity's skipped CUEC treated the same way?",
-        "Who performs the CSOCs under the carve-out method?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

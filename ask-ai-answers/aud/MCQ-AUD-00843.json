@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00843.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what is broken: the words, the basis, or the evidence.\n\n- **The words** (inadequate disclosure): qualified or adverse, by pervasiveness.\n- **The basis** (going concern used when it should not be): adverse.\n- **The evidence** (can't evaluate going concern): qualified or disclaimer.\n\nKodiak's basis is fine and its auditor has the evidence. The words are broken, and the effect is not pervasive: qualified.\n\nThe trap is the disclaimer, because \"substantial doubt\" sounds like uncertainty, and uncertainty sounds like \"can't give an opinion.\" But the auditor is not uncertain about its conclusion. Only Kodiak's future is uncertain, and that is exactly what an adequate note would have disclosed.",
-      "followups": [
-        "What if management agreed to an adequate note?",
-        "How is this different from refusing to evaluate at all?",
-        "Does refusing to disclose ever cause a scope limitation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

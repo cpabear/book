@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00401.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture where the goods sit and who is watching them:\n\n- **Blanket lien:** goods anywhere, nobody watching closely. Many cheap items.\n- **Trust receipt:** goods on the showroom floor, each one tagged by serial number. Cars, boats, appliances.\n- **Warehouse receipt:** goods behind a door that a third party controls. Grain, lumber, metals.\n\nThe lender's control rises down the list. A dealer who must show each costly item to customers, and repays its loan when it sells, needs the middle one: floor planning.\n\nThe trap is factoring with recourse. Factoring is financing too, but it sells receivables, and Kodiak's are small. The boats are inventory.",
-      "followups": [
-        "Would a car dealer use the same financing?",
-        "What makes a blanket lien risky for the lender?",
-        "How does pledging receivables differ from factoring them?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

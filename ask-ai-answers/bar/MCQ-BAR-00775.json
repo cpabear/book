@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00775.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the financial statements as a sealed packet: the statements, their notes, and the supporting schedules. Regulation S-X writes the rules for everything inside the packet. Regulation S-K writes the rules for everything wrapped around it: the business, risk factors, MD&A, market risk, compensation, and governance.\n\nSo ask \"Is this item inside the packet?\", not \"Does it have numbers?\"\n\nThe trap is the word \"quantitative.\" Market risk disclosures are full of numbers, but they sit outside the packet, in Form 10-K Item 7A, so they are S-K. The notes and the valuation schedule are inside, so they are S-X.",
-      "followups": [
-        "Is MD&A inside or outside the packet?",
-        "Which S-X article covers supporting schedules?",
-        "Where does the risk factors section come from?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

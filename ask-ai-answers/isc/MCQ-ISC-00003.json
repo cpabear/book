@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00003.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a lot with houses on it, and then an apartment building.\n\n- **Virtual machines are houses.** Each has its own foundation, its own operating system, and is patched on its own.\n- **Containers are apartments.** They share one foundation, the host's kernel. They are cheaper and quicker to move into, but a crack in the foundation reaches every apartment.\n\nSo the control question for containers is the shared foundation: patch the kernel, limit each container's privileges, and trust only scanned images.\n\nThe trap is the first wrong choice, which states a real control, patching each operating system, but for the wrong technology. And \"no patching\" is never right: containers are patched by rebuilding the image, not in place.",
-      "followups": [
-        "What is an operating system kernel, exactly?",
-        "Which is more isolated, a container or a virtual machine?",
-        "Why scan images before deploying containers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

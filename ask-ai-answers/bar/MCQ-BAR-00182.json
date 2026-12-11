@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00182.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the sales volume variance as nested boxes, and open only as many as the question needs:\n\n- **Volume**\n  - **Mix:** which products?\n  - **Quantity:** how many units?\n    - **Market size:** did the whole market change?\n    - **Market share:** did Polar win or lose ground against competitors?\n\n\"Competitors\" points to the innermost box, share. \"The market shrank\" points to its sibling, size.\n\nThe trap is the sales quantity variance. It is the box that holds both answers, the shrinking market and the lost customers, so it is too big for the CFO's question.",
-      "followups": [
-        "What does the market size variance hold constant?",
-        "Where does the sales price variance fit in this picture?",
-        "Which variance shows the effect of a shrinking market?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00384.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each part of credit policy its own one-word question:\n\n- **Standards: who?** Which customers may buy on credit at all.\n- **Terms: when?** How long they have to pay, and any early-payment discount.\n- **Limits: how much?** The most each customer may owe.\n- **Collection: how hard?** What happens when they pay late.\n\nThen attach one direction to all four: looser means more sales and more bad debts, and tighter means the reverse.\n\nThe trap here is the line \"Its terms remain net 30.\" Every credit change can feel like a change in terms, but Grizzly changed who gets credit, not when they pay. Admitting weaker customers is a looser standard, so bad debts go up.",
-      "followups": [
-        "Is a cash discount part of credit terms?",
-        "What would a tighter collection policy look like?",
-        "Can looser standards still increase profit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

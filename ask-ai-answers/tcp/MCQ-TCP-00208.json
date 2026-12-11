@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00208.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two steps, two numbers:\n\n1. **Age by birth year:** born 1951 through 1959, 73; born 1960 or later, 75. A cue: \"born in the '60s, start at 75.\"\n2. **First deadline:** April 1 of the year **after** the year the owner reaches that age. Every later RMD is due December 31.\n\nFor Sam: born 1961, 75 in 2036, first RMD by April 1, 2037.\n\nThe traps are the older ages (72 and 73) and the ordinary December 31 deadline, each of which produces a real-looking date. Work forward from the birth year to the age, then add the April 1 grace period for the first RMD only.",
-      "followups": [
-        "What if Sam had been born in 1959?",
-        "Why would delaying the first RMD mean two in one year?",
-        "Does a Roth IRA ever need lifetime RMDs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

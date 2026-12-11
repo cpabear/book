@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00737.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**An honest mistake makes you look deeper; a deliberate one makes you look wider.**\n\n| Cause of the deviation | Where the service auditor looks next |\n|---|---|\n| Innocent and one-time, such as an interrupted task | Deeper into this control: extend the sample |\n| Intentional, such as a backdated approval | Wider: reassess the risks to the description and to other controls |\n\nBackdating is the giveaway word in this stem. It turns a missing approval into concealment.\n\nThe traps sit on either side of the right answer. Extending the sample treats fraud like an accident, and withdrawing treats it like the end of the engagement. The standards ask for neither as a first step.",
-      "followups": [
-        "Can other controls be relied on after this finding?",
-        "Does this deviation need to appear in the results?",
-        "What if management fires the administrator before the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

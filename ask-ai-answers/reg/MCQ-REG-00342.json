@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00342.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of anything coded as land: \"Could it wear out?\"\n\n| Could it wear out? | Then it is | Recovery |\n|---|---|---|\n| No: the ground itself | Land | None, ever |\n| Yes: paving, curbs, fences, sidewalks, landscaping | Land improvements | 15 years, 150% DB, bonus eligible |\n\nThe trap is reaching for a building class instead. A parking lot sits outside the building, so it is neither 39-year real property nor qualified improvement property, which covers only a building's interior. Outside the building and on the ground means land improvement.",
-      "followups": [
-        "Is landscaping a land improvement too?",
-        "Do land improvements count in the 40% test?",
-        "What method does QIP use, compared with land improvements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

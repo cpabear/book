@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00603.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Go back as far as the records allow, in three steps:\n\n1. **Every period can be computed:** full retrospective application. Restate every period presented.\n2. **Only the cumulative effect can be computed:** adjust the opening balances of the earliest practicable period, through retained earnings.\n3. **Nothing can be computed:** apply the new principle prospectively from the earliest date practicable.\n\nThe trap here is jumping straight to step 3. Losing some records does not make the whole change prospective. Polar can still measure the $30,000 difference at December 31, Year 2, so it stops at step 2: reduce inventory and retained earnings at January 1, Year 3. And no step ever runs the cumulative effect through current income.",
-      "followups": [
-        "Is a change to LIFO an example of step 3?",
-        "Is Year 2 restated at all in this case?",
-        "What if Polar's Year 1 records had survived?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

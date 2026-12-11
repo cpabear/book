@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00781.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Listen for **\"as of\"** or **\"for.\"**\n\n- An amount described \"as of December 31\" is an **instant**: cash as of December 31, Year 2.\n- An amount described \"for the year\" is a **duration**: depreciation for Year 2.\n\nIgnore which statement the amount sits on. The bottom line of the statement of cash flows is cash \"as of\" year-end, so it is an instant, though everything above it is \"for\" the year.\n\nThe trap is letting the statement decide. Here the statement of cash flows tempts \"Duration; duration.\"",
-      "followups": [
-        "Is net income an instant or a duration?",
-        "Are comparative amounts tagged separately?",
-        "What period type do total assets carry?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

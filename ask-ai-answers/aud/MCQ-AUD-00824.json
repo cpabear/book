@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00824.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The predecessor reads and asks; the current auditor reads, inquires, and gets it in writing from the company.\n\n| | Reads | Gets a letter from |\n|---|---|---|\n| Current auditor | The entire prospectus and pertinent parts of the filing | Panda's officers |\n| Predecessor | Pertinent parts of the filing | The successor auditor |\n\nA way to hold it: the predecessor has left the company, so it does not ask the company's officers. It asks the firm that took over.\n\nThe trap is the officers' representations. They are a real Securities Act procedure, so they sound right, but they belong to the current auditor.",
-      "followups": [
-        "Through what date does the current auditor's work extend?",
-        "What does the successor's letter state?",
-        "Does the predecessor read the entire prospectus?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

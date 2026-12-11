@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01049.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Small holes in the same fence add up.\n\nOne gap in a fence may not let anything through, because another part of the fence still holds. Two gaps in the same stretch can open the way. Deficiencies work the same way when they affect the same account, assertion, or component of internal control.\n\n- **Same target** (here, inventory valuation): evaluate them together. The combination can be a significant deficiency or a material weakness.\n- **Unrelated targets:** each is judged on its own.\n\nThree distractors in this question rely on a rule that does not exist: that small deficiencies cannot combine, that combining needs significant ones, or that clean test results end the inquiry.",
-      "followups": [
-        "Do the same two severity questions apply to combinations?",
-        "Why don't clean substantive results limit severity?",
-        "Could the combination be only a significant deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

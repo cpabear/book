@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00426.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"my order, my account.\"\n\n- **My order:** Grizzly specifically authorizes each check and deposit.\n- **My account:** the transactions run through Grizzly's own account at the bank.\n\nWhen the bank's service is limited to that, it is carrying out instructions, not doing Grizzly's accounting. Grizzly keeps its own records, so the auditor audits cash the usual way.\n\nContrast an investment manager trading at its own discretion: there is no \"my order,\" so it is a service organization.\n\nThe trap is the sentence \"The bank has no SOC 1 report.\" It invites a scope limitation or a SOC report answer, but a missing report matters only for a service organization, and this bank is not one for the audit.",
-      "followups": [
-        "Does the same exclusion apply to a broker?",
-        "What if the bank also processed Grizzly's payroll?",
-        "What usual cash procedures does the auditor rely on here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

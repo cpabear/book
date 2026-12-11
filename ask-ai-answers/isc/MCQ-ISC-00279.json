@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00279.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the verb to the job. An auditor running queries does one thing: reads. Reading is `SELECT`, so grant `SELECT` and stop there.\n\n| Need | Statement |\n|---|---|\n| Read, never change | `GRANT SELECT` |\n| Take a right away | `REVOKE` |\n\nThe traps sit at the two extremes. `ALL` is the easy way out, but it hands over insert, update, and delete too. `REVOKE SELECT` sounds like a restriction on changes, but it removes the very reading the auditors need.",
-      "followups": [
-        "What does GRANT INSERT allow a user to do?",
-        "Is GRANT a data manipulation command?",
-        "What would REVOKE UPDATE do for the auditors?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

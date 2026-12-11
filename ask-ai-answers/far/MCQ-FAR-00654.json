@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00654.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Pairs cancel; only unrealized profit bites.**\n\n| Kind of elimination | Effect on consolidated net income |\n|---|---|\n| Matching pairs: receivable and payable, interest revenue and expense, a sale and its cost of goods sold | None |\n| Profit on goods still inside the group at year-end | Lower, until the goods are sold to outsiders |\n\nAsk one question about each elimination: does it remove a profit the group has not yet earned? For interest, balances, and sales of goods already resold to outsiders, the answer is no.\n\nThe trap is the intercompany sale of goods Polar resold. Eliminating a sale sounds like it should cut income, but it cuts sales and cost of goods sold equally. The profit on those goods was earned when Polar sold them to customers.",
-      "followups": [
-        "What happens to the deferred profit the next year?",
-        "Would an upstream sale change the answer?",
-        "Do intercompany bond purchases change consolidated net income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00569.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask the person who made the deal. A confirmation is only as good as the respondent's knowledge, so match the question to the person:\n\n- How much is owed? The payables clerk.\n- What was agreed? The person who negotiated it.\n\nOne rule screens out a choice before knowledge even comes up: the respondent must be outside the entity. Bear's own sales manager may know the arrangement well, but a reply from Bear is not an external confirmation.\n\nThe trap is the receiving supervisor, who sounds connected to goods and delivery but has seen nothing, because the goods never left Bear.",
-      "followups": [
-        "Why does the respondent's knowledge affect reliability?",
-        "Would the operations director also confirm the balance owed?",
-        "Does the same idea apply to confirming side agreements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

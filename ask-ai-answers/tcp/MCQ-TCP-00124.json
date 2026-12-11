@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00124.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two lookback tests, two different counts. Match the count to the kind of business:\n\n- **Any business: 5 of 10.** Five years of material participation within the last ten.\n- **Personal service business: 3, any time.** Three prior years, consecutive or not.\n\nOne way to hold it: in a professional practice like Lane's accounting firm, the owner's own work is the product, so past work sticks sooner, at 3 years instead of 5.\n\nThe trap is stopping at test 5. Lane fails it with 3 years, and a candidate who knows only the 5-of-10 rule calls the income passive. Check the kind of business first: if it sells personal services, test 6 is open too.",
-      "followups": [
-        "Would test 5 ever help Lane?",
-        "What if Lane had worked in 2018 only?",
-        "Does Lane's general partner status matter at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

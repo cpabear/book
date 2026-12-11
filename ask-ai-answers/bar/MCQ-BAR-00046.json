@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00046.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each measure: **whose eyes is it seen through?**\n\n- Seen through the shareholder's eyes: financial (revenue).\n- Seen through the customer's eyes: customer (on-time delivery).\n- Seen through the operation's eyes: internal process (cycle time).\n- Seen through the employee's eyes: learning and growth (training).\n\nThe trap is on-time delivery. It sounds like operations, and it depends on the process, but it is the grocery chain that notices whether an order arrived on time. Cycle time is measured inside Polar's own warehouses, so it is the internal process measure.",
-      "followups": [
-        "Where does customer retention fit in the chain?",
-        "Is employee turnover a learning and growth measure?",
-        "Why does the scorecard need all four perspectives?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

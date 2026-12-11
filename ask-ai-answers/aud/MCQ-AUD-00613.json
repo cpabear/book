@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00613.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the confirmation sample as one member of a team: the less of the load it carries, the more risk it can accept.\n\n- **A low assessed risk** lightens the load.\n- **Another procedure on the same assertion** shares the load.\n- **A procedure on a different assertion** carries a different load entirely, so it shares nothing.\n\nThe trap is the valuation choice. A substantive analytical procedure sounds helpful whatever it covers, but evidence about valuation says nothing about whether the receivables exist. Match the assertion before giving a procedure credit.",
-      "followups": [
-        "What is the risk of incorrect acceptance?",
-        "How does the confidence level relate to this risk?",
-        "Does the same logic apply to tests of controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00749.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A raffle ticket that never went in the drum can't win.** The service auditor's first job is to make sure every ticket is in the drum: every termination from January 1 through December 31.\n\nHere, December's tickets were never put in. The fix is to add them, not to draw fewer tickets (23 instead of 25) or to take management's word that December's tickets don't exist.\n\nThe trap is \"November 30 is close to year-end.\" Close is not complete. A month the population leaves out is a month the sample cannot speak for, however clean it comes back.",
-      "followups": [
-        "Why does sample size not shrink with the period listed?",
-        "How does tracing from payroll test completeness?",
-        "What makes a population \"accurate\" as well as complete?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

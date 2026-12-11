@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01203.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The GAGAS report shows up for every GAGAS financial audit, findings or not, and it never brings an opinion.\n\n| Question | Answer |\n|---|---|\n| Issued when nothing is found? | Yes, and it says so |\n| Gives an opinion on internal control or compliance? | No |\n| Depends on the single audit threshold? | No |\n\nThe trap is the single audit choice. The $600,000 below the threshold sounds like a reason to skip something, and it is: the compliance audit of major programs. But the GAGAS report comes with the GAGAS audit itself, not with federal spending.",
-      "followups": [
-        "What does a single audit add to a GAGAS audit?",
-        "Why does the report give no opinion on internal control?",
-        "Can the GAGAS report be combined with the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

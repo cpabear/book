@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00859.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: whom does it serve?\n\n- **The public, through a listed purpose:** §501(c)(3).\n- **Its own members:** another paragraph, such as a trade association under §501(c)(6) or a country club under §501(c)(7).\n- **A cause, mainly through lobbying:** §501(c)(4).\n\nThen check the list itself. The unexpected entries are the ones tested: testing for public safety and fostering amateur sports competition sit beside the familiar religious, charitable, scientific, literary, and educational purposes and preventing cruelty to children or animals.\n\nThe trap is that every choice is an exempt organization. The question is not \"exempt or not\" but \"exempt under which paragraph.\"",
-      "followups": [
-        "Is a hobby club exempt under §501(c)(3)?",
-        "Where does a farm bureau get its exemption?",
-        "Which paragraph covers a federal credit union?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00033.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two tests, two short phrases: \"more than half\" and \"no passengers.\"\n\n- **More than half:** licensed CPAs must hold over 50% of both the financial interests and the votes. Exactly half is not a majority.\n- **No passengers:** every owner who is not a CPA must work in the firm or an affiliated entity. A passive investor cannot own any of it.\n\nThen count carefully. Only licensees count toward the majority, so owners who passed the exam but hold no license sit on the non-CPA side.\n\nThe question sets a trap for each test. The 5-5 firm looks like control but is only a tie, and the firm with seven CPAs passes the count but carries a passenger.",
-      "followups": [
-        "Does the majority test use votes or financial interests?",
-        "Must a non-CPA owner be an individual?",
-        "Does a firm that only prepares tax returns need a permit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00019.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory line: **\"big and bendy\" impairs.** A valuation impairs independence only if its result is big (material) and its method is bendy (significantly subjective).\n\n- Business combination intangibles: bendy, so big ones impair.\n- Pension actuarial work: not bendy, so even big ones are fine.\n- Anything small: fine, however bendy.\n\nThe trap is the pension valuation, which says \"material\" right in the choice. Materiality is only half the test. Without significant subjectivity, a material actuarial valuation is permitted, as long as the client oversees it and accepts responsibility for the results.",
-      "followups": [
-        "What counts as a significant degree of subjectivity?",
-        "Would valuing a music catalog for a client impair independence?",
-        "Could the firm do the pension valuation without client oversight?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

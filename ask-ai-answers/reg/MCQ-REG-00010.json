@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00010.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Set the two neighboring sections side by side:\n\n| | §10.33 best practices | §10.36 compliance procedures |\n|---|---|---|\n| What it asks | Communicate clearly, establish the facts, reach supported conclusions, act fairly | Have adequate procedures, see they are followed, and correct a pattern of noncompliance promptly |\n| Enforced by discipline? | Not by itself | Yes |\n\nA short way to hold §10.36: \"Have the system, and act on what you know.\" Ava did the first and skipped the second.\n\nThe trap is the written procedures. They feel like a safe harbor, but a manager who learns of a pattern of violations and sits on it can be disciplined anyway, if her inaction was willful, reckless, or grossly incompetent.",
-      "followups": [
-        "Could Ava have avoided discipline by acting promptly?",
-        "Can OPR impose a monetary penalty on the firm too?",
-        "Why is a percentage-of-refund fee prohibited here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

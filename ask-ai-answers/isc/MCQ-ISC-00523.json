@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00523.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of how much light gets into the box:\n\n- **Black box:** no light. The testers see only what any outsider could see.\n- **Gray box:** some light. A user account, a network diagram.\n- **White box:** full light. Designs and source code, nothing hidden.\n\nPanda let in some light and kept the code and designs dark: gray.\n\nThe trap is the vulnerability scan, since Panda wants to find weaknesses. The deciding word is \"exploit.\" A scan lists known weaknesses automatically; a penetration test has people try to break in through them.",
-      "followups": [
-        "Which type would simulate a hacker with no inside help?",
-        "How often are vulnerability scans usually run?",
-        "Which criterion points to vulnerability scanning?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

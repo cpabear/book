@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00875.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the size test as a lock that needs two keys from the same key ring:\n\n1. **Key one:** an element is at least 10% of all governmental funds.\n2. **Key two:** that same element is at least 5% of governmental and enterprise funds combined.\n\nRevenues holding one key and assets holding the other do not open the lock. Read each element across its own row, never down two different rows.\n\nThe trap is the choice that pairs a revenue pass on the 10% test with an asset pass on the 5% test and calls the fund major. Another choice lands in the right column for the wrong reason: the general fund is always major, but it is not the only fund that can be.",
-      "followups": [
-        "Does the general fund need to pass the size tests?",
-        "What if expenditures were 10% and 5%?",
-        "Which element includes deferred outflows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00931.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: whoever is behind catches up, as of the balance sheet date.\n\n| Item in transit | Who records it at year-end |\n|---|---|\n| Cash the subsidiary mailed | The parent: cash in transit, less receivable |\n| Goods shipped FOB shipping point | The buyer: the goods and the payable |\n| A charge billed for this year's services | The company billed: the expense and the payable |\n\nThen eliminate the agreed balance in full.\n\nThe trap is fixing the side that is right. Bear's receivable matches the services it performed, so reversing it would make both records agree and both be wrong. Waiting for the bill fails too, because the expense belongs to December.",
-      "followups": [
-        "What if Polar's payable had been higher than Bear's receivable?",
-        "Why can't the group just eliminate the smaller balance?",
-        "Is the fee revenue also eliminated in consolidation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

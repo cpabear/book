@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01220.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A Type A program needs **a recent check-up and a clean bill of health**:\n\n- **Check-up:** audited as a major program in one of the last two periods.\n- **Clean bill:** in the last period, no material weakness, no modified opinion, and no questioned costs over 5%.\n\nA hook for the three disqualifiers: **\"weak, modified, over five.\"**\n\nThe trap is the significant deficiency. It sounds bad, and it is a finding, but it is a step below a material weakness, so on its own it does not knock the program out. Watch the percentages too: 3% passes, 7% fails, and the line is 5% of the program's own expenditures.",
-      "followups": [
-        "Does the 5% test use known or likely questioned costs?",
-        "Does the same 5% appear in the low-risk auditee test?",
-        "How many periods back does the check-up look?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

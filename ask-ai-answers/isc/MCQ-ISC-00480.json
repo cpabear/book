@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00480.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Zero trust in three words: verify, minimize, assume. Verify every request, minimize every grant, assume the attacker is already in.\n\nA quick test for any practice in a zero trust question: does it trust something because of where it is, or because of what it was granted once? If so, it is not zero trust.\n\n- Trusted because remote users are now on the VPN: location.\n- Fewer checks inside the perimeter: location.\n- Permanent administrator rights: granted once, kept forever.\n\nThe trap is that each wrong choice sounds like good security, especially strong VPN encryption. Encryption is fine; the trust that comes with it is the problem.",
-      "followups": [
-        "What does \"castle and moat\" security mean?",
-        "Which zero trust idea calls for segmentation?",
-        "Does zero trust apply to users in the office?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

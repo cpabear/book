@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00784.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep two switches apart:\n\n| Switch | Flips when | Here |\n|---|---|---|\n| Report an exception | Any deviation is found | On: one quarter was missed |\n| Modify the opinion | A criterion is not met, considering all its controls | Off: the annual exercise met A1.3 |\n\nThe first switch is about disclosure: users see every failure. The second is about the criterion: did the system, taken as a whole, meet it?\n\nThe trap is making the switches move together. A covered deviation is still reported, and a reported deviation does not by itself qualify anything.",
-      "followups": [
-        "Does management's response go in the results?",
-        "What if the exercise had been in another quarter?",
-        "Is a quarterly miss ever within the tolerable rate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

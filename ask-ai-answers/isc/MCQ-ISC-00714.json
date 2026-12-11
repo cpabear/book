@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00714.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Why it is missing matters as much as what is missing.**\n\nPicture two identical gaps in a fence. One fell down in a storm; the other was cut so someone could slip through. Same hole, very different concern.\n\n- Oversight: weigh the omission on its own.\n- On purpose: weigh it more heavily, and question what else management has said.\n\nThe traps are the numbers. The outage's three hours and Grizzly's 2,400 customers invite a size test, but description materiality is mostly qualitative, and intent is one of its factors.",
-      "followups": [
-        "Does intent ever make an omission pervasive?",
-        "What if management restores the disclosure right away?",
-        "Which disclosure did Kodiak's compliance director delete?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

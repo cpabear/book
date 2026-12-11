@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00897.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Don't start an audit you already know can't end in an opinion.\n\n- **Before acceptance**, a limitation that would force a disclaimer: decline the audit, unless law or regulation requires it.\n- **After acceptance**, a limitation appears: ask for its removal, tell those charged with governance, try alternatives, then qualify, disclaim, or withdraw.\n\nThe trap is accepting and planning to disclaim. It borrows the during-the-audit response and applies it to a limitation known at the door. Timing decides: what the auditor knows before accepting changes whether it should accept at all.",
-      "followups": [
-        "What does a disclaimer of opinion actually state?",
-        "Does this rule cover limitations caused by circumstances?",
-        "What if Panda's limits covered only its lawyers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

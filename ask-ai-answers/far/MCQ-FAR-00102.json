@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00102.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory aid: banks list, businesses split.\n\n| Entity | Balance sheet |\n|---|---|\n| Banks and other financial institutions | Unclassified, in order of liquidity |\n| Commercial and industrial companies | Classified, current and noncurrent |\n\nA bank's balance sheet is mostly loans, securities, and deposits that turn over all the time, so a one-year line tells readers little. Businesses that buy, make, and sell goods split their balance sheets so readers can judge liquidity.\n\nThe trap in this question is the winery. Its long operating cycle sounds unusual, but it only moves the dividing line from one year to the length of the cycle. The winery still presents a classified balance sheet.",
-      "followups": [
-        "How do the account and report formats differ?",
-        "How are current assets ordered on a classified balance sheet?",
-        "Do banks ever classify their balance sheets?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01134.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use a two-part check: how bad, and on what.\n\n- **How bad?** Material but confined means qualified; material and pervasive means adverse.\n- **On what?** A clean opinion may usually go on either the subject matter or management's assertion. An opinion modified for a misstatement goes straight to the subject matter, because the assertion is the thing that turned out wrong.\n\nThe trap is the qualified opinion on management's assertion: it gets the first part right and the second wrong. Picture the CPA stepping past the assertion and pointing at the schedule itself, at the one plant whose usage is understated.",
-      "followups": [
-        "Would the answer change if management revised the schedule?",
-        "What if the CPA could not get evidence for one plant?",
-        "Does an adverse opinion also go on the subject matter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

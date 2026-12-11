@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00910.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short rhyme: **the AICPA adds a section, the PCAOB adds a paragraph.**\n\n- Nonissuer: a new section, Basis for Qualified Opinion, with a new heading over the opinion too.\n- Issuer: no new headings at all. Just one paragraph tucked in right after the opinion, which the opinion flags with \"as discussed in the following paragraph.\"\n\nThe trap is the familiar phrase \"Basis for Qualified Opinion.\" The nonissuer sample uses it, so it can feel universal, but it is the nonissuer layout. When the stem says \"issuer\" or \"PCAOB,\" look for the explanation beside the opinion, not in a renamed section.",
-      "followups": [
-        "Does the issuer pattern hold for adverse opinions too?",
-        "Which issuer report does rename its first section?",
-        "What changes in the nonissuer GAAS paragraph?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

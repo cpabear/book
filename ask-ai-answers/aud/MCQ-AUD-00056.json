@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00056.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run every family question through two gates, and the relationship impairs independence only if it clears both:\n\n1. **Who?** Close family: spouse, spousal equivalent, dependent, parent, nondependent child, sibling. Cousins and other relatives are outside.\n2. **What job?** An accounting role or a financial reporting oversight role. Sales and engineering are outside.\n\nThe trap is the cousin as CFO. It is the most alarming job on the list, but it stops at the first gate. The assistant controller sounds junior, yet it clears both.",
-      "followups": [
-        "Is a dependent always part of immediate family?",
-        "Is an assistant controller always an accounting role?",
-        "What if the senior's cousin were a dependent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

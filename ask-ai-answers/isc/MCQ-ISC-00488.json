@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00488.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Never let the suspect hold the only copy of the evidence.\n\nOf the three log requirements, only one is about who can change the log:\n\n- Synchronized time: when things happened.\n- Retention: how long the record lasts.\n- **Protection from change: who can touch it.**\n\nAdministrators can touch anything on their own server, so the log has to leave the server the moment it is written.\n\nThe trap is the self-review. It sounds like oversight, but a person checking a log he or she can edit is like a suspect checking the security tape after deciding what to cut.",
-      "followups": [
-        "Why does time synchronization matter for evidence?",
-        "Which log rule helps an investigation months later?",
-        "Does this concern apply to attackers too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

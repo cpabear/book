@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00530.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**To catch a small fish, use a fine net.** The smaller the misstatement the auditor must detect, the finer the expectation has to be, in two directions:\n\n- **A sharper technique:** trend, then ratio, then reasonableness test, then regression, from least to most precise.\n- **Smaller pieces:** by month and by location rather than by year.\n\nA $300,000 target in $60,000,000 of revenue is a small fish, half of one percent, so the auditor needs both: a reasonableness test, run hotel by hotel and month by month on tested data.\n\nThe trap is that the industry comparison and the budget sound sophisticated. Both are still annual totals, which is a coarse net no matter what they are compared against.",
-      "followups": [
-        "Which type of analytical procedure is the most precise?",
-        "What if the auditor only needed to detect $3,000,000?",
-        "Does a precise expectation remove the need to investigate differences?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

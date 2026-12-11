@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00791.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Watch for the word \"possible.\" A qualified opinion for a scope limitation says \"except for the **possible** effects,\" because nobody knows what the missing records would have shown.\n\nThat one word sorts the choices:\n\n- Unknown effects, confined to one criterion: qualified.\n- Unknown effects, everywhere: disclaimer.\n- Known failure: qualified or adverse, never a disclaimer.\n\nThe trap is the adverse choice, which treats \"no proof the changes were approved\" as \"proof they were not.\" Lost evidence is a hole in what the service auditor knows, not a finding about Polar's controls.",
-      "followups": [
-        "What other events could cause a scope limitation?",
-        "What does a disclaimer report leave out?",
-        "What wording does a qualified opinion for a failure use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

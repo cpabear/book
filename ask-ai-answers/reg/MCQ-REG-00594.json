@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00594.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Fix the cause, or write the reason.\" Every message ends one of two ways:\n\n| Situation | What the reviewer does |\n|---|---|\n| The item is wrong | Correct the input and rerun |\n| The item is right | Leave it and write a short note |\n\nThere is no third way. Overriding a computed line, deleting an information return, and suppressing the message are not on the list.\n\nThe trap is \"Suppress the message\": it keeps the right number, so it looks harmless. But it leaves no trail, and a habit of silencing messages will sooner or later silence one that was right.",
-      "followups": [
-        "What are the four steps for working any message?",
-        "How does the 7.5% floor work for medical expenses?",
-        "Is any medical cost ever an adjustment to income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

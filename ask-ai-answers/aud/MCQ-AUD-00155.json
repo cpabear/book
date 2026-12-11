@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00155.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the specified responses as three things every firm must be able to say, whatever its size:\n\n- \"We **confirm** independence.\" Policies for obtaining confirmations of independence.\n- \"We **choose** which engagements get a quality review.\" Policies for identifying those engagements.\n- \"We **handle** complaints.\" Policies for dealing with complaints and allegations.\n\nEverything else a firm designs for its own risks.\n\nThe trap is a choice that sounds stricter than the rule. \"An engagement quality review of every audit\" stretches the second item from choosing which engagements need a review to reviewing all of them, which is the PCAOB's rule for issuers, not the AICPA's.",
-      "followups": [
-        "Is a review of every audit ever required?",
-        "How often are each partner's engagements inspected?",
-        "What did the old quality control standards require instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

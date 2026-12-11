@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00247.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each technique a verb.\n\n- **Sensitivity analysis isolates.** One assumption moves; the rest freeze. Weakness: it misses assumptions that move together.\n- **Scenario analysis bundles.** A whole story moves at once. Weakness: it covers only the stories someone chose to write.\n\nEach one's weakness is the other's strength, which is why the chapter pairs them. A tornado ranking still isolates, just over realistic ranges.\n\nThe trap is swapping the weaknesses. A choice that pairs scenario analysis with \"ignores assumptions that move together\" names the right tool with sensitivity analysis's flaw.",
-      "followups": [
-        "Where does Monte Carlo simulation fit in this pairing?",
-        "Can a scenario include an assumption that doesn't affect NPV?",
-        "What does sensitivity analysis tell Bear Co. about volume?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

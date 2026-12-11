@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00379.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every version that touched the year, plus the bridge between them.\n\nThink of the year as a road that changed surface on June 1. The October walkthrough drove the new pavement, but the statements were built from trips over the whole road, so the auditor also needs the old stretch and the joint where the two meet: the old system, the new system, and the conversion.\n\nThe trap is the October walkthrough itself. It is thorough and its conclusions are good, which makes \"Nothing more\" feel finished. A second trap waits in the reaction to it: covering the old system means understanding it and evaluating the design and implementation of its controls, not testing their operating effectiveness, since the auditor plans a substantive approach.",
-      "followups": [
-        "What does the auditor inspect for the June 1 changeover?",
-        "Is a retired system ever a scope limitation?",
-        "Does the auditor inspect an old-system transaction too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

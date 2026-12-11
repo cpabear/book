@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00547.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Static masking is a permanent marker; dynamic masking is a sticky note.\n\n- **Permanent marker (static):** the hidden digits are blacked out in the stored data for good. Fine for test data, where no one ever needs them.\n- **Sticky note (dynamic):** the digits are covered only on the agent's screen. Lift the note, as the billing system does, and the full number is still there.\n\nThe trap is static masking. It shows the agents exactly the right last four digits, so it looks like a perfect fit until you notice that the billing system reads the same database and would lose the full number.",
-      "followups": [
-        "Which roles should see the full card number?",
-        "How would a masked Social Security number look?",
-        "Is static masking ever reversible?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01205.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the money back to where it came from. Inside first, then out:\n\n1. Tell those charged with governance that management failed to act.\n2. If the entity still does nothing, tell whoever provided the funds.\n\nThe report goes to the funding agency, not to the GAO, the press, or anyone else, and the duty survives a resignation or dismissal.\n\nThe trap is \"Nothing more, since it no longer audits the foundation.\" In most settings, an auditor that has been dismissed has no further role, but GAGAS keeps this duty alive after the engagement ends, precisely because a dismissal could otherwise bury the problem.",
-      "followups": [
-        "Who receives the report when a law names the recipients?",
-        "Does the duty apply if the auditor resigns instead?",
-        "What evidence corroborates that management already reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00657.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Talk before you walk.**\n\n- **Talk:** discuss the refusal with management.\n- **Rethink:** reconsider management's integrity and how far its other representations and evidence can be trusted.\n- **Then decide:** a qualified opinion, a disclaimer, or walking away (withdrawal).\n\nOff the table: an unmodified opinion, because the refusal is a scope limitation, and an oral substitute, because representations must be written.\n\nThe trap is the clean testing. \"We found no fraud\" feels as if it covers the gap, but the procedures are not designed to find every instance of fraud, which is why the representation matters.",
-      "followups": [
-        "Is management's assertion a precondition of the engagement?",
-        "How does fraud by personnel change the risk assessment?",
-        "What is a scope limitation in a SOC engagement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

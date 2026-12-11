@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00724.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A rule is only as reliable as its last change.** Automated rules that run perfectly today could have been different last month. The program change objective is what tells user auditors the rules stayed as tested.\n\nA quick sorting test for the four choices:\n\n- About clients' financial reporting and Kodiak's own controls: SOC 1® objective. (Program changes.)\n- About uptime or consent: a SOC 2® category.\n- Performed by employers: a CUEC.\n\nThe trap is the reconciliation. It sounds like a financial reporting control, and it is, but it belongs to the employers, so it cannot be a Kodiak objective.",
-      "followups": [
-        "Do logical access controls matter for the same reason?",
-        "Is a CUEC ever written as a control objective?",
-        "Would computer operations need an objective too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

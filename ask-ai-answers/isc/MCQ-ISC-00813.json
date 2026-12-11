@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00813.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When something is wrong, skip the middleman. The service auditor speaks straight to the controls, not to management's sentence about them.\n\n| Management revises its assertion | Effect |\n|---|---|\n| On the type of opinion | None: confined stays qualified, pervasive stays adverse |\n| On the form | None: a qualified or adverse opinion for a misstatement is still expressed directly on the subject matter |\n\nThe trap is thinking management's honesty earns something, either a clean opinion on an accurate assertion, or the opinion on the assertion itself. A confession changes neither what the controls did nor how the service auditor reports it.",
-      "followups": [
-        "What does \"directly on the subject matter\" look like?",
-        "Would a scope limitation be handled the same way?",
-        "What if management refused to revise the assertion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

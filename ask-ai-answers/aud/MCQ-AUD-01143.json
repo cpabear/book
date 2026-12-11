@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01143.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The weakest link sets the cap.** List each significant part of the combination and the work done on its historical statements, then take the lowest:\n\n- Bear: audited\n- Polar: reviewed\n- Lowest: reviewed, so the pro forma information can be reviewed, not examined.\n\nThe trap is looking only at the acquirer. Bear's audit is real, but it says nothing about Polar's numbers, and Polar is a significant part of the combined results.",
-      "followups": [
-        "What if Polar's statements had only been compiled?",
-        "Can pro forma information be compiled instead?",
-        "What does \"not necessarily indicative\" mean in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

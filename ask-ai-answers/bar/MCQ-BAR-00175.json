@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00175.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two comparisons, two questions:\n\n- **Spending: actual against budget.** Did the manager spend more than planned? Here, $296,000 against $300,000, $4,000 favorable.\n- **Volume: budget against applied.** Did output use the capacity the rate assumed? Here, $300,000 budgeted against $270,000 applied, $30,000 unfavorable.\n\nA quick way to hold it: spending is about the wallet, volume is about the workload. The volume variance never measures overspending.\n\nThe trap is the $26,000 \"spending\" figure, which compares actual with applied. That is the whole underapplied amount, and most of it is a volume effect the plant manager did not cause.",
-      "followups": [
-        "Which manager answers for the production volume variance?",
-        "What if Polar's output had exceeded the denominator level?",
-        "How do the two variances add to the underapplied amount?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

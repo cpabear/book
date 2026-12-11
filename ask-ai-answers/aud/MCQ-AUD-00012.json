@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00012.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the client through three filters. Network independence is required only if it passes all three:\n\n1. **Is it an attest client?** The tax-only client drops out here.\n2. **Is the engagement an audit or review of financial statements?** The covenant compliance examination drops out here.\n3. **Is the report's use unrestricted?** The lender-only review drops out here.\n\nA client that drops out at the second or third filter is still an attest client, so Honeycomb considers any threats it knows or has reason to believe exist.\n\nThe trap is the lender-only review. It passes the second filter, so it looks covered, but the restricted report sends it to \"consider threats.\"",
-      "followups": [
-        "What makes a group of firms a network?",
-        "Would a general-use review pass all three filters?",
-        "How does Honeycomb handle threats from other attest clients?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

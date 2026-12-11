@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00155.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Twelve or more? Three must sign. Fewer than twelve? One is fine.\"\n\nThat rhyme settles the count. Then check the money: the petitioners' **unsecured** claims together must reach the minimum ($21,050 here), and only the part of a claim above its collateral counts.\n\nThe wrong choices here each fail one test:\n\n| Group | Fails on |\n|---|---|\n| One creditor owed $60,000 | The count: Bear has 15 creditors |\n| Three owed $6,000 each | The total: $18,000 |\n| Three owed $40,000, $35,000 secured | The unsecured test: $5,000 |",
-      "followups": [
-        "Which chapters allow involuntary petitions?",
-        "What if one of the three claims were disputed?",
-        "Must an individual debtor get credit counseling first?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

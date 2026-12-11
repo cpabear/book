@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00903.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The issuer report packs light; the nonissuer report gives everyone a room.\n\n- **Issuer (PCAOB):** one Basis for Opinion section holds management's responsibility, the auditor's responsibility, registration, independence, and the description of the audit.\n- **Nonissuer (AICPA):** management and the auditor each get a section of their own.\n\nThen watch the order. \"Respectively\" means Polar, the issuer, first.\n\nThe trap is the reversed pair, Responsibilities of Management; Basis for Opinion. A candidate who knows the rule but matches the answers to the companies in the wrong order lands there.",
-      "followups": [
-        "Do both reports put the opinion first?",
-        "Where does each report state the auditor's independence?",
-        "Which report has a separate auditor's responsibilities section?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

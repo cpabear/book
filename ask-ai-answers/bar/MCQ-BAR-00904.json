@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00904.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"No cash, no line.\" The body of the statement of cash flows has a line only for cash that actually moved. A gift of mains, an asset acquired through a lease, or any other significant noncash capital or financing event goes in the schedule below the statement, not in it.\n\nContrast it with the reconciliation, which also deals with noncash items but only noncash **operating** items, such as depreciation, starting from operating income. A capital contribution is nonoperating, so it never reaches the reconciliation.\n\nThe trap is the phrase \"capital contribution.\" Cash capital contributions really are capital and related financing inflows, so the label pulls toward that choice. Ask first whether cash changed hands.",
-      "followups": [
-        "Is an asset acquired through a lease handled the same way?",
-        "What goes into the operating income reconciliation?",
-        "Why does GASB require a separate schedule at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

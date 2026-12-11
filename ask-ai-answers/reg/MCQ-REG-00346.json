@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00346.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the two elections as pencil and ink.\n\n- **Section 179 is pencil.** It is chosen asset by asset and can be made, changed, or revoked on an amended return for the placed-in-service year, with no IRS consent, while that year is open. But it writes only on that year's page: it cannot be claimed in a later year. (One mark is permanent: a revocation cannot be undone.)\n- **The election out of bonus depreciation is ink.** It covers a whole class, and undoing it generally takes the IRS's consent.\n\nThe trap is reaching for the 2026 return or for Form 3115. The fix lives on the 2025 return, the machine's placed-in-service year, and it is an amended return.",
-      "followups": [
-        "Is revoking a Section 179 election permanent?",
-        "When is Form 3115 the right fix?",
-        "Is the election out made asset by asset?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

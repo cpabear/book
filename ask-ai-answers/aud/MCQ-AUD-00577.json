@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00577.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An ignored request asks \"Did they check?\" A returned request asks \"Are they real?\"\n\n| Request outcome | What it raises | Auditor's focus |\n|---|---|---|\n| Ignored | Missing evidence | Follow up, then alternative procedures |\n| Returned undelivered | Whether the customer exists | Independent verification, fraud risk, then alternative procedures |\n\nThree customers, all new in December, with $310,000 among them and none reachable: that combination points toward fictitious sales.\n\nThe trap is going back to Panda for better addresses. It feels like a simple clerical fix, but Panda's records produced the bad addresses in the first place.",
-      "followups": [
-        "What independent sources can show that a customer exists?",
-        "Does a bounced email count the same as returned mail?",
-        "Can the auditor ever replace a selected customer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00858.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the three responsibility representations as the floor of the audit: management prepared the statements, provided everything, and recorded everything. Pull out any part of the floor and nothing can stand on it, so the auditor disclaims or withdraws.\n\nAny other refused representation is more like a missing wall: serious, but the auditor weighs its importance, and the result may be a qualified opinion or a disclaimer.\n\nThe trap here is the clean results. Procedures that found no material misstatements cannot vouch for information management may have kept back.",
-      "followups": [
-        "Which three representations are about management's responsibilities?",
-        "Why can't an emphasis paragraph fix a missing representation?",
-        "Does serious doubt about integrity have the same effect?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

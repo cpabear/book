@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00401.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The CIS Controls start the way you would take stock of a new house: first list the rooms and furniture (Control 1, the devices), then list what is in the drawers (Control 2, the software).\n\n| Problem | Control |\n|---|---|\n| Unknown device on the network | 1 |\n| Unknown or unapproved program on a device | 2 |\n| Malicious program | 10 |\n\nThe trap is Malware Defenses. Unapproved software feels dangerous, so \"malware\" jumps out. But the stem says outright that nothing is malicious. \"Unapproved\" plus \"no list\" points to the inventory, not the antivirus.",
-      "followups": [
-        "Would malware defenses have caught these programs?",
-        "What does Control 16 cover?",
-        "How many CIS Controls are there?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

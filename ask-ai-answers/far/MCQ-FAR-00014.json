@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00014.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question about each party: \"Is it deciding whether to provide resources to the entity?\"\n\n| Primary users | Not primary users |\n|---|---|\n| Existing and potential investors, lenders, and other creditors | Management, regulators, the general public, the press |\n\nA hook: the reports are written for the people who supply the capital. Follow the money into the company.\n\nThe trap is that every choice names someone who really reads financial statements. The framework does not ask who reads them. It asks to whom they are directed, and that is capital providers.",
-      "followups": [
-        "Is a supplier that sells on credit a primary user?",
-        "Why is decision-usefulness the key idea?",
-        "How does the objective relate to future cash flows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

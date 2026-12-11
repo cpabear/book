@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00859.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No assurance, no letter. If the CPA's report expresses assurance, reasonable or limited, management puts its representations in writing. If it expresses none, as in a compilation or a preparation engagement, no representation letter is required.\n\nThe trap is the bank. A lender relying on the report makes it feel as if a letter should be needed, but the reader of the report does not decide; the level of assurance does.\n\nA second trap is the attestation choices. Examinations and reviews of subject matter other than financial statements, such as emissions or covenant compliance, need representations from the responsible party just as financial statement engagements do.",
-      "followups": [
-        "Which engagements provide limited assurance?",
-        "Does a review letter cover the same topics as an audit?",
-        "What does the responsible party confirm in its representations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

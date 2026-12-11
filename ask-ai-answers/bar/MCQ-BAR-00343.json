@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00343.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Natural means \"from the business, not from the bank.\"\n\n| Hedge | Built from | Example |\n|---|---|---|\n| Natural | Kodiak's own operations | Euro sales matched with euro purchases |\n| Derivative | A contract with a counterparty | Forward contract, currency option |\n\nA quick test: if Kodiak needs a bank or a premium to do it, it is not natural.\n\nThe trap is invoicing in dollars. It removes Kodiak's exposure, so it can look like the cleanest hedge of all. But it offsets nothing: it simply hands the currency risk to the customers, who may buy less as a result.",
-      "followups": [
-        "Does a natural hedge remove all of Kodiak's currency risk?",
-        "How do forward contracts and options differ?",
-        "Which COSO response describes a forward contract?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00791.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the disallowed loss as a ticket with the original buyer's name printed on it. It can be used once, at the buyer's own taxable sale, to cut a gain. It cannot be handed to anyone else, and it is torn up if the buyer gives the property away.\n\nBasis travels with a gift; the disallowed loss does not. The trap is the choice that lets Jamie's son use the loss: he takes Jamie's $50,000 basis and reports the full $45,000 gain.\n\nContrast the deferral rule for a controlled group of corporations, where the seller itself deducts the loss when the property leaves the group. Between a parent and a child, nothing ever comes back to the seller.",
-      "followups": [
-        "Can a donee ever benefit from a disallowed loss?",
-        "What if Jamie had sold to an unrelated buyer?",
-        "How is a controlled group sale treated differently?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

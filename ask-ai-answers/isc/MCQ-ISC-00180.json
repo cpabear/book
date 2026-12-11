@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00180.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Put the guard at the vault, not in one hallway. The order entry screen guards one hallway into the Orders table. The web store import and the administrator's direct inserts come in through other hallways, and the next interface will add another. A foreign key guards the vault door itself, so every path is checked.\n\nThe traps are the choices that post a guard in one more hallway (the import program, the clerks) or look in the vault once a month (a sample review). Only a constraint in the database covers every way in, and it still needs enforcement turned on.",
-      "followups": [
-        "Is a monthly review ever a useful extra control?",
-        "What does foreign key enforcement mean in SQLite?",
-        "Should the existing orders be tested too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

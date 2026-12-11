@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01031.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "For major funds, count; for major component units, weigh the relationship.\n\n| Deciding \"major\" for | Test |\n|---|---|\n| Funds | Size: the 10% and 5% tests |\n| Component units | Relationship: essential services, significant transactions, or a significant financial benefit or burden |\n\nMemory aid: \"A small unit with a big tie is still major.\" The county's guarantee ties it tightly to the water authority, however few dollars the authority has.\n\nThe trap is the 3% figure. It is built to send you to the 10% and 5% tests, which belong to major funds. A second trap is the guarantee itself: it makes the authority major, but it does not make the authority part of the primary government, because the authority repays its own debt.",
-      "followups": [
-        "How are loans between the county and the authority reported?",
-        "What is fiscal dependency?",
-        "How does the statement of activities show a major component unit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

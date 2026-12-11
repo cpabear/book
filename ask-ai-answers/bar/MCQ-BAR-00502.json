@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00502.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the five Step 1 criteria as five things a real deal needs:\n\n- a **handshake** (approved and committed)\n- a **list of who gets what** (identifiable rights)\n- a **bill** (identifiable payment terms)\n- a **real business reason** (commercial substance)\n- a **wallet that can pay** (collection probable)\n\nMissing the wallet means there is no contract yet, however complete the paperwork looks.\n\nThe trap is that the other three facts sound like problems. An unpaid price, a bonus, and a bundle of equipment and service are all normal in contracts. They are work for later steps (the transaction price and the performance obligations), not reasons a contract fails to exist.",
-      "followups": [
-        "Which Step 1 criterion fails most often in practice?",
-        "How do side letters affect Step 1?",
-        "What if the contract had no stated payment terms?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

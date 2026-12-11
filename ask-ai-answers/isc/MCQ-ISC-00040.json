@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00040.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three of the checks look at the invoice. One looks at the files.\n\n- Validity: \"Is this vendor real?\"\n- Range: \"Is this amount within bounds?\"\n- Completeness: \"Is every box filled?\"\n- Duplicate: \"Have we seen this one before?\"\n\nOnly the last has a memory. An invoice that arrives twice, once by mail and once by email, is perfect both times, so every check without a memory waves both through.\n\nThe trap is reading \"paid twice\" as a problem with the amount or the vendor. The stem rules those out on purpose: the vendor was valid, the amount was in range, and every field was filled.",
-      "followups": [
-        "What would a completeness check catch instead?",
-        "Which control finds gaps in prenumbered checks?",
-        "How does a check digit differ from a validity check?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

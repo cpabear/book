@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00571.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Several credits come in pairs, one that pays out and one that does not:\n\n| Family | Can pay a refund | Stops at zero tax |\n|---|---|---|\n| Education | American opportunity credit (40%) | Lifetime learning credit |\n| Dependents | Child tax credit (refundable portion) | Credit for other dependents |\n| Adoption | Up to $5,120 for 2026 | The rest, carried forward 5 years |\n\nThe child and dependent care credit has no refundable partner at all: it sits wholly on the stop-at-zero side.\n\nThe trap is that credit. OBBBA raised its rate in 2026, which makes it sound newly generous, but it is still nonrefundable. The adoption credit is the one that changed sides, gaining a refundable part starting in 2025.",
-      "followups": [
-        "Does the foreign tax credit produce refunds?",
-        "How is the AOTC split between refundable and not?",
-        "Which refundable credit is aimed at low-income workers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

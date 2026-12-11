@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00571.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Outsource the mailroom, not the responsibility. The intermediary carries the envelopes; the auditor still decides whether the envelopes can be trusted.\n\nWhat the auditor checks about the intermediary, in three words:\n\n- **Controls:** how its process works, often seen through its SOC report\n- **Authentication:** how it knows a reply came from the bank\n- **Relationships:** whether it has ties to the entity that could compromise replies\n\nThe trap is the first choice. A respected platform with a full audit trail makes it tempting to read the responses and move on, but the auditor stays responsible for the evidence.",
-      "followups": [
-        "Can an audit trail alone show that a reply is genuine?",
-        "Who evaluates the platform if Bear chose it?",
-        "How does the auditor handle paper confirmations instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00811.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four \"nots\" fence in every SOC 2® Type 2 opinion:\n\n| The opinion speaks to | Not to |\n|---|---|\n| Controls | Results |\n| Reasonable assurance | Absolute assurance |\n| Polar's controls | The customer's controls |\n| Year 1 | Year 2 |\n\nEach wrong choice crosses one fence. The trap is the uptime figure: 99.95% invites reading the opinion as a scorecard of results, but it is a judgment about the controls behind them.",
-      "followups": [
-        "Could Polar miss its uptime target yet keep a clean opinion?",
-        "What warns users about relying on Year 1 for Year 2?",
-        "What must customers do about the CUECs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

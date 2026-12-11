@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00469.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **does anything leave the company, or does it owe its owners something new?**\n\n| Transaction | Leaves or owed? | Total equity |\n|---|---|---|\n| Cash dividend declared | Yes, a liability | Down |\n| Stock dividend or split | No, just paper | Same |\n| Treasury stock reissued | No, cash comes in | Up |\n\nA memory aid: \"Shares are paper, cash is real.\" Transactions settled in the company's own shares only reshuffle equity.\n\nThe question sets two traps. The cash dividend is not paid until next month, but equity falls on declaration, when the liability arises. And a reissuance \"below cost\" sounds like a loss, but treasury stock transactions never produce a loss, and the cash received still raises equity.",
-      "followups": [
-        "When does a dividend become a liability?",
-        "Does a large stock dividend change total equity?",
-        "Is a liquidating dividend different for total equity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

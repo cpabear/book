@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00438.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The predator waits at the pool the prey trusts. In a watering hole attack, the pool is a real website the targets visit often, and the trap is code that exploits their browsers.\n\nKeep it apart from its neighbor:\n\n| Attack | Is the site real? | Main defense |\n|---|---|---|\n| Watering hole | Yes, but compromised | Patch the browser |\n| Pharming | No, a fake reached through a corrupted DNS lookup | DNSSEC and control over DNS changes |\n\nThe trap is the encrypted hard drives. Encryption protects a laptop that is lost or stolen, not one that is running and browsing. When the facts point to a known browser flaw with a fix already out, the answer is to install the fix.",
-      "followups": [
-        "What makes a website a likely watering hole?",
-        "Would web filtering have blocked this attack?",
-        "What does drive encryption actually protect against?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00296.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question of each asset: **\"Is something now limiting how long this will produce cash flows?\"** Only a yes starts amortization.\n\n| Event | Life still indefinite? | Amortize? |\n|---|---|---|\n| Fair value falls (impairment) | Yes | No: write down and keep testing |\n| Competition, law, regulation, or a contract limits the life | No | Yes, over the remaining life |\n\nThe trap is the impaired trademark. A loss in value feels like the asset is wearing out, but impairment changes the carrying amount, not the life. Goodwill is the second trap: amortizing it is an option only for private companies, and Bear is public.",
-      "followups": [
-        "What happens to the impaired trademark's carrying amount?",
-        "Is the five-year amortization applied retroactively?",
-        "How often must Bear reassess the trademark's life?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

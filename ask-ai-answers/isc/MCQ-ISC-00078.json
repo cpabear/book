@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00078.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Translate each objective into plain words first:\n\n- **RPO of zero** means \"lose nothing.\" Only a copy confirmed before the transaction completes qualifies: synchronous replication.\n- **RTO of 15 minutes** means \"back almost at once.\" Only a live copy ready to take over qualifies, not a restore.\n\nThe short version: **zero loss needs a copy that keeps pace, not one that catches up.** Asynchronous replication, backups, and a warm site all catch up after the fact.\n\nThe trap is asynchronous replication. It meets the 15-minute RTO, so it looks nearly right, but \"shortly after\" is not \"before,\" and an RPO of zero allows no gap at all.",
-      "followups": [
-        "When is asynchronous replication good enough?",
-        "What would a 4-hour RPO allow instead?",
-        "Does synchronous replication protect against ransomware?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

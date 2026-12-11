@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00030.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where the obligation comes from. A license comes from the state, so the state's board sets the terms for keeping it. Membership comes from joining, so the AICPA's Code binds only those who join.\n\n| Source | Binds | Example |\n|---|---|---|\n| State statute, through the board | Every licensee, member or not | CPE and ethics hours to keep a license |\n| Membership in the AICPA | Members only | The Code of Professional Conduct |\n\nIn short, the board's rules come with the license.\n\nThe trap is Kai's argument. Never joining the AICPA does free him from the AICPA's Code, which makes the argument sound right, but the ethics requirement comes from the board that licensed him. NASBA and the UAA are distractions too: the boards' association and the model law approve nothing.",
-      "followups": [
-        "Could the AICPA discipline Kai for anything?",
-        "Is the UAA itself binding on CPAs?",
-        "Do all boards require ethics CPE?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

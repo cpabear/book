@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00931.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Size moves you across a row; it never moves you to the other row.**\n\n| | Not pervasive | Pervasive |\n|---|---|---|\n| Know it's misstated | Qualified | Adverse |\n| Can't find out | Qualified | Disclaimer |\n\nBear's problem stays in the \"can't find out\" row no matter how big the investment gets. Making it most of the assets moves it right, to a disclaimer, not up, to adverse.\n\nThen the second half takes care of itself: a disclaimer is the one report that cannot claim sufficient appropriate evidence.\n\nThe trap is \"disclaimer; yes,\" which gets the opinion right and then keeps a sentence that a disclaimer exists to deny.",
-      "followups": [
-        "Could the auditor withdraw instead of disclaiming?",
-        "Does the auditor's independence statement survive a disclaimer?",
-        "Are key audit matters allowed with a disclaimer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

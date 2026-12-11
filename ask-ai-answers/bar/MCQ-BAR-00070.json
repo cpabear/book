@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00070.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep two questions apart. \"Does it grow?\" decides fixed or variable. \"Can I tag it?\" decides direct or indirect. Glue grows with every unit but is not worth tagging to chairs, tables, or desks, so it is variable and indirect.\n\nThe trap is assuming the two questions have linked answers, that variable means direct and fixed means indirect. Wood (grows, tagged) and the plant manager's salary (does not grow, not tagged) fit that pattern, which makes them feel like the textbook examples. The machine rent and the glue break it, and only the glue matches what the question asks for.",
-      "followups": [
-        "Are indirect materials part of manufacturing overhead?",
-        "Can a cost be fixed and direct at once?",
-        "Does traceability depend on the cost object?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

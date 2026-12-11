@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00291.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Section 10A escalates on inaction. Picture three locks on the door to the boardroom, all of which must open:\n\n1. The act is material.\n2. Senior management and the board fail to take timely and appropriate remedial action.\n3. That failure is expected to lead to a modified report or the auditor's resignation.\n\nPolar opened the first lock but kept the second shut by fixing the problem, so the auditor never reaches the board, let alone the SEC.\n\nThe trap is how serious the act sounds. Improper payments to foreign officials seem to call for an automatic trip to the SEC, but Section 10A turns on what the company did next.",
-      "followups": [
-        "What happens if the board ignores the auditor's report?",
-        "Are anti-bribery laws direct-effect laws?",
-        "Who hears about the illegal act first?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

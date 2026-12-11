@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00329.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words, three questions:\n\n| Term | Question it answers | Kodiak |\n|---|---|---|\n| Capacity | How much *can* we bear? | A $40,000,000 loss |\n| Appetite | How much *will* we accept, overall? | The board's \"moderate risk\" |\n| Tolerance | How far *may* this one objective vary? | The CFO's 30% cap on variable-rate debt |\n\nCan, will, may: each is narrower than the one before it.\n\nThe trap is that both the CFO's limit and the $40,000,000 come with numbers. A number alone does not make a tolerance. Capacity measures what Kodiak could survive; a tolerance is a limit management chose for one objective, well inside it.",
-      "followups": [
-        "Is Bear Co.'s 15% receivables limit a tolerance too?",
-        "Which COSO component covers defining risk appetite?",
-        "How do tolerances guide the choice of a risk response?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

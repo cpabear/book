@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00587.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "File what is known, then fill in the rest.\n\nThe GDPR treats the 72 hours as the deadline for a first notice, not a complete one. Missing facts go in later phases.\n\nKeep the two thresholds straight, since this question swaps them:\n\n| Risk to individuals | Authority | Individuals |\n|---|---|---|\n| Unlikely | No notice (document only) | No |\n| Likely, but not high | Within 72 hours | No |\n| High | Within 72 hours | Without undue delay |\n\nPolar's breach sits in the middle row. The trap is reading \"not a high risk\" as \"no notice at all\": high risk is the test for the customers, not for the authority.",
-      "followups": [
-        "Which details must the first notice include?",
-        "How does encryption affect the notice duty?",
-        "Where does the 72-hour clock start?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

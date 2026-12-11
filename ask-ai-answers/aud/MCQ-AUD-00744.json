@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00744.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To find a loan Bear forgot, ask the bank that remembers it.\n\nEvery choice but one starts inside Bear's books, and a loan that was never recorded is not inside Bear's books. Only a request to the lenders reaches outside them, and it has to go to every bank Bear used during the year, not just the two with recorded loans. A bank with no recorded balance is the likeliest place for a forgotten loan.\n\nThe trap is vouching. It sounds rigorous because it ties entries to bank records, but it runs from the books outward, which proves the recorded loans are real and nothing more.",
-      "followups": [
-        "Does the auditor ask about unused lines of credit too?",
-        "How is cutoff tested for borrowings near year-end?",
-        "Which debt procedures test existence instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00940.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Policies say how; other notes say how much.**\n\nThe summary of significant accounting policies explains how the numbers were produced: the entity, the basis of presentation, the measurement focus and basis of accounting, the availability period, the capital asset policies, and the fund balance and net position policies. Amounts and schedules live elsewhere:\n\n- Debt service by year: the long-term liabilities note\n- Legal debt margin: the statistical section\n- 10-year pension schedules: RSI\n\nThe trap is that every choice is a real requirement, so asking \"is it required?\" does not help. Ask \"is it a method or a number?\" Only a method belongs in the first note.",
-      "followups": [
-        "Which note comes first in practice?",
-        "Is the capitalization threshold a policy disclosure?",
-        "What does RSI include besides pension schedules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00945.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short rule: a lawyer may narrow the answer, but not refuse it.\n\n- **Narrowing is normal:** \"only matters we worked on\" and \"only amounts above your threshold.\" Both limits come from the wording of the client's own letter.\n- **Refusing is a scope problem:** the lawyer will not respond (qualify or disclaim if nothing else fills the gap), or management will not send the letter (disclaim or withdraw).\n\nThe trap is the word \"limited.\" The lawyer's reply sounds like a restriction, so the scope limitation choices look right. Ask whether the auditor is missing anything it needs. Here it is not.",
-      "followups": [
-        "What is the auditor's next step if the lawyer refuses?",
-        "Does the lawyer's reply go to Bear or the auditor?",
-        "How close to the report date should the reply be?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

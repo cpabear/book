@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00756.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Built wrong or ran wrong?**\n\n- **Built wrong** (design deficiency): design opinion, and in a Type 2 report, operating effectiveness too.\n- **Ran wrong** (operating deviations): operating effectiveness only.\n\nThe VPN was built right: multi-factor required, with a daily check that it stays that way. It ran wrong for five weeks. So one opinion is modified, not two.\n\nThe traps here pull in opposite directions. \"Switched off\" can feel like a design failure, pulling toward both opinions, and \"no unauthorized access\" pulls toward no modification at all. Neither fits: the design was sound, and harm is not the test.",
-      "followups": [
-        "How does a Type 1 report treat a design deficiency?",
-        "What if the description had said MFA was optional?",
-        "Does a fix after the five weeks change the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

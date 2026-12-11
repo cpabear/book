@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00176.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Read a schema with four questions per field:\n\n1. Must it be unique? (`PRIMARY KEY`, `UNIQUE`)\n2. Must it match a parent? (`REFERENCES`)\n3. Must it be present? (`NOT NULL`)\n4. Must it fall in a range or list? (`CHECK`)\n\nPaymentDate answers no to all four. A data type alone says what kind of value goes in, not that one must.\n\nThe trap is assuming a field that looks essential is required. Every payment obviously has a date, but the database knows only what the schema says, and without `NOT NULL` a missing date is allowed.",
-      "followups": [
-        "Which of the four questions does Amount answer yes to?",
-        "Why does a missing date matter for unrecorded liabilities?",
-        "Why isn't VendorID declared UNIQUE in Payments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

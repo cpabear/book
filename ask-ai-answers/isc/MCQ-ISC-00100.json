@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00100.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A lock and an alarm. The lock (restricted access, required change requests) keeps people out; the alarm (comparison with the baseline) tells you someone got in anyway. Polar has good locks. The controller is asking for an alarm.\n\nA quick sort for the exam: if a control acts **before** the change can happen, it is preventive; if it looks at the system **after** and finds differences, it is detective.\n\nThe trap is the baseline document. It sounds like monitoring, but a baseline is just the yardstick. Detection happens only when someone holds the yardstick against the live settings.",
-      "followups": [
-        "Is restricting access to two administrators enough on its own?",
-        "How often should the live settings be compared?",
-        "Can the comparison be automated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

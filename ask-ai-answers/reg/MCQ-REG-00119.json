@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00119.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question about each label: who can get out?\n\n- **Void:** there is nothing to get out of. The agreement never had legal effect.\n- **Voidable:** one party holds the exit, and only that party. The minor may cancel; Grizzly may not.\n- **Unenforceable:** the contract exists, but a court will not enforce it without the required writing.\n- **Executed:** everyone is done. This label is about performance, not legal effect.\n\nThe trap is reading \"voidable\" as \"the one with something wrong with it.\" Price fixing has the most wrong with it, yet it is void. A voidable contract is a good contract that the protected party may choose to end.",
-      "followups": [
-        "What is an executory contract?",
-        "How does an implied-in-fact contract differ from an express one?",
-        "What does a minor owe for necessaries like food?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00092.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The Fifth Amendment guards a mouth, not a filing cabinet.**\n\nIt stops the government from forcing Derek himself to testify against himself. Once Derek's bank statements and sales records sit in his CPA's office, a summons to the CPA asks nothing of Derek, so the privilege has nothing to protect.\n\nContrast the two summons cases so they do not blur:\n\n| Case | Argument rejected | Holding |\n|---|---|---|\n| *Couch* (1973) | The taxpayer's privilege against self-incrimination | The privilege is personal; it does not follow the records |\n| *Arthur Young* (1984) | An accountant work-product privilege | None protects an auditor's tax accrual workpapers |\n\nThe trap is \"wherever they are\": a privilege that followed records anywhere would let any taxpayer shield documents just by handing them to an accountant.",
-      "followups": [
-        "Can the IRS summon records before charging anyone?",
-        "Are a CPA's return preparation workpapers privileged?",
-        "Does owning working papers let a CPA refuse a summons?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

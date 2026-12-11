@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00014.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask three questions, in order:\n\n1. **Paid?** No pay, no preparer.\n2. **Real tax work on a substantial portion?** Typing and data entry do not count.\n3. **Primary responsibility for the whole return?**\n\n| Answers | Status |\n|---|---|\n| Yes, yes, yes | Signing preparer (only one per return) |\n| Yes, yes, no | Nonsigning preparer |\n| No to either of the first two | Not a preparer |\n\nThe consultant answers yes, yes, no. The trap is tying preparer status to the signature. The signature marks who is responsible for the whole return; it does not decide who is a preparer.",
-      "followups": [
-        "Can two people both sign as the preparer?",
-        "Is giving advice on an entry enough to be a preparer?",
-        "What if the consultant had only entered the owner's data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

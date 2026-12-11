@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00598.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a streak that needs two conditions in every year:\n\n- Passive investment income above 25% of gross receipts.\n- AE&P on the last day of the year.\n\nThree straight years with both, and the election ends on the first day of year four. A year missing either condition resets the streak to zero.\n\nThe trap here is counting years by passive income alone. Panda's passive income stayed high in all four years, which makes January 1, 2026, or January 1, 2027, look right. But AE&P is checked at each year-end, and Panda had none after its 2025 distributions, so the streak stopped at two and cannot restart while AE&P stays at zero.",
-      "followups": [
-        "Does the §1375 tax also need AE&P at year-end?",
-        "Can a corporation with no C years face this rule?",
-        "What if passive income had dipped below 25% in 2025?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

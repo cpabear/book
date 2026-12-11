@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00090.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short rule of thumb: **the client's books go home; the CPA's thinking stays.**\n\nLedgers, bank statements, invoices, and filed returns are the client's books, and they go back on request, paid or not. Analyses the CPA built from them are the CPA's thinking, and they stay with the CPA, kept confidential.\n\nThe question sets two traps, one on each side of that line. Unpaid fees tempt the CPA to keep the client's books, which is not allowed. Payment and confidentiality tempt the client to claim the CPA's working papers, which is not its right: paying for the work buys the service, and confidentiality limits who the CPA shows the papers to, not who owns them.",
-      "followups": [
-        "Why can't unpaid fees justify keeping the records?",
-        "What exceptions let a CPA disclose confidential information?",
-        "Does confidentiality give way to a court order?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

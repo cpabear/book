@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01123.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Known departure, unknown size: presume pervasive and go adverse.\n\n| What the auditor faces | Opinion |\n|---|---|\n| Cannot obtain sufficient appropriate evidence | Qualified or disclaimer |\n| Knows the statements depart from GAAP, but cannot measure by how much | Adverse on GAAP, with the effects presumed material and pervasive |\n\nThe trap is the disclaimer. \"Cannot be determined\" sounds like a scope limitation, but the uncertainty is only about the size of a departure the auditor already knows about, and the auditor has what it needs to give an opinion on the regulatory basis.",
-      "followups": [
-        "Must the auditor ever compute the GAAP amounts?",
-        "What separates a qualified opinion from an adverse one?",
-        "Why does the regulatory-basis opinion stay unmodified?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

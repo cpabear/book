@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00891.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A segment needs a **pledge** and an **outsider**:\n\n- **Pledge:** debt repaid from the activity's own revenue stream.\n- **Outsider:** someone outside the government, such as a bond indenture, requiring separate accounts.\n\nThen ask one last question: is the activity already visible? If it is its own major fund, its column already tells the story, so the notes add nothing.\n\nThe question tests each piece with a near miss. The golf course has the pledge but no outsider, only management's choice. The parking garages have a requirement from state law but no pledge, because general obligation bonds lean on taxes. The airport has both but is already visible. The sewer system has both and is hidden inside the utility fund, so it is the one the notes must show.",
-      "followups": [
-        "What if the sewer bonds were general obligation bonds?",
-        "What does \"identifiable activity\" mean for a segment?",
-        "Do internal service funds ever have segments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

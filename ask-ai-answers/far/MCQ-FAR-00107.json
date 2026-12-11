@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00107.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory aid: labels on the line, stories in the notes.\n\n| Kind of information | Where it goes | Examples |\n|---|---|---|\n| A short label for one line | In parentheses on the face | Par value, share counts, the allowance, accumulated depreciation |\n| Anything that needs explaining | The notes | Guarantees, debt maturities, subsequent events, policies |\n\nIf it fits in the parentheses beside a line, such as \"50,000 shares issued,\" it can go on the face. If it takes a paragraph or a schedule, it goes in the notes.\n\nThe trap is the five-year debt schedule. It is numbers about a balance sheet line, so it looks like it belongs on the face, but a schedule is too long for parentheses. The balance sheet shows only the current and noncurrent split.",
-      "followups": [
-        "How is treasury stock shown in the equity section?",
-        "Are lease maturities also disclosed in the notes?",
-        "Why put par value on the face instead of the notes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

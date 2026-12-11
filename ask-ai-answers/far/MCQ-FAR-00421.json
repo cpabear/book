@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00421.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **the coupon writes the check, the market sets the price.**\n\n| Rate | What it decides |\n|---|---|\n| Stated (coupon) rate | Cash interest: face × stated rate, every period |\n| Market (effective) rate | Issue price, and interest expense on the carrying amount |\n\nFor the direction, ask: is this bond paying more than the market? If yes, investors pay extra for it, a premium. If it pays less, they pay less than face, a discount.\n\nThe trap in this question is mixing up the two jobs: taking the cash interest from the 8% market rate, or reading \"the market rate is lower\" as a discount. A 9% bond in an 8% market is the better deal, so it costs more.",
-      "followups": [
-        "What does a premium do to interest expense over time?",
-        "Does a zero-coupon bond always sell at a discount?",
-        "How is the market rate used in amortization?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

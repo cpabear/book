@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01101.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Uncorrected misstatements ride together, and they never get off at the end of a quarter.\n\n- **Together:** add them up. $40,000 and $65,000 are small alone; $105,000 is material.\n- **Never get off:** a first-quarter error that was never recorded is still in the June 30 balances and the year-to-date expenses.\n\nThe trap is the first-quarter choice. It treats each quarter as a clean slate, but an unrecorded liability stays unrecorded until someone books it.",
-      "followups": [
-        "Does origin in an earlier period change materiality?",
-        "How does an aggregate misstatement change the conclusion?",
-        "Would a prior-year error be included too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

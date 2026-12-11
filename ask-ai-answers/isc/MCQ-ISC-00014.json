@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00014.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the provider as a landlord and Panda as a tenant. The landlord keeps the building, the wiring, and the outer walls sound: security of the cloud. The tenant decides who gets a key and whether to leave the apartment door open: security in the cloud.\n\nPanda's administrator left the door open when the sharing setting went from private to public. The building never failed.\n\nThe trap is \"equally, because responsibility is shared.\" Shared means divided, not split in half: every duty has one owner, and configuration belongs to the customer.",
-      "followups": [
-        "Who is responsible if the provider's data center is breached?",
-        "What does security of the cloud include?",
-        "Why does multi-cloud make misconfigurations more likely?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

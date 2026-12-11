@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00497.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two gates between the idea and the store shelf.\n\n- **Gate 1, \"it works\":** technological feasibility. Without a detailed program design, that means a working model, tested and matching the design. Before this gate, everything is R&D, coding included.\n- **Gate 2, \"it ships\":** general release. Capitalization stops here and amortization starts.\n\nCapitalize only between the gates.\n\nThe trap is the funding commitment. It starts capitalization for internal-use software, where the question is \"will we build it?\" For software to be sold, the question is \"can it be built?\", and only a working model (or a detailed program design) answers it.",
-      "followups": [
-        "When does capitalization start for internal-use software?",
-        "Is a detailed program design enough on its own?",
-        "What happens to costs after the second gate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

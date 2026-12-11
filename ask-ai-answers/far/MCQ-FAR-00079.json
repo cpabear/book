@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00079.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a reclassification as moving an amount from one pocket to another: **net income and OCI move in opposite directions by the same amount, and comprehensive income stays put.**\n\n| Reclassification | Net income | OCI | Comprehensive income |\n|---|---|---|---|\n| Amortizing prior service cost | Decrease | Increase | No effect |\n| Realizing an AFS gain already in AOCI | Increase | Decrease | No effect |\n\nThe trap is \"Decrease; decrease,\" which sees the pension expense and forgets that the same cost leaves AOCI. Comprehensive income already took the hit in the year of the plan amendment, so it never takes it twice.",
-      "followups": [
-        "What happened in the year the plan was amended?",
-        "Does the reclassification change total equity?",
-        "Do net actuarial losses get reclassified too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

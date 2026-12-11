@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00037.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A blockchain is a notebook written in permanent ink. Nobody can quietly change a page once it is written, but nothing stops someone from writing the wrong thing on a new page. Garbage in stays garbage, now tamper-evident.\n\nTwo limits to keep in mind:\n\n- **Accuracy at entry:** a shipment recorded wrong stays wrong.\n- **The trip to the ERP system:** the import is an ordinary interface, so it can drop or duplicate records.\n\nThe trap is the hash. It sounds like proof of everything, and the controller leans on it. Hashing proves the record is unchanged, not that it was ever right.",
-      "followups": [
-        "Would a public blockchain change Polar's controls?",
-        "Does the blockchain replace Polar's general ledger?",
-        "What can go wrong in the nightly import?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

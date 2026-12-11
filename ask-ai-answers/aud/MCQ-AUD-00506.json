@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00506.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Effective controls turn the substantive dial down, never off.\n\n- **Controls tested and effective:** dial down.\n- **Controls failed or untested:** dial up, or all the way up.\n- **Material item:** the dial never reaches zero.\n\nTwo traps sit at the ends of the dial. \"Omitted\" turns it off, which the floor for material items forbids. \"Expanded\" turns it up because inherent risk is moderate, but moderate inherent risk with low control risk lowers the risk of material misstatement. The answer sits in between: less, but not none.",
-      "followups": [
-        "How does a dual-purpose test fit with reduced testing?",
-        "What if Honeycomb had not tested the controls at all?",
-        "What would turn the dial back up mid-audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

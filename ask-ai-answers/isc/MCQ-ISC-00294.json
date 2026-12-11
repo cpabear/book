@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00294.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, in order:\n\n1. **Where is the clock?** On the arrow between activities, it is a planned wait. On the edge of an activity, it is a deadline that fires only if the activity runs too long.\n2. **What is the border?** A solid double border stops the activity. A dashed border lets it carry on while the new path runs alongside, like a reminder sent while the approval is still open.\n\nMemory line: dashed means the activity dashes on.\n\nThe trap is \"the approval is canceled and the manager decides.\" It reads the timer correctly as an escalation but ignores the border. Canceling the approval takes a solid border, and this one is dashed.",
-      "followups": [
-        "What does a message event wait for?",
-        "Where would a \"30 days\" collection wait be drawn?",
-        "Why might Bear prefer a non-interrupting timer here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

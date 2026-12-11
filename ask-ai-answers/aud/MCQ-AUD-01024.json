@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01024.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of two grades: pass, and best. Whether a method passes (acceptable, not misstated) decides the adjustment and the opinion. Whether it is the best fit decides a conversation.\n\n- **Fails:** propose an adjustment, and the opinion may be affected.\n- **Passes, but not best:** no adjustment, no modified opinion, but tell the committee why.\n\nThe trap is \"Say nothing further, since the method is acceptable.\" Acceptable answers the first question only. AU-C 260 asks the auditor to speak to the second one too.",
-      "followups": [
-        "Who decides whether Panda switches to its own history?",
-        "Why does the committee need to hear about acceptable methods?",
-        "Does this communication have to be in writing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

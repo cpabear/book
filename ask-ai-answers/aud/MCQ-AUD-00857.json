@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00857.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Conflict means check, not choose. When a representation and other evidence disagree, the auditor neither sides with management nor jumps to the opinion. The order is resolve, then reconsider management's integrity and the other evidence, then decide the effect on the opinion.\n\nThe trap sits at the two extremes. Accepting the letter treats a representation as stronger than an email from Kodiak's own sales director, which it is not. Disclaiming treats an unresolved conflict as already settled against management, which it is not yet.",
-      "followups": [
-        "Are representations ever enough evidence on their own?",
-        "What does reconsidering management's integrity involve?",
-        "Would a smaller shipment change the first step?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

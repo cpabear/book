@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00436.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let the names do the work.\n\n- **Inclusive:** the data center is included in the report, its controls described and tested along with the processor's.\n- **Carve-out:** the data center is carved out of the report. Its services are mentioned, but its controls are cut out of the description and the tests.\n\nWhatever is carved out of the report has to be found outside it: the data center's own SOC 1 report, or procedures performed there.\n\nThe trap is the complementary user entity controls. They appear in the processor's report and sound related, but they are controls Kodiak performs, not controls at the data center.",
-      "followups": [
-        "Does the carve-out method still describe the data center's services?",
-        "What if the report had used the inclusive method?",
-        "Is inquiry of the processor's management ever enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00806.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the §267 family as a vertical line through Morgan, crossed by one short horizontal line:\n\n- **Up and down the line:** parents, grandparents, children, grandchildren. All related.\n- **Across, one step:** his spouse and his brothers and sisters. Related.\n- **Anyone reached only through a spouse or a sibling:** in-laws, nephews, nieces. Not related.\n\nThe trap is the corporation his son owns. Morgan holds no shares himself, but his son's 100% is his under family attribution, so the corporation is an insider too.",
-      "followups": [
-        "Are a grandparent's shares attributed under §267?",
-        "Is a trust's beneficiary related to its fiduciary?",
-        "Does Morgan's wife count as related to him?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

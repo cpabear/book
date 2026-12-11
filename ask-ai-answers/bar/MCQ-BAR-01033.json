@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01033.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Inside the family, debts cancel. Outside it, they show.**\n\nA blended unit is family: it is part of the primary government, so a balance between it and the general fund nets out within governmental activities. A discretely presented unit is a close neighbor: its balances are reported, on their own line as receivables from (or payables to) component units, never mixed with other receivables.\n\nDo not confuse \"eliminated\" with \"internal balances.\" Internal balances is the line for amounts between the primary government's governmental and business-type activities. A discretely presented unit is in neither column, so a balance with it can never be an internal balance.",
-      "followups": [
-        "When does a balance become an internal balance?",
-        "Is the Airport Authority's payable eliminated in its column?",
-        "How is a loan to a discrete unit treated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

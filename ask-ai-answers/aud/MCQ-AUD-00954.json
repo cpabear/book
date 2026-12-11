@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00954.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The auditor writes the bookends.** The first letter of the audit (the engagement letter) and the last (the internal control letter) come from the auditor. The three in the middle, the confirmation, the legal letter, and the representation letter, come from the client, on the client's letterhead.\n\nThen add one more rule for the middle two that go to outsiders: the auditor holds the mailbox, so replies come straight back to the auditor.\n\nThe trap is that the auditor drafts the representation letter and mails the confirmation and legal letters, so it is easy to think the auditor signs them. Drafting and mailing are not signing.",
-      "followups": [
-        "Why is the representation letter addressed to the auditor?",
-        "Does an issuer's engagement letter come from the auditor too?",
-        "Who receives the reply to the legal letter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

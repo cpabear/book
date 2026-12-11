@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00975.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Expense once, when the payroll runs. The payment only pays.\n\n| Event | Expense? | Liability |\n|---|---|---|\n| Payroll is run | Yes: wages (including withholdings) and employer taxes | Created |\n| Taxes are remitted | No | Settled |\n\nFor the bank reconciliation, remember whose record is missing the item: the bank processed the payment and the books have not recorded it, so it goes on the book side.\n\nThe trap is the employer's $5,200. It feels like an expense because it is Panda's own tax, and it is, but Panda recorded that expense when it ran the payroll. The payment settles the liability.",
-      "followups": [
-        "Which bank reconciliation items need a book entry?",
-        "What if Panda had recorded no payroll tax accrual?",
-        "How are employee withholdings different from employer taxes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

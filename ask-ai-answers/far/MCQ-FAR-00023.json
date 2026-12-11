@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00023.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask, \"Is this what the company is in business to do?\"\n\n| Yes: revenue | No: gain or loss |\n|---|---|\n| Panda sells, installs, or repairs appliances | Panda sells a forklift it used in its warehouse |\n\nThe same sale can land on either side depending on the company: a forklift dealer's forklift sales are revenue.\n\nThe trap is thinking that profit makes something a gain. Toaster sales are profitable too. What matters is the activity, not the effect on net assets.",
-      "followups": [
-        "How are expenses defined under Chapter 4?",
-        "Is selling an old delivery truck also a gain?",
-        "Does a gain count in comprehensive income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

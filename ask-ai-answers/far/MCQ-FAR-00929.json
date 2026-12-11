@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00929.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: a plug always fits.\n\nA line solved to make the schedule agree will make it agree every time, so the agreement cannot prove anything. Only a line taken from its own source can be wrong, and that is exactly what lets it be evidence.\n\n| Collections line | Agrees with ledger? | Proves anything? |\n|---|---|---|\n| From the cash receipts journal | Only if the ledger is right | Yes |\n| Solved as the balancing figure | Always | No |\n\nThe trap is the word \"agrees.\" A tie to the ledger sounds like success, but here it was built in.",
-      "followups": [
-        "Is a residual booked to miscellaneous expense also a plug?",
-        "What source supports write-offs in the rollforward?",
-        "Why is the cash receipts journal total the wrong figure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00844.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Short by income less distributions? Look at retained earnings.**\n\nThe amount closing entries move into retained earnings each year is book income minus distributions. So when Schedule L is out by that exact amount, the closing entries were never picked up: the preparer used the preclosing retained earnings.\n\nCheck it the way you would on the exam: $135,000 - $50,000 = $85,000, and $900,000 - $815,000 = $85,000. Same number, same cause.\n\nThe trap is the three tax-side errors. They misstate ordinary business income, Schedule K, or the reconciliation, but Schedule L comes from the books, so none of them can unbalance it.",
-      "followups": [
-        "What would the postclosing retained earnings balance need to include?",
-        "Could a book-tax depreciation mix-up ever cause this difference?",
-        "Which schedule reconciles book income to the return?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

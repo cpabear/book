@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00929.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A qualification edits the verdict, not the job description.**\n\n| Part of the report | Changes when qualified? |\n|---|---|\n| Heading, opinion sentence, basis section, \"qualified audit opinion\" | Yes: this is the verdict |\n| Management's and the auditor's responsibility sections | No: this is the job description |\n\nThe trap is the GAAS paragraph. It looks like a fixed block of boilerplate, so it is easy to assume it stays untouched. One word slips in at the end: \"qualified.\" The auditor's responsibilities section is the part that truly stays the same.",
-      "followups": [
-        "Does an adverse report change the responsibility sections?",
-        "What does \"except for the effects of\" signal?",
-        "Which word changes in a scope-limitation report's opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

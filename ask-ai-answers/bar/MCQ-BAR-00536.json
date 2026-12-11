@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00536.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the **hand-off test**: imagine Kodiak walks away halfway and a competitor takes over.\n\n- If the competitor can **pick up where Kodiak left off**, the customer already has the benefit of the work done: simultaneous receipt and consumption. Freight is the classic case, since the miles already driven stay driven.\n- If the competitor must **start over**, the customer has received nothing yet, as with a tax return delivered only when it is finished.\n\nThe trap is the custom machine. It may well be recognized over time, but under a different criterion (no alternative use plus a right to payment for work to date), not this one. Match the criterion the question names.",
-      "followups": [
-        "Does cleaning pass the hand-off test?",
-        "Why does a finished-return contract fail it?",
-        "What test applies to work in the seller's plant?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

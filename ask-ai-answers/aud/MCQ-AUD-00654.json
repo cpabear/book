@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00654.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **prove it, don't plead it.** An anomaly has to be proved with audit evidence; it cannot be pleaded by management or argued from the numbers.\n\n| Reason offered | Allows anomaly treatment? |\n|---|---|\n| Additional procedures show the cause did not affect the rest of the population | Yes |\n| Management says it was a one-time event | No |\n| The misstatement is small | No |\n| Projecting it would hurt the conclusion | No |\n\nThe trap is the written statement from management. It sounds like documentation, and it names the very cause the auditor needs to rule out, but it is a claim, not evidence that the claim is true. Testing every invoice the clerk prepared is what tests it. And even once proved, the $9,000 is still added as found.",
-      "followups": [
-        "What does a high degree of certainty require?",
-        "Is an anomaly ever dropped from the results entirely?",
-        "Who decides whether a misstatement is an anomaly?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00459.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Never check a message with the messenger.\n\nIf a request to change bank details arrives by email, whoever controls that email account answers the reply. If it gives a phone number, whoever wrote it picks up. The only safe check uses a channel the attacker did not choose: a number already in Kingfisher's files.\n\nOn the name of the attack: whaling hunts the big fish, senior executives. BEC goes after the payment process, and its usual target is the clerk who pays vendors.\n\nThe trap is \"reply to confirm,\" which feels like due diligence but asks the attacker to vouch for himself.",
-      "followups": [
-        "Can BEC come from a spoofed address instead?",
-        "How is a whaling attack different from BEC?",
-        "How should Kingfisher handle future payment changes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

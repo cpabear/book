@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00889.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an S election like a job. Breaking a rule gets it fired on the spot; choosing to leave is a resignation that takes effect on a set date.\n\n| Way out | Like | When the election ends |\n|---|---|---|\n| Disqualifying event | Being fired | The day it happens |\n| Revocation | Resigning | The start of a tax year, or a date the revocation names |\n\nSelling preferred stock to a partnership is a firing offense twice over: an ineligible shareholder and a second class of stock. So the election ends June 1, 2027.\n\nThe trap is the January 1, 2028, date, which gives a firing the timing of a resignation. The two \"continues\" choices try to rescue the election, but nonvoting status does not fix preferred rights to distributions, and the rules do not look through a partnership to its partners.",
-      "followups": [
-        "Would a sale to a corporate investor also end it?",
-        "Is nonvoting common stock a second class of stock?",
-        "Does selling to a 101st shareholder end it the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

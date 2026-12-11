@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00392.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tell the two most confused Functions apart by who acts:\n\n| Function | What it gives individuals |\n|---|---|\n| Communicate-P | Words: notices that tell them how data is processed |\n| Control-P | Levers: settings to opt out, view, delete, plus disposal under policy |\n\nA hook: Communicate-P **tells**, Control-P **lets** (lets them switch off, see, and erase).\n\nThe trap is the notice tucked into the stem. It is a real privacy activity, but it belongs to Communicate-P. The question asks about the switches and the 90-day purge, and those are Control-P. And Protect-P is about keeping attackers out, not about letting shoppers choose.",
-      "followups": [
-        "What kinds of safeguards does Protect-P cover?",
-        "What does Govern-P include?",
-        "How many Functions does the Privacy Framework Core have?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

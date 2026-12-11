@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00356.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Equal amounts out: away from 1.0. Equal amounts in: toward 1.0.\n\nWhen a transaction takes the same amount out of a ratio's numerator and denominator, the ratio moves away from 1.0, so one above 1.0 rises and one below 1.0 falls. When it adds the same amount to both, the ratio moves toward 1.0. Working capital, a difference rather than a ratio, does not move either way.\n\nSun Bear's current ratio (2.00) and quick ratio (0.80) start on opposite sides of 1.0, so paying $300,000 of payables pushes them apart: 2.25 and 0.75.\n\nThe trap is assuming the two liquidity ratios always move together. On the exam, note which side of 1.0 each ratio starts on before deciding its direction.",
-      "followups": [
-        "Does paying with cash ever leave a ratio unchanged?",
-        "What happens to the ratios if Sun Bear borrows short term?",
-        "Is a higher current ratio always better?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

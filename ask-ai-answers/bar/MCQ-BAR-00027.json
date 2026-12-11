@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00027.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When in doubt, test the rule with tiny numbers:\n\n- **Above 1.0:** 3 ÷ 2 = 1.5. Take 1 from both: 2 ÷ 1 = 2.0. The ratio rose.\n- **Below 1.0:** 2 ÷ 3 = 0.67. Take 1 from both: 1 ÷ 2 = 0.5. The ratio fell.\n- **Either way:** 3 - 2 and 2 - 1 are both 1, and 2 - 3 and 1 - 2 are both -1. The difference never moves.\n\nCub is the second case: 0.80 falls to 0.75, while working capital stays at negative $40,000.\n\nThe trap is the familiar lesson that paying payables improves the current ratio. That holds only above 1.0. Check where the ratio starts before deciding which way it moves.",
-      "followups": [
-        "Would buying inventory on account raise Cub's current ratio?",
-        "Why do companies pay down payables before year-end?",
-        "Does the payment change Cub's quick ratio too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

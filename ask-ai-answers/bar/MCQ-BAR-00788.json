@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00788.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**All five to aggregate; three of five to combine the small ones.**\n\nOrdinary aggregation needs a perfect match on products, processes, customers, distribution, and regulation. Segments that fall below every threshold get a looser standard, a majority of the five, because they could not stand alone anyway. Both routes also need similar economics, and both use \"may,\" never \"must.\"\n\nTwo traps here. \"May not, since they differ in two\" applies the five-of-five rule to segments that qualify for the majority rule. \"Must combine\" turns an option into a requirement.",
-      "followups": [
-        "Does combining small segments need similar gross margins too?",
-        "When must a small segment be reported anyway?",
-        "What goes into the all other category?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

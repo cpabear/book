@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00568.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A key is shredded only when every copy is in the shredder.** Destroying one copy while another survives is like burning your house key and leaving the spare under the mat.\n\nTwo key management rules meet here:\n\n- Back up keys, so data is never lost by accident.\n- Destroy keys, with every backup, when the data should be gone.\n\nThe trap is the \"Yes\" with good reasons. Encryption from the start and a separate key per client are exactly what crypto-shredding needs, so the method looks complete. It is not complete until the backup module loses the key too.",
-      "followups": [
-        "Who should be able to delete keys from the backup module?",
-        "Does crypto-shredding touch the cloud provider's drives?",
-        "When should Bear crypto-shred a client's data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00823.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each statement to its comparison:\n\n| Statement | Compared with |\n|---|---|\n| Balance sheet (a point in time) | Last fiscal year-end, the latest audited one |\n| Income statement and cash flows (periods of time) | The same period last year |\n\nA memory aid: \"Snapshots look back to the last audit; movies look back one year.\" The balance sheet is a snapshot, so it compares with December 31. The income statement and cash flow statement cover stretches of time, so they compare with the same stretch a year earlier.\n\nThe trap in this question is applying the income statement's year-ago comparison to the balance sheet. A year-ago balance sheet appears only for a seasonal business, and the stem tells you Grizzly is not one.",
-      "followups": [
-        "Does the cash flow statement show the current quarter alone?",
-        "When would a June 30, Year 2, balance sheet be required?",
-        "What is Grizzly's deadline for this 10-Q?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00691.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what would break. Switch each item off for a day and see whether Grizzly could still store documents securely:\n\n- Marketing website off: customers' documents are just as safe.\n- Billing off: invoices go out late; the documents are fine.\n- General ledger off: Grizzly's books wait; the documents are fine.\n- Key management off: the encryption protecting the documents stops working.\n\nOnly one switch touches the service or its promises, so only one item is inside.\n\nThe trap is that key management sounds like back-office plumbing while billing and marketing face the customer. Visibility to customers is not the test. Whether the service and its commitments depend on the item is.",
-      "followups": [
-        "Is the client support line inside Bear Co.'s boundaries?",
-        "Must the description mention the marketing website?",
-        "Which functions do the criteria say may lie outside?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

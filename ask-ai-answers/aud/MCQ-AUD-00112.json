@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00112.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Separate what management signs up for from what no one signs up for:\n\n| Management acknowledges | Nobody promises |\n|---|---|\n| Preparing and fairly presenting the statements | Detecting all fraud and errors |\n| Internal control relevant to their preparation | Keeping an internal audit function |\n| Access to information, extra information, and people | Correcting every misstatement in advance |\n\nThe left column is both the precondition and the letter's list. The right column is where the wrong choices come from.\n\nThe trap is that the wrong choices sound like what a responsible management team might do. The test is narrower: the three acknowledgments, nothing more.",
-      "followups": [
-        "Does management represent anything about uncorrected misstatements?",
-        "Must the access include people outside accounting?",
-        "Who is responsible for detecting material misstatements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

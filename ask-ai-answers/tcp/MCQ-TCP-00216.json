@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00216.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what the policy pays for:\n\n| The policy pays for | Premiums |\n|---|---|\n| Care (long-term care) | Medical expense, up to the age limit, above 7.5% of AGI |\n| Anything else (lost pay, death, lawsuits) | Personal, not deductible |\n\nA quick cue: **care counts.** Only the policy that pays for care gets its premiums into the medical deduction.\n\nThe trap here is disability insurance. It sounds medical, but it replaces lost earnings rather than paying for treatment, so its premiums are personal. Its tax break sits on the benefit side instead: benefits from premiums paid with after-tax dollars are tax-free.",
-      "followups": [
-        "Are long-term care benefits taxable when received?",
-        "How are life insurance death benefits taxed?",
-        "What if Pat's employer paid her disability premiums?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

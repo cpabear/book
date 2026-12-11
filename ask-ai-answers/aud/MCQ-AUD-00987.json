@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00987.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No news, no paragraph. That is the issuer rule for RSI under AS 2705: the report mentions RSI only to flag an exception (omitted, materially off the guidelines, procedures not completed, or unresolved doubts).\n\nThe nonissuer habit is the opposite: the AU-C 730 paragraph is always there, saying limited procedures were applied and no assurance is given, and it grows when something is wrong.\n\nThe trap is the other-matter choice, which describes the nonissuer report exactly. Check the stem for \"issuer\" before picking it.",
-      "followups": [
-        "What are the limited procedures for RSI?",
-        "How does an \"in relation to\" opinion differ from this?",
-        "What happens if the issuer's RSI departs from the guidelines?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

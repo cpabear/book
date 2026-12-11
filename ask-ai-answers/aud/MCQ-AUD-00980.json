@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00980.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two \"others\" that sound alike do different jobs:\n\n- **Other-matter paragraph:** where the auditor gives its \"in relation to\" opinion on supplementary information it was engaged to report on, such as Kodiak's consolidating schedule.\n- **Other Information section:** where the auditor describes reading an annual report's other information, such as a letter to shareholders, with no opinion.\n\nA cue: engaged to report means an opinion, and that opinion lives in the other-matter paragraph. Only read means no opinion, and that lives in Other Information.\n\nThe trap is the near-identical names. The lender's request for an opinion is the clue that rules out the Other Information section.",
-      "followups": [
-        "What does the RSI other-matter paragraph say?",
-        "Must the auditor tell governance about this paragraph?",
-        "Is a restricted-use alert also an other-matter paragraph?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

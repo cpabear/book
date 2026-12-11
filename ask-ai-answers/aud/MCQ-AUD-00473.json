@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00473.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Numbered pages tell you when one is torn out.\"\n\nOpen a book and find page 41 followed by page 44, and you know two pages are gone without ever seeing them. Prenumbered invoices work the same way: the sequence reveals what is missing, even when the missing invoice appears nowhere else.\n\nThe trap is refooting the extract. Agreement with the ledger feels like proof of completeness, but if the same invoices are missing from both, they agree perfectly.",
-      "followups": [
-        "Does a gap always mean an unrecorded sale?",
-        "Why do prenumbered documents matter for completeness?",
-        "Would a record count catch the same problem?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

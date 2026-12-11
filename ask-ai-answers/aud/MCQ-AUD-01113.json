@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01113.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat the tax return as the rulebook: if the return would not do it, the statements should not either.\n\n| Does the return do it? | In tax-basis statements |\n|---|---|\n| Yes: MACRS and bonus depreciation, direct write-offs, no deferred taxes | Correct, even though GAAP differs |\n| No: an allowance for expected credit losses | A departure from the framework |\n\nThe trap is hunting for whatever looks un-GAAP. Three of the practices look odd next to GAAP, and they are the ones that are right. The allowance looks like sound accounting, which is exactly why it is wrong here.",
-      "followups": [
-        "What if Ursa's return used the cash method?",
-        "Who typically uses tax-basis statements?",
-        "How should tax-basis statements be titled?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

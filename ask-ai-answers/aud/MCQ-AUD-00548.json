@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00548.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Benford's Law needs wild numbers, not tame ones. Four ways numbers get tamed:\n\n- **No labels:** check, invoice, and employee numbers are names, not amounts.\n- **No lids:** caps pile amounts up just under the limit.\n- **No price tags:** set fees and price lists cluster at a few values.\n- **No small crowds:** too few records never settle into a pattern.\n\nWild numbers come from ordinary activity, range from tiny to huge, and come in the thousands, like 60,000 invoices from $12 to $2.5 million.\n\nThe trap is the controller's reconciliation. It answers \"is the population complete?\", not \"is it suitable?\"",
-      "followups": [
-        "What should the auditor ask before running the test?",
-        "Why did Sloth's monitoring charges all begin with 2?",
-        "Would the invoices still fit if they were capped?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

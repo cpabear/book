@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00468.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Whoever pays the piper calls the tune.\"\n\nWhen the entity commissions, pays for, or reviews a report before it is final, the report may play the entity's tune. Exchange prices, government indexes, and widely used industry data are not written for Panda, so Panda cannot call the tune.\n\nA quick screen for any outside source: did the client pay for it, shape it, or see it early? Any yes moves it toward the \"evaluate carefully\" pile.\n\nThe trap is treating \"external\" as one category. All four sources here are external, yet one of them is only nominally independent.",
-      "followups": [
-        "Is a government source always reliable enough?",
-        "How does market acceptance support reliability?",
-        "Why does this matter for net realizable value?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

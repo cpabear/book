@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00227.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three things make it firm, and one thing limits it: Merchant, Signed writing, Assurance, and a 3-month ceiling.\n\nPicture the ceiling as a stopwatch that starts when the offer is made and stops at 3 months, whatever the offer promises. Polar's stopwatch ran from February 1 to May 1. After that, the offer was an ordinary offer that Polar could revoke at any time before acceptance.\n\nThe trap is the date in the letter. \"Open until September 1\" sounds binding, and the firm offer rule does not need consideration, so it is tempting to hold Polar to it. The UCC never lets a firm offer stay irrevocable past 3 months.",
-      "followups": [
-        "What if Bear had accepted on April 20?",
-        "What would the common law say about Polar's promise?",
-        "Which other Article 2 rules apply only to merchants?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

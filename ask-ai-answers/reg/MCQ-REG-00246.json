@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00246.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count 10 days from the loading dock, not from the day the seller finds out and not from the day payment is due.\n\nJune 1 + 10 days = June 11. Polar's June 15 demand missed it.\n\nOnly one thing stretches the window: a false statement of solvency that the buyer put in writing to this seller within 3 months before delivery. Kodiak said nothing, so the window stayed at 10 days.\n\nThe trap is the 60-day credit term. It makes a June 15 demand feel early, because nothing is overdue yet. But the reclaiming clock runs from receipt, whatever the payment terms say.",
-      "followups": [
-        "Does an oral statement of solvency extend the deadline?",
-        "What if Kodiak still held all 300 printers?",
-        "Does the reclaiming right cover goods sold for cash?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

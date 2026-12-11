@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00379.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Building systems and land improvements are mirror images:\n\n| | Bonus | Section 179 |\n|---|---|---|\n| Roof, HVAC, fire protection and alarm, security systems | No | Yes |\n| Land improvements, such as fencing | Yes | No |\n\nQIP, in between, gets both.\n\nThe trap is assuming that an item eligible for one first-year deduction must be eligible for the other, so a roof with Section 179 but no bonus looks like a mistake. It is the correct treatment, and a message that describes the correct treatment gets a workpaper note, not a change.",
-      "followups": [
-        "Does QIP get both bonus and Section 179?",
-        "Is an HVAC system treated like the roof?",
-        "What should a reviewer do with a correct message?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00860.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the classification in two and match each half to its evidence: intent from management's words, ability from documents.\n\n- **Intent:** a written representation, checked against management's past actions.\n- **Ability:** evidence the auditor obtains, such as a financing agreement.\n\nThe trap is choosing one half. A representation alone forgets that representations are never sufficient. A financing agreement alone forgets that being able to refinance is not the same as planning to.",
-      "followups": [
-        "Who gives the representation about intent?",
-        "Why is intent hard to verify any other way?",
-        "What does \"necessary but not sufficient\" mean here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

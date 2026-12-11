@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00539.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One question sorts these methods: **will Polar ever need the number back?**\n\n- **Yes:** encrypt. A key reverses it.\n- **No, it only needs to check it:** hash. Nothing reverses it.\n\nRefunds mean yes. So the answer is AES with the keys stored apart, and every hashing choice is out, however strong the algorithm.\n\nThink of hashing as a meat grinder: a sharper grinder still cannot turn the sausage back into a steak. The trap is the SHA-256 choice. Candidates who know MD5 is broken jump to the upgraded algorithm and stop there, but a better hash is still a hash.",
-      "followups": [
-        "What would Polar hash instead of encrypt?",
-        "Is static masking ever reversible?",
-        "Which symmetric algorithms does the chapter call obsolete?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

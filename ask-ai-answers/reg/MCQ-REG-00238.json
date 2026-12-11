@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00238.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ownership and risk ride on two separate clocks.\n\n- **Title** moves at the handshake: identified goods that will not be moved, with no document of title, pass to the buyer when the contract is made.\n- **Risk**, from a merchant seller with no carrier, moves at the handoff: only when the goods are in the buyer's hands.\n\nA merchant still holding the goods can guard and insure them, so it keeps the risk until the buyer takes them. A non-merchant seller only has to make the goods available.\n\nThe trap is assuming one event moves both. Ownership passed to Polar on March 1, but Bear still bore the risk until March 10.",
-      "followups": [
-        "What counts as tender of delivery?",
-        "Does risk ever follow title under the UCC?",
-        "What if Bear had delivered the lathe by truck itself?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

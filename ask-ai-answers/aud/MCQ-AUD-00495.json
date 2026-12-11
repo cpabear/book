@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00495.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the interim test as a bridge that reaches September. The roll-forward builds the last span to December, in two moves:\n\n1. **Check the ground:** did anything significant change after the interim date?\n2. **Size the span:** what more evidence do the remaining months need?\n\nThe trap is the clean interim result. \"No deviations\" makes the test feel finished, but it covers only nine months. The opposite trap is overbuilding: the standard does not demand a full repeat of the sample, only enough evidence for the gap, sized by the risk, the remaining period, and the planned reliance.",
-      "followups": [
-        "What does a roll-forward look like in practice?",
-        "Does a shorter remaining period mean less testing?",
-        "Why isn't a management representation enough here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

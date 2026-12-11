@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00262.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One lie raises many questions. An intentional misstatement is measured by what it reveals, not by what it costs.\n\n| The misstatement | What the auditor asks |\n|---|---|\n| Unintentional (error) | How large is it, alone and with the others? |\n| May be intentional (fraud) | What does it say about management's integrity and its representations? |\n\nThe trap is \"Disregard the misstatement, because it is less than 4% of overall materiality.\" The arithmetic is right ($15,000 is 3.75% of $400,000), and for an error, size would drive the evaluation. For a deliberate entry by management, the amount is the least important fact.",
-      "followups": [
-        "Does the auditor still accumulate the $15,000?",
-        "When does a fraud lead the auditor to withdraw?",
-        "What does a bonus threshold add to the fraud triangle?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

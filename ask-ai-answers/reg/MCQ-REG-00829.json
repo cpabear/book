@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00829.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**What the business spent: the entity limits it. Who the owner is: the owner limits it.**\n\n- The meals limit asks about the expense: was it a business meal? Grizzly knows that from its own books.\n- The other three ask about the shareholder: what is the shareholder's AGI, net investment income, or participation and other passive income? Only the shareholder knows.\n\nThe trap is that all four sound like limits on Grizzly's deductions, and all four reduce what someone deducts. Ask whose facts the limit needs. If the answer is the company's ledger, it is applied on page 1, with the disallowed part going to Schedule K as a nondeductible expense.",
-      "followups": [
-        "Does the excess business loss limit apply at the entity?",
-        "What if the meals were entertainment instead?",
-        "Where do owner-level items appear on Schedule K?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

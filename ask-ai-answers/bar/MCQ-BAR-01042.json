@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01042.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Shared seats, no stake: just a note.**\n\nWhen governments share control, ask one money question: does each participant have an equity interest or a duty to pay?\n\n| Answer | Category | Reporting |\n|---|---|---|\n| Yes | Joint venture | Investment, plus a note |\n| No | Jointly governed organization | Note only |\n\nThe trap is that Bear City helped create the authority and sits on its board, which sounds like a joint venture. But creating and governing an organization is not the test; keeping an ongoing financial interest or responsibility is. An authority paid for by a state surcharge that asks nothing of its participants leaves Bear City no asset to report.",
-      "followups": [
-        "What if the surcharge ended and participants covered deficits?",
-        "Would half the board seats change anything here?",
-        "What does a joint venture note disclose?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

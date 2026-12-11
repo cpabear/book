@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00815.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three checks: same plan, same date, all benefits.\n\n- **Same plan:** use accumulated plan benefits, which the plan reports, not the projected benefit obligation, which the sponsor uses.\n- **Same date:** compare the obligation with net assets at the date it was measured, here December 31, Year 3.\n- **All benefits:** add all three categories, nonvested benefits included.\n\nEach wrong choice fails one check. The $26,000,000 projected benefit obligation fails \"same plan.\" The $21,000,000 of beginning net assets fails \"same date.\" Dropping the $2,000,000 of nonvested benefits fails \"all benefits.\"",
-      "followups": [
-        "Is the funded status a line on the statement of net assets?",
-        "How would a plan amendment change the funded status?",
-        "Do benefits paid change the funded status?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

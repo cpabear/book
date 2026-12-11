@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00828.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The partnership picks how income is computed; the partner picks what to do with foreign tax.**\n\n| Who | Chooses |\n|---|---|\n| Partnership | Accounting methods, depreciation, bonus opt-out, §179, start-up cost amortization |\n| Each partner | Deduct or credit foreign income taxes |\n\nA handy check: if the choice changes the number on page 1 or Schedule K that every partner shares, the partnership makes it. The foreign tax choice changes nothing on the partnership's return; it only changes how each partner uses his or her share.\n\nThe trap is §179. Partners do deal with it on their own returns, but only by applying its limits. The election itself is the partnership's.",
-      "followups": [
-        "Is the business interest limit applied by each partner?",
-        "Can a partner apply the §179 limit differently?",
-        "What happens if a partner dislikes the bonus opt-out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

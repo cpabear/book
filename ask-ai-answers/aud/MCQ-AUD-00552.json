@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00552.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each chart a one-word job:\n\n- **Bar:** compare\n- **Line:** trend\n- **Scatter:** relate\n- **Heat map:** concentrate\n- **Histogram:** distribute\n\nThen read the objective for its key phrase. \"Slow **for their size**\" means two measures compared with each other, so the job is to relate, and that is a scatter plot.\n\nThe trap is the histogram. It does show days to pay, and a long tail of slow invoices would be visible. But it shows one variable alone, so it cannot tell a slow small invoice from a slow large one, which is the whole point of the objective.",
-      "followups": [
-        "What chart shows journal entries by user and hour?",
-        "Why do totals hide individual outliers?",
-        "Which chart compares revenue across product lines?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

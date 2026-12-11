@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01216.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a three-layer cake, built from the bottom up:\n\n- **Bottom, GAAS:** the financial statement opinion, with AU-C 935 for the compliance audit.\n- **Middle, the Yellow Book:** the people and the GAGAS report: ethics, competence and CPE, quality management, and the report on internal control and compliance.\n- **Top, the Uniform Guidance:** everything about federal programs: choosing major programs, testing their compliance, the SEFA, and the schedule of findings and questioned costs.\n\nThe trap is the GAGAS report on internal control and compliance. It sounds federal, but it comes with every Yellow Book financial audit, single audit or not. If a requirement would exist without federal awards, it is not the top layer.",
-      "followups": [
-        "Does the Uniform Guidance change the financial statement opinion?",
-        "Why is the compliance audit under GAAS rather than the SSAEs?",
-        "Who prepares the SEFA, the auditor or the auditee?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

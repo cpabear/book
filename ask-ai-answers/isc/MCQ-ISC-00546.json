@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00546.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the four methods by one question: **is there a way home?**\n\n- **Encryption:** the key is the way home.\n- **Tokenization:** the vault is the way home.\n- **Pseudonymization:** the link table is the way home.\n- **Anonymization:** the bridge is burned.\n\nWhoever holds the way home can reidentify the people. A requirement that no one, including Kingfisher, can link the records back means the bridge must be burned.\n\nThe trap is pseudonymization. To the researchers, who see only codes, it looks just like anonymization. But Kingfisher would still hold the link table, and the requirement covers Kingfisher too.",
-      "followups": [
-        "Who holds the way back under pseudonymization?",
-        "Can anonymized data ever count as personal data?",
-        "Is masking reversible like encryption?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

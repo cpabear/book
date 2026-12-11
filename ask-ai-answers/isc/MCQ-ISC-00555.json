@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00555.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the method to what you can touch:\n\n- **You can touch the media, and it is magnetic:** degaussing can work.\n- **You can touch the media, of any kind, and will not reuse it:** destroy it.\n- **You can touch only the keys:** crypto-shred.\n\nIn the cloud, Polar can touch only the keys. The drives are the provider's, shared with other customers, and copies sit in backups. Crypto-shredding is the one method that needs nothing but the keys, provided the data was encrypted from the start, which it was.\n\nThe trap is clearing by overwriting. It feels like deleting properly, but it reaches only the copy the database shows.",
-      "followups": [
-        "Why can't Polar ask the provider to shred the drives?",
-        "What should Polar document after destroying the keys?",
-        "Does degaussing work on backup tapes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

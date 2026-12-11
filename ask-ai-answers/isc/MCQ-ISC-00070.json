@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00070.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Compare **percentage changes**, not hours. When repairs are short, the share of time down is roughly MTTR ÷ MTBF, a fraction with repair time on top and running time on the bottom.\n\n| Project | What it does to the fraction | Share of time down falls by about |\n|---|---|---|\n| MTBF 490 to 990 | Doubles the bottom | Half |\n| MTTR 10 to 4 | Cuts the top by 60% | 60% |\n\nThe trap is the big number. Adding 500 hours to the MTBF sounds far bigger than saving 6 hours of repair, but those 6 hours are 60% of every repair, while the 500 hours only double the MTBF. When projects compete, work each one out with MTBF ÷ (MTBF + MTTR) before choosing.",
-      "followups": [
-        "Why is cutting repair time often the cheaper route?",
-        "What would cutting the MTTR to 5 hours give?",
-        "How is the MTTR measured from outage records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00117.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the reader: a peer reviewer who arrives two years from now, knows the standards and Panda's industry, and has never met anyone on the team. If that person could not follow the warranty reserve work from the file alone, the file is not enough.\n\nAuditing has two imaginary readers, and this question mixes them up on purpose:\n\n| Imagined reader | What it measures |\n|---|---|\n| Reasonable user of the statements | Materiality: what would change users' decisions |\n| Experienced auditor with no connection to the engagement | Documentation: whether the file is sufficient |\n\nThe trap is the team's offer to explain. The outsider cannot call the team, so oral explanations only clarify what is already written down.",
-      "followups": [
-        "What must the file show about each procedure?",
-        "Does a peer reviewer look at nonissuer audit files?",
-        "What else does documentation do besides support the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

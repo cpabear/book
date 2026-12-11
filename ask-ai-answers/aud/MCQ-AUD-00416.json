@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00416.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Don't ask the suspect for directions. If clerks can change the addresses without review, the address file is the suspect, and the confirmations cannot rely on it.\n\nThree rules travel together when records may be tampered with:\n\n- Addresses come from outside the records the clerks can edit.\n- The auditor mails the requests and receives the replies.\n- Positive confirmations, not negative ones, for a risky balance.\n\nThe trap is sending to the master file's addresses, the routine choice. Routine fails here because the routine source is the one the clerks control.",
-      "followups": [
-        "How could a clerk hide credits from a customer?",
-        "What should the auditor look for in the change log?",
-        "Why are negative confirmations weaker evidence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

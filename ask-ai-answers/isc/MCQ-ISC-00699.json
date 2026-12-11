@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00699.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Every description needs a target.** Name the target in each framework:\n\n- **SOC 2®:** the promises (principal commitments and system requirements).\n- **SOC 1®:** the objectives (control objectives management specifies).\n\nThe Trust Services Criteria are not a target but a ruler: they measure SOC 2® controls against the promises. CUECs are not a target either: they are other people's controls that help hit it.\n\nThe trap is the Trust Services Criteria. They are the most SOC 2®-sounding choice, so they feel like the piece that needs a SOC 1® counterpart. But the question asks what replaces the commitments, and in SOC 1® management writes its own targets.",
-      "followups": [
-        "Who writes the control objectives in a SOC 1® report?",
-        "Are CUECs listed in both kinds of description?",
-        "What would an incomplete set of objectives look like?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

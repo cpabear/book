@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00353.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture Dana's family tree as one vertical line through her: parents and grandparents above, children and grandchildren below, and her spouse beside her. A sale from anyone on that line does not count as a purchase. Brothers, sisters, aunts, and cousins branch off to the side, so a sale from them is a purchase.\n\nThen add the two ways of getting property without buying it at all: a **gift** (carryover basis) and an **inheritance** (basis at death). Neither is a purchase, whoever it came from.\n\nThe trap is the aunt. She is off the line, which makes the table saw look safe, but Dana inherited it rather than bought it.",
-      "followups": [
-        "Is a used truck bought from a cousin Section 179 property?",
-        "Does property contributed to a partnership qualify?",
-        "Can the inherited table saw still be depreciated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

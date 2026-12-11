@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00318.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two fraud presumptions, one exit door: revenue recognition has one, management override has none.\n\n| Presumed fraud risk | Can it be set aside? |\n|---|---|\n| Revenue recognition | Yes, in particular circumstances |\n| Management override | Never |\n\nThe trap is the trustworthy owner. Twenty years, no disputes, no outside investors: everything about Bear invites the auditor to treat override like the revenue presumption and rebut it. But trust is what override exploits. The facts can affect how high the risk is, never whether the three procedures get done: journal entries, estimates, and significant unusual transactions.",
-      "followups": [
-        "Which three procedures respond to override risk?",
-        "Can override risk ever be assessed as low?",
-        "How is override different from a control deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

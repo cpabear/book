@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00003.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask \"whose paper is it?\"\n\n- **Bear's paper** (what Bear handed over): goes back, paid or not.\n- **Bear's paper the firm wrote** (a ledger, tax returns, supporting entries): goes back, but the firm may wait for the fee for that work.\n- **The firm's own paper** (working papers): stays with the firm.\n\nThe deadline is 45 days, absent extenuating circumstances.\n\nThe trap is the $12,000. Unpaid fees feel like a reason to hold everything, but they only ever reach the middle group, and Bear asked for nothing in it. An unpaid audit fee gives the firm no hold over Bear's own contracts and bank statements.",
-      "followups": [
-        "Is withholding client records an act discreditable?",
-        "How soon must the firm respond to a records request?",
-        "Can the firm charge a fee to retrieve the records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

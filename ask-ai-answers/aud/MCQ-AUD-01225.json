@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01225.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The rule in one line: **in a single audit, controls over compliance must be tested, unless they are plainly broken.** When they are, the auditor skips the tests and goes straight to the consequences:\n\n**Report it, max it, test more.**\n\n- **Report** a significant deficiency or material weakness.\n- **Max** out control risk.\n- **Test more:** consider extra compliance testing.\n\nThe trap is to treat broken controls as a reason to do less, by dropping eligibility from testing, or as a reason to give up, by disclaiming. Weak controls shift the work onto direct compliance testing; they do not end it.",
-      "followups": [
-        "When is control testing optional in a financial statement audit?",
-        "Where does the auditor report this deficiency?",
-        "How might the auditor expand its eligibility testing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00376.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Special categories are about who you are, not what you have.**\n\n- **Your body:** health, genetic, and biometric data used to identify you.\n- **Your beliefs:** religious or philosophical beliefs, political opinions.\n- **Your background and identity:** racial or ethnic origin, trade union membership, sex life or sexual orientation.\n\nMoney, addresses, salaries, and job ratings are things a person has or does, not who the person is. They are ordinary personal data.\n\nThe trap is bank account numbers. Financial data feels like the most sensitive thing an employer holds, and in everyday terms it is. But the GDPR's list does not include it.",
-      "followups": [
-        "Does a door badge without fingerprints count as biometric?",
-        "Why is employee consent hard to rely on?",
-        "What does data minimization say about fingerprint data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

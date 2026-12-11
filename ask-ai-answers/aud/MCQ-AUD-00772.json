@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00772.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Contradictions get resolved, not outvoted. Two sources that agree with management do not cancel one that disagrees.\n\n- **Budget:** management's plan.\n- **Representation:** management's word.\n- **Board minutes:** the company's own records, saying the opposite.\n\nWhen the evidence conflicts, the auditor's job is to find out which side is right, usually by having management revise the model and then testing the revision.\n\nThe trap is the approved budget. \"Board-approved\" sounds authoritative, but the same board's minutes say the largest customer is leaving. An assumption is only as good as the facts behind it.",
-      "followups": [
-        "What other evidence could contradict an assumption?",
-        "When is an emphasis-of-matter paragraph appropriate?",
-        "Can a board-approved budget ever support an assumption?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00545.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Confidentiality asks **who** can see the data. Privacy also asks **what** the entity does with it.\n\nA quick test: imagine the data never left the building and only the right people touched it. If something is still wrong, it is a privacy problem. Here the addresses never left Bear's encrypted database and only authorized staff used them, yet Bear broke its promise to use them only for order confirmations.\n\nThe trap is the encryption. A locked database answers the \"who\" question, so it is easy to conclude that nothing went wrong. It does not touch the \"what.\"",
-      "followups": [
-        "Does privacy apply to a secret product formula?",
-        "Which privacy criterion covers limits on use?",
-        "Is leaked personal data a privacy failure too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

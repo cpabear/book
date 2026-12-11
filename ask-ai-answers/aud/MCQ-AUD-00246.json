@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00246.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For a significant risk, think of three D's, plus one condition:\n\n- **Design and implementation** of the related controls: always evaluated\n- **Directed** substantive procedures: always, responding specifically to the risk\n- **Details:** tests of details whenever the response is substantive only (and in an issuer audit, always)\n- **Tested this year:** only the controls the auditor relies on\n\nThe trap is \"Tests of the operating effectiveness of controls in the current period.\" It sounds like part of the extra rigor, but it applies only when the auditor relies on the controls. Panda's auditor won't, so tests of details carry the load.",
-      "followups": [
-        "How does AS 2301 change this for an issuer?",
-        "How does the PCAOB define a significant risk?",
-        "Can substantive analytics still supplement the tests of details?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

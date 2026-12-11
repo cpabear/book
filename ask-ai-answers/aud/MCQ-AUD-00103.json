@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00103.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask before, look after.\n\n- **Ask before acceptance:** the required inquiry of the predecessor, which the successor starts once the client consents. \"Why is the client leaving?\" is on the list.\n- **Look after acceptance:** the optional review of the predecessor's workpapers.\n\nTwo more anchors: the successor makes the first move, and the only permission needed comes from the client, not the predecessor.\n\nThe trap is the workpaper review. It sounds diligent and it does involve the predecessor, but it is the \"look after\" step, and it is not required.",
-      "followups": [
-        "Who must give permission for the predecessor to respond?",
-        "What does the successor gain from the workpaper review?",
-        "Is the predecessor inquiry documented?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

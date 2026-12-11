@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00767.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Bias has a direction but no reason. Sort each change in an estimate into one of two piles:\n\n| Change | Reason? | Direction? | Bias? |\n|---|---|---|---|\n| Assumption moved, circumstances the same, income up | None | Toward management's goal | Indicator |\n| Estimate missed because of an unforeseeable flood | Yes: new information | Not chosen by management | No |\n\nThe trap is the flood. A retrospective review that turns up a large miss feels like a red flag, but the review is about patterns and reasons. An outcome no one could have foreseen is not a lean; an assumption that moves only when it helps is.",
-      "followups": [
-        "What if the assumption change followed new market data?",
-        "Is a reserve at the favorable end of every range a concern?",
-        "Why isn't using an actuary an indicator of bias?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

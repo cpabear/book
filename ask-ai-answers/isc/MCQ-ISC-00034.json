@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00034.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Rejected is not deleted. An error queue is a waiting room, and a waiting room nobody checks becomes a place where orders disappear.\n\nTwo questions sort an interface failure:\n\n- **Did bad data get in?** That is an accuracy or validity failure, and edit checks guard against it.\n- **Did good data fail to get in?** That is a completeness failure, and queue review, counts, and reconciliations guard against it.\n\nBear's edit checks worked: nothing invalid posted. What failed was the follow-up, so real orders never arrived.\n\nThe trap is reading \"failed the edit checks\" as \"bad orders got through.\" The checks stopped them; the missing review kept them stopped.",
-      "followups": [
-        "What controls guard against duplicate orders?",
-        "Is an unreviewed exception report the same problem?",
-        "Which interface risk does encryption address?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

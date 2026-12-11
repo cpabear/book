@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00230.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Reserve\" means the seller reserves the right to walk away.\n\n- **With reserve:** the seller can walk away until the hammer falls.\n- **Without reserve:** the seller gave up that right. Once a bid is on the table, the goods stay on the block.\n\nEither way, the bidder can walk away until the hammer falls.\n\nThe trap is the hammer. It usually marks the sale, so \"the hammer never fell\" sounds decisive. In an auction without reserve, it is the bid, not the hammer, that locks the goods in.",
-      "followups": [
-        "Which kind of auction applies if none is announced?",
-        "Is each bid an offer or an acceptance?",
-        "Do the auction rules differ for merchant sellers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

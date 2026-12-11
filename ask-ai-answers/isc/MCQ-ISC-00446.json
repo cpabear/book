@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00446.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A sentence to keep the seven steps in order: **R**eal **W**olves **D**on't **E**at **I**ce **C**ream **A**lone.\n\nReconnaissance, Weaponization, Delivery, Exploitation, Installation, Command and control, Actions on objectives.\n\nFor the early steps, think of a package: reconnaissance is learning the address, weaponization is packing the box, delivery is shipping it. A box that is packed but still on the attacker's desk has been weaponized, not delivered.\n\nThe trap is reconnaissance, which is complete and takes up most of the stem. But the question asks for the most recent step, and building the file came after the research.",
-      "followups": [
-        "How do the Kill Chain steps differ from the blueprint's stages?",
-        "What would actions on objectives look like here?",
-        "Where can email filtering break the chain?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

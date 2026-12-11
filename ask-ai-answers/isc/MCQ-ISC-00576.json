@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00576.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask who is sending the bill.\n\n- **The incident sends it:** Polar's own systems went down, its sales stopped, it hired forensic experts. That is **first-party**, the insured's own losses.\n- **Someone else sends it:** customers sue, a regulator fines, the card brands levy assessments. That is **third-party**, claims by others.\n\nThe trap is that the assessments end up costing Polar money, so they can feel like Polar's own loss. But they start as a demand from outside parties, and that makes them third-party, just like a lawsuit.",
-      "followups": [
-        "Is credit monitoring for customers first-party or third-party?",
-        "Where do regulatory defense costs fall?",
-        "Does a sub-limit apply to ransom payments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01025.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture each test as a lock with two keys. One key alone never opens it.\n\n- **Lock 1:** majority appointment + (impose will **or** benefit or burden)\n- **Lock 2:** fiscal dependency + benefit or burden\n\nThe wrong choices each hold a single key: a majority with nothing else, fiscal dependency with no financial tie, and a bond guarantee without a majority. Only the authority whose budget the city may modify holds both keys to the first lock.\n\nThe trap is the bond guarantee. It looks like the strongest tie of all, since the city could end up paying, but a burden is only the second key. Without a voting majority or fiscal dependency, it opens nothing.",
-      "followups": [
-        "Does a guarantee plus a board majority make a component unit?",
-        "Can fiscal dependency pair with the power to impose will?",
-        "What's the third way to become a component unit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

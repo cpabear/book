@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01235.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A control problem is reported on the side of the audit where it arose, and nowhere as an opinion.**\n\n| Where the deficiency arose | Where it is reported |\n|---|---|\n| Internal control over financial reporting | GAGAS report, and financial statement findings |\n| Internal control over compliance for a major program | Report on internal control over compliance, and federal award findings |\n\nNeither control report gives an opinion, so \"adverse opinion\" is never the right answer for a control deficiency in a single audit.\n\nThe trap is the GAGAS report, whose title mentions both internal control and compliance. Its subject is the financial statement audit, not the major programs.",
-      "followups": [
-        "Who prepares the corrective action plan for this finding?",
-        "Does a significant deficiency go in the same places?",
-        "Why can the auditor skip testing these controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00027.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think \"always tell; sometimes say the words.\"\n\n- **Doubt raised, plans resolve it:** tell readers the conditions, management's evaluation, and the plans.\n- **Doubt raised, plans do not resolve it:** tell them all of that, and say the words \"substantial doubt.\"\n\nThe trap is the \"nothing\" choice, which treats alleviated doubt as if there were never any doubt. Once conditions raise substantial doubt, the notes always discuss it; the plans decide only whether the explicit statement is added.",
-      "followups": [
-        "What if the plans had not been approved yet?",
-        "When does an entity switch to the liquidation basis?",
-        "What are the other three underlying assumptions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

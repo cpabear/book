@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00066.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Public business only.** The standard serves investors in public companies, so its scope is one group:\n\n| In | Out |\n|---|---|\n| Public business entities, such as a company with exchange-traded stock | Private companies, not-for-profit entities, and governments (which follow GASB) |\n\nThe traps dress up an excluded entity to look important: a private company with many lenders, a large not-for-profit hospital, a city running a utility that works like a business. Size, lenders, and business-like activities do not matter. Ask one question: is it a public business entity reporting under FASB standards?",
-      "followups": [
-        "Do the disclosures apply to quarterly reports?",
-        "What are the five expense categories?",
-        "What does the note say about amounts not broken out?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00318.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A qualifying financing agreement is **long, firm, clean, and funded**:\n\n| Test | Meaning |\n|---|---|\n| Long | Does not expire within one year of the balance sheet date |\n| Firm | Lender can cancel only for an objectively measurable breach |\n| Clean | No provision violated, unless waived |\n| Funded | Lender is expected to be able to pay |\n\nThe trap here is the 10-month agreement. Its cancellation clause, a missed interest payment, is perfectly objective, so it looks like the safest choice. But count the year from the balance sheet date, December 31, Year 2, not from the signing date. The agreement ends December 1, Year 3, so it fails \"long.\" The two-year agreement fails \"firm,\" because \"the lender judges\" is never objective.",
-      "followups": [
-        "Does a longer operating cycle change the one-year test?",
-        "How does a covenant violation reclassify long-term debt?",
-        "Is a material adverse change clause ever acceptable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

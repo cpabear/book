@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00087.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Requirements are the recipe; the objective is the taste test. When the dish fails the test even though the recipe was followed, the auditor does not throw out the meal or serve it anyway. It steps back and asks how much the failure matters to the whole.\n\nIn audit terms: missed objective, then evaluate the effect on the overall objectives, then decide. And whatever the decision, write it down as a significant finding or issue.\n\nThe trap is skipping the evaluation. Withdrawing jumps straight to the most drastic outcome, continuing unchanged ignores the check entirely, and disclosing in the report puts the matter in the wrong place.",
-      "followups": [
-        "What two things make up the overall objectives?",
-        "When is withdrawal not possible?",
-        "Is a missed objective the same as a departure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

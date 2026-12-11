@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00973.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort by the matter, not by the opinion. Each matter gets its own home:\n\n- **A broken matter** (misstated, or lacking evidence) goes in the Basis for Qualified Opinion section.\n- **A sound matter worth a spotlight** (properly disclosed and fundamental) goes in the Emphasis of Matter section.\n\nA qualified opinion does not close the Emphasis of Matter section. It only means that section cannot be used for the matter causing the qualification.\n\nThe trap is thinking a report is either all clean or all qualified. The choice saying no emphasis paragraph may accompany a qualification invents a rule, and the choice putting both matters in the basis section treats a disclosed uncertainty as if it were a misstatement.",
-      "followups": [
-        "What does the emphasis section say about the opinion?",
-        "Must Polar's auditor discuss the paragraph with governance?",
-        "How would an issuer's report treat the lawsuit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

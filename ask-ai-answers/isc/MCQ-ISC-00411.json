@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00411.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line up the suspects and cross off each one the stem clears:\n\n- Committee exists and meets monthly: structures, cleared.\n- Members have the experience: skills, cleared.\n- Policy requires the approvals: policies, cleared.\n- No reports on cost, schedule, or risk: **information**, guilty.\n\nThe trap is reading \"approves budgets without knowing\" as a failure of the committee itself. The committee is doing its job with what it has. When good people with a good mandate decide badly, check what they are being told.",
-      "followups": [
-        "Are reports governance information under COBIT?",
-        "What would a culture weakness look like here?",
-        "Can one strong component make up for a missing one?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

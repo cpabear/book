@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00372.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Let each shape look like what it holds.\n\n- **Cylinder:** a drum or a stack of disks. It stores things, so it is a file or database.\n- **Diamond:** a fork in the road with corners pointing different ways. It is a decision.\n- **Parallelogram:** a sheet of paper slid in at a slant. It is a document going in or out.\n- **Rectangle:** a plain box of work. It is a processing step.\n\nThe trap is the word \"looks up.\" The system looks up each pay rate during processing, which pulls toward the rectangle, but the lookup is the step; the master file it reads is storage.",
-      "followups": [
-        "What symbol marks the start or end of a flowchart?",
-        "How do traditional audit flowcharts draw a document?",
-        "Should a decision always have two branches?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

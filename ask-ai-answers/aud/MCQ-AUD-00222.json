@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00222.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort by who is driving the change:\n\n- **Users drive materiality.** A lower materiality level for a particular item exists only because users would judge that item at a smaller amount: executive pay, related party transactions, a key regulatory disclosure.\n- **The auditor's expectations and methods drive performance materiality and tolerable misstatement.** Expected misstatements lower performance materiality, and a sampling test applies it as tolerable misstatement.\n\nSo ask, \"Would a reader care about a smaller error here?\" If yes, it is a particular-item level. If the reason is how error-prone the account is or how the auditor will test it, look to performance materiality instead.\n\nThe trap is the $90,000 prepaid insurance. A small balance feels as if it needs a small threshold, but its size says nothing about what users care about.",
-      "followups": [
-        "Does a particular-item level change overall materiality?",
-        "Would a small but sensitive balance get its own level?",
-        "Do PCAOB audits set particular-item levels too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

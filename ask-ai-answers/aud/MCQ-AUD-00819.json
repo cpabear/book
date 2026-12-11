@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00819.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A new report on revised statements points two ways:\n\n- **To the note** that explains the revision, so readers learn what changed and why.\n- **To the earlier report**, so readers know which report this one follows.\n\nRemember it as \"new statements, new report, with a pointer back.\"\n\nContrast the two times a revision can happen:\n\n| When | How the report shows the revision |\n|---|---|\n| Before release | Dual date or a later date; no paragraph about an earlier report |\n| After release | New report with a paragraph citing the note and the earlier report |\n\nThe trap is the qualified opinion. The original statements were wrong, but the opinion is on the revised ones, which are right.",
-      "followups": [
-        "When does the auditor dual date instead?",
-        "What if management won't notify the bank?",
-        "Must the auditor look for errors after release?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

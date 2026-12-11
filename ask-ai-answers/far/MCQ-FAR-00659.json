@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00659.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the money, not the map. Ask, \"What currency will change hands at settlement?\" If it is not the functional currency, it is a foreign currency transaction.\n\n| Clue | Decides? |\n|---|---|\n| Currency of settlement | Yes |\n| Location of the customer, supplier, or lender | No |\n\nThe trap in this question is geography. London and Japan sound foreign, but dollar invoices leave Bear with no exchange risk. Chicago sounds domestic, but a euro loan exposes Bear to the euro. And translating a subsidiary's statements is not a transaction at all; it is a BAR topic.",
-      "followups": [
-        "What are the three key dates for these transactions?",
-        "What if the London sale were invoiced in pounds?",
-        "Who bears the exchange risk on a dollar invoice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

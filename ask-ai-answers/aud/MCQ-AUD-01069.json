@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01069.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The problem follows the statements, not the auditor.\n\nChanging firms does not cure a GAAP departure. If the liability is still missing at the end of Year 2, the Year 2 statements are still misstated, and the new auditor's opinion has to say so: qualified, since the effect is material but not pervasive.\n\nTwo quick checks for this kind of question:\n\n1. **Is the matter still in the current statements?** Unrecorded and still material: modify. Corrected by restatement: no modification, but an emphasis paragraph.\n2. **How far does it reach?** Confined: qualified. Pervasive: adverse.\n\nThe years the departure has lasted, and the revenue growth, answer neither question.",
-      "followups": [
-        "What if the liability became immaterial by Year 2?",
-        "Does an other-matter paragraph appear here too?",
-        "How does a qualified opinion describe the departure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

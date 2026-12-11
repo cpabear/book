@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00092.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A review asks and compares; an audit goes and gets.\n\n- **Asks and compares (review):** inquiry of management, analytical procedures against the prior year and expectations, written representations.\n- **Goes and gets (audit):** confirmations from customers, observing the inventory count, testing controls, all of which reach beyond management's word into the records, outside parties, or the warehouse.\n\nWhen a question asks what a reviewer would \"most likely\" do, look for the choice that stays at the desk with management and the numbers.\n\nThe trap is that every wrong choice is a sound procedure, just from the wrong engagement. Confirmation and observation are classic audit evidence, and tests of controls go further than a review goes even in understanding internal control.",
-      "followups": [
-        "Is a review's assurance limited or none?",
-        "Does a reviewer need to understand internal control?",
-        "What would a compilation add or drop compared with a review?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

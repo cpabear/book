@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00028.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture two keys to the same vault: one creates the payee, the other creates the bill. One person should never hold both.\n\n- **Maintain the master record:** add or change a vendor.\n- **Process the transactions:** enter invoices against that vendor.\n\nWhoever does one should not do the other. The same pattern shows up wherever master data meets transactions: in the chapter's example, a sales clerk should not be able to change the customer credit limits that approve the orders the clerk enters.\n\nThe trap is the read-only rights. \"Viewing the vendor master file\" sounds close to the vendor file, but looking cannot create a vendor. Look for the pair of rights that can both create something and act on it.",
-      "followups": [
-        "Why can't sales clerks change customer credit limits?",
-        "What does a master data team do?",
-        "Does approving requisitions create any vendor risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

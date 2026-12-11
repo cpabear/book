@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00813.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The lawyer's letter and the rep letter travel with the report date.\n\n- **Rep letter:** dated as of the report date.\n- **Legal letter:** dated close to the report date.\n\nWhen the report date is March 8, both should reach March 8, or very nearly. A January 25 legal letter has fallen about six weeks behind.\n\nThe trap is the representation letter. Management will sign one that covers litigation, so it seems to fill the gap. But management's word supports other evidence; it never replaces it. When the lawyer's letter is stale, the fix is a fresher lawyer's letter.",
-      "followups": [
-        "Does an outside lawyer's update count as a subsequent events procedure?",
-        "What happens to these letters if the report is redated?",
-        "Why not date the legal letter as of year-end?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

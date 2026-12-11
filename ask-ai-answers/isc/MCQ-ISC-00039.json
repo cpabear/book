@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00039.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "A hash total is gibberish on purpose. Add up 60 employee numbers and the result means nothing, which is the point: nobody would ever use it except to check the batch.\n\nSort the batch totals by what gets added:\n\n- Count the documents: record count.\n- Add money: dollar total.\n- Add identifiers that make no sense as a sum: hash total.\n\nKeep the check digit apart. It guards one identification number at a time, with a digit computed from that number, not a total for the batch.\n\nThe trap is the dollar total, the batch total people know best. Employee numbers are not money. If the figure on the slip would be nonsense to spend or report, it is a hash total.",
-      "followups": [
-        "What does a sequence check look for?",
-        "Is a batch total an input or a processing control?",
-        "How do output controls use control totals?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

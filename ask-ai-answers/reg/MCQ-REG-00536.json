@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00536.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a 61-day ruler laid on the calendar, centered on the sale date: 30 days on each side, plus the day itself. The ruler does not care where December 31 falls. A substantially identical purchase anywhere under it washes out the loss, but only if the asset is stock or a security.\n\nSo check two things: under the ruler, and stock or security?\n\n- **Ann:** under the ruler (20 days before). Washed.\n- **Ben:** under the ruler (8 days later, across New Year's). Washed.\n- **Cal:** under the ruler, and a bond is a security. Washed.\n- **Dee:** under the ruler, but bitcoin is not a security. Loss allowed.\n\nThe traps are thinking the window looks only forward, or stops at December 31.",
-      "followups": [
-        "Is a gain ever affected by the wash sale rule?",
-        "What if Ben bought on February 5 instead?",
-        "Does a purchase inside an IRA trigger the rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

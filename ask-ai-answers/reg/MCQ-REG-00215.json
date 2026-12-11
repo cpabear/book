@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00215.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Judge the process, not the outcome.**\n\n| The directors | Protected? |\n|---|---|\n| Had no conflict, informed themselves, acted in good faith, and the deal failed | Yes |\n| Approved a deal they stood to profit from, or decided without informing themselves | No |\n\nPanda's directors are in the first row: three meetings, outside advisers' reports, a discussion of the risks, and no personal interest.\n\nThe trap is hindsight. Losing most of the investment feels like proof that someone was careless, but the duty of care looks at how the decision was made. Relying on advisers is part of a good process, not a sign of a bad one.",
-      "followups": [
-        "Which duty does self-dealing breach?",
-        "Can a director rely on an outside adviser's report?",
-        "What usually must be shown to hold a director liable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

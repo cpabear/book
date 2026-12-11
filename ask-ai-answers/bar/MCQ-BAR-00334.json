@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00334.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where the risk ends up:\n\n| Where the risk ends up | Response |\n|---|---|\n| Stays, and nothing is done | Accept |\n| Gone, because the activity is gone | Avoid |\n| Stays, but less likely or less severe | Reduce |\n| Passed to someone else | Share |\n| Taken on in a larger amount on purpose | Pursue |\n\nInsurance, hedging, and outsourcing all hand the risk to a counterparty, so all three are sharing.\n\nThe trap is reduce. A hedge does shrink Kodiak's exposure, and \"reduce\" sounds like any action that makes a risk smaller. But COSO keeps reduce for steps that lower likelihood or impact, such as stronger controls or more suppliers. When the bank ends up holding the risk, it is share.",
-      "followups": [
-        "Is outsourcing a share or a reduce response?",
-        "What is an example of a reduce response?",
-        "How does Kodiak judge whether its residual risk is acceptable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00529.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Good data for an expectation has to be two things at once: **trustworthy, and about us.**\n\n- **Trustworthy** covers the source and the controls: independent or tested, not prepared by the person whose work is being checked.\n- **About us** covers comparability and relevance: it describes this entity's actual operations, not an industry's or a hoped-for target.\n\nThe trade group's figures are trustworthy but not about Grizzly. The clerk's summary is about Grizzly but not trustworthy. The stretch budget fails both. Only the tested hours at contract rates pass both.\n\nThe trap is the reflex that external data always win. They usually rank higher on source, but an industry average that does not fit a mostly part-time workforce is a poor yardstick.",
-      "followups": [
-        "Does the union contract count as an external source?",
-        "Which data would suit an expectation for rent expense?",
-        "Can the auditor ever build expectations from management's data?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

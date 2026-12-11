@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00255.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "PP&E is \"used, physical, and lasting.\" Ask why Bear holds the asset:\n\n| Held to... | Classified as |\n|---|---|\n| Use in operations, even if idle for now | PP&E |\n| Sell to customers | Inventory |\n| Sell under a plan that meets the held-for-sale criteria | Held for sale |\n| Profit from a rise in price | Investment |\n\nThe trap is \"idle.\" Candidates hear that the machine is not running and move it out of PP&E. But a temporary shutdown does not change why Bear holds the machine: it will run again when demand returns, so it stays in PP&E and keeps being depreciated.",
-      "followups": [
-        "What are the held-for-sale criteria?",
-        "What if Bear planned to abandon the idle machine?",
-        "Does a temporarily idle machine get tested for impairment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

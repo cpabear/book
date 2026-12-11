@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01016.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One catch, two verdicts. The auditor catching Panda's overstatement does two things at once:\n\n- It **saves the statements:** once corrected, they are fairly presented, so the opinion on them is unmodified.\n- It **condemns the controls:** Panda's own controls missed a material error, so the ICFR opinion is adverse.\n\nThe fix fixes the numbers, not the control. The trap is assuming that once the error is corrected, everything is clean, or the reverse, that a material weakness must taint the statements too.",
-      "followups": [
-        "Is a material misstatement found by the auditor always a weakness?",
-        "What other findings indicate a material weakness?",
-        "Could the ICFR opinion be a disclaimer here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

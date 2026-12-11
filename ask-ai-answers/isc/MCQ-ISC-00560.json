@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00560.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **if everyone followed the procedure perfectly, would the policy be met?**\n\n- **No:** design deficiency. The procedure is built wrong.\n- **Yes, but people did not follow it:** operating deviation.\n\nHere, everyone assigned the course took it, and 35 people with access still went untrained. Perfect execution, policy still missed: design.\n\nThe trap is the operating deviation. \"35 employees went untrained\" sounds like people failing to do something, but none of them was ever asked to. When the gap comes from who the procedure reaches rather than how well it is carried out, the design is at fault.",
-      "followups": [
-        "Who should be in scope for privacy training?",
-        "How often must privacy training be delivered?",
-        "Does the number of untrained employees affect the classification?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

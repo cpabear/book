@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00735.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the machine, not the contract. A sublease is tested against the physical asset that changes hands: its remaining economic life and its fair value. The right-of-use asset is only Grizzly's paper claim on part of that life, and almost any sublease would swallow most of it.\n\nSo when a sublease question gives you two sets of percentages, look for the ones measured against the asset:\n\n- \"Rest of the head lease\" and \"96% of the right-of-use asset\": the wrong yardstick.\n- \"40% of remaining economic life\" and \"30% of fair value\": the right yardstick.\n\nThe trap is that both wrong-yardstick numbers look like sure signs of a sale.",
-      "followups": [
-        "How do I find the machine's remaining economic life?",
-        "Can a sublease be a direct financing lease?",
-        "What happens to Grizzly's right-of-use asset over time?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

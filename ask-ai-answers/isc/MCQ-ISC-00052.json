@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00052.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Exchange controls check the envelope; edit checks read the letter.\n\nAuthentication, encryption, and acknowledgments ask about delivery: who sent it, was it opened on the way, did it arrive. A limit check asks about the letter itself: does this order make sense?\n\nKodiak's envelope was perfect. The customer really sent it, nothing changed in transit, and it arrived. The mistake was written inside, so only a check that reads the content can catch it.\n\nThe trap is that the stem lists three strong security controls Kodiak already has. They make the system sound well protected, and it is, against a different risk.",
-      "followups": [
-        "Can a limit check be set too loosely to help?",
-        "Would a limit check stop an impostor's orders?",
-        "What does an acknowledgment actually confirm?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

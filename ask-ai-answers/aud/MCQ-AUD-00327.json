@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00327.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**Roll it forward to find what's missing.**\n\nOpening balance + listing activity = closing trial balance. A gap means the listing is short, or holds entries that never posted.\n\nThen remember the direction rule for completeness: start outside the population and look in. Vouching starts inside the listing and looks out, so it can show that listed entries are supported but can never spot one that was never listed.\n\n| Procedure | Starts from | Finds omitted entries? |\n|---|---|---|\n| Roll-forward to the trial balance | Balances outside the listing | Yes |\n| Vouching listed entries | The listing itself | No |\n\nThe trap is vouching, which sounds like hard evidence. It is, but for a different question: whether the entries listed are real.",
-      "followups": [
-        "Do adjustments outside the general ledger belong in the population?",
-        "Who usually makes top-side adjustments, and why does that matter?",
-        "Why do round-dollar entries draw the auditor's attention?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

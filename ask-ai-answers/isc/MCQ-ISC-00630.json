@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00630.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "**Willing gets in; unwilling gets cut out.** The inclusive method needs a willing subservice organization: one that lets its controls be tested, gives an assertion, and grants access. A vendor that will not take part is carved out, and the examination goes on.\n\nAnd the decision is made **one vendor at a time**:\n\n| Vendor | Typical method |\n|---|---|\n| Cooperating affiliate, such as Polar Ltd. | Inclusive, if management wants its controls in the report |\n| Large cloud host that refuses testing | Carve-out, with CSOCs listed |\n\nThe trap is \"one report must use one method.\" It sounds tidy, but nothing requires it. Mixing methods in one report is normal, and here it is the only way to get the subsidiary's controls into Polar's report.",
-      "followups": [
-        "When can management change the method mid-engagement?",
-        "How do CSOCs differ from CUECs?",
-        "Why is the carve-out method more common in practice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00653.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A burned warehouse needs a warehouse: same job, two years.\n\nThe office building is the trap. It is real property, like the warehouse, and in a §1031 exchange or after a condemnation of business real estate that would be enough. But a fire is not a condemnation, so the replacement has to serve the same function, storing Bear's inventory.\n\nThe 2029 warehouse is the second trap: the right property, but the extra third year belongs only to condemned business or investment real property.",
-      "followups": [
-        "What if the state had condemned the warehouse instead?",
-        "Does the 2-year period start at the fire or year-end?",
-        "What if Bear makes no §1033 election?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

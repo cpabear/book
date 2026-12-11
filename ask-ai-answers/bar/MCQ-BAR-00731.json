@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00731.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort every fact into one of two piles before you look at the choices:\n\n| Step 1: sales-type criteria | Step 2: direct financing only |\n|---|---|\n| Ownership transfer, purchase option reasonably certain to be exercised, 75% of life, 90% of fair value (payments plus a **lessee** guarantee), specialized asset | A residual guaranteed by an **unrelated third party**, and probable collection |\n\nStep 1 looks only at the deal between lessor and lessee. Outsiders and collectibility enter at Step 2.\n\nThe trap here is that two wrong choices are real classification facts, just from the wrong step. The insurer's guarantee and probable collection both sound like they strengthen the lessor's position, but they can only make a lease direct financing.",
-      "followups": [
-        "What are the two conditions of the direct financing test?",
-        "Does collectibility ever change a sales-type lease's accounting?",
-        "Can a lease meet more than one criterion at once?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

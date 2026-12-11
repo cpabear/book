@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00213.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A light switched back on does not show what happened in the dark.\n\nThe trigger was off for two days. Turning it on again protects the invoices saved from now on and says nothing about the ones saved in between. To learn what happened in the dark, look at the data.\n\nThe trap comes in two forms. One trusts the switch: the trigger is on today, so the rule must have held. The other swaps the tool for a `CHECK` or a foreign key. Neither can total a customer's open invoices against its limit, and neither looks back at rows already saved.",
-      "followups": [
-        "Which invoices should the auditor look at first?",
-        "Why can't a foreign key enforce a credit limit?",
-        "Does re-enabling the trigger recheck the old invoices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

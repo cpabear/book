@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01166.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the order as **talk, decide, check, then warn**:\n\n- **Talk** to management (and those charged with governance, if appropriate).\n- **Decide** whether the statements need revision.\n- **Check** that management is informing the users who rely on them.\n- **Warn**, only if management does not act: notify management and those charged with governance that the accountant will seek to prevent further use of the report.\n\nThe trap is jumping to the last step. Calling the bank feels responsible, but it skips three steps and goes around the client.",
-      "followups": [
-        "Does this duty apply after a compilation as well?",
-        "What makes a fact one that existed at the report date?",
-        "Why is the flood not just a Year 3 event?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

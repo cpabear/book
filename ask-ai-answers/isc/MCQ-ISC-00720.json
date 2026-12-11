@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00720.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Telling is not fixing.**\n\nImagine a restaurant posting a notice that its walk-in freezer failed last March. The notice is honest, and the inspector still asks whether the kitchen's controls kept food safe.\n\n- The DC4 disclosure is the notice: it makes the description complete.\n- The criteria evaluation is the inspection: A1.2 and CC8.1 are still judged on what happened.\n\nThe trap is assuming one honest disclosure closes the matter. A disclosed incident can still come with modified opinions on the controls.",
-      "followups": [
-        "Why doesn't the outage change the DC2 presentation?",
-        "Would the description opinion change if the disclosure were vague?",
-        "Should the disclosure mention Polar's failover tests since April?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

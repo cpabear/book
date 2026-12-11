@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00887.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the stock's life story. To qualify, it must be:\n\n- **Born in a C corporation,** never an S corporation\n- **Bought new,** straight from the company at original issuance\n- **Built small,** with gross assets within the limit when issued\n- **Busy in a qualified business,** not accounting, law, or another professional service\n- **Held by a person,** not a corporation\n\nThe trap is that every wrong choice shares something with the right one. Sarah's company makes robots, Marcus's shares are newly issued, and Ava's company makes robots and issues new shares. Check how the stock was acquired and what kind of corporation issued it, not just what the company does.",
-      "followups": [
-        "Does an engineering firm's stock ever qualify?",
-        "What is the gross assets limit for older stock?",
-        "Does a corporation that buys new shares get the exclusion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

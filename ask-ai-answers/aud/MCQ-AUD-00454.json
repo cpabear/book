@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00454.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"A contradiction is a reason to dig, not a reason to choose.\"\n\nWhen two sources disagree, the auditor does not pick a side. It works the problem in order:\n\n1. **Dig:** add or change procedures to resolve the conflict.\n2. **Widen:** consider what the conflict means for the rest of the audit.\n3. **Only if digging fails:** treat it as a scope limitation, with a qualified opinion or a disclaimer.\n\nThe trap is the qualified opinion choice, which skips straight to step 3. Inconsistent evidence is a problem to solve while more procedures are still possible, not an opinion issue.",
-      "followups": [
-        "Is management's explanation ever enough to resolve a conflict?",
-        "How does skepticism apply to evidence that supports management?",
-        "What makes evidence sufficient at the end of an area?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

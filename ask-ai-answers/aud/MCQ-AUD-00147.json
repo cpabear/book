@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00147.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Split the communications into the shared core and the public-company extras.\n\n**Shared core (both audits):** scope and timing, significant findings, uncorrected misstatements, and written significant deficiencies and material weaknesses.\n\n**Public-company extras (PCAOB):** the draft report with its critical audit matters, plus critical accounting policies and estimates and significant unusual transactions.\n\nThe extras follow the public report: an issuer's report carries critical audit matters, so its committee previews them. A nonissuer's report carries key audit matters only when the auditor is engaged to report them.\n\nThe trap is the deficiency choice. It feels PCAOB-flavored, but both audits require it; only the deadline differs.",
-      "followups": [
-        "Do both standards require discussing significant findings?",
-        "Must Polar's auditor communicate uncorrected misstatements?",
-        "Does Polar's auditor still discuss accounting practices?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

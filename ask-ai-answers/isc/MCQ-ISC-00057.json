@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00057.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give a bot its own badge, with only the keys its job needs.\n\nTwo ideas make the rule easy to hold:\n\n- **A bot is a user.** It signs in and acts, so it gets an account like anyone else, and that account follows the same segregation of duties.\n- **Borrowed badges blur the log.** When a bot uses a person's ID, every action looks like the person's.\n\nThe trap is the controls Bear did put in: approved, tested rules and a clerk on the exceptions. With two of the three bot controls in place, the setup sounds well controlled, and the missing third, least privilege, is easy to overlook.",
-      "followups": [
-        "What could happen if someone took control of the bot?",
-        "Which tasks are poor fits for RPA?",
-        "Does a bot copy the flaws of the process it automates?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

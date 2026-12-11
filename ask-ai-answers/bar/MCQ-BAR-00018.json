@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00018.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: **did net income fall by more or less than the cash that left?**\n\n| Bonds issued at | Interest expense vs. cash coupon | Indirect method |\n|---|---|---|\n| Discount | Expense is larger | Add the amortization back |\n| Premium | Expense is smaller | Deduct the amortization |\n\nA discount makes net income look worse than cash, so you add back, just like depreciation. A premium makes net income look better than cash, so you subtract.\n\nThe trap is the \"operating outflow\" choice. The amortization is part of interest expense, but no cash moves when it is recorded. Only the coupon is interest paid.",
-      "followups": [
-        "Why is the discount added back like depreciation?",
-        "What is the bonds' carrying amount at issue?",
-        "How do the bond proceeds appear in the cash flows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

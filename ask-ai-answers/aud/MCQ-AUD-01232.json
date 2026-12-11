@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01232.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A single audit is an audit all the way through.** Its compliance work stays in the auditing standards, GAAS, in the section for compliance audits (AU-C 935), not in the attestation, review, or contract-compliance standards.\n\nSort the other three by what they produce:\n\n- **Compliance report on contracts (AU-C 806):** negative assurance, given with audited financial statements.\n- **SSAE compliance examination:** an attestation engagement, outside GAAS.\n- **SSARS review:** limited assurance on financial statements.\n\nThe trap is the SSAE examination, which also ends in an opinion on compliance. It is the standard for a compliance examination performed as an attestation engagement, but not for the compliance audit in a single audit.",
-      "followups": [
-        "When would a CPA use the attestation standards for compliance?",
-        "What do the Yellow Book standards add to GAAS?",
-        "Who sets the Uniform Guidance's audit requirements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

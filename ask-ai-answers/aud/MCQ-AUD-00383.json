@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00383.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Routine controls guard the highway; nonroutine transactions take a side road.\n\n| Feature | Routine | Nonroutine |\n|---|---|---|\n| How often | Thousands, every day | Rarely |\n| How recorded | Through the process systems | A manual journal entry |\n| Where the control is | Inside the process: matches, checks, reconciliations | In the close: review of the agreement and the entry before posting |\n\nThe trap is that the stem lists three solid, working controls, which invites picking the one that sounds closest to a sale. The credit check even mentions \"sales orders.\" But a building sale is not a sales order, and none of the routine controls is on its road.",
-      "followups": [
-        "Why are nonroutine transactions more likely to be misstated?",
-        "What other examples of nonroutine transactions are there?",
-        "Does management override relate to nonroutine entries?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

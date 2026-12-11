@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01170.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the chapter's two-question test, in order:\n\n1. **Is it an interfund service at external prices between functions?** Then it stays as revenue and expense, unless an internal service fund sent the bill.\n2. **Does it cross between governmental and business-type activities?** Then a loan becomes an internal balance and a transfer goes on the transfers line.\n\nIf neither, eliminate it.\n\nThe trap in this question is the motor pool's bill. It looks just like the water bill: one fund charging the police for something it uses. But the motor pool's costs already sit in governmental activities, so its bill would count them a second time. That is why an internal service fund's billings are the one interfund service that is eliminated.",
-      "followups": [
-        "How is the General Fund's subsidy shown in each column?",
-        "Is the motor pool's billing revenue in its own fund statements?",
-        "How is a loan between the columns reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

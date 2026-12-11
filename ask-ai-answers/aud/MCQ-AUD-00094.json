@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00094.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Cost shapes where the auditor looks hardest, never whether it gets the evidence it needs.\n\nKeep two pairs apart:\n\n- **Can't vs. won't.** A scope limitation is when the auditor can't get evidence. A firm that won't spend the money has no scope limitation, only an unfinished audit.\n- **Different route vs. no route.** A departure swaps in alternative procedures that reach the same intent. Skipping the procedure reaches nothing.\n\nThe trap is the engagement partner's half-truth. It is true that an audit must be done at a reasonable cost, and the first choice quotes that limitation accurately. The mistake is in what it concludes from it.",
-      "followups": [
-        "Does a cheaper alternative procedure satisfy GAAS?",
-        "Who decides whether evidence is sufficient and appropriate?",
-        "How does professional skepticism apply to revenue cutoff?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

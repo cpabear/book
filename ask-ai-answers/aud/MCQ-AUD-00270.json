@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00270.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "An override entry tries to LURE the books away from the truth:\n\n- **L**ate: at the end of the period or after closing\n- **U**nusual account: unrelated, unusual, or seldom used\n- **R**ound number\n- **E**xplanation missing, or thin\n\nThen ask who posted it. Someone who does not normally make entries, such as a CFO, adds to the risk. The $750,000 entry checks every box.\n\nThe trap is the payroll entries. Payroll is a familiar fraud area, so it draws attention, but fictitious employees are a misappropriation risk handled with other procedures. Routine entries interfaced from a system are the least likely tool for override.",
-      "followups": [
-        "Does the auditor test every manual journal entry?",
-        "What else must the auditor do for management override?",
-        "Why are system-generated entries lower risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

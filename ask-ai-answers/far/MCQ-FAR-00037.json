@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00037.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a rear-view mirror and a windshield. Confirmatory value looks back: was the earlier view right? Predictive value looks ahead: what should we expect next?\n\n| Component | Direction | Grizzly's Year 2 sales |\n|---|---|---|\n| Confirmatory value | Back, at an earlier forecast | Checks the $4,800,000 forecast |\n| Predictive value | Forward, to future outcomes | Feeds the Year 3 projection |\n\nThe trap is the belief that past events cannot predict anything. Reported results are past events, yet they are the main input to forecasts, so they usually have both values at once.",
-      "followups": [
-        "How is confirmatory value different from verifiability?",
-        "Can old information lose its relevance?",
-        "Does an interim report have predictive value too?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00166.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "File first, win first, even before the money moves.\n\nFor each creditor, take the earlier of its filing date or its perfection date; the earlier of those two dates wins:\n\n| Creditor | Filed | Perfected | Priority date |\n|---|---|---|---|\n| Polar Bank | March 1 | April 10 | March 1 |\n| Kodiak | Never | March 15, by possession | March 15 |\n\nThe trap is comparing attachment or perfection dates alone. Kodiak attached and perfected first, which would matter if both interests were unperfected (first to attach) or only Kodiak's were perfected (perfected beats unperfected). Once both are perfected, a filing made before the loan reaches back to its own date.",
-      "followups": [
-        "Which wins between two unperfected security interests?",
-        "Does possession perfect an interest in a deposit account?",
-        "Is a painting in a business lobby equipment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

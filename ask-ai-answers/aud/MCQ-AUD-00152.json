@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00152.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Call now, write later.** The call is for the risk; the letter is for the record.\n\n- **The call:** a serious weakness found at interim, especially one that exposes the company to loss, goes to the audit committee right away.\n- **The letter:** the same weakness still goes in the written communication, by the usual deadline, whether or not it was discussed or fixed in the meantime.\n\nTwo traps sit on either side of the answer. Waiting treats 60 days as a target instead of a ceiling. Calling instead of writing treats the call as a substitute. The right answer does both.",
-      "followups": [
-        "Does the early oral warning need to be documented?",
-        "What must the written communication include?",
-        "Would a significant deficiency also justify an early call?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

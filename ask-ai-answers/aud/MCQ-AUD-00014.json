@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00014.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the loans into two bins:\n\n- **\"Anytime\" loans:** car loans collateralized by the car, loans secured by cash surrender value or cash deposits, and credit cards paid down to $10,000 or less by the due date.\n- **\"Before only\" loans:** everything else, including home mortgages, which are acceptable only if obtained before the lender became an attest client and kept current.\n\nA mortgage is never an \"anytime\" loan.\n\nThe trap is the pair of mortgages. Same bank, same kind of loan, both kept current, but one predates the audit relationship and the other does not, and only the older one survives.",
-      "followups": [
-        "What happens if the grandfathered mortgage's terms change?",
-        "Do the loan rules reach the senior's spouse too?",
-        "Must every permitted loan follow the bank's normal terms?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

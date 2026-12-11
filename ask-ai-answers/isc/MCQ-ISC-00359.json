@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00359.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**One, plus two, announced in one.**\n\n- **One** month from receipt is the normal deadline.\n- **Plus two** further months is the most an extension adds, for complex or numerous requests.\n- **Announced in one:** the controller must tell the person of the extension, with reasons, within the first month.\n\nSo the longest any request can take is three months from receipt: October 5 becomes January 5.\n\nThe question sets two number traps. December 5 adds one month instead of two. October 8 borrows the 72 hours from breach notification, a different clock for a different duty.",
-      "followups": [
-        "Is the response free of charge?",
-        "Who is the controller for this request?",
-        "Could Sun Bear extend again after January 5?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

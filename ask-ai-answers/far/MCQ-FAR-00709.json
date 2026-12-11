@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00709.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember the rule as **\"lowest significant input wins.\"** Both words count:\n\n| Input | Level | Significant? | Sets the level? |\n|---|---|---|---|\n| Yield curve, credit spread | 2 | Yes | Yes |\n| Bear's liquidity estimate | 3 | No | No |\n\nThe trap is spotting one unobservable input and jumping to Level 3. A Level 3 input moves the measurement to Level 3 only when it is significant. The other trap is Bear's own 7% borrowing rate: it is entity-specific and is not an input at all.",
-      "followups": [
-        "Why isn't Bear's borrowing rate an input?",
-        "What if the credit spread came from Bear's own estimate?",
-        "Would a quoted price for this exact loan be Level 1?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

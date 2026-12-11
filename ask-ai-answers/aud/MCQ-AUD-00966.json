@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00966.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**In an integrated audit, management grades its own controls, in its own words, with its own work.**\n\n- Grades its own controls: the assessment of effectiveness.\n- In its own words: in writing, in the representation letter.\n- With its own work: it did not use the auditor's procedures.\n- And it hands over its notes: all deficiencies it identified.\n\nThe trap is the \"no deficiencies exist\" choice. It sounds like the natural companion to an assessment of effective controls, but management's representation is about disclosure, not perfection: it has told the auditor about every deficiency its assessment found.",
-      "followups": [
-        "Which standard adds these representations?",
-        "How does item 2 differ from the assessment representation?",
-        "What deficiencies must management disclose to the auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00162.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One test, then two named exclusions.\n\n**The test:** does the person perform audit procedures on this engagement? If so, the person is on the team, whichever firm employs them.\n\n**The exclusions SAS 146 names:** the auditor's external specialists, and internal auditors giving direct assistance. Both perform work the auditor uses, and both are still out.\n\nThe engagement quality reviewer never passes the test in the first place: the reviewer evaluates the team's judgments and performs no audit procedures.\n\nThe trap is the direct-assistance internal auditor, who performs procedures under supervision much like a staff member. SAS 146 excludes that person anyway, while the component auditor, from another firm entirely, is in.",
-      "followups": [
-        "Is the engagement quality reviewer ever part of the team?",
-        "Why does the definition matter so much for group audits?",
-        "What did SAS 146 change about the engagement team?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

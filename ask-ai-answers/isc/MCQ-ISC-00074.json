@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00074.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words for three digits: **count, mix, move.**\n\n- **Count** the copies, production included: at least 3.\n- **Mix** the media: at least 2 types, such as disk and tape.\n- **Move** one away: at least 1 off site.\n\nEach wrong design fails one word. Disk and tape at headquarters never move. The lone tape in the vault does not count to three. Two disk appliances never mix.\n\nThe trap is forgetting that production counts. \"Two backups\" can sound short of three copies, but with the production data it is exactly enough, and \"one backup\" is only two copies, however safe the vault.",
-      "followups": [
-        "Why does the rule want two storage types?",
-        "Should one copy also be kept offline?",
-        "How does grandfather-father-son retention work?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

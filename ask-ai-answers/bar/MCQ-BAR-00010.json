@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00010.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture LIFO in a time of rising prices as \"expensive out, cheap left behind.\"\n\n- **Expensive out:** the newest costs go to cost of goods sold, so the turnover's numerator is bigger.\n- **Cheap left behind:** the oldest costs stay in inventory, so the turnover's denominator and current assets are smaller.\n\nBigger over smaller makes turnover higher. Smaller current assets over the same current liabilities make the current ratio lower: higher; lower.\n\nThe trap is reading \"higher turnover\" as \"better,\" and then expecting a better-looking company to have a better current ratio too. Both differences come from the accounting method, which is why an analyst restates the LIFO company to FIFO before comparing.",
-      "followups": [
-        "Does LIFO change the quick ratio at all?",
-        "What do I subtract to restate LIFO cost of goods sold?",
-        "How does LIFO affect reported pretax income here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

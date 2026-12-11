@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00483.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what is being done, not who is doing it. Each component has a verb:\n\n| Component | Verb |\n|---|---|\n| Governance and culture | Oversee, and set the tone |\n| Strategy and objective-setting | Decide how much risk to accept |\n| Performance | Assess and respond to each risk |\n| Review and revision | Watch for change and improve |\n| Information, communication, and reporting | Tell the right people |\n\n\"How much cyber risk will we accept?\" is the appetite question, and appetite lives with strategy.\n\nThe trap is the word \"board.\" Boards oversee, so governance and culture jumps out, but here the board is setting appetite, and the activity decides the component.",
-      "followups": [
-        "Does the board also oversee cyber risk under governance?",
-        "What happens to a risk that exceeds the appetite?",
-        "Which component covers reporting cyber risk to the board?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

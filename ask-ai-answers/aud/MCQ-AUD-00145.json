@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00145.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Same binding, separate voices.** Management's response can share the cover with the auditor's letter, but the auditor speaks only for its own part, and the disclaiming paragraph says so out loud.\n\nThree things the response never does:\n\n- It never has to be there (the auditor need not include it).\n- It never gets checked (the auditor need not evaluate it).\n- It never moves the deadline (the letter goes out on time either way).\n\nThe trap is \"test the corrective actions.\" It sounds diligent, but a financial statement audit gives no basis for vouching that controls now work, and the letter is designed to avoid that kind of assurance.",
-      "followups": [
-        "Can the auditor's letter describe management's planned fixes?",
-        "What if management's response arrives after the deadline?",
-        "How will readers know the response was not audited?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

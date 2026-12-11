@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00672.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask, \"Does Bear want euros to be worth more or less?\"\n\n- If Bear will **receive** euros, it wants them worth more. A weaker euro hurts: **loss**.\n- If Bear must **pay** euros, it wants them worth less. A weaker euro helps: **gain**.\n\nPut another way, the holder of a receivable wins when the foreign currency rises, and the debtor on a payable wins when it falls.\n\nThe trap is answering \"loss; loss\" because \"weakening\" sounds bad. It is bad only for the side waiting to collect euros.",
-      "followups": [
-        "What if the euro had strengthened instead?",
-        "How do I measure the gain for just one year?",
-        "Is euro cash treated like a receivable or a payable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

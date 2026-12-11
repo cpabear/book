@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00609.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Leave and lose it\" means it pays for staying. If a seller forfeits the money by quitting, the money buys future work, so it is compensation, not part of the price.\n\nA quick test: imagine a founder resigns the day after closing. If the payment disappears, it was never paid for Cub.\n\n| Payment | Founder leaves early | Treatment |\n|---|---|---|\n| Earn-out for the business | Still paid if the target is met | Contingent consideration |\n| Payment tied to staying | Forfeited | Compensation expense |\n\nThe trap is the revenue target. A target makes the payment look like an earn-out, but the forfeiture clause overrides the label. The comparable salaries are a second lure: pay levels matter only when the payment is not tied to continued employment.",
-      "followups": [
-        "Does the agreement's label for the payment matter?",
-        "How does this affect the goodwill Kodiak records?",
-        "What if only one founder's payment had a forfeiture clause?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

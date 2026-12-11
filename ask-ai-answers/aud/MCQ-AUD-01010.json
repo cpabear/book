@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01010.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A net with $3 million holes cannot catch a $1 million fish.\n\nA compensating control counts only if its mesh is finer than materiality. The CFO's review lets through every variance up to $3 million, so a $1 million misstatement swims right past it.\n\nThe trap is that the review sounds impressive: the CFO does it, every month, against a budget. Seniority and frequency are about who and how often. The test is how small a misstatement the review would catch. Ask \"is the threshold below materiality?\" before anything else.",
-      "followups": [
-        "Can a manual review ever compensate for a missing control?",
-        "What did the missing three-way match fail to prevent?",
-        "Does the CFO's review count as an entity-level control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

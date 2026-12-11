@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00593.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The hash proves what; the chain proves who.\n\n- **Hash:** the image is the same bits it was on the day it was made.\n- **Chain of custody:** every hand the drive and the image passed through, with dates and reasons.\n\nCounsel's question is about possession (\"who has had it\"), so it is the chain.\n\nThe trap is the hash, because it is the most technical-sounding and clearly matters in court. It does matter, but for a different question: whether the image changed, not who held it.",
-      "followups": [
-        "What happens if the custody log has a gap?",
-        "Who records the image's hash, and when?",
-        "What gets captured before the disk is imaged?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

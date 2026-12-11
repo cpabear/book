@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00837.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Going concern trouble lives where the obligations are. Ask of each procedure: \"Does it look at what Panda owes, when it is due, or whether the cash will be there?\"\n\n- **Yes:** debt agreements, analytical procedures on liquidity and losses, the subsequent events review, minutes, lawyers' letters, confirmations of financial support.\n- **No:** inventory counts, control tests over disbursements, vouching equipment additions.\n\nThe trap is that every choice is a procedure the auditor really performs on most audits, so none looks wrong on its face. The question asks which one is aimed at the ability to pay.",
-      "followups": [
-        "Does the auditor design special going concern procedures?",
-        "Why are lawyers' letters on the list?",
-        "Can analytical procedures alone raise substantial doubt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

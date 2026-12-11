@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00354.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each look-alike principle its own question word:\n\n- **For what?** Purpose limitation.\n- **How much?** Data minimization.\n- **How right?** Accuracy.\n- **How long?** Storage limitation.\n- **How safe?** Integrity and confidentiality.\n\nSun Bear's problem is five years of keeping data it no longer needs, which is a \"how long\" problem.\n\nThe trap is the encryption. It makes the records look well handled, and it does satisfy \"how safe.\" But a principle met does not excuse a principle broken: safe data kept too long still violates storage limitation.",
-      "followups": [
-        "Can a customer make Sun Bear erase the old records?",
-        "How does data minimization differ from storage limitation?",
-        "Is encryption the same as anonymizing the records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

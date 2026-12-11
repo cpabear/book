@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00245.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A poisoned well: drawing more water from the same well does not help. When the people who would supply the evidence have already falsified it, no amount of testing, staffing, or representation fixes the source.\n\n| Financial statement level risk | Response |\n|---|---|\n| Serious, but more careful work can address it | Overall responses: skepticism, experienced staff, supervision |\n| So serious the evidence itself cannot be trusted | Consider whether an audit can be performed; AU-C 705 |\n\nThe trap is \"Assign more experienced staff and increase the supervision of the work.\" Those are the standard answers to a financial statement level risk, so they look right. But they assume the evidence is sound and only the work needs more care.",
-      "followups": [
-        "What other condition can make an audit impossible?",
-        "Why is management's integrity a pervasive risk?",
-        "Can the auditor withdraw from every engagement?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

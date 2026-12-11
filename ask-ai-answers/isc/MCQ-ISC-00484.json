@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00484.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Five responses, five short sentences:\n\n- **Accept:** \"Leave it.\"\n- **Avoid:** \"Don't do it.\"\n- **Pursue:** \"Take on more.\"\n- **Reduce:** \"Make it smaller.\"\n- **Share:** \"Let someone else carry part of it.\"\n\nInsurance does not make a breach smaller or less likely. It hands part of the bill to the insurer, so it is share.\n\nThe trap is thinking of insurance as reducing the risk because it reduces the loss Panda bears. Ask whether the action changes the chance or size of the incident itself. MFA does, so it reduces; insurance only moves part of the cost, and Panda still answers to its customers.",
-      "followups": [
-        "How do I tell avoiding a risk from accepting it?",
-        "What is mitigate in four-response policies?",
-        "When would avoiding a risk make sense?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

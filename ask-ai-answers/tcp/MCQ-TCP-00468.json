@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00468.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two tests, two questions:\n\n| Test | Asks | Looks at |\n|---|---|---|\n| Organizational | What do the papers say? | Articles of incorporation, trust instrument, or articles of association |\n| Operational | What does it actually do? | Its activities |\n\nFor the papers, think \"purposes locked in, assets locked in\": the articles must hold the purposes to exempt ones, and they must keep the assets in exempt hands even after the organization dissolves. Investing and modest lobbying are fine on paper, because they are incidental or insubstantial.\n\nThe trap is reading permissions as problems. Investing and lobbying sound like nonexempt activities, but neither fails the test. The one clause that breaks it is the one that lets the assets leave for members.",
-      "followups": [
-        "Which activities would fail the operational test?",
-        "What else can cost an organization its exemption later?",
-        "Why can't insiders share in a charity's net earnings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

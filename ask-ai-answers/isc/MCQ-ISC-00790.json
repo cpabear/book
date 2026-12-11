@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00790.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One line to keep the pervasive pair straight: adverse means the auditor saw it fail; a disclaimer means the auditor could not see.\n\nBefore choosing between them, ask \"Did the service auditor get the evidence?\" Here the stem answers it directly: it obtained all the evidence it needed. So a disclaimer is off the table, however widespread the problems are.\n\nThe trap is the word \"pervasive\" in the disclaimer choice. Pervasive belongs to both outcomes, so it cannot decide between them. The cause decides: documented failure leads to adverse, missing evidence to a disclaimer.",
-      "followups": [
-        "What does \"pervasive\" mean for a SOC 2® opinion?",
-        "Can a misstated description lead to an adverse opinion?",
-        "What causes a scope limitation in a SOC examination?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

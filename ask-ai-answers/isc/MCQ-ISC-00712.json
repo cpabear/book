@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00712.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Fix the opinion where the error lives.** Find which subject is wrong, then modify that subject's opinion and no other.\n\n- The description left out a change: the **description** opinion.\n- The backup tools worked before and after: no change to the **controls** opinions.\n\nThen pick the strength: confined to one part means qualified; pervasive means adverse.\n\nThe trap is letting good test results speak for the description. Both tools working tells users nothing about the switch between them, which is exactly what DC9 wants them told.",
-      "followups": [
-        "What details of a change does DC9 require?",
-        "What would the paragraph before the opinion explain?",
-        "Would correcting the description remove all mention of it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

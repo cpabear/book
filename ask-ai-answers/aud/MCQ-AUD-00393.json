@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00393.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No move without a document, and no document without a number.\n\n- The **approval** authorizes the move.\n- The **document** records it when it happens.\n- The **number** proves none went missing.\n\nThe trap is the year-end count. It sounds like the strongest check on inventory, and it would show a shortage, but months late and with no way to tell which job the materials went to. When the risk is that each move goes unrecorded, the control has to sit at the move itself.",
-      "followups": [
-        "Which assertion does prenumbering mainly address?",
-        "What does a year-end count address instead?",
-        "Why lock the storeroom as well?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

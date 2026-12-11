@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00626.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One factor is the odd one out. Confidence and the expected rate move **with** sample size; the tolerable rate moves **against** it; population size barely moves it at all.\n\nA phrase to hold it: \"sure or suspicious, test more; tolerant, test less.\" More sure (higher confidence) or more suspicious (a higher expected rate) means a bigger sample; more tolerant (a higher tolerable rate) means a smaller one.\n\nThe trap is population size. Going from 5,000 to 50,000 credit memos sounds as if it must change the sample a lot, but for large populations it has little effect, and a larger population never shrinks the sample.",
-      "followups": [
-        "What sample size fits a 10% tolerable rate?",
-        "How much does a 1% expected rate add?",
-        "Does the same logic apply to discovery sampling?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

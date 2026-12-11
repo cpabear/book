@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00752.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"finance leaseback, financing transaction.\"** If the seller-lessee would have a finance lease, it has kept control, so the whole deal is just borrowing.\n\n| Leaseback for the seller-lessee | Treatment |\n|---|---|\n| Operating (and no disqualifying repurchase option) | Sale: derecognize the asset, recognize the full gain, record the leaseback |\n| Finance | Failed sale: keep and depreciate the asset, record a financial liability |\n\nThe trap is the 85% present value. It misses the 90% benchmark and makes the leaseback look operating, but the lease-term test settles it: 25 of 30 years is a major part. Run all five criteria before you call a leaseback operating.",
-      "followups": [
-        "What is a disqualifying repurchase option?",
-        "How is the financial liability reduced over time?",
-        "Can a price above fair value make a sale fail?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

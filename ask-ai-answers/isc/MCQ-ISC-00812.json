@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00812.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No evidence, no verdict.\n\nAn adverse opinion is a verdict: guilty, the controls failed. A disclaimer is the court declining to rule because the records are gone. Bear Co.'s lost records leave the service auditor unable to say either way about nine months of manual controls, so it cannot reach any verdict at all.\n\nThe trap is the adverse choice, because \"cannot be shown to have operated\" sounds like a failure. Absence of proof that controls worked is not proof that they failed. Missing evidence leads only to a qualified opinion or a disclaimer, never to adverse.",
-      "followups": [
-        "What makes a scope limitation pervasive rather than confined?",
-        "Would documented failures in those months change the answer?",
-        "Could an inquiry of staff replace the lost records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

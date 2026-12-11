@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01250.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the words in the report to the engagement:\n\n- **\"In our opinion\":** an examination.\n- **\"Nothing came to our attention\":** an AU-C 806 report from the financial statement auditor.\n- **\"Not aware of any needed modifications\":** a review, which compliance engagements do not allow.\n- **\"Here is what we did, and here is what we found\":** agreed-upon procedures.\n\nWhen the engaging party picks the procedures and wants to judge the results itself, the report is the last line: procedures and findings, nothing more.\n\nThe trap is the negative assurance choice, which sounds modest enough for an AUP report. But even \"nothing came to our attention\" is assurance, and an AUP report gives none.",
-      "followups": [
-        "Can AUP be performed on controls over compliance?",
-        "Why can't this CPA give negative assurance?",
-        "How did the chapter's grantor example use AUP?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

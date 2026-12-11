@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00805.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Odd deal? Ask who's on the other side, and why.\"\n\nBefore relying on an unusual transaction, the auditor needs two answers: who the counterparty is, and what business reason explains the terms. Everything else waits on those.\n\nEach wrong choice answers a different question:\n\n- Board approval: was the sale authorized?\n- Confirmation: does the buyer agree it owes the note?\n- Disclaimer: a report decision made before the facts are in.\n\nThe trap is the confirmation, because it is real evidence about the note. But it cannot reveal ownership or purpose, which is what this sale's warning signs are about.",
-      "followups": [
-        "What makes a transaction \"significant unusual\"?",
-        "How would the auditor judge whether the note is collectible?",
-        "What if management won't say who owns the buyer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

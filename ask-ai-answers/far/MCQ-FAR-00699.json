@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00699.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what changed: **the goal or the guess?**\n\n| What changed | Treatment |\n|---|---|\n| The goal: a different generally accepted method | Change in accounting principle, retrospective |\n| The guess: a better way to estimate the same fair value | Change in accounting estimate, prospective |\n\nPolar still measures the shares at fair value; it only found a better way to estimate it. Same goal, better guess, so the change is prospective.\n\nThe trap is the word \"technique,\" which sounds like a method and pulls toward a change in principle. Also resist calling the old value an error: it was right on the information Polar had then.",
-      "followups": [
-        "Why doesn't Polar restate Year 1?",
-        "What makes a new technique more representative?",
-        "Are changes in technique disclosed for Level 1 measurements?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

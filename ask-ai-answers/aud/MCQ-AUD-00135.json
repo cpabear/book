@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00135.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The planning meeting is a **tell-and-ask**: tell the committee the shape of the audit, then ask what it knows. Fraud, risks, and regulators are the ask.\n\nKeep the audiences straight by what each one does:\n\n- **The committee oversees,** so it hears the overview and shares its views.\n- **Management runs the business,** so it gets the PBC list and arranges access.\n- **The auditor decides** the procedures and the materiality amount, and asks no one to approve them.\n\nEach wrong choice hands a job to the wrong party: approving materiality and reviewing the audit program to the committee, which oversees but does not direct the audit, and preparing schedules to the committee instead of management.",
-      "followups": [
-        "Should the partner ask about concerns regarding management?",
-        "Who prepares the schedules on a PBC list?",
-        "Can the partner share when inventory counts will happen?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

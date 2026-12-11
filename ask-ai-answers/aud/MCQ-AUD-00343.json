@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00343.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Can't take it away? Watch it, and let someone else do the watching.**\n\n| Kind of excess access | Control |\n|---|---|\n| Access nobody needs, such as a former employee's account | Remove it |\n| Access that is needed, such as a database administrator's | Limit it, log it, and have an independent person review the log |\n\nThink of a bank vault: the staff who need the vault keep their keys, but a camera records every visit, and the tapes go to someone outside the vault crew.\n\nThe trap is the self-review. It looks like monitoring, with a log and a weekly schedule, but the person checking is the person being checked.",
-      "followups": [
-        "Who would be independent enough to review the log?",
-        "How could weak logging help an administrator hide changes?",
-        "Who else besides database administrators has privileged access?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

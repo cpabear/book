@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00695.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Match the change to the room where it was decided.**\n\n- A server patch is decided in change management, so it is in the change log.\n- A new vendor is decided when someone signs and pays, so it is in the vendor file and contracts.\n- A reorganization or a new security chief is decided in the boardroom, so it is in the minutes.\n\nThe trap is the firewall reports. They are security records, and the question mentions security personnel, so they feel related. But they track settings, not people or structure. Ask where the decision was made, and look there.",
-      "followups": [
-        "Where would a decision to switch hosting providers appear?",
-        "Is a new security manager a significant change?",
-        "Would the minutes also reveal new providers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00845.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Moving the cliff is not enough; it has to move past the end of the road.\n\n- **The road** is the look-ahead period. For a nonissuer, it ends one year after the statements are available to be issued: March 15, Year 3.\n- **The cliff** is the payment Sloth cannot make. The extension moved it from May 31, Year 2, to January 31, Year 3, still on the road.\n\nA plan has to be both real (probable it happens) and sufficient (probable it fixes the problem within the period). Sloth's is real but not sufficient.\n\nThe trap is measuring from the balance sheet date. January, Year 3, is past December 31, Year 2, so it looks safe. That yardstick belongs to an issuer's auditor under AS 2415.",
-      "followups": [
-        "What if the extension ran to April 30, Year 3?",
-        "Is a signed agreement enough to pass the first test?",
-        "Where does the look-ahead period end for an issuer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

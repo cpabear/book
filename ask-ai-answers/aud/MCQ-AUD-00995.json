@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00995.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two gates, then a floor:\n\n- **Gate 1, required?** Yes means RSI and limited procedures.\n- **Gate 2, engaged?** Yes means an \"in relation to\" opinion.\n- **The floor:** anything else in the annual report still gets read and considered.\n\nPolar's summary passes through both gates, so it lands on the floor: read it, consider it, give no opinion.\n\nThe trap is the \"none\" choice. It gets both gates right, then forgets the floor. Being optional and outside the engagement does not free the auditor from reading what sits in the annual report.",
-      "followups": [
-        "What are the limited procedures for RSI?",
-        "Is the chief executive's letter other information too?",
-        "What does \"materially inconsistent\" mean for the auditor?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

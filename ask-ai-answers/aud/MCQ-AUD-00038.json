@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00038.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count voices, not interviews. The CFO and the controller are two people but one voice: management's. A plan that can be contradicted needs at least one voice management does not control.\n\nQuick test for any risk assessment plan: if every source reports to the CFO or comes from last year's file, the plan can only confirm what the team already believes.\n\nThe trap is the written confirmation from the CFO and controller. It sounds like stronger evidence, but it is the same voice on paper. The 4% growth in line with the industry is a second lure, suggesting nothing needs checking.",
-      "followups": [
-        "What does \"corroborative evidence\" mean here?",
-        "Are news reports reliable enough for risk assessment?",
-        "Is this requirement part of professional skepticism or judgment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

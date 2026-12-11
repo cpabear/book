@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00183.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the goods, not the paperwork. Under FOB shipping point, the sale happens when the goods leave the dock, so the date to trust is the one that records that: ShipDate. Orders, invoices, and postings are paperwork around the sale.\n\nThen sort the rest by role: PostDate is the suspect (what the test checks), not the witness (what it is checked against).\n\nThe trap is InvoiceDate. In Bear Co.'s dictionary it means the shipping date, so it feels like the natural choice. At Kodiak it lags shipment by a business day, which is just enough to move a last-day shipment into the next year. Read the description, not the field name.",
-      "followups": [
-        "Why can't OrderDate decide the period?",
-        "What does Bear Co.'s dictionary say InvoiceDate means?",
-        "What if ShipDate were stored as text?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

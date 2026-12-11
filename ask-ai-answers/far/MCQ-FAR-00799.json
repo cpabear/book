@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00799.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Keep the two words apart:\n\n| Word | Used in | Means |\n|---|---|---|\n| Expenditure | Governmental funds | Spendable resources went out: purchases, debt payments, salaries |\n| Expense | Government-wide and proprietary funds | Resources were used up: salaries, depreciation, accrued interest |\n\nA quick test for the government-wide view: did the government use something up, or did it just swap one asset or liability for another? Buying trucks swaps cash for trucks, and repaying principal swaps cash for less debt. Only depreciation uses something up.\n\nThe trap in this question is that the three cash payments look like costs, while the one non-cash item is the only true expense. And taxes collected for someone else are never the government's expense at all.",
-      "followups": [
-        "Does a governmental fund ever report depreciation?",
-        "Are salaries both an expenditure and an expense?",
-        "Is interest accrued at year-end an expenditure in the General Fund?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

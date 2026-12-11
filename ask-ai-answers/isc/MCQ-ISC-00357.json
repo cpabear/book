@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00357.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Six rights fix the data; one fixes the decision.**\n\nAccess, rectify, erase, restrict, port, object: each of these is about the personal data itself and how it is held or used. The automated-decision right is different. It puts a human back in the loop when a machine alone makes a decision that significantly affects someone, such as refusing a loan.\n\nSo read what the person actually wants. \"My data is wrong\" is rectification. \"A machine decided, and I want a person\" is the automated-decision right.\n\nThe trap is rectification, because \"correct\" sounds like \"reconsider.\" She is asking for a different decision maker, not different data.",
-      "followups": [
-        "Which right lets her move her data to another bank?",
-        "Is a loan refusal a decision with legal effects?",
-        "Can the bank charge a fee for her request?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

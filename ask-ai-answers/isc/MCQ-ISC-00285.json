@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00285.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The sloped top looks like a keyboard seen from the side, and that is the point: it marks data being typed in by a person.\n\nSort any step with two questions:\n\n1. Does a person do it, or the computer? The computer gets a rectangle.\n2. If a person, does data go into the system? Yes is a sloped top (manual input); no is a trapezoid (manual operation).\n\nThe trap is that the clerk does both kinds of handwork. The count is a manual operation, but the typing is a manual input, because it enters data. \"By hand\" alone does not decide the symbol; whether data goes in does.",
-      "followups": [
-        "What symbol would a packing slip get?",
-        "Why are manual inputs a focus for reviewers?",
-        "How does a system flowchart differ from a document flowchart?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

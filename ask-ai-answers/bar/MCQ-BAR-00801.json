@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00801.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Follow the decisions, not the titles.** The CODM is whoever decides who gets what, based on the segments' results, and does it regularly.\n\nAt Kodiak, the board approves the budget once a year, and the CFO's staff writes the reports. Neither decides month to month where capital and staff go. The executive committee does, so it is the CODM.\n\nThe traps reward impressive titles and busy work: the board sounds most senior, and the CFO's office handles the numbers. And a group can be the CODM just as well as one person.",
-      "followups": [
-        "Does a single-segment company also disclose its CODM?",
-        "What must Kodiak say about how the CODM uses measures?",
-        "Who is the CODM in the chapter's Polar example?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

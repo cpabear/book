@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00021.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Keep gifts trivial; keep entertainment reasonable.**\n\n- **Gifts** (something the member keeps): must be trivial and inconsequential, like a branded umbrella every visitor gets.\n- **Entertainment** (time spent with client personnel): must be reasonable, like a business dinner or a ballgame together.\n\nSort first, then test. A $1,200 watch lands in the gift bin, where only trivial items pass.\n\nThe trap is cost. The dinner and the ballgame may each cost more than the umbrella, yet they pass, because entertainment is measured by reasonableness, not triviality. Do not compare prices across the two bins.",
-      "followups": [
-        "Which factors decide whether entertainment is reasonable?",
-        "Does it matter whether client managers attend?",
-        "What if the watch were a small branded pen?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

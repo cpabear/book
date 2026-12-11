@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00723.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Once the adjustment is in the note, it belongs to the note. Treat it like a bond premium: a premium is not written off on one day or left untouched until maturity; it is amortized over the remaining life. The $30,000 is the same.\n\nWhen a hedge ends, ask where the leftover lives:\n\n- **Fair value hedge:** in the **carrying amount**, so it is **amortized**.\n- **Cash flow hedge:** in **AOCI**, so it **waits** for the hedged transaction.\n\nThe trap is \"Keep it in the carrying amount until the note is repaid.\" It is half true, which makes it tempting: the adjustment does stay in the carrying amount, but it is amortized, not frozen.",
-      "followups": [
-        "How would a cash flow hedge's AOCI be treated here?",
-        "Is the $30,000 ever recognized as a gain at once?",
-        "What if the hedge had failed effectiveness instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

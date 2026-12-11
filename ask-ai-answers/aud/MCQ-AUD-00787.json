@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00787.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three different events, three different results:\n\n| What happened | Report effect |\n|---|---|\n| The lawyer can't predict the outcome | Inherent uncertainty: check the disclosure; no modification for it |\n| Substantial doubt remains, adequately disclosed | Unmodified, plus a going concern section |\n| The lawyer won't respond, or the disclosure is inadequate | Modified opinion |\n\nCub has the first two and not the third.\n\nThe trap is the disclaimer. \"Too uncertain to evaluate\" sounds like missing evidence, but the lawyer answered fully. An unpredictable outcome is what the going concern section describes, not a hole in the audit.",
-      "followups": [
-        "Does the going concern section replace an emphasis paragraph?",
-        "What if insurance would cover most of the damages?",
-        "When would the opinion be adverse instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00970.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Use the \"because\" test. A good MD&A analysis sentence has a \"because\" in it, stated or implied, followed by a fact.\n\nThe three wrong sentences each fail a different way:\n\n- **How much:** restates the change without a reason.\n- **How good:** praises instead of informing.\n- **What next:** predicts instead of reporting what is known.\n\nThe right sentence answers \"why\": because new construction raised property tax revenue. The trap is the restating sentence, which is accurate and precise, and still not analysis.",
-      "followups": [
-        "Is a sentence with a cause but no amount acceptable?",
-        "What tone does GASB require for MD&A?",
-        "Would \"a hiring freeze reduced costs\" pass the test?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

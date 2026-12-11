@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00023.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the six rows of the responsibility table as a sandwich:\n\n- **Top slice** (data centers, physical network, virtualization): always the provider's in the cloud.\n- **Filling** (operating system, application): the part that moves as the model changes.\n- **Bottom slice** (data, access): always the customer's.\n\nGoing from IaaS to SaaS hands over the filling. The slices stay put.\n\nThe trap is picking a slice. Physical security sounds like the big thing a SaaS provider takes over, but the IaaS provider already had it. Access and data sound technical enough to move, but they never do.",
-      "followups": [
-        "What happens to the payroll data when the old contract ends?",
-        "Why is access management always the customer's job?",
-        "What does security of the cloud cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

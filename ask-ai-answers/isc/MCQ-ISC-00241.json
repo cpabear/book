@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00241.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**`WHERE` is a bouncer; `CASE` is a name tag.**\n\nA bouncer turns rows away. A name tag never does: every row gets one, and a row that matches no `WHEN` gets a blank tag, NULL, unless an `ELSE` writes something on it. `GROUP BY` then gathers all the blank tags into one NULL group.\n\nThe trap is reading \"Unpaid\" the way a person would. Disputed invoice 5004 is unpaid in plain English, but `CASE` matches exact values, and 'Disputed' is not 'Open'. It is not dropped and not folded into another band; it shows up on its own, $9,500 under a NULL label.",
-      "followups": [
-        "What would ELSE 'Other' do to invoice 5004?",
-        "How would WHERE Status = 'Open' treat invoice 5004?",
-        "What does the Collected row total?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

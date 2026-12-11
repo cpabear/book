@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00794.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Inquiry opens the door; evidence has to walk through it.\n\nA quick filter for any \"test performed\" entry: could it be written before the year even started? A conversation about how the review works, the policy requiring it, or management's promise that it was done could all exist without a single review happening. Signed-off reports from 10 actual weeks could not.\n\nThe trap is that each wrong choice names something a service auditor genuinely gathers. Asking, reading the policy, and getting a representation all have a place in an examination. None of them, on its own, shows the control operated.",
-      "followups": [
-        "Is inquiry ever useful in a SOC 2® examination?",
-        "What does a policy tell the service auditor, then?",
-        "What does an inspection-only test look like?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

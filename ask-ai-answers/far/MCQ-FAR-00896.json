@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00896.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a seesaw: a counterbalancing error pushes one year's income up and the next year's down by the same amount.\n\n| | Year the error starts | Next year |\n|---|---|---|\n| Net income | One direction | The opposite direction |\n| Ending retained earnings | Wrong | Correct |\n\nA missed expense accrual starts by overstating income, so the next year's income is understated, and ending retained earnings shows no effect.\n\nThe trap is to report the Year 1 effects, \"Overstated; overstated,\" for Year 2. Check which year the question names, then flip the income effect and clear retained earnings.",
-      "followups": [
-        "Does a missed revenue accrual work the same way?",
-        "What if Grizzly caught the error before issuing Year 1 statements?",
-        "Why is the Year 2 balance sheet correct?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

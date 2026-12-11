@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00910.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, two different answers:\n\n- **Fund statements: \"What kind of fund is it?\"** An internal service fund, so it sits in the one combined internal service funds column. It is never major.\n- **Government-wide: \"Who are its main customers?\"** Enterprise funds here, so it follows them into business-type activities.\n\nA short phrase: \"Column by type, side by customer.\"\n\nThe trap is treating the government-wide rule as fixed. Most internal service funds land in governmental activities because most serve governmental departments, so that choice looks safe. Read the stem for who gets most of the bills. When enterprise funds do, the fund moves to business-type activities.",
-      "followups": [
-        "What if the general departments got most of the bills?",
-        "Can an internal service fund sit in an enterprise column?",
-        "Are nonmajor enterprise funds combined like internal service funds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

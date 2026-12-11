@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00565.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask in the language the respondent's records speak. A customer with a voucher system thinks in invoices, so ask about invoices.\n\n| The respondent's records track | Ask the respondent to confirm |\n|---|---|\n| A running balance owed to each supplier | The balance |\n| Each invoice separately, with no running balance | Each open invoice: number, date, amount, and whether it was unpaid at year-end |\n\nThe trap is the blank request. It sounds like the reliable upgrade, but it still asks for a total these customers cannot produce. Changing the form of the question does not help when the question itself does not fit the respondent's records.",
-      "followups": [
-        "Does a blank request ever help with these customers?",
-        "Are invoice requests more reliable than balance requests?",
-        "Which kinds of customers often use voucher systems?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

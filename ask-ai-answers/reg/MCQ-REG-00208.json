@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00208.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Adoption adds; only novation subtracts.**\n\n- Adoption adds the corporation to the contract, so the landlord now has two parties to look to.\n- A novation subtracts the promoter, and only the landlord can agree to it.\n\nSo the liable parties go from one (the promoter) to two (after adoption), and back to one (the corporation) only with a novation.\n\nThe trap is reading adoption as a handoff, as if the corporation stepped into the promoter's place. It does not. Polar's board adopted the lease, but the landlord never agreed to release anyone, so both Polar and the promoter are liable.",
-      "followups": [
-        "Is a promoter liable if the corporation is never formed?",
-        "Who must agree to a novation?",
-        "Does adoption release the promoter for rent already due?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

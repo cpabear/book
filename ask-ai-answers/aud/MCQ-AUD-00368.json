@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00368.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Evaluate the close the way a reporter covers a story:\n\n- **What** goes in and comes out: inputs, procedures, outputs\n- **How**: the IT involved\n- **Who**: the people from management who take part\n- **Where**: the locations involved\n- **Which entries**: the adjusting and consolidating entries\n- **Who watches**: oversight by management, the board, and the audit committee\n\nThe trap is the subledger postings. They are familiar and they do reach the ledger, but they belong to the transaction processes. The period-end evaluation is about what happens at the close itself, including entries like Polar's topside consolidating entries that never pass through a subledger.",
-      "followups": [
-        "Why is the financial close significant in every audit?",
-        "Can internal audit's work help in an integrated audit?",
-        "What makes a topside entry different from a standard entry?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

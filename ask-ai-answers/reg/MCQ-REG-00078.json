@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00078.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Respect, not deference.\"\n\nSince *Loper Bright* (2024), a court reading an ambiguous tax statute treats a Treasury regulation the way it would treat a thoughtful argument: it listens, and it may be persuaded, but the final call is the court's. The old *Chevron* rule, \"defer if reasonable,\" is gone.\n\nTo keep the hierarchy straight, rank the sources: the Code on top, then final regulations, then temporary regulations, then revenue rulings. None of the administrative sources binds a court on what the Code means.\n\nThe trap is the choice about deferring to a reasonable reading. It describes *Chevron* accurately, which is exactly why it is wrong: the exam may test whether you know that rule no longer applies.",
-      "followups": [
-        "Where do proposed regulations fit in the ranking?",
-        "What does a revenue procedure do?",
-        "Does a Supreme Court decision bind every court?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

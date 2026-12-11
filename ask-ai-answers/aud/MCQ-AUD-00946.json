@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00946.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat the representation letter and the auditor's report as twins: they share a birthday.\n\nThe other dates in the question each belong to something else:\n\n- **December 31:** the financial statements' date\n- **February 20:** the lawyer's response, close to the report date but not on it\n- **March 15:** the release, when Bear receives the report\n\nThe trap is the release date. It feels like the moment the audit is truly finished, but the auditor's responsibility for subsequent events ends on the report date, and so do management's representations. If a question gives the letter any date but the report date, that is the error.",
-      "followups": [
-        "What does the auditor do if the letter predates the report?",
-        "Is the internal control letter dated the same way?",
-        "Does an issuer's letter follow the same date rule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

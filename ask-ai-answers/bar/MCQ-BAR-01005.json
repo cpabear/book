@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01005.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the schedule as a photo album that starts the year the standard was first applied. Each year adds one photo until there are ten. Nobody retakes old photos when something changes; a caption explains it.\n\n- **Start:** the year the standard was first applied, not ten years back.\n- **Grow:** one year at a time, toward ten.\n- **Changes:** shown in the year they happen, explained in the notes to RSI.\n\nTwo traps sit in this question. One is filling in ten years with estimates; the other is restating earlier years for the new assumptions. RSI trend schedules do neither.",
-      "followups": [
-        "Is the OPEB schedule built prospectively too?",
-        "What counts as a factor that affects the trends?",
-        "Where does the Year 3 change appear in the schedule?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

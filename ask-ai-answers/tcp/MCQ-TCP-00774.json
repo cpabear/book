@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00774.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Deferred is not omitted. A like-kind exchange defers the gain, but the transfer still happened, and the Form 1099-S shows it. Give every information return a home on the return:\n\n| Disposition | Its home |\n|---|---|\n| Taxable sale of business property | Form 4797 |\n| Like-kind exchange of real property | Form 8824, then Form 4797 for any recognized gain |\n\nThe trap runs the other way from Logan's truck. There, the software called a vehicle trade-in a like-kind exchange, and the fix was to report a sale, because §1031 now covers only real property. Here the warehouse is real property and the exchange qualifies, so the fix is Form 8824: not a sale, and not a note.",
-      "followups": [
-        "What if the replacement building arrived after the deadline?",
-        "Which assets still qualify for like-kind exchanges?",
-        "Where does recognized gain from Form 8824 go?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

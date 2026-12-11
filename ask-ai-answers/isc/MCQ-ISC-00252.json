@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00252.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the two lists side by side, with a gap wherever one side has nothing to match:\n\n- **Inner join:** keeps only the rows with no gap.\n- **Left or right join:** keeps the gaps on one side.\n- **Full outer join:** keeps the gaps on both sides.\n\nA reconciliation hunts for gaps on both sides, so it needs the full outer join. Here that gives D-13 (in the books, not the bank) and D-14 (in the bank, not the books).\n\nThe trap is the pair of one-row choices. Each is the right answer for a join that looks at only one side, a left join from Receipts or a right join to BankDeposits.",
-      "followups": [
-        "Which join finds unmatched rows on one side only?",
-        "What does a NULL on the receipt side mean?",
-        "Is D-13 always a deposit in transit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

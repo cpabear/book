@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00492.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "If a person can type it or tap it, a fake page can pass it along.\n\n| Factor | Can the user hand it to a fake page? |\n|---|---|\n| Password | Yes, by typing |\n| Text or app code | Yes, by typing |\n| Push approval | Yes, by tapping Approve |\n| FIDO2 key or passkey | No: the key checks the site's address itself |\n\nPhishing resistance comes from taking the judgment away from the person. The key, not the employee, decides whether the site is genuine.\n\nThe trap is push notifications. No code is typed, so they feel safer, but the relayed sign-in sends a real request at the very moment the employee expects one.",
-      "followups": [
-        "Why are text-message codes weaker than app codes?",
-        "What is MFA fatigue?",
-        "Would a hardware token showing codes resist phishing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00933.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The auditor tells its own story.** Management writes the notes; the auditor writes the report, and the scope of the audit is part of the auditor's story.\n\nFor where in the report, remember the issuer disclaimer as \"**verdict, then reasons, then the basics**\":\n\n1. Verdict: we were engaged to audit, and we do not express an opinion.\n2. Reasons: a separate paragraph, right away.\n3. Basics: Basis for Disclaimer of Opinion, with only management's responsibility and the firm's registration and independence.\n\nThe trap is management's request. A note sounds cooperative and complete, but the scope of the audit is the auditor's to describe, so it stays in the auditor's report.",
-      "followups": [
-        "Does the issuer disclaimer say the audit followed PCAOB standards?",
-        "Are critical audit matters ever in a disclaimer?",
-        "What heading does the issuer disclaimer's first section use?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

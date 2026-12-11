@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00543.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count it and sum it.** A data file is like a delivery: the control totals are the packing slip. If the count and total on the slip match what is in the box, nothing fell out in transit.\n\n- **Completeness of the file:** record counts and dollar totals.\n- **Interpreting the file:** data types and a data dictionary.\n- **Authenticity and system controls:** who extracted it, who can post.\n\nThe trap is the data types choice. It is a genuine part of a good request and sounds technical and thorough, but it answers \"how do I read this file?\", not \"is anything missing?\"",
-      "followups": [
-        "Do control totals prove every sale was recorded?",
-        "Why would data types matter for the analysis?",
-        "Does it matter who at Polar runs the extraction?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

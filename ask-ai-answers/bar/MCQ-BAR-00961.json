@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00961.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a ladder of auditor involvement, from most to least:\n\n1. **Opinion:** the basic financial statements.\n2. **\"In relation to\" opinion:** supplementary information, such as combining statements.\n3. **Inquire and compare, no opinion:** RSI, such as MD&A.\n4. **Just read:** other information, such as the letter of transmittal.\n\nMD&A is on rung three. The trap is the two neighbors: rung two sounds right because MD&A supplements the statements, and rung four sounds right because MD&A is narrative like the letter. RSI gets more than a reading and less than any opinion.",
-      "followups": [
-        "What does the auditor compare MD&A against?",
-        "Is the statistical section audited?",
-        "How does the report describe the RSI procedures?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

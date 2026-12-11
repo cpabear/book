@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00667.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Item 2's verbs follow a transaction's whole trip. One way to hold them in order: **I**n **A** **R**ush, **P**eople **C**an **T**rip.\n\n- **I**nitiated\n- **A**uthorized\n- **R**ecorded\n- **P**rocessed\n- **C**orrected as necessary\n- **T**ransferred to the reports for user entities\n\nThe \"trip\" is the point: a description must show what happens when a transaction stumbles, not only when it runs smoothly.\n\nThe trap is item 4. A rejected upload sounds like an \"event,\" but it is still the employer's transaction, partway through processing. Item 4 is for amounts the system creates on its own, with no transaction behind them, such as a daily interest accrual.",
-      "followups": [
-        "What is an example of an item 4 condition?",
-        "Who should investigate uploads that fail edit checks?",
-        "Does item 2 apply to every class of transactions?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

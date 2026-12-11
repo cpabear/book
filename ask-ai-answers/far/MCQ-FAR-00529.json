@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00529.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four criteria, one picture: **Bear's name on it, ready to go, for a good reason, and Grizzly can't touch it.**\n\n| Criterion | Grizzly's facts |\n|---|---|\n| Substantive reason | Bear's plant is not ready: met |\n| Separately identified | Tagged as Bear's: met |\n| Ready for transfer | Ready to ship: met |\n| Seller cannot use or redirect it | Fails if Grizzly may ship it elsewhere |\n\nThe trap is the facts that sound bad but are not criteria. An unpaid bill and storage by the seller feel like reasons to wait, yet neither appears in the test. The fact that sounds harmless, a little flexibility to ship elsewhere, is the one that means Bear never got control.",
-      "followups": [
-        "Does the customer's request ever count against the arrangement?",
-        "What happens to the part of the price for storage?",
-        "When does Grizzly recognize revenue if a criterion fails?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

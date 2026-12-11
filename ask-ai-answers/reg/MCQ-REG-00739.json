@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00739.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of Form 2553 as two layers: a corporate layer underneath and an S layer on top. An ineligible member peels off the S layer, and the corporate layer stays. What is left is a C corporation.\n\nThen fix the date: the S layer comes off the day the ineligible member arrives, September 1, not at year-end.\n\nThe trap is \"back to the default.\" It feels as if an LLC that stops being an S corporation should fall back to its LLC default, a partnership. It cannot, because the corporate layer was elected, and an elected classification does not fall away on its own.",
-      "followups": [
-        "How many members can an S corporation LLC have?",
-        "Does an LLC's default classification ever return after an election?",
-        "What makes a member an eligible shareholder?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

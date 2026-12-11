@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01197.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three of the four eligibility requirements go with any grant. The fourth needs a volunteer.\n\n| Requirement | Mandated | Voluntary |\n|---|---|---|\n| Characteristics, time, reimbursement | Yes | Yes |\n| Contingency | No | Yes |\n\nMemory aid: \"Only a volunteer gets asked to go first.\" A contingency asks the recipient to take an action, such as raising matching gifts, before the provider gives anything, which fits an arrangement the recipient enters by choice. A mandated program is required of the county, not offered to it.\n\nThe trap is to treat reimbursement as voluntary-only because it sounds like a deal. A state can fund a program it requires by reimbursing allowable costs, so reimbursement requirements apply to both kinds.",
-      "followups": [
-        "What is an example of a contingency?",
-        "Which class are entitlements in?",
-        "Can a private donor's gift ever be government-mandated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

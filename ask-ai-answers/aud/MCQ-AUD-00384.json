@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00384.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Match each step to a verb, in order:\n\n1. **Start it:** initiate (the customer's order)\n2. **Say yes to it:** authorize (credit approval)\n3. **Write it down:** record (the sales order and invoice)\n4. **Work on it:** process (pricing, posting, summarizing)\n5. **Show it:** report (the ledger, the statements, the disclosures)\n\nThe trap is that authorization does not always look like a signature on a form. Here it is a person releasing an order the system held, and that release is the \"yes.\" Ask who decided the entity would take on the sale: the customer only asked, the clerk only typed, and the ERP only calculated. The credit manager decided.",
-      "followups": [
-        "Where does reaching the general ledger fit in the stages?",
-        "How do nonroutine transactions move through these stages?",
-        "What stage is a journal entry approval?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

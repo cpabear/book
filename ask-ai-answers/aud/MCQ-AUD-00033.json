@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00033.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A close relative's stock needs a **double yes**:\n\n1. Is it **material to the relative**?\n2. Does the covered member **know** of it?\n\nOne yes is not enough. Before asking either question, make sure the person is a covered member at all: partners in the lead partner's office are, and staff there are not.\n\nThe trap is the mother. Her holding is material, which makes it look like the answer, but the partner does not know of it, so it fails the second yes.",
-      "followups": [
-        "Would a spouse's immaterial direct holding impair independence?",
-        "What if the staff accountant joined the Kodiak audit?",
-        "Who are a covered member's close relatives?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

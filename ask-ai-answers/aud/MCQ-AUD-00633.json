@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00633.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "No paper, no sample. Attribute sampling needs something to look at on each item; a control that leaves no mark is watched and asked about instead.\n\n- **Leaves a mark** (initials, a documented match, a signature): sample the documents.\n- **Leaves no mark** (who does which job): observe and inquire.\n\nThe trap is that segregation of duties is a strong, familiar control, so it seems like it should be tested the usual way. Its strength lies in who does what, and that is not written on any document.",
-      "followups": [
-        "How would the auditor test a system edit on receipts?",
-        "What if some deposit summaries lacked initials?",
-        "What population fits the remittance match control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

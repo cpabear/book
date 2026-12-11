@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00865.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: does the company have securities registered with the SEC? If yes, it is an issuer, and PCAOB standards apply. \"Securities\" includes bonds.\n\n- **Registered stock or registered bonds:** issuer, PCAOB standards.\n- **Nothing registered:** nonissuer, AICPA standards, unless another rule, such as the one for registered broker-dealers, sends the audit to PCAOB standards.\n\nThe trap is equating a public company with publicly traded stock. Panda's family owns all its stock, but its public bonds put its audit under the PCAOB's standards.",
-      "followups": [
-        "How do the SASs relate to the ISAs?",
-        "Who sets the auditing standards for nonissuers?",
-        "Why do exam questions always say issuer or nonissuer?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

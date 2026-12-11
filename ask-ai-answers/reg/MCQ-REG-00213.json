@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00213.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short lines cover this question:\n\n- **Who may own:** individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations. A partnership or a corporation is not on the list.\n- **What they may own:** one class of stock. Voting can differ; rights to money cannot.\n\nThe trap is in the decoys. Nonvoting stock sounds like a second class, but it differs only in voting. A resident alien sounds foreign, but only nonresident aliens are barred. A death sounds disruptive, but the estate is an eligible owner. Only the partnership fails.",
-      "followups": [
-        "Can a nonresident alien own S corporation shares?",
-        "What is the most shareholders an S corporation may have?",
-        "Is an S corporation different under state law?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

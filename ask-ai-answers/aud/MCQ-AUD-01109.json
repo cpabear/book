@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01109.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "In a review, \"may\" beats \"must\" for going concern.\n\n- **Adequately disclosed doubt:** the conclusion stays clean, and an emphasis-of-matter paragraph is the auditor's option.\n- **Inadequately disclosed doubt:** that is a departure, and the report gets an exception.\n\nThe trap is carrying over the year-end habit. Polar's Year 1 audit report addressed the going concern doubt in a paragraph of its own, so it is tempting to think the review report must too. In the review, the paragraph is optional whenever the disclosure is adequate.",
-      "followups": [
-        "Is the conclusion modified when the doubt is disclosed?",
-        "Who decides whether to add the paragraph?",
-        "Can an other-matter paragraph appear in a review report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00108.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A dress rehearsal only counts if it is on the same stage.\n\nStaging's whole value is resemblance: if it differs from production in software versions or configuration, a passing test in staging predicts nothing. So when a change passes every test and still fails in production, look first at what differs between the two environments.\n\nThe trap is the masked data. \"Not copied as is\" sounds like the test was less realistic, but masking is required practice, and it keeps the format and volume that make tests realistic. The real difference was the database software, not the data.",
-      "followups": [
-        "Is masking test data ever optional?",
-        "What clue points to an environment mismatch?",
-        "Why shouldn't developers promote their own changes?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

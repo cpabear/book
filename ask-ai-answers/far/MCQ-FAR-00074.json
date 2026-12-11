@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00074.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **OCI gets a statement of comprehensive income, and it comes after net income.**\n\n| Permitted | Not permitted |\n|---|---|\n| One continuous statement: net income, then OCI, then comprehensive income | OCI only in the statement of changes in equity |\n| Two consecutive statements: the income statement, then a statement of comprehensive income | OCI only in the notes, or mixed into net income |\n\nThe trap is the statement of changes in equity. It does show AOCI changing, so it looks like enough, but it rolls a balance forward; it is not a performance statement. OCI must be presented in a statement of comprehensive income, and in the two-statement format, \"consecutive\" means immediately after the income statement.",
-      "followups": [
-        "What line ends the two-statement format?",
-        "Must the tax effect of each item be shown?",
-        "Why can't OCI be shown before net income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

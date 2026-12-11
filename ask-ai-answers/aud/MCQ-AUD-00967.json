@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00967.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Unaudited words get an \"unaudited\" label.** When management's words share the auditor's pages, the auditor may stamp them: not subjected to our procedures, no opinion expressed.\n\n| Choice | Why it fails or works |\n|---|---|\n| Disclaim an opinion on the response | Works: the optional paragraph from the sample |\n| Audit the response | Fails: plans are not audited |\n| Block the response | Fails: responses are common and permitted |\n| Reclassify the deficiencies | Fails: plans don't change severity |\n\nThe trap is the urge to engage with management's plans, either by auditing them or by softening the deficiencies because of them. The auditor does neither; it just labels them.",
-      "followups": [
-        "Why is the internal control letter restricted in use?",
-        "Who decides whether a deficiency is a material weakness?",
-        "Must management respond to the auditor's letter at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

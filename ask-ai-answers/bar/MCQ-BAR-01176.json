@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-01176.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The individual description is for the transfer that surprises a reader. Remember \"odd or once\":\n\n- **Odd:** inconsistent with the activities of the fund making it, such as capital project money paying for operations.\n- **Once:** not expected to occur routinely, such as a closing fund's leftover cash.\n\nTransfers made every year that fit their funds, for debt service, a transit subsidy, or a utility's yearly payment, are covered by the general description of purposes. The trap is that every choice is significant in amount. Size alone never earns an individual description; the transfer must also be odd or once.",
-      "followups": [
-        "Would a one-time transfer from the general fund need describing?",
-        "Is the debt service transfer eliminated government-wide?",
-        "What if the transit subsidy were a one-time payment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00344.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The author is never the courier.** Whoever writes a change does not carry it into production.\n\nThink of a sealed exam paper: the teacher who writes it can't also be the one who delivers it to the exam room, or the paper handed out might not be the one the department approved.\n\nA quick checklist for any change process: **request, test, approve (IT and business), separate environments, different hand to migrate.** Find the step that is missing.\n\nThe trap is that Ursa's process looks thorough. Three of the four features are strengths, and the restriction on programmers' access sounds like the separation the rules require, so the one exception, migration, is easy to read past.",
-      "followups": [
-        "What does separating environments mean in practice?",
-        "Would this matter as much for packaged software?",
-        "What is a change log used for?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

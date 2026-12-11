@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00990.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Classification follows the operating cycle. Where a business buys, makes or sells, and collects in a clear cycle, current versus noncurrent means something, so the balance sheet is classified. A bank has no such cycle: the money it holds and owes is its business.\n\n| Business | Clear operating cycle? | Balance sheet |\n|---|---|---|\n| Retailer, manufacturer, utility | Yes | Classified |\n| Commercial bank | No | Unclassified, in order of liquidity |\n\nThe trap is the utility. Plant is most of its assets, so a current group might seem hardly to matter, but utilities still classify, as Con Edison does. Only the bank, whose assets and liabilities are nearly all financial instruments, drops the current and noncurrent groups.",
-      "followups": [
-        "Does an unclassified balance sheet still start with cash?",
-        "Why do readers care about working capital?",
-        "How does JPMorgan Chase order its liabilities?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

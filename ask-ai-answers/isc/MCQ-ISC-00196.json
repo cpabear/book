@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00196.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "If the schema doesn't forbid it, the database allows it. A database has no sense of what looks suspicious; it says no only where a constraint says no.\n\nSo scan each row for a written rule it breaks:\n\n- Duplicate product name: `UNIQUE` says no.\n- Zero quantity: `CHECK` says no.\n- Status of Void: `CHECK` says no.\n- Tent at $380: nothing says no.\n\nThe trap is the below-list price. It feels like the row an auditor should catch, and it may be, but with a query that compares UnitPrice with ListPrice, not with a constraint.",
-      "followups": [
-        "Would a negative tent price be accepted?",
-        "Which constraint stops a line for product 204?",
-        "Why does the composite key allow product 201 here?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

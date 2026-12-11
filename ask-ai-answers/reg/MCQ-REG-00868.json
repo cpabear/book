@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00868.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask where the money came from, not what it is called.\n\n| Came from... | Type | Goes to |\n|---|---|---|\n| What the business does, or property it uses | Business income | Apportioned by formula |\n| A side investment | Nonbusiness income | One state: the property's state for real property income, the commercial domicile for interest and dividends |\n\nThe same word can land in either row. Interest on Grizzly's own installment sales came from its regular business, so it is apportioned. Interest on investment bonds would be nonbusiness and go to the commercial domicile.\n\nThe trap is pairing \"interest\" automatically with \"commercial domicile.\" That pairing holds only for nonbusiness interest.",
-      "followups": [
-        "Is a gain on selling a used factory business income?",
-        "Does an unusual sale make a gain nonbusiness income?",
-        "Is nonbusiness interest ever apportioned?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00373.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Count twice: once in total, once by state.**\n\n- **The total** decides HHS: 500 or more, and HHS hears at the same time as the members. Bear's total is 620.\n- **Each state** decides the media: more than 500 residents of that state, and its media outlets hear. Ohio has 540; Kentucky has 80.\n\nThe trap is letting the big total spill over into Kentucky. Once 620 people are involved, it feels as if every state should get media notice. But the media threshold is local: Kentucky's 80 never come close.\n\nA second trap is the \"unintentional\" choice. Good intentions do not make a mailing error to outsiders an exception.",
-      "followups": [
-        "Would a breach of 400 in one state need media notice?",
-        "Which exception covers opening the wrong member's file?",
-        "Who notifies Bear if its mailing vendor causes the breach?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

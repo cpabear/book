@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00567.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fishing for what is missing? Cast the net outside the list.\n\n- **Existence** (overstatement): start from the recorded balances and look for support.\n- **Completeness** (understatement): start from a source that would include what was left out, here the suppliers Panda does business with.\n\nA vendor that sold Panda a lot during the year but shows a zero balance is the best place to look, not the worst. The trap is the largest-balances choice. It feels thorough, and it suits receivables, where overstatement is the worry, but for payables it starts from the very list that may be missing the liability.",
-      "followups": [
-        "Why are zero-balance vendors worth confirming at all?",
-        "Does the same logic apply to confirming receivables?",
-        "What form of request suits a payables confirmation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00429.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the waiver as a lock with two keys:\n\n| Key | Test |\n|---|---|\n| Timing | Obtained **before** the statements are issued |\n| Length | Lasts **more than one year** from the balance sheet date |\n\nBoth keys must turn. Measure the length from the balance sheet date, December 31, Year 1, not from the day the waiver is signed. A grace period is the backup route, and it works only if a cure is **probable**.\n\nThe traps in this question each turn just one key. The waiver to December 1, Year 2, is on time but too short, at 11 months. The waiver signed April 10, Year 2, is long enough but too late, after the March 15 issue date.",
-      "followups": [
-        "What if the waiver ran exactly 12 months?",
-        "What makes long-term debt callable in the first place?",
-        "What if Bear issued its statements on April 30?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

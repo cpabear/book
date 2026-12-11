@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00457.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of 2019 as a birthday. A decree born before 2019 keeps old-law treatment for life: deductible by the payor, taxable to the payee. A modification is a haircut, not a rebirth. Raising or lowering the amount leaves the birthday alone. Only a modification that expressly adopts the new rules gives the decree a new, post-2018 birthday.\n\nThen one household check: even under an old decree, a payment is alimony only if the former spouses live apart when it is paid.\n\nThe trap is the word \"modified.\" Both 2022 modifications sound alike, but only the one that adopts the new rules changes the tax treatment.",
-      "followups": [
-        "What other tests must pre-2019 alimony meet?",
-        "How is a child-related drop in payments treated?",
-        "Is alimony an itemized deduction or an adjustment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

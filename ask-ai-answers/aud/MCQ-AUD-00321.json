@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00321.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Capitalize an expense and you overstate twice.\n\n- **Follow the credit:** a credit to an expense lowers expense, so net income goes up.\n- **Follow the debit:** a debit to an asset raises total assets.\n\nEvery entry has two sides, and this question is built so that each wrong choice reads only one of them, or reads the credit backward. Check each line's statement before picking the pair.\n\nThen notice the override profile: year-end, at the CFO's direction, no explanation, routine costs moved to the balance sheet. Capitalizing costs that should be expenses is one of the classic uses of an inappropriate entry.",
-      "followups": [
-        "Who normally records entries, and why does that matter?",
-        "What other purposes do inappropriate entries serve?",
-        "Would a round amount make this entry more suspicious?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

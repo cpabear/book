@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00757.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask three short questions, in order, and stop at the first \"no\":\n\n1. **Which one?** Is a specific asset identified, with no substantive right for the supplier to swap it?\n2. **How much?** Does the customer get substantially all of its benefits?\n3. **Who decides?** Does the customer direct how and when it is used?\n\nEach wrong choice fails one of the three: the swappable fleet fails \"which one,\" the shared truck fails \"how much,\" and Grizzly's drivers fail \"who decides.\"\n\nThe trap is that every choice involves trucks and three years of use. Using an asset is not the same as controlling it; a delivery service uses trucks too.",
-      "followups": [
-        "What makes a substitution right substantive?",
-        "What if Panda used two-thirds of the truck's capacity?",
-        "Can one contract hold a lease and a service together?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

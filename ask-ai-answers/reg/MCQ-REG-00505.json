@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00505.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Exempt from tax, not from the return, and not from basis. Ask three questions in order:\n\n1. Is it taxed? No.\n2. Is it reported? Yes, on Form 1040, line 2a.\n3. Does it change basis? Yes, it goes up.\n\nContrast it with the other K-1 item that is not taxed:\n\n| K-1 item | Taxed? | Basis |\n|---|---|---|\n| Tax-exempt interest | No | Up |\n| Distribution | No | Down |\n\nThe trap is assuming that \"not taxed\" means \"ignored\". Basis goes up for income the owner is credited with, taxable or not, and down for cash taken out.",
-      "followups": [
-        "Why does a distribution reduce basis instead?",
-        "Where does a K-1 capital loss go on Form 1040?",
-        "Is tax-exempt interest ever reported on Schedule B?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

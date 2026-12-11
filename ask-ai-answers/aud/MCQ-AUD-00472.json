@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00472.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Each control total guards one thing: pick the one standing in front of the field you care about.\"\n\n- Count guards the number of records.\n- Dollar total guards the amounts.\n- Hash total guards the field it is built from.\n\nThe word \"hash\" is a good hook: the sum is a meaningless hash of numbers, and that is fine, because its only job is to change when anything in the field changes.\n\nThe trap is the count of distinct customers. It sounds like it is about customer numbers, but it counts customers rather than checking each invoice's number, so a swap between two existing customers slips through.",
-      "followups": [
-        "Does a hash total show which record changed?",
-        "Why use a hash total if counts already agree?",
-        "Should all three control totals be used together?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

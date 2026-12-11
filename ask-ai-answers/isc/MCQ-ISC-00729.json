@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00729.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Run the \"perfect day\" test: imagine the control performed flawlessly, every time, by the right person. Then put the worst case on a calendar.\n\n- Day 0: the vendor releases a critical patch, the day after Polar's monthly cycle.\n- Day 7: Polar's commitment says the patch must be in.\n- About day 28: the next second Tuesday, when the patch actually goes in.\n\nIf the perfect version still misses the deadline, the flaw is in the design. Clean operating results cannot rescue it.\n\nThe trap is the sentence \"every monthly cycle ran on schedule and was signed off.\" That tells you the control operated as designed. It tells you nothing about whether the design was good enough, which is the question that decides this one.",
-      "followups": [
-        "What patch frequency would meet a 7-day commitment?",
-        "Would the answer change if no critical patches were released?",
-        "How is a design deficiency reported in the results?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00495.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Count the facts in the rule. If one decision checks several facts about the user, the thing being accessed, and the circumstances, it is attribute-based.\n\nKodiak's rule checks six: the approver's department, the approver's limit, the submitter's department, the amount, the device, and the time. A role is a single fact, \"this person is an approver,\" and cannot hold the rest.\n\nTwo cues sort the wrong choices:\n\n- **Central enforcement** alone does not make it mandatory; MAC needs clearances and labels.\n- **\"Depends on the job\"** alone does not make it role-based; the role count would be 60.\n\nThe trap is RBAC, because approval rights do depend on the job. But the job is only one of the facts the policy weighs.",
-      "followups": [
-        "What would 60 roles do to access reviews?",
-        "Does ABAC still need unique user IDs?",
-        "Is ABAC one of the blueprint's three models?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

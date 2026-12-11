@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00777.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of every failure: **what broke**, and **how did it get broken?**\n\n- What broke names the first criterion: the alerts stopped, so CC7.2.\n- How it got broken names the next: a change skipped testing and approval, so CC8.1.\n\nA quick pairing for causes: if the story includes \"edited in production,\" \"without approval,\" \"upgrade,\" or \"configuration change,\" think CC8.1.\n\nThe trap is CC6.2. An engineer touching production sounds like an access problem, but he was authorized to be there. The failure was in the change process, not in who could log in.",
-      "followups": [
-        "What does CC8.1 require before a change is deployed?",
-        "Which criterion covers vendor-caused failures?",
-        "Could one root cause affect three criteria at once?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

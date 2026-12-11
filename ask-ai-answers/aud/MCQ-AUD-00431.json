@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00431.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Independence points at whatever is being examined.\n\n- Panda's auditor examines Panda's financial statements, so it must be independent of Panda.\n- The service auditor examines the processor's controls, so it must be independent of the processor.\n\nPanda is just one reader of the processor's report, much as a lender is one reader of Panda's audited statements. The service auditor owes it no relationship.\n\nSo the checks before using the report are about the author and the rulebook: is the service auditor competent, is it independent of the processor, and were the standards it reported under adequate?\n\nThe trap is \"independence from Panda.\" It sounds natural because Panda is the client in this audit, but Panda is not the subject of the service auditor's work.",
-      "followups": [
-        "Who engages the service auditor in the first place?",
-        "Does the service auditor test any of Panda's controls?",
-        "Must the user auditor see the service auditor's working papers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

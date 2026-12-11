@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00140.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A signature binds the hand that wrote it.\n\nGrizzly signed, so Grizzly is bound. Panda did not, so Panda is not. The Statute of Frauds asks only whether the party against whom enforcement is sought signed a writing with the essential terms.\n\nThe question sets two near misses:\n\n- **Requiring both signatures.** The statute never needs both, only the signature of the party being held to the deal.\n- **Reaching for the parol evidence rule.** That rule limits what can be added to a final writing; it does not say when a writing is required.",
-      "followups": [
-        "Can an oral contract for land ever be enforced?",
-        "What does MY LEGS stand for?",
-        "What if Panda had signed and Grizzly had not?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

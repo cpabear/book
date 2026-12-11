@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00263.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a ladder. Every fraud climbs to management. It climbs further, to those charged with governance, only if one of three things is true:\n\n- **Who:** management did it\n- **Role:** someone with a significant role in internal control did it\n- **Size:** anyone did it, and it caused a material misstatement\n\nA clerk with no control role, and $3,000 against $400,000: none of the three, so it stops at management.\n\nThe trap is \"as for every fraud found.\" It sounds like the cautious answer, but the governance rung has conditions, and this theft meets none of them.",
-      "followups": [
-        "What if a manager had stolen the $3,000?",
-        "Must the auditor report the theft to the police?",
-        "What does the theft suggest about inventory controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

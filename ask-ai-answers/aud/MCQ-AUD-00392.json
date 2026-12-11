@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00392.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Hours × rate: guard each factor at its source.\n\n- **Hours:** the supervisor, who saw the work.\n- **Rate:** HR, which set the pay.\n\nBeware a control that sounds thorough but checks a different factor or a later step. Recalculating net pay checks deductions; reconciling the bank account checks payment; approving rates checks the rate. None of them knows whether the hours were worked. Only the person who watched the work can vouch for the hours.",
-      "followups": [
-        "Who controls the rate side of the calculation?",
-        "Why approve hours before payroll runs, not after?",
-        "What else does treasury do in the payroll process?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

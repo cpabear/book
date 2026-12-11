@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00448.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat the tool like a new staff member on the engagement. You would not let a first-year associate's work go unreviewed because the firm hired them, and you would not check only the items they told you about. The same three duties apply: know what they can do (understand), watch how they work (supervise), and check what they hand in (review).\n\nThe trap in this question is the flagged list. Reviewing the 85 hits only confirms what the tool found. The bigger risk with an AI tool is what it missed, so the unflagged contracts need a look too.",
-      "followups": [
-        "Who is responsible if the client's AI tool is wrong?",
-        "Would the auditor's report ever mention the tool?",
-        "How does completeness apply to the tool's output?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

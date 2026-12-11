@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01005.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Walk the path before you guard it. You cannot decide where to post guards (the controls to test) until you have walked the route a sale takes and seen where it could go wrong. That walk is the walkthrough, and it comes right before selecting controls.\n\nThe trap is the confirmation. It is a familiar revenue-cycle procedure, but it checks a balance at year-end, not the process that produced it. Ask whether a procedure shows how transactions flow. Only the walkthrough does.",
-      "followups": [
-        "What comes after the walkthrough in the top-down approach?",
-        "Why not test every control in the revenue cycle?",
-        "Do entity-level controls change how much I test later?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

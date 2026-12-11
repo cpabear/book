@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00310.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember it as **\"Can Grizzly walk away with it?\"**\n\n| Grizzly can... | Result |\n|---|---|\n| Take the software without significant penalty **and** run it on its own or a third party's hardware | Software license: internal-use software |\n| Not do both | Service contract: fees expensed |\n\nBoth halves are needed. Leaving with the software is a license; renting time on the vendor's servers is a service.\n\nThe trap is the lease choice. Paying to use something for three years sounds like a lease, but a software license is an intangible asset, outside the lease standard. The other trap is capitalizing service fees as a prepaid asset: even in a service contract, only implementation costs are capitalized.",
-      "followups": [
-        "What if only one of the conditions were met?",
-        "Are setup costs capitalized under a license too?",
-        "How is a service contract's hosting fee expensed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

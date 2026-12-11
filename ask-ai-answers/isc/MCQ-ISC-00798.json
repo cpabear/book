@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00798.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the report as three voices:\n\n| Who is speaking | Sections |\n|---|---|\n| The service auditor | I, its report, and the tests and results in IV |\n| Management, about its system | II, the assertion, and III, the description |\n| Management, beyond what the opinion covers | V, other information |\n\nAnything that describes how the system works, including what customers must do, is management describing its system: Section III.\n\nThe trap is Section I, which mentions CUECs and conditions the opinion on them. Mentioning is not listing. The auditor's report points to the CUECs; the description spells them out.",
-      "followups": [
-        "Who prepares Section IV's tests and results?",
-        "Is Section V required in every SOC 1® report?",
-        "Why does the opinion depend on the CUECs?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00245.mcq-remember.v3",
-      "preset": "mcq-remember",
-      "text": "One row per group, one value per cell.\n\nBefore trusting a grouped query, run a quick roll call on the `SELECT` list. Every column must answer \"grouped\" or \"aggregated.\" Here, CustomerID answers grouped, `SUM(Amount)` answers aggregated, and Status has no answer, so the query fails.\n\nThe trap is a column that looks harmless because some groups happen to agree. Customer 102's two invoices are both Open, so its row would seem fine. But standard SQL checks the query, not the data: it rejects Status in this `SELECT` list whatever the rows hold, and customer 101's Paid and Open invoices show why the rule exists.",
-      "followups": [
-        "Is COUNT(*) without GROUP BY ever an error?",
-        "Which databases would run the invalid query anyway?",
-        "How would I list each customer's statuses correctly?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

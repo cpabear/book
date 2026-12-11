@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01028.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Paper before the handshake. Under Rule 3526, the written description of relationships comes before the firm accepts an issuer engagement, not after the audit starts.\n\nThen remember the direction: the firm writes to the committee, never the other way around. Each year the firm repeats the description and discussion and adds its own written affirmation of independence.\n\nThe traps play on timing (\"only annually,\" \"wait until the first annual communication\") and on direction (the committee vouching for the firm).",
-      "followups": [
-        "What does the annual written affirmation say?",
-        "Does Rule 3526 apply to a private company audit?",
-        "Is an oral discussion alone ever enough for independence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

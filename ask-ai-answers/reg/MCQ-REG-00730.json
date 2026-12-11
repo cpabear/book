@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00730.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the year as a ruler with a mark on the day the head count changes.\n\n- Left of the mark (one member): disregarded, so Taylor's Schedule C.\n- Right of the mark (two members): partnership, so Form 1065.\n\nHere the mark is April 1. No form puts it there; Riley's arrival does.\n\nThree traps sit in the wrong choices: counting percentages instead of members (75% is still one of two), thinking Form 8832 is needed (it is only for leaving the default), and testing the count once at year-end (the switch happens on the day the member joins).",
-      "followups": [
-        "Is a purchase of Taylor's interest taxable to Taylor?",
-        "When does an LLC actually need Form 8832?",
-        "Could Cub Catering elect S status with two members?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

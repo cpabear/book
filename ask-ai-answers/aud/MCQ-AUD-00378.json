@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00378.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture a vending machine. Put in the right coins once and it drops the snack; it will do the same thing every time, all year, as long as nobody opens the back panel and rewires it. General IT controls over access and program changes are the lock on that panel. One good test plus a locked panel equals a year of evidence.\n\nThe trap is \"assessed as lower\" risk. It is the PCAOB's condition for letting a walkthrough suffice, so it sounds familiar, but in a nonissuer audit under AICPA standards the question is not how risky the control is. It is whether the control is automated and kept that way by effective general IT controls.",
-      "followups": [
-        "What does the walkthrough show without effective general IT controls?",
-        "Does this exception apply under PCAOB standards too?",
-        "Why doesn't a year-end test cover the earlier months?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

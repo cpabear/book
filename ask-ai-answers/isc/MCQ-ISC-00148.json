@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00148.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of a view as a window cut into a wall. The clerks look through the window and see exactly what it frames: names, departments, hire dates. The rest of the room, with pay rates and SSNs, is behind the wall, and they have no door into it.\n\nThe other choices leave the wall down and rely on the clerks:\n\n- A report that omits fields only decides what is printed.\n- A confidential label in the dictionary only documents the risk.\n- Removing the right to change data stops editing, not reading.\n\nThe trap is mixing up integrity and confidentiality. Taking away write access protects the data from change; only a view keeps the clerks from reading what they should not see.",
-      "followups": [
-        "Is the view always up to date with Employees?",
-        "Could a view also leave out terminated employees?",
-        "What does taking away write access protect, then?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00676.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Cradle to grave.** When confidentiality or privacy is in scope, follow the data from the day it arrives to the day it is destroyed, and draw the boundary around the whole trip: production, every copy, and the deletion.\n\nContrast the two kinds of \"outside\":\n\n| Function | Can it be outside? |\n|---|---|\n| Invoicing customers, a separate conversion team | Yes, if the description says so where users might be confused |\n| Backups and disposal of confidential data | No, they are part of the data's life cycle |\n\nThe trap is the choice that keeps backups outside by saying so. Saying clearly that something is outside fixes confusion about a function the service does not need. It cannot move a function the commitments depend on, like backups of confidential data, out of the system.",
-      "followups": [
-        "Do privacy examinations use the same life cycle rule?",
-        "What if Polar's backups were run by a vendor?",
-        "Is Polar's billing system inside these boundaries?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00354.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the plaintiff's lawsuit: the suit is real today, the money is a maybe. A gain contingency is a maybe-gain tied to something that already exists.\n\n| Item | Status at year-end |\n|---|---|\n| Accrued interest, fair value gain | Already earned or recognized: not contingent |\n| Expected price increase | Nothing exists yet: not a contingency |\n| Pending suit as plaintiff | Exists, outcome open: a gain contingency |\n\nThen remember what happens to it: a probable loss is booked, but even a probable gain waits until it is realized.\n\nThe trap is the word \"unrealized.\" An unrealized holding gain on equity securities is unsold, not uncertain, and it is already in net income.",
-      "followups": [
-        "Is accrued interest ever a contingency?",
-        "Is a counterclaim against a plaintiff a gain contingency?",
-        "Can an expected price increase ever be disclosed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00596.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "One door out of sole responsibility, and it is marked \"another auditor's audit.\"\n\nEveryone else's work stays on the auditor's side of the door:\n\n- Internal auditors, even on direct assistance\n- Component auditors and IT auditors on the team\n- Specialists, even when a modified report names one\n\nThe trap is the specialist in a qualified opinion. Seeing someone else named in the report feels like sharing the load, but the report must say the reference does not reduce the auditor's responsibility. Only making reference to a referred-to auditor's audit actually divides it.",
-      "followups": [
-        "Why is making reference treated differently from using specialists?",
-        "Does a referred-to auditor have to be named?",
-        "Is dividing responsibility a modification of the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

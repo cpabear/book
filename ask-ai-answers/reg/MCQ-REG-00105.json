@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00105.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The less the third party knows about the principal, the more the agent is on the hook.**\n\n- Knows who the principal is: the agent generally walks away.\n- Knows only that there is one (partially disclosed): the agent stays liable with the principal.\n- Knows nothing (undisclosed): the agent is always liable.\n\nThe principal's liability turns on authority instead (only actual authority, for an undisclosed principal). Disclosure mainly decides whether the agent is liable as well.\n\nThe trap is \"agent for a client.\" The word \"agent\" makes the principal sound disclosed, which would let the agent off. But disclosure means the identity, and Polar never learned it.",
-      "followups": [
-        "How does Polar collect if both are liable?",
-        "What if the agent had said nothing about a client?",
-        "Why is an agent for a disclosed principal generally not liable?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

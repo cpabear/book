@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00209.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two letters to keep apart: **D&I** and **OE**.\n\n- **D&I** (design and implementation): always, for every identified control. Reliance or no reliance.\n- **OE** (operating effectiveness): only when the auditor plans to rely on the control, or when substantive procedures alone cannot do the job.\n\nA fully substantive approach switches off OE. It never switches off D&I.\n\nThe trap is the significant risk choice. Significant risks feel as if they must force control testing, but they force identifying the related controls and evaluating their design and implementation. Testing their operating effectiveness still depends on whether the auditor relies on them.",
-      "followups": [
-        "Does a fully substantive approach work for every risk?",
-        "Are entity-level controls part of the understanding too?",
-        "What are the five COSO components of internal control?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

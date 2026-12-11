@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00679.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**The CTA leaves when the investment leaves.**\n\nFor each event, ask whether Bear's investment in Polar has ended:\n\n- Dividend: Bear still owns all of Polar. Stays.\n- One factory sold: Polar is smaller but still running. Stays.\n- 20% sold, control kept: Bear still controls Polar; the CTA is only reshuffled to the NCI. Stays.\n- Operations sold, Polar substantially liquidated: the investment is gone. Leaves, all of it.\n\nThe trap is the factory sale. It sounds like \"a sale,\" but it is a sale by Polar, not of Polar. The other near miss is the 20% sale, where the CTA moves between owners inside equity without touching net income.",
-      "followups": [
-        "How much CTA leaves if Bear sells everything?",
-        "What if Polar were an equity method investee?",
-        "Where does the released CTA appear in net income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

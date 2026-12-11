@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00400.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an exam form:\n\n- An **assignment** is a **fill-in-the-blank**: Kodiak writes its own value (\"5 attempts,\" \"15 minutes\").\n- A **selection** is a **multiple choice**: Kodiak picks from the options the control lists.\n\nEither way, the word \"organization-defined\" means the organization decides, not NIST.\n\nThe trap is mistaking a blank inside the control for something added to it. An enhancement is extra text that strengthens a control; a parameter is a gap in the control's own sentence, waiting for Kodiak's number.",
-      "followups": [
-        "Can one control contain both forms?",
-        "What happens to the values once Kodiak sets them?",
-        "Does NIST ever fix a parameter's value?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

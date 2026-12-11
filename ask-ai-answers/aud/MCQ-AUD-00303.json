@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00303.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two questions of each pair: can this person take the cash, and can this person hide that it is gone?\n\n| Pair | Take? | Hide? |\n|---|---|---|\n| Approve credit limits and returns | No | No |\n| Record sales and post to the ledger | No | Yes |\n| Receive checks and post customer payments | Yes | Yes |\n| Open the mail and deposit checks | Yes | No |\n\nOnly one row says yes twice.\n\nThe trap is opening the mail and depositing checks: two hands on the cash sounds worst. But without the records, a stolen check leaves an unpaid balance that the customer will dispute.",
-      "followups": [
-        "What is lapping, exactly?",
-        "Which duty should be split off from the cash receiver?",
-        "Can two employees together get around these controls?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

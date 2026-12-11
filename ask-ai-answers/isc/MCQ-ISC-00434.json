@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00434.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Antivirus checks the luggage; EDR watches the passenger.\n\n| Control | What it inspects | Catches fileless malware? |\n|---|---|---|\n| Signature-based antivirus | Files on disk, against known signatures | No, there is no file |\n| Endpoint detection and response | What programs do while they run | Yes, it flags odd behavior |\n\nFileless malware carries no luggage at all. It borrows tools that belong on the system, like PowerShell, and works in memory, so the only thing to catch is the behavior.\n\nThe trap is \"scan more often.\" The nightly scan missed the attack because there was no file, not because it ran too rarely, so more scans find the same nothing.",
-      "followups": [
-        "What does logging of scripting commands add?",
-        "How does restarting a server affect fileless malware?",
-        "Which other malware type evades signature scanning?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

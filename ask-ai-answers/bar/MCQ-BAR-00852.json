@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00852.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the bottom of the statement of activities as steps below the functions, in a fixed order:\n\n1. General revenues (taxes, unrestricted grants, unrestricted investment earnings)\n2. Contributions to endowments and permanent fund principal\n3. Transfers\n4. Unusual or infrequent items\n\nA line for the order: \"Grizzlies Eat Trout Upstream\" (general, endowments, transfers, unusual).\n\nThe trap is the library. The gift's earnings will buy books, which makes a culture and recreation grant sound right. But the $1,000,000 itself never leaves the endowment, so it is not program revenue of anything. Only the earnings will be.",
-      "followups": [
-        "What if the gift could be spent on books now?",
-        "How is an unusual or infrequent item shown?",
-        "Are investment earnings ever program revenue?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

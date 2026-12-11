@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00200.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A limit the outsider has seen protects the partnership. A limit the outsider never heard of does not.\n\nPut this question beside the chapter's Kodiak example:\n\n| Facts | Result |\n|---|---|\n| A Kodiak partner orders $15,000 of ski gear; the supplier never heard of the $10,000 limit | Kodiak is bound |\n| Ben signs for $30,000; Polar had seen the $20,000 limit | Grizzly is not bound |\n\nSame kind of act, opposite results, and the only difference is what the third party knew.\n\nThe trap is the ordinary-course fact. Kitchen equipment is plainly ordinary business for a restaurant, which pulls toward \"bound.\" But ordinary course is only the first step; for an ordinary act, the next question is always whether the third party knew of the limit.",
-      "followups": [
-        "Does the limit matter if Ben sells the building?",
-        "What does Ben owe Grizzly if the supplier never knew?",
-        "Do all partners need to approve a contract over $20,000?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

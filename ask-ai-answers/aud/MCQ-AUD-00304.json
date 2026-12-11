@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00304.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A compensating control needs a different person, not more of the same person.\n\n- **Weekly reconciliations:** same bookkeeper, more often. No help.\n- **Code of conduct:** same bookkeeper, more promises. No help.\n- **External auditor's count:** a different person, but outside Honey's internal control and on one day only.\n- **Owner review:** a different person, inside the entity, independent of the books, all year. That is the fix.\n\nThe trap is the weekly reconciliation. More frequent checking sounds more thorough, but the person checking is the same person who could hide the theft.",
-      "followups": [
-        "Is the owner's payment approval preventive or detective?",
-        "Why can't the external auditor be one of Honey's controls?",
-        "What makes custody and recordkeeping incompatible?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

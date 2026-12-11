@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00656.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four clues in a stem point to PPS. Remember them as **FOIL**:\n\n- **F**ew misstatements expected\n- **O**verstatement being tested, such as existence\n- **I**nterim selection, applying the interval as items are posted\n- **L**acking a standard deviation estimate\n\nThe opposite clues point away from it: many misstatements (ratio or difference estimation), unreliable records (mean-per-unit), or an understatement test, where PPS is poorly suited.\n\nThe trap is the reliable records. They make ratio and difference estimation sound right, but those methods need a reasonable number of misstatements, and Kodiak expects few.",
-      "followups": [
-        "What clue would point to ratio estimation instead?",
-        "Why does PPS struggle with understatement tests?",
-        "Is monetary unit sampling the same as dollar unit sampling?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

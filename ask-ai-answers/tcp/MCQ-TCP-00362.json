@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00362.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Picture a club with a door policy: no more than 100 members, and every member must be on the guest list.\n\n| On the guest list | Not on the list |\n|---|---|\n| Individuals and estates of deceased partners | Trusts |\n| C corporations (and foreign entities that would be C corporations) and S corporations | Other partnerships |\n\nA quick way to hold the list: people, corporations, and the estates people leave behind. A trust or a partnership at the door keeps the whole group in the centralized regime.\n\nThe trap is size. Grizzly and Polar look small enough, but count does not save a partnership with one ineligible partner, and gross receipts never enter the test at all.",
-      "followups": [
-        "Why can't a partnership with a trust partner elect out?",
-        "What if Kodiak had 101 individual partners?",
-        "Does the 100-partner count include C corporation partners?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

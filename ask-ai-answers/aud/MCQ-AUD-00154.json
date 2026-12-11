@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00154.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Place a policy by asking what it is about:\n\n- **Who does the work, and with what?** Resources: people, technology, and intellectual resources.\n- **How does a team do the work on one engagement?** Engagement performance: direction, supervision, review, consultation.\n- **Who needs to hear about it?** Information and communication.\n- **Did the system work, after the fact?** Monitoring and remediation.\n\nAn AI tool is a \"with what\" answer, so it belongs to resources.\n\nThe trap is that the tool is used on engagements and that testing sounds like monitoring. But the policy is set once for the whole firm, about whether a tool is fit to use, before any team touches it.",
-      "followups": [
-        "Are resources from service providers covered by this component too?",
-        "Where does independence fit among the eight components?",
-        "What does monitoring and remediation actually inspect?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00324.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Line the three measures up against one hurdle each:\n\n- **NPV** against $0\n- **PI** against 1.0\n- **IRR** against the required return\n\nFor a project with an outlay followed by inflows, the three always land on the same side together. Pass one, pass all; fail one, fail all. So once the PI of 0.92 fails its hurdle, the NPV is negative and the IRR is below 10% too.\n\nThe trap is reading the PI's hurdle as zero. A PI of 0.92 looks positive, but it means $0.92 back for each dollar in.",
-      "followups": [
-        "What if the PI were exactly 1.0?",
-        "Which measure decides between two acceptable projects?",
-        "Why can't NPV and IRR disagree on one project?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

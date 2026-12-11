@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00237.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of it as a huddle, not a roll call. The key players huddle early, and the partner relays the play to anyone who missed it.\n\n| Element | Rule |\n|---|---|\n| Who | The partner and key team members, not everyone |\n| When | Early, before the risks are assessed, with sharing throughout the audit |\n| What | Error and fraud, plus how the framework applies to the entity |\n| Members not there | The partner decides what they are told |\n\nThe trap is the staff auditors' late start. Requiring everyone to attend sounds thorough, but the standard puts the judgment with the partner instead.",
-      "followups": [
-        "Why must the discussion cover error as well as fraud?",
-        "When do staff auditors who join late learn about risks?",
-        "Is the discussion itself a risk assessment procedure?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

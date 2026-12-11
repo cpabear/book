@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00075.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two different doors, two different keys:\n\n- **Covered person** is a door into the investment rules. Office location can open it for a partner.\n- **Cooling-off** is a door into the employment rule. Only work on the audit team opens it.\n\nWalking through the first door does not take her through the second.\n\nThe trap is the phrase \"the office where Polar's lead audit partner practices.\" It is planted to trigger the covered person rule, which is real but irrelevant to a hiring question. For hiring, ask whether she was on the team, then whether her financial ties to the firm are cut.",
-      "followups": [
-        "Could she have owned Polar stock while a partner?",
-        "Why didn't her office location matter for the hire?",
-        "Does the cooling-off rule apply to a former tax manager?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

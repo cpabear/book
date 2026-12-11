@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00174.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask two separate questions, each with its own date:\n\n| Question | Date it looks at | Panda |\n|---|---|---|\n| Record the event? | Did the condition exist at the balance sheet date? | No: disclose the fire |\n| Substantial doubt? | What is known at issuance, for the year after it? | Yes: state it |\n\nA short version: **the balance sheet date decides the numbers; the issuance date decides the doubt.**\n\nThe trap in this question is assuming the two answers must match. Because the fire is not recorded in Year 1, it seems it should not affect the Year 1 going concern disclosure. But the going concern evaluation uses everything known when the statements are issued, so the fire counts there.",
-      "followups": [
-        "Does the going concern window start at year-end?",
-        "Is a fire ever a recognized subsequent event?",
-        "What do the notes say when plans alleviate doubt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

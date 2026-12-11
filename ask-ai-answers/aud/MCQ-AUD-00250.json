@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00250.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Treat the plan as a forecast, not a promise. When the evidence and the forecast disagree, the evidence wins, and the plan changes.\n\n| What the sample shows | What the auditor does |\n|---|---|\n| About what the assessment anticipated | Carries on with the planned procedures |\n| Misstatements larger or more frequent than anticipated | Revises the assessment and modifies the procedures |\n\nThe trap is \"Treat the errors as anomalies, since the risk was assessed as low.\" It uses the old assessment as evidence against the new findings, which is circular. Calling an error an anomaly takes a high degree of certainty from more work, not a label from planning.",
-      "followups": [
-        "Does AU-C 330 require a final look at the assessments?",
-        "Why do larger errors suggest inherent risk was too low?",
-        "Could control risk also have been assessed too low?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

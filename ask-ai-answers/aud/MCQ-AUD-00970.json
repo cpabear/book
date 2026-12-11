@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00970.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an emphasis-of-matter paragraph as a highlighter: it can only mark text that is already on the page. If the note is not there, there is nothing to highlight.\n\n| The matter is... | Report |\n|---|---|\n| Properly disclosed and fundamental to users | Unmodified opinion; an emphasis-of-matter paragraph is allowed |\n| Required but not disclosed, material, not pervasive | Qualified opinion; the basis section describes what is missing |\n\nThe trap is the familiar topic. Significant related party transactions are on the list of matters an auditor may choose to emphasize, so the emphasis-of-matter choice sounds right. That holds only when Grizzly discloses them. Once management refuses, the question is about a misstatement, and the stem's \"material but not pervasive\" points to a qualified opinion.",
-      "followups": [
-        "How is an emphasis paragraph different from an other-matter paragraph?",
-        "Which matters always require an emphasis paragraph?",
-        "Does an emphasis paragraph ever change the opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

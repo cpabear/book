@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00163.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the tool to the job:\n\n- `DISTINCT` **collapses** duplicates into one row. Use it to see which values exist, never to find repeats.\n- `GROUP BY` with `HAVING COUNT(*) > 1` **counts** each value's rows and keeps the repeats.\n\nAnd the timing rule that rules out the `WHERE` version: `WHERE` filters rows before grouping, and `HAVING` filters groups after. A count does not exist until the groups do, so a test on a count always goes in `HAVING`.\n\nThe trap is `DISTINCT`, which sounds like it is about uniqueness. It is, but it creates uniqueness in the result rather than testing for it in the data.",
-      "followups": [
-        "How do I find receipts with no number at all?",
-        "When is SELECT DISTINCT useful in a data review?",
-        "Which constraint would stop new duplicate receipts?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

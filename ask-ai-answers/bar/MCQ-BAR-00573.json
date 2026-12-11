@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00573.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "R&D is expensed unless it holds a ticket to the balance sheet. There are three tickets, and they spell ABS:\n\n- **A**lternative future use: materials, equipment, facilities, and purchased intangibles\n- **B**usiness combination: acquired in-process R&D\n- **S**oftware past technological feasibility: capitalized under the software standards\n\nRun each choice through the three. The prototype and the pilot plant materials hold no ticket. The single-use equipment fails the A test. The software coding after feasibility holds the S ticket.\n\nThe trap is the equipment. A long physical life feels like an asset, but the test is whether the equipment has another use, not how long it lasts.",
-      "followups": [
-        "What counts as an alternative future use?",
-        "How is multi-use research equipment expensed?",
-        "Why is acquired in-process R&D capitalized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

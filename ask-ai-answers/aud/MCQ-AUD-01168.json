@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01168.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A compilation report has a fixed core and three possible add-ons. Remember the add-ons as **NOD**:\n\n- **N**ot independent: a statement that the accountant is not independent (reasons optional, but all or none).\n- **O**mitted disclosures: a paragraph noting management's election.\n- **D**eparture: a separate paragraph on a known departure management will not correct.\n\nPolar triggers N and O. None of the add-ons is a conclusion, because a compilation report never has one.\n\nThe trap is the \"every reason\" choice, which turns an optional explanation into a requirement.",
-      "followups": [
-        "Does a preparation note omitted disclosures the same way?",
-        "What does every compilation report say regardless?",
-        "When must the CPA give all the reasons?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

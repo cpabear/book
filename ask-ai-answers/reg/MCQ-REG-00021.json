@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00021.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "\"Penalties take money; only a court order takes the pen.\"\n\n| Tool | What it can do to Kai |\n|---|---|\n| §6694 or §6695 penalties | Cost him money, return by return |\n| A client's Tax Court case | Settle the client's tax, not Kai's career |\n| A state board of accountancy | Nothing: it licenses CPAs, and Kai is not one |\n| A district court injunction under §7407 | Order him to stop the conduct, or, if it is continual or repeated, bar him from preparing returns |\n\nThe trap is assuming enough penalties will eventually stop a preparer. Kai shows the opposite: the penalties are already piling up, and he is still working. Only the district court can take the pen away.",
-      "followups": [
-        "What must the court find before barring a preparer entirely?",
-        "Must penalties be assessed before a court can act?",
-        "What crime could Kai face for the false returns?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

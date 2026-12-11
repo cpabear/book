@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00519.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "To find what is missing, start outside the books.\n\n- **Overstated?** Start inside: pick recorded items and look for support. That tests existence.\n- **Understated?** Start outside: pick evidence of real obligations, such as payments after year-end, and look for them in the books. That tests completeness.\n\nThe trap is vouching. It is a solid procedure with real documents, but it begins with the recorded payables, and the liabilities Kodiak may have left out are not on that list. Whenever a stem says \"understated\" for a liability, look for the search for unrecorded liabilities.",
-      "followups": [
-        "Which procedure would test the valuation of receivables?",
-        "Would the analytical comparison ever be enough here?",
-        "Does the same direction rule apply to receivables?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

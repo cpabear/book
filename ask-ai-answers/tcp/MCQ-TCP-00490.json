@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00490.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The letters do the work: a **P**rivate **F**oundation files Form 990-**PF**. No size test applies.\n\nThe other forms are a size ladder for everyone else: Form 990-N at the bottom, Form 990-EZ in the middle, Form 990 at the top. A private foundation never steps onto the ladder.\n\n| Cub's fact | Points toward | What it decides |\n|---|---|---|\n| Receipts of about $30,000 | Form 990-N | Nothing, once Cub is a private foundation |\n| Nearly all support from one family | Private foundation status | Form 990-PF |\n\nThe trap is the small receipts. Two choices are built for an organization of Cub's size, but the first question is what kind of organization it is, and one that cannot show public support is a private foundation.",
-      "followups": [
-        "Which organizations may file the Form 990-N?",
-        "Could Cub file Form 990 instead of Form 990-PF?",
-        "How does self-dealing affect a family foundation like Cub?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00705.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the option as a door that opens only at **set moments** and locks once used:\n\n- **Opens:** first recognition, an eligible firm commitment, or a change in the accounting for an investment (first becoming subject to the equity method, or deconsolidating a subsidiary while keeping an interest).\n- **Locks:** once elected, the option is irrevocable.\n\nTwo traps sit in this question. Equity method investments are eligible; only subsidiaries that must be consolidated are excluded. And \"any date\" is wrong even with a promise never to reverse: if Bear lets July 1, Year 3, pass, the door stays shut.",
-      "followups": [
-        "Is a consolidated subsidiary ever eligible for the option?",
-        "What if Bear later stops consolidating a subsidiary?",
-        "How are changes in the 30% interest's fair value reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00381.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"A recovery can only refill a hole already on the books.\" Lost profits never made a hole, because they were never recorded, so there is nothing to refill before the claim settles.\n\n| Coverage | Before settlement |\n|---|---|\n| Property (a loss was written off) | Receivable up to the loss |\n| Business interruption (no loss recorded) | Nothing; the whole recovery is a gain contingency |\n\nThe trap is the probable $250,000 and the February settlement. Both feel like solid amounts, but probable is not realized, and a settlement after year-end realizes a gain only in the new year.",
-      "followups": [
-        "Does the issuance window ever help a gain?",
-        "What if part of the claim covered damaged inventory?",
-        "Can Kodiak disclose the $250,000 expected recovery?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

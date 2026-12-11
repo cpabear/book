@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00800.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "\"Three strikes, out at the start of the fourth inning.\" For a former C corporation with E&P, each year its passive investment income tops 25% of gross receipts is a strike. After the third strike in a row, the election ends on the first day of the next year, not the last day of the third.\n\n| How the election ends | When it ends |\n|---|---|\n| Disqualifying event (an ineligible shareholder, a 101st shareholder) | The date of the event |\n| Excess passive income for 3 consecutive years | The first day of the 4th year |\n\nTwo traps: waiting for a fourth strike (2028), and treating the tax on excess net passive income as a substitute for termination. The tax can apply along the way; the third strike still ends the election. And with no E&P from C corporation years, there are no strikes at all.",
-      "followups": [
-        "When does a voluntary revocation take effect?",
-        "What if Polar had no E&P left by 2026?",
-        "Does a sale to a partnership end the election immediately?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

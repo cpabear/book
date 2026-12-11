@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00381.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The test is about the business, not the paperwork: **\"Is anyone still running it as a partnership?\"** If yes, the partnership lives on, however much of it changed hands.\n\n| | Old rule (before 2018) | Today |\n|---|---|---|\n| 50% or more sold within 12 months | Technical termination: year closes, elections restart | Nothing ends; only the sellers' year closes |\n| Less than 50% sold, business continues | Continues | Continues |\n| One owner left, or business wound up | Terminates | Terminates |\n\nThe trap here is the 60% sale. It looks like the old technical termination, and the wrong choices lean on what that rule used to do. The other trap is closing the year for everyone, when it closes only for the partners who left.",
-      "followups": [
-        "What if Kodiak wound up its business instead?",
-        "Does Pat's 60% purchase restart Kodiak's depreciation?",
-        "When did the technical termination rule stop applying?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

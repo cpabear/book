@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01001.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Draw a fence around the opinion: the basic financial statements and their notes, nothing more. Only a problem inside the fence changes the opinion.\n\n- **Notes:** inside, so the opinion is modified.\n- **MD&A:** next door (RSI), so the RSI paragraph describes it.\n- **Combining statements:** next door (supplementary information), so their own \"in relation to\" opinion changes.\n- **Letter of transmittal:** down the street (other information), so AU-C 720 handles it.\n\nThe trap is treating the notes as an add-on like MD&A. They are an integral part of the statements, so a missing required note is a misstatement.",
-      "followups": [
-        "Is the statistical section inside or outside the fence?",
-        "What if a major fund's revenue were misstated?",
-        "Can a misstated combining statement ever affect the main opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

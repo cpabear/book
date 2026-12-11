@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00387.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Memory aid: \"Issued statements stand unless they were wrong when issued.\"\n\n| Settlement after issuance | Treatment |\n|---|---|\n| Accrual was the best estimate then | Difference to income in the settlement year |\n| Accrual ignored information then available | Error: restate |\n\nOver the two years, the total loss always equals the settlement: $500,000 in Year 1 less the $80,000 reduction in Year 2 is $420,000.\n\nThe trap is the gain contingency choice. A settlement below the accrual sounds like good news waiting to be realized, but a settlement ends the uncertainty, so the $80,000 is recognized right away.",
-      "followups": [
-        "What if the settlement had been above the accrual?",
-        "How does the issuance date set the cutoff?",
-        "Does the size of the difference matter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

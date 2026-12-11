@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00102.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of ratification as a door that locks behind both parties.\n\n- **Before it closes**, either side can leave: the principal by not ratifying, the third party by withdrawing.\n- **Once the principal ratifies**, the door locks. Both are inside the contract, and the agent, who held the door, is free to go.\n\nThe trap is the agent's lack of authority. Kodiak raises it because prices fell, and it sounds like a defect in the contract. It was one, until Bear ratified. After that, the defect is cured for everyone, and a later change in the market is just a bad bargain.",
-      "followups": [
-        "Was Bear's letter an express or implied ratification?",
-        "Why is the agent released after ratification?",
-        "Does ratification require the third party's consent?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

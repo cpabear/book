@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00230.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the materiality file as answering three questions for a reviewer:\n\n1. **What?** Each amount: overall materiality, particular-item levels if any, and performance materiality.\n2. **Why?** The factors behind each: the benchmark and why it suits the users, the percentage, and the reasons for the cushion.\n3. **What changed?** Any revision, with the original and revised amounts side by side and the reason.\n\nManagement's sign-off? Not needed. Materiality is the auditor's judgment, and nothing in the standard asks management to approve it.\n\nThe trap is the revised amount replacing the planning amount. Overwriting the original erases the history the third question asks for.",
-      "followups": [
-        "How would the file explain a 75% performance materiality?",
-        "What reasons usually justify a revision?",
-        "Does every account need its own documented level?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

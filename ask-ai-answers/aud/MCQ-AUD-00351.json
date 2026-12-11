@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00351.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Machines for the many, people for the odd.**\n\n- **The many:** high-volume, routine work with a fixed rule (pricing every order, catching duplicates, computing tax). A program never gets tired on order 200,000.\n- **The odd:** the unusual or complex item no one wrote a rule for. A program can only do what it was told, so a person must judge it.\n\nA useful test on the exam: could you write the control as one \"if this, then that\" rule? If so, automate it. If the honest answer is \"it depends on the facts,\" a person should do it.\n\nThe trap is the 200,000 orders: a big number can feel like it needs human attention, but volume is exactly where automation wins.",
-      "followups": [
-        "Is a three-way match an automated or manual control?",
-        "Is reviewing an exception report a manual control?",
-        "Which controls leave an electronic trail?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

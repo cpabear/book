@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00313.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Whoever creates a payee must not also be the one who collects the pay. In payroll, the creation step is adding a name to the master file, so that is where to cut.\n\n| Fix | Separates a duty? | Stops a fictitious employee? |\n|---|---|---|\n| HR approves new employees | Yes, authorization | Yes |\n| Direct deposit | No | No: the clerk can enter his or her own account |\n| Recompute gross pay | No | No: the math is right |\n| Annual vacation | No | Only while the clerk is away |\n\nThe trap is the vacation. It is a real fraud control and sounds sophisticated, but it only exposes a scheme during the two weeks the clerk is gone.",
-      "followups": [
-        "Who else should hand out the paychecks?",
-        "Is a required vacation a detective control?",
-        "Why doesn't direct deposit separate custody?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

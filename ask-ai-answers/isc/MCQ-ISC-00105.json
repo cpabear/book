@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00105.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three words describe a compensating review that works: **outside, system, every**.\n\n- **Outside:** the reviewer is independent of IT.\n- **System:** the list of changes comes from the system's own log, not from a person.\n- **Every:** every change on the log is matched to an approved request.\n\nTest each choice against the three. Peer review fails \"outside.\" A signed statement fails all three. A year-end ticket inspection is not Bear's control and fails \"system,\" since tickets miss changes that bypassed the process. Only the controller's review of the system log passes.\n\nThe trap is peer review, which sounds like independent review but keeps the check inside IT.",
-      "followups": [
-        "Is a compensating control preventive or detective?",
-        "What if the IT employees could turn off the log?",
-        "Which changes besides program changes belong in the log?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

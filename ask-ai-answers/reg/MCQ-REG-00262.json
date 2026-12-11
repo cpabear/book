@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00262.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Insolvency stops anything; other breaches stop only the big loads.\n\n| Why the seller stops delivery | What it may stop |\n|---|---|\n| Buyer insolvent | Any shipment, even one carton |\n| Any other breach | Carload, truckload, planeload, or more |\n\nAnd the clock runs until the buyer's receipt, not until title or risk passes. A seller can stop goods it no longer owns.\n\nThe trap is the FOB term. Title and risk passed at the carrier, which makes the goods seem beyond Polar's reach. The right to stop delivery ignores both and asks only whether the goods are still on the way.",
-      "followups": [
-        "How is stopping in transit different from reclaiming?",
-        "Does an insolvent buyer's receipt end the stoppage right?",
-        "Can a seller refuse delivery except for cash?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

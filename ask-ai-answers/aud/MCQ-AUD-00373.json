@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00373.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Do it or direct it.\n\nFor the paragraph .34 objectives in an integrated audit, those are the only two options: the auditor performs the procedures, or it supervises people, internal auditors included, who perform them as direct assistance. Internal audit's own finished walkthroughs, however good, cannot simply be handed over.\n\nThe trap is \"after evaluating its competence and objectivity.\" That phrase is the right test elsewhere, when the auditor decides whether to use the work of others in some tests of controls, so it sounds official and correct. Here it is the wrong test, because the standard asks who did the work, not how good the people are.",
-      "followups": [
-        "Can internal auditors help with a walkthrough at all?",
-        "Why can't the audit committee approve the shortcut?",
-        "Is management's process documentation ever useful?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

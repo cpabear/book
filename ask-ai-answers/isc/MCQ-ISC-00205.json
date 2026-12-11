@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00205.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of flat-pack furniture. Taking a bookcase apart for shipping is fine as long as every panel and every screw is in the box, so it can be put back exactly as it was.\n\n- **Lossless:** the joins put every original row back.\n- **Lossy:** something is missing, usually a key that linked the pieces, so the joins cannot rebuild the rows.\n\nThe trap is \"denormalized.\" Both words describe a design that can deliver wide rows, but denormalization does it by storing data twice on purpose. A lossless split stores each fact once and gets the wide rows back by joining.",
-      "followups": [
-        "What is the usual cause of a lossy split?",
-        "When is denormalization acceptable?",
-        "What happens to an orphan row in an inner join?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

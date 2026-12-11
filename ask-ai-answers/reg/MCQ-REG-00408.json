@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00408.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the ceremony and ask four quick questions:\n\n- **Is it a thing?** Tangible personal property, not cash, cards, trips, or tickets.\n- **Is it for years or for safety?**\n- **Is this employee eligible?** No length-of-service award in the first five years; no safety award for managers, administrators, clerical employees, or professional employees.\n- **Is it under the cap?** $400 without a qualified plan.\n\nEach wrong choice fails exactly one question: Ava the safety eligibility test, Ben the service eligibility test, and Cy the cap.\n\nThe trap is Cy. His award qualifies, so it looks excluded, but only $400 of it is, and the question asks who excludes the entire award.",
-      "followups": [
-        "What is the limit with a qualified plan?",
-        "Is a vacation trip ever an excluded award?",
-        "Can a clerical employee exclude a length-of-service award?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

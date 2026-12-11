@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00920.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Fix the report, not the records.\n\n| Difference | Ledger right? | Response |\n|---|---|---|\n| Report run as of a later date | Yes | No entry; rerun the report as of year-end |\n| Item recorded in the wrong period | No | Entry to put it in the right period |\n\nBefore touching either record, check that both reports carry the same as-of date. A report run days late, with no as-of date, picks up the next period's activity.\n\nThe trap is writing the $7,000 off as \"unreconciled.\" The difference is explained, and the balances were collected four days after year-end, so there is no credit loss. The one thing the late report does change is the allowance, which must be computed on the December 31 aging.",
-      "followups": [
-        "What if the aging had been run on December 28?",
-        "Why is writing off an explained difference wrong?",
-        "Why can't Polar just reverse the January payments?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

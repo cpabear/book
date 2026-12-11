@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00595.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Three moves, in order: **list it, subtract it, pass it on.** List the full amount the form reports, subtract the share that belongs to someone else as \"Nominee Distribution,\" and pass a Form 1099 on to the real owner.\n\nKeep it apart from the neighboring fix:\n\n| Problem | Fix |\n|---|---|\n| The income is real but belongs to someone else | Full amount, then subtract the nominee share on Schedule B |\n| The form's amount is simply wrong | Ask for a corrected form; if it is late, report the right amount and document why |\n\nThe trap is the shortcut of reporting $600 and leaving the form off: the right tax on the wrong return, and a mismatch notice to follow.",
-      "followups": [
-        "Why can't Gus deduct the $1,800 on Schedule 1?",
-        "Who reports the sister's $1,800 of interest?",
-        "What if the bank had issued no Form 1099-INT at all?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00849.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Every private-foundation-only rule follows the foundation's money. Picture each thing the money can do, and attach the rule:\n\n| The money... | Private foundation rule |\n|---|---|\n| Earns income | 1.39% tax on net investment income |\n| Goes out the door | About 5% minimum payout each year |\n| Deals with insiders | Self-dealing ban |\n| Sits in investments | Excess business holdings and jeopardizing investments |\n| Gets spent badly | Taxable expenditures |\n\nAnything that comes with being a §501(c)(3) organization at all, such as the campaign ban, the tax on unrelated business income, and an annual return, applies to public charities too.\n\nThe trap is the annual return. Both kinds file one; only the form, 990-PF, belongs to foundations.",
-      "followups": [
-        "Can a foundation buy property from an insider at fair value?",
-        "Does a public charity pay the 1.39% tax?",
-        "Is lobbying by a private foundation penalized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

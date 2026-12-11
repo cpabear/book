@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00978.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For issuers, required explanatory language comes down to three letters, G-C-D (think greatest common divisor):\n\n- **G**oing concern: substantial doubt (AS 2415)\n- **C**omparability: a change in accounting principle or correction of a material misstatement that materially affects it (AS 2820)\n- **D**ivided responsibility with a referred-to auditor (AS 1206)\n\nEverything else, including related parties, subsequent events, and lawsuits, is optional emphasis.\n\nThe trap is the lawsuit. It is an uncertainty, and so is going concern, so it can feel required. Only substantial doubt about going concern crosses into required explanatory language.",
-      "followups": [
-        "When would an auditor add an optional emphasis paragraph?",
-        "What does AS 2820 cover in an issuer's report?",
-        "Is going concern handled differently for nonissuers?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

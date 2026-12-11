@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00130.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort the variance by the verb in the stem:\n\n| The stem is about | Branch of the map | Variances |\n|---|---|---|\n| Products **sold** | Sales volume variance | Sales quantity and sales mix |\n| Inputs **used** | Flexible budget variance, cost side | Quantity and efficiency, including materials mix and yield |\n| Prices charged or paid | Flexible budget variance | Sales price; price, rate, and spending |\n\nA short version: \"sold\" is sales, \"used\" is materials. Then \"quantity\" counts units in total, and \"mix\" counts proportions.\n\nThe trap is that two wrong choices each get one half right. The sales mix variance is right, but it rolls up into the sales volume variance, not the flexible budget variance: Panda's prices and costs were on budget, and the shortfall came only from which crates it sold.",
-      "followups": [
-        "How does the sales quantity variance differ from the mix variance?",
-        "Where do the materials yield variances sit?",
-        "What if Panda sold more of the higher-margin model?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

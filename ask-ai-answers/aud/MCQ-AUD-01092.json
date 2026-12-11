@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01092.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the work to the words:\n\n| Engagement | Assurance | The report says |\n|---|---|---|\n| Audit | Reasonable | The statements \"present fairly\" |\n| Review | Limited | \"We are not aware of any material modifications\" |\n\nAn audit speaks about the statements themselves; a review speaks only about what the auditor is aware of.\n\nThe trap is the mixed pairs. Each wrong choice gets one half right, so check both halves against the same row. Limited assurance never comes with an opinion, and reasonable assurance never comes with a \"not aware\" conclusion.",
-      "followups": [
-        "Does the report state that no opinion is expressed?",
-        "Is evidence from outside Bear obtained in a review?",
-        "Why does the lender's reliance not matter?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,7 +25,9 @@ import {
 // reader is looking at, and the Worker reads their text from the files this
 // module writes into the build, through its static assets binding:
 //
-// - ask-ai-context/paths.json: each chapter's URL path, mapped to its uid.
+// - ask-ai-context/paths.json: each chapter's URL path, mapped to its uid,
+//   and each practice set's (practice/), mapped to the uid of the chapter it
+//   practices, so Ask AI reads the chapter's text on the set's page.
 // - ask-ai-context/pages/<uid>.json: the chapter's title, exam section, part,
 //   and every section's own text (from its heading to the next heading of any
 //   level), with its level, parent, and the hash refs.json gives it.
@@ -57,6 +59,8 @@ export type AskAiContext = {
   version: unknown;
   pages: AskAiPage[];
   questions: Record<string, AskAiQuestion>;
+  /** Practice sets' URL paths, each mapped to its chapter's uid. */
+  aliases: Record<string, string>;
 };
 
 const HEADING_ID = /\s*\{\/\*\s*#\S+\s*\*\/\}\s*$/;
@@ -271,7 +275,7 @@ export function writeAskAiContext(outDir: string, context: AskAiContext): void {
   mkdirSync(path.join(dir, "outlines"), { recursive: true });
   mkdirSync(path.join(dir, "questions"), { recursive: true });
 
-  const paths: Record<string, string> = {};
+  const paths: Record<string, string> = { ...context.aliases };
   for (const page of context.pages) {
     paths[page.url] = page.uid;
     writeFileSync(

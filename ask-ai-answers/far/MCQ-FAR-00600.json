@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00600.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: when did the fact behind the revision exist?\n\n| The fact behind the revision | Treatment |\n|---|---|\n| Arrived after the statements were prepared (new claims, a later payment, a new study) | Change in estimate: current and future periods |\n| Existed then and was missed or misused (goods left out of the count, a math mistake) | Error: restate the prior period |\n\nA short version: new information means a new estimate; old information means an old mistake.\n\nThe trap is that all four revisions change an amount, and phrases like \"thought uncollectible\" and \"claims ran above\" make the old estimates sound wrong. They were reasonable when made, so revising them is not correcting an error.",
-      "followups": [
-        "Can a lawsuit accrual ever lead to an error correction?",
-        "Is switching from the cash basis to accrual an error?",
-        "Are error corrections reported net of tax?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

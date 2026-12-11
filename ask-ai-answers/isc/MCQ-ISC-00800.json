@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00800.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "When Section V goes wrong and management won't fix it, the service auditor has three moves, all outside the opinion:\n\n- **Describe** the inconsistency in its report.\n- **Delay**: withhold the report until the statement is corrected or removed.\n- **Depart**: withdraw from the engagement, usually after legal advice.\n\nDescribe, delay, or depart. \"Qualify\" is not on the list, because the opinion never covered Section V in the first place.\n\nThe trap is the pair of extremes: doing nothing because Section V is outside the opinion, or reaching for a qualified opinion because something is wrong. The answer sits between them.",
-      "followups": [
-        "Who decides which of the three actions to take?",
-        "Does the service auditor read Section V in every examination?",
-        "What if Section V contradicted the test results instead?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

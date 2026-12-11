@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00068.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question for a structural threat: whom does the audit function answer to? If the answer is the head of the area under audit, the threat is structural.\n\nContrast it with undue influence, its closest lookalike:\n\n- **Undue influence:** an outside party pushes on a particular engagement, for example by limiting its scope.\n- **Structural:** the audit organization sits in the wrong place, so the problem exists before anyone pushes.\n\nThe trap is undue influence, because the finance director's control of the work plan feels like pressure. But it is built into the reporting line, which makes it structural.",
-      "followups": [
-        "Is administrative direction by management always a structural threat?",
-        "Is a bias threat also unique to GAGAS?",
-        "Does placement at another level of government help?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

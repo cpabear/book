@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01032.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Control problems always get paper. Everything else gets paper only when talk is not enough.\n\nFor a nonissuer:\n\n- **Always written:** significant deficiencies and material weaknesses (AU-C 265).\n- **Written only if oral would not be adequate:** significant findings, such as disagreements and difficulties.\n- **Oral is fine, if documented:** planned scope and timing.\n\nThe trap is the \"resolved disagreement.\" It is a required communication, so it feels like it needs to be on paper. Required is not the same as written.",
-      "followups": [
-        "What is the deadline for communicating a material weakness?",
-        "Who decides whether oral communication is adequate?",
-        "Can the auditor put everything in writing anyway?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

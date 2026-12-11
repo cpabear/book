@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00566.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A short line to keep: the PCAOB never lets a negative confirmation fly solo.\n\n- **Nonissuer (AICPA):** negatives may stand alone, but only when all four conditions hold: low risk with effective controls, many small and similar balances, very few expected exceptions, and no reason recipients would ignore them.\n- **Issuer (PCAOB):** negatives are allowed, but always with a partner, another substantive procedure for the same accounts.\n\nThe trap is a stem that checks every AICPA box. The more perfectly the four conditions are met, the more likely the question turns on the word \"issuer.\"",
-      "followups": [
-        "What procedure usually accompanies negative requests?",
-        "Why does silence count as agreement in a negative request?",
-        "Does the audit committee hear about negative confirmations?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

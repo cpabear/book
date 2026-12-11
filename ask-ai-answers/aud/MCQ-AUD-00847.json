@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00847.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Alleviated doubt: the notes speak, the report stays quiet.\n\n| Outcome | Notes | Report |\n|---|---|---|\n| Doubt alleviated | Conditions, evaluation, plans that worked | Unmodified; no section required (an emphasis-of-matter paragraph is optional) |\n| Doubt remains, disclosure adequate | Same, plus a statement that substantial doubt exists | Unmodified, with a going concern section |\n\nThe trap is the going concern section \"on the lost customer.\" The conditions are real and are in the notes, so a section feels natural. But the section reports a doubt that remains, and Polar's sale removed it.",
-      "followups": [
-        "Does the auditor still evaluate the disclosure here?",
-        "When would an emphasis-of-matter paragraph make sense?",
-        "What if the doubt had remained after the sale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

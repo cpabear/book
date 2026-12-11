@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00093.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Management's side of the premise is three Ps:\n\n- **Prepare** the financial statements.\n- **Put in place** the internal control needed to prepare them.\n- **Provide** the auditor access to everything relevant.\n\nEverything else in the audit, assessing risk, designing procedures, getting reasonable assurance, and forming the opinion, belongs to the auditor.\n\nThe trap is that the wrong choices describe real audit responsibilities, just the auditor's. When a question asks what management acknowledges, check each choice against the three Ps.",
-      "followups": [
-        "Why does access matter so much to an audit?",
-        "What happens if management refuses to provide access?",
-        "Who decides which audit procedures to perform?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

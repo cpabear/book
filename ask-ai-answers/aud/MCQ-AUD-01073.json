@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01073.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two triggers, two paragraphs: check each on its own.\n\n- **Did the statements change?** A restatement to correct a material misstatement gets an **emphasis-of-matter** paragraph. Panda: yes.\n- **Did the auditor's opinion change?** A prior-period opinion that now differs gets an **other-matter** paragraph. Panda: no, unmodified then and now.\n\nA restatement sounds like it should change the opinion, which is why the other-matter choice looks right. But the opinion was clean on the old Year 1 and is clean on the restated Year 1; only the numbers moved.",
-      "followups": [
-        "What does the other-matter paragraph contain when needed?",
-        "Does the restatement affect the Year 2 opinion?",
-        "Why can't the auditor just repeat last year's opinion?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00561.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an erasure as **pulling a thread all the way out.** Deleting the data from Illini's own databases pulls it out of the cloth Illini holds, but the thread also runs through everyone Illini passed the data to. Article 19 says to tell each of them, unless that is impossible or takes disproportionate effort.\n\nA walkthrough checklist for erasure requests:\n\n1. Logged on arrival?\n2. Identity confirmed?\n3. Done within one month?\n4. Every recipient told?\n\nThe trap is the dates. Two choices give day counts, 13 and 18, inviting a hunt for a missed deadline. Both fall well inside one month. The real gap is a step that never happened.",
-      "followups": [
-        "Does the right to erasure ever not apply?",
-        "Is asking for proof of identity ever too much?",
-        "Which vendors should an erasure procedure list?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

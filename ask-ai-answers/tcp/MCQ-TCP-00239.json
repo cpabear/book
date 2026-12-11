@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00239.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match each kind of income to the one fact that sources it, and ignore everything else:\n\n- **Services:** where the **work** is done.\n- **Royalties and rents:** where the **property** is used.\n- **Interest:** where the **payer** lives.\n- **Dividends:** where the **payer was incorporated**.\n\nSay it as a chain: work, property, payer, payer's charter.\n\nThe trap is a foreign detail attached to U.S.-source income: a London office holding U.S. bonds, a German customer for Ohio work, a U.S. company with Mexican operations. Each sounds foreign, but none is the fact its rule looks at. Only the royalties have their deciding fact, the patent's use, outside the United States.",
-      "followups": [
-        "What if a Canadian company paid the interest?",
-        "How is a gain on other personal property sourced?",
-        "Where is income from produced inventory sourced?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

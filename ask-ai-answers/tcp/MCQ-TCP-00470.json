@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00470.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two groups get a free pass on the application:\n\n1. **Churches**, any size.\n2. **Small organizations**, gross receipts normally $5,000 or less, with fine print: not private foundations.\n\nPicture the second pass as a ticket stamped \"public charities only.\" A private foundation can be tiny and still be turned away, because the Code presumes every §501(c)(3) organization is a private foundation and watches foundations more closely.\n\nThe trap is matching on size alone. Two choices show $4,000 of receipts, and only the words \"private foundation\" separate them. Those words are what force the application.",
-      "followups": [
-        "Can a private foundation file the Form 990-N e-Postcard?",
-        "What deadline makes recognition retroactive to formation?",
-        "Why presume an organization is a private foundation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

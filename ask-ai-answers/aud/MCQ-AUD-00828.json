@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00828.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Judge the cause, not the calendar. Both events happened in Year 2, so the calendar cannot sort them.\n\nAsk of each: \"Was the cause already sitting on the December 31 balance sheet?\"\n\n- **The bonds:** no. The debt did not exist until January 20. New cause, so disclose.\n- **The settlement:** yes. The customer had been past due since September, Year 1. Old cause, so adjust.\n\nThe trap is the date of the settlement. February feels like \"after year-end, so disclose,\" but the February event is only the moment the old problem got a price tag.",
-      "followups": [
-        "Is every customer settlement after year-end adjusted?",
-        "Would a January stock issuance be treated like the bonds?",
-        "How much does Panda write the receivable down?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

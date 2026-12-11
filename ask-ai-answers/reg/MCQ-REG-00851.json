@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00851.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Take the name literally: an operating foundation operates something. If a visitor could walk into the place it runs, such as a museum, a library, or a historic site, it is operating. If it mostly signs checks for someone else's program, it is nonoperating, however worthy the grantee.\n\nThe trap here is the scholarship choice. Scholarships sound like running an education program, but the university runs it; the foundation only pays for it. The same goes for the 5% payout, which is a nonoperating foundation's minimum distribution, not an operating foundation's own spending.\n\nAnd the one-family funding in the stem is common to all four choices, so it decides nothing.",
-      "followups": [
-        "Does family control alone make a private foundation?",
-        "Why is the 5% payout rule waived for operating foundations?",
-        "Can an operating foundation also make some grants?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

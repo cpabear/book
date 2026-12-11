@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00157.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Chapter 13 is for a **person with a paycheck**.\n\n- **Person:** only an individual. Partnerships and corporations, however steady their income, go to Chapter 11 to reorganize.\n- **Paycheck:** regular income, because the 3- to 5-year plan is paid from future earnings. An individual with no income has nothing to fund a plan and would use Chapter 7.\n\nThe trap here is \"steady income.\" Two of the wrong choices have it, and it sounds like the key, but income only matters once the debtor is an individual.",
-      "followups": [
-        "What does \"debtor in possession\" mean?",
-        "What happens to Ava's property under Chapter 13?",
-        "What is Subchapter V for?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

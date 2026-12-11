@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00954.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Agreement is not completeness. To find what no record holds, look where a December liability turns up next: in January's payments and in January's unpaid invoices.\n\n| Looks at | Finds the Ursa Legal bill? |\n|---|---|\n| Payments after year-end | No, it is unpaid |\n| Unpaid invoices after year-end | Yes |\n\nThen date each invoice by when the service was received, not when the bill was written.\n\nThe trap is a procedure that sounds thorough but looks in the wrong place. A bigger payment review, a clean reconciliation, or a careful recomputation of the schedule all miss an item that is unpaid and unrecorded.",
-      "followups": [
-        "Would a vendor statement have shown this liability?",
-        "How does a GRNI list help with completeness?",
-        "What if the bill were paid on January 20?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

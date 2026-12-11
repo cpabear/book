@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00482.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember: **outside owners are still owners.**\n\n| Claim | Who holds it | Where it goes |\n|---|---|---|\n| Debt of the group | Creditors | Liabilities |\n| 25% of Kodiak | Kodiak's outside stockholders | Equity, as noncontrolling interest, apart from Grizzly's equity |\n\nOwners get equity, creditors get liabilities. The noncontrolling stockholders own shares and are owed no repayment, so their claim is equity, just not Grizzly's.\n\nThe trap is the word \"outside.\" Because they are outside Grizzly, it is tempting to push them out of equity, into liabilities, temporary equity, or the notes. They stay in equity, on their own line.",
-      "followups": [
-        "How would 60% ownership change the NCI share?",
-        "Where does NCI sit in the equity section?",
-        "Is NCI ever reported as a liability?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

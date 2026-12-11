@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00855.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The letter follows the report, not the people. Whatever periods the report covers, the letter covers, and current management signs for all of them.\n\n| What changed | Effect on the letter |\n|---|---|\n| A new CEO and CFO | They sign, for every period in the report |\n| A second year in the report | The letter covers it too |\n\nThe trap is the new officers' protest that they cannot speak for Year 1. It sounds fair, which is what makes the split answer tempting. But the remedy is inquiry, the way any CEO and CFO inform themselves about matters they did not handle, not a letter from the people who left.",
-      "followups": [
-        "Who normally signs the representation letter?",
-        "Does the letter's date change with new management?",
-        "Does the letter cover every statement in the report?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

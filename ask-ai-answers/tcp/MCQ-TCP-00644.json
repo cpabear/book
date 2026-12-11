@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00644.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Picture the identification as a written shopping list due on day 45. It passes if it is either short or cheap:\n\n- **Short:** 3 properties or fewer, at any price.\n- **Cheap:** any number, as long as the total is no more than twice the value of the property given up.\n\nPassing one test is enough. Neither test rescues a list that is late or only spoken.\n\nThe trap is the five-property list: it looks too long, but it is cheap enough, $1,600,000 against a $1,800,000 cap. The phone call is the opposite trap: it passes both tests and still fails because it is not in writing.",
-      "followups": [
-        "How does a reverse exchange handle identification?",
-        "Does the 45-day clock start at the sale or the closing?",
-        "Why does a qualified intermediary hold the proceeds?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

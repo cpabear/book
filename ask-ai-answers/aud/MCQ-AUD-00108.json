@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00108.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Four questions about the client, asked once a year:\n\n1. **Who runs it?** New senior management or new governance.\n2. **Who owns it, and how big is it?** A significant change in ownership, or in the nature or size of the business.\n3. **What rules apply?** New legal or regulatory requirements, or a new framework.\n4. **Are they confused?** Any sign that management misunderstands the audit.\n\nA new answer to any of the first three, or a \"yes\" to the fourth, usually means a new or revised letter.\n\nThe trap is the change on the wrong side of the table. A new senior is a change, but it is the firm's change, and the letter is about the client's responsibilities. Small, normal growth is a change too, but not a significant one.",
-      "followups": [
-        "Would a doubling of Kodiak's size call for a new letter?",
-        "Does a change in the audit partner require a revised letter?",
-        "Is a reminder of existing terms ever enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

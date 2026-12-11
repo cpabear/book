@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00408.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**An orchestra cannot play from sheet music alone.** The score (policies) needs a conductor (organizational structures), trained musicians (skills), a way to hear how it sounds (information), and instruments (technology). Holistic means all the parts, of different kinds, playing together.\n\nKeep it apart from the principle it is most often confused with:\n\n- **Holistic:** many **kinds** of components working together.\n- **End-to-end:** all **areas** of the enterprise's I&T covered.\n\nThe trap is end-to-end, because both sound like \"everything.\" Holistic is about what the system is made of; end-to-end is about how far it reaches.",
-      "followups": [
-        "What does \"governance distinct from management\" mean?",
-        "Is culture one of the components?",
-        "What does \"provide stakeholder value\" require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

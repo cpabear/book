@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00908.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the issuer report as carrying three extras the nonissuer report lacks, R, C, and T:\n\n- **Registered** with the PCAOB, stated in Basis for Opinion.\n- **CAMs**, for most issuers.\n- **Tenure**: \"We have served as the Company's auditor since 20X0,\" below the signature.\n\nEverything else in the four choices is in both reports, just said differently. The trap is the independence and management choices: the issuer report states them so briefly, inside Basis for Opinion, that they are easy to mistake for missing. Brief is not absent. And the signature rule is shared: both reports are signed in the firm's name.",
-      "followups": [
-        "Which report gives management's going concern duty its own sentence?",
-        "Is PCAOB registration stated in the opinion section?",
-        "Where does the nonissuer report state independence?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

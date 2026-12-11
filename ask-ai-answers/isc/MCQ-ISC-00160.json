@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00160.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, two separate answers:\n\n1. **Where does the key go?** Ask which side has many, and put the foreign key there. Many employees per department, so Employees gets DepartmentID. A field holds one value, so the one side can never hold the link.\n2. **Is it required?** Read the rule for that side. \"Every employee must belong\" means `NOT NULL`.\n\nThe \"none while it is being set up\" on the department side is a distractor. It sounds as if it needs an optional field somewhere, but it needs nothing: a department with no employees just has no rows pointing at it.\n\nThe trap is getting only one decision right: the right table but optional, or required but in the wrong table.",
-      "followups": [
-        "Where does the foreign key go between customers and invoices?",
-        "What does a circle mean in crow's foot notation?",
-        "When should a foreign key be allowed to be NULL?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00092.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A memory aid: the waiver has to outlast the year. Count from the balance sheet date, not from the date of the waiver.\n\n| Waiver runs | Lender can demand repayment within the year? | Classification |\n|---|---|---|\n| More than one year past the balance sheet date | No | Noncurrent |\n| One year or less past it | Yes | Current |\n\nPolar's waiver, signed February 10, Year 3, runs to April 1, Year 4: 15 months past December 31, Year 2, so the note is noncurrent. A waiver to October 1, Year 3, is 9 months, too short, so the note would be current.\n\nThe trap is accepting any waiver, or falling back on the note's Year 6 due date. Do not confuse this rule with a subjective acceleration clause: there no breach has happened, and the debt stays noncurrent unless acceleration is likely.",
-      "followups": [
-        "How would a current note affect Polar's current ratio?",
-        "Can a lender lose its right to demand repayment without waiving it?",
-        "How is a demand note classified?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

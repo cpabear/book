@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00059.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Sort by the noun: **people and places go to the BCP; machines and data go to the DRP.**\n\n| If the item is about | It belongs in |\n|---|---|\n| Staff, workspace, processes, keeping a function going | Business continuity plan |\n| Servers, networks, databases, backups, recovery sites | Disaster recovery plan |\n\nThe names help too: continuity keeps the business **continuing**; recovery **recovers** the computers.\n\nThe trap is the recovery site. \"Site\" sounds like a place for people, but a recovery site in a DRP is where replacement servers start, so it is technology recovery. Where the staff will work is the BCP's question.",
-      "followups": [
-        "Can one document hold both plans?",
-        "Which plan names the hot, warm, or cold site?",
-        "Why is business resiliency broader than either plan?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

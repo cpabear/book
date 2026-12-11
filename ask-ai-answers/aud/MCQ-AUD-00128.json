@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00128.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "For an issuer, the file works like this: **not documented, presumed not done.** The presumption can be rebutted, but only with persuasive other evidence, and memory does not count.\n\nContrast the two ways a firm might try to fix a gap:\n\n- **Saying it:** the senior's recollection. Oral explanation alone never rebuts the presumption.\n- **Proving it:** persuasive other evidence that the work was performed, and any new memo carrying its actual date, author, reviewer, and reason.\n\nThe trap is the confident senior. Her account sounds specific (tests done, no exceptions), but specificity does not turn an oral explanation into evidence.",
-      "followups": [
-        "Can the firm add documentation after the completion date?",
-        "Which standard creates this presumption for issuers?",
-        "Does AU-C 230 treat oral explanations the same way?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

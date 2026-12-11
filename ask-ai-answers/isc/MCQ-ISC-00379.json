@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00379.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Store, process, or transmit: any one of the three is enough.**\n\nThink of card data as a hot potato. Anyone who catches it, even to toss it on at once, has to follow the rules for handling it. Cub never holds the potato for long, but it catches every one its merchants throw.\n\nThe trap is \"never stores.\" Storage is the activity people picture first when they think of data security, so an entity that keeps nothing feels safe. PCI DSS treats transmission just the same.\n\nA second trap is \"not a merchant.\" That is true, and beside the point: PCI DSS has a name for an entity like Cub, the service provider, and it is in scope.",
-      "followups": [
-        "Is a merchant still responsible when it uses Cub?",
-        "What must a service provider give its merchant customers?",
-        "Does Cub need a Report on Compliance?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

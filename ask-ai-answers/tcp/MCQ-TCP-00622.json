@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-TCP-00622.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the partnership as a bus and the partners as passengers. When a passenger gets off and a new one gets on, the bus keeps its route and its odometer: the same tax year, the same elections, the same depreciation. Only the passenger who got off has a trip that ends, so the tax year closes only for the partner whose entire interest is gone.\n\n| Rule | What a 60% sale does |\n|---|---|\n| Technical termination (repealed after 2017) | Ends the partnership and starts a new one |\n| Current law | Nothing at the partnership level, unless a §754 election or a substantial built-in loss brings in a basis adjustment for the buyer |\n\nThe trap is the 60%. It crosses the old 50% line, and older study materials still teach that rule. Under current law, the size of the interest sold does not matter.",
-      "followups": [
-        "What if every partner sold out to Bear Co.?",
-        "Does the buyer get a basis adjustment without an election?",
-        "How is Riley's gain on the sale taxed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

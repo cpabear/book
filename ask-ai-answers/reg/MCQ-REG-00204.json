@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00204.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A limited partner may **talk, vote, work, and vouch**, but not **run the show**.\n\n- **Talk:** consult with and advise a general partner.\n- **Vote:** on fundamental matters, such as removing a general partner.\n- **Work:** as an employee or contractor.\n- **Vouch:** guarantee the LP's debts.\n\nEach is on RULPA's safe list. Running daily operations and signing contracts is control, and it exposes Lee to suppliers who reasonably believed she was a general partner.\n\nThe trap is that the safe acts look involved. Removing a general partner sounds like a lot of power, but it is a vote on a fundamental matter, which RULPA protects. The test is whether she manages the business, not how much she cares about it.",
-      "followups": [
-        "Is Lee liable to suppliers who knew she was limited?",
-        "Can Lee vote on selling substantially all the assets?",
-        "What is a limited partner's maximum loss normally?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

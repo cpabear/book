@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00645.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Roles are like parts in a play: the same actor can play the lead in one show and sit in the audience at another.\n\nBefore naming anyone's role, name the **system** being examined:\n\n- Kingfisher's hosting system: Kingfisher plays the lead (service organization), and its customers, Bear Co. included, are the audience (user entities).\n- Bear Co.'s payroll system: Bear Co. plays the lead, and Kingfisher becomes a supporting player (subservice organization).\n\nThe trap is carrying the roles over from Bear Co.'s own examination, where Bear Co. is the service organization and Kingfisher the subservice organization.",
-      "followups": [
-        "Is Bear Co.'s office cleaning company a subservice organization?",
-        "Which of Bear Co.'s controls over Kingfisher get tested?",
-        "Who prepares the system description in each examination?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

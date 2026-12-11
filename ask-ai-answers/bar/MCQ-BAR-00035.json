@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00035.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Remember three presentation \"nots\" for a non-GAAP measure in a filing:\n\n1. **Not in the statements.** Never on the face of the financial statements or in the notes.\n2. **Not per share, if it measures liquidity.** Free cash flow per share is out.\n3. **Not called EBITDA unless it is EBITDA.** Any extra adjustment needs a new name, like \"Adjusted EBITDA.\"\n\nClear of those, a measure still needs the GAAP measure at equal or greater prominence, a reconciliation, and a statement of purpose, and it must not be misleading.\n\nThe trap in this question is that all four choices sound reasonable and all four come with a reconciliation. A reconciliation never rescues a presentation that one of the three \"nots\" forbids.",
-      "followups": [
-        "Where could Grizzly present adjusted net income instead?",
-        "Why must a measure called EBITDA match the acronym?",
-        "Does the prominence rule apply outside SEC filings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00742.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Confirm payables when the usual evidence fails. Remember the three triggers as \"weak, missing, or suspicious\":\n\n- **Weak:** controls over purchasing are weak.\n- **Missing:** vendor statements are not available.\n- **Suspicious:** the auditor suspects held-back invoices.\n\nContrast with receivables, where confirmation is a routine procedure. For payables it is the exception, because vendors already send invoices and statements that give outside evidence.\n\nThe trap is the receivables choice. Having confirmed receivables sounds like a reason to confirm payables too, but the two test opposite risks, existence and completeness, and one says nothing about the other.",
-      "followups": [
-        "Is confirming payables ever required?",
-        "How does the search for unrecorded liabilities fit with this?",
-        "What procedures replace confirmation when controls are strong?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

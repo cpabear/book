@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01240.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short rules, one for each half of the answer:\n\n- **\"No plans to call\" is not \"cannot call.\"** Only a waiver, or loss of the right to demand repayment, for more than a year from the balance sheet date keeps callable debt noncurrent. Friendly words from a loan officer change nothing.\n- **A known violation rules out \"nothing came to our attention.\"** Negative assurance says nothing turned up. Once a violation turns up, the report describes it.\n\nAnd an AU-C 806 report never contains an opinion on compliance, qualified or not.\n\nThe trap is the loan officer's reassurance, which sounds as if it should keep the debt long-term. The test is the lender's right, not its intentions.",
-      "followups": [
-        "What if the bank's waiver lasted only six months?",
-        "Would the violation change the audit opinion?",
-        "Which covenants can an AU-C 806 report cover?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

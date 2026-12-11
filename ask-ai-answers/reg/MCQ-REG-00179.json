@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00179.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask one question: \"Who decides how the work gets done?\" If the business decides the how, as well as the what, the worker is an employee. If the business cares only about the result, the worker is a contractor.\n\nA quick sort for the facts in this kind of question:\n\n- **Hours, training, and methods set by the business:** employee.\n- **Own tools, paid by the job, many clients:** contractor.\n- **What the contract calls the worker:** neither, on its own.\n\nThe trap here is the contract's label. It sounds decisive because it is in writing, but the IRS looks at the facts of the relationship, and a label never overrides them.",
-      "followups": [
-        "Is a worker with employee benefits likely an employee?",
-        "Does a set end date point toward a contractor?",
-        "Which category does reimbursing expenses fall into?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

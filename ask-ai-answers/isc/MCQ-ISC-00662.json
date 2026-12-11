@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00662.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "The SOC 2®-only list is about promises, so remember it as **promises, parts, problems, and passes**:\n\n- **Promises:** the principal service commitments and system requirements (DC2)\n- **Parts:** the five system components (DC3)\n- **Problems:** system incidents (DC4)\n- **Passes:** criteria that are not relevant, and why (DC8)\n\nEach one hangs on the SOC 2® design: an incident is a failure to keep a promise, and a criterion can be passed over only when the system does not do what it addresses. SOC 1® has no promises at its center, only control objectives.\n\nThe trap is that CUECs, subservice organizations, and changes during a Type 2 period feel like SOC 2® topics, but both frameworks require all three.",
-      "followups": [
-        "What does only a SOC 1® description require?",
-        "When can a SOC 2® criterion be called not relevant?",
-        "Is an outage a system incident under DC4?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

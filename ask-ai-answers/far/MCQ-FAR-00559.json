@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-10"
-    },
-    {
-      "id": "MCQ-FAR-00559.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two short lines:\n\n- **Expense:** a finance lease is front-loaded (interest is highest early), so an operating lease's straight-line expense is **lower** in Year 1.\n- **Operating cash:** an operating lease puts the **whole** payment in operating activities; a finance lease puts only the interest there. So operating outflows are **higher** for the operating lease.\n\nA memory hook: \"Operating lease, operating cash.\" Every dollar of the payment lands in the operating section.\n\nThe trap is \"no effect.\" Total expense over the life is the same either way, and the balance sheet is the same at commencement, so it is tempting to think classification changes nothing. It changes the timing of expense and where the cash goes.",
-      "followups": [
-        "Why is finance lease expense front-loaded?",
-        "How does classification affect financing cash flows?",
-        "Does the operating cash difference continue in later years?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-10"
     }
   ],
   "versions": {

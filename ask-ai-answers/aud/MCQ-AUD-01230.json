@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-01230.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two schedules with nearly the same name, and two different authors:\n\n- **Schedule of findings and questioned costs:** the auditor's. It records what the auditor **found** this year.\n- **Summary schedule of prior audit findings:** the auditee's. It reports what the auditee **did** about findings from earlier audits.\n\nA quick sort for the rest: if a document describes the federal money (the SEFA) or the fix (the corrective action plan), the auditee writes it. If it reports the audit's results, the auditor does.\n\nThe trap is the word \"findings,\" which appears in both schedule names. Only the one about this year's findings and questioned costs belongs to the auditor.",
-      "followups": [
-        "What if the prior findings schedule is misleading?",
-        "Does the auditee sign the data collection form?",
-        "How does the auditor report on the SEFA?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00983.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of Goldilocks. The question offers three portions of capital asset information for MD&A:\n\n- **Too much:** the full rollforward, copied from the note.\n- **Too little:** nothing, because the note has it.\n- **Just right:** a summary of the significant activity, with a pointer to the note.\n\nThe fourth choice is a different trap: moving the note into MD&A. Notes are part of the basic financial statements and MD&A is RSI, so MD&A can never stand in for a required note.",
-      "followups": [
-        "Why can't RSI replace a required note?",
-        "Does this section cover commitments to buy capital assets?",
-        "Where does MD&A describe changes in debt limits?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

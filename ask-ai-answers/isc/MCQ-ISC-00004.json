@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00004.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Give each device one verb:\n\n- Router: **routes** traffic between networks.\n- Switch: **joins** devices inside one network.\n- Firewall: **filters** traffic by rule.\n- Load balancer: **shares** traffic among servers.\n- Wireless access point: **lets** wireless devices on.\n\nWhen a question says requests should be shared, spread, or balanced across servers, the answer is the device whose name says so: a load balancer.\n\nThe trap is the firewall, the most familiar device in front of a server. It decides whether traffic may pass, not which server gets it.",
-      "followups": [
-        "Does a load balancer replace the need for a firewall?",
-        "What could go wrong with a misconfigured firewall?",
-        "Which device connects Bear's network to the internet?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00007.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Tie each characteristic to a question about the facts:\n\n- Who set it up? The customer, alone: **on-demand self-service**.\n- How is it reached? Over the network, from many devices: **broad network access**.\n- Who shares the hardware? Many customers: **resource pooling**.\n- Does capacity follow demand? Yes, out and back in: **rapid elasticity**.\n- How is it billed? By metered use: **measured service**.\n\nThe trap in this question is that the stem shows three characteristics and asks about two. Polar's portal setup is self-service, and the public cloud implies pooling, so both turn up in wrong choices. Read the \"respectively\" and match each fact to its own characteristic.",
-      "followups": [
-        "Which characteristic lets customers order from their phones?",
-        "What does on-demand self-service look like in practice?",
-        "What is the difference between self-service and elasticity?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

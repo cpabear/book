@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00027.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of an ERP system as one pipe instead of several buckets.\n\n| Setup | What a bad entry does |\n|---|---|\n| Separate programs, rekeyed nightly | Sits in one program until someone carries it to the next |\n| ERP system, one shared database | Flows at once to every module the transaction touches |\n\n\"Enter once, wrong everywhere\" is the flip side of \"enter once, update everywhere.\"\n\nThe trap is the history in the stem. Nightly rekeying and a separate posting run belong to Bear's old programs, so the choices that delay or catch the error describe a world the ERP system replaced. Under the ERP system, the place to stop a bad price is where it is entered.",
-      "followups": [
-        "What is master data in an ERP system?",
-        "How did rekeying cause errors in the old setup?",
-        "Why follow a control weakness downstream?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

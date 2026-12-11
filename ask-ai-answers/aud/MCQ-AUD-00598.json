@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00598.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Two questions, asked in order:\n\n1. **Is the expertise outside accounting and auditing?** If not, the person is not a specialist at all. That removes the revenue recognition partner and the internal auditor.\n2. **Who brought the expert in?** The client: management's specialist. The auditor: auditor's specialist.\n\nThe trap is the petroleum engineer, who passes the first question with ease. Reserves expertise sounds like exactly what an auditor's specialist provides, but Grizzly hired the engineer, so the engineer is management's specialist.",
-      "followups": [
-        "Does an auditor's specialist have to come from outside the firm?",
-        "Why isn't accounting expertise enough to be a specialist?",
-        "What does Honeycomb do with the engineer's estimate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

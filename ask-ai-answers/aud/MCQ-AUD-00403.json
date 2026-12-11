@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00403.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Saying is not showing. Sort the evidence by where it comes from:\n\n- **People say it** (inquiry of anyone, written representations): not enough.\n- **The manual says it** (policies, job descriptions): design, not use.\n- **The transaction shows it** (inspect, observe, or reperform a current item): implementation.\n\nThe written representation is the decoy. A signed letter from management feels formal, but it is still management telling the auditor something, only on paper. Implementation needs evidence from the transaction itself.",
-      "followups": [
-        "How many transactions does implementation usually take?",
-        "Can initials on a document prove a real review?",
-        "What role do written representations play in an audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

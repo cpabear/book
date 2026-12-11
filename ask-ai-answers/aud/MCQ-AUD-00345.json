@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00345.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**An emergency change borrows the controls; it doesn't skip them.** The loan is repaid promptly, usually the next business day, when the change is tested and the IT manager and business owner approve it.\n\n| Normal change | Emergency change |\n|---|---|\n| Test and approve, then move to production | Move to production, then test and approve |\n\nSame steps, different order. If the second half never happens, the emergency path has become a back door.\n\nThe trap is a choice that sounds like oversight: a second programmer watching. Watching is not testing, and a fellow programmer is not the business owner who approves the change.",
-      "followups": [
-        "Can the programmer who made a fix also approve it?",
-        "Should every emergency fix appear in the change log?",
-        "What makes the emergency path a common weak spot?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

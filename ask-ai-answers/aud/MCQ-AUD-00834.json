@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00834.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Match the clock to the rule book:\n\n- **GASB (governments):** the clock starts at the fiscal year-end. Twelve months, plus a peek at what is already known just past the end.\n- **GAAP (nongovernmental, under ASC 205-40):** the clock starts when the statements are issued or available to be issued.\n\nBear City's fiscal year-end is June 30, Year 1, so its clock runs to June 30, Year 2.\n\nThe trap is December 15, Year 2. One year after issuance is the GAAP rule for nongovernmental entities, so it is easy to apply by reflex. Check whether the entity is a government before you apply it.",
-      "followups": [
-        "Does the auditor's report date ever start the clock?",
-        "What if a government's fiscal year ended December 31?",
-        "Is the GASB period ever longer than twelve months?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

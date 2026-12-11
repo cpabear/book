@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00690.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Follow the currencies in a line: **books, then functional, then reporting.**\n\n- **Books to functional: remeasure.** The books are in the wrong currency, so they are rebuilt as if they had been kept in the right one.\n- **Functional to reporting: translate.** The statements are now right; they only need restating for the parent.\n\nA way to hold the order: fix the books before you present them. Fixing is remeasurement, presenting is translation.\n\nThe trap is the choice that reverses the order, \"translate into yen, then remeasure.\" It names both methods and both currencies, so it looks complete. Ask which step produces the yen statements Kodiak Asia would have kept itself: that is remeasurement, and it comes first.",
-      "followups": [
-        "What if the books were already kept in yen?",
-        "Which step's adjustment goes to net income?",
-        "How does the Cub Entertainment example split the effects?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

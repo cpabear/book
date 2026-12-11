@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00529.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Practicing only with last year's exam proves you memorized last year's exam.\n\nPanda's simulations copy the tactics its four-year-old course teaches, so a 3% click rate shows employees learned that course, not that they are ready for what attackers send now. The first question from this year's exam, a convincing AI-written message from the \"CEO,\" drew 31%.\n\nThe gap between the two rates is the measure of how stale the content is.\n\nThe trap is the 3%. A low click rate looks like success, but a test drawn from the same old material cannot reveal what the material leaves out.",
-      "followups": [
-        "What topics should Panda's updated course cover?",
-        "Is one simulation on a new tactic enough evidence?",
-        "How should the CPA treat a misleadingly low click rate?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

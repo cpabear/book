@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00103.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Who guards the gates?\n\nIn CI/CD, the review requirement and the test gates do the work that people used to do at release. The pipeline's configuration file decides which gates exist. So editing that file is the most powerful change anyone can make, and it needs at least the same review as a code change.\n\nA short way to hold it: **protect the code, the gates, and the thing that sets the gates.**\n\nThe trap is the choices that sound unusual to someone used to manual releases: no operations button, peer rather than manager approval, many deployments a day. Each is acceptable in a well-built pipeline. The real gap is unreviewed edits to the pipeline itself.",
-      "followups": [
-        "Does continuous deployment remove the need for authorization?",
-        "Where does authorization happen with no release button?",
-        "What tests should gate a deployment?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

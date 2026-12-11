@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00532.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A comparison needs two things on the table: the rule and a real record.\n\n| Choice | The rule? | A real record? |\n|---|---|---|\n| Reading the policy manual | Yes | No |\n| Asking the HR manager | No | No: a belief |\n| Comparing a hire's check date and access date | Yes | Yes |\n| Reading the vendor's contract | No | No: a promise |\n\nOnly the date comparison puts the policy's rule beside what actually happened for one hire.\n\nThe trap is inquiry. The HR manager's answer sounds like a direct reply to the policy question, but it is what someone believes, not what the records show.",
-      "followups": [
-        "Which walkthrough step comes right after the comparison?",
-        "What if the HR manager's answer contradicts the dates?",
-        "Could the CPA observe onboarding instead of tracing it?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

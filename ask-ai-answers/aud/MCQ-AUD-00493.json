@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00493.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Controls count misses, not dollars.\n\n| Test | What counts as an exception | How it is judged |\n|---|---|---|\n| Test of controls | Each time the control was not performed as designed | Deviation rate against the tolerable rate |\n| Test of details | Each amount recorded wrong | Dollars of misstatement |\n\nThe question tries to pull the credit memos into the bottom row: they were small, legitimate, and recorded correctly. None of that matters in the top row. Four misses out of 50 is 8%, above 6%, so reliance fails. The opposite trap is overreacting with a modified opinion; the answer is more substantive work.",
-      "followups": [
-        "Can a deviation and a misstatement occur on the same item?",
-        "What does the auditor expand when control risk rises?",
-        "Why might a small-dollar deviation still be serious?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

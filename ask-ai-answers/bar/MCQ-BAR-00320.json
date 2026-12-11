@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-BAR-00320.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Think of the discount rate as a toll charged for every year a dollar has to travel back to today. Raise the toll, and a dollar coming from Year 1 pays it once, while a dollar from Year 5 pays it five times, compounded.\n\nSo: **late cash, high sensitivity; early cash, low sensitivity.**\n\nThe trap is to think \"same rate, same effect.\" The rate is the same, but the number of years it works on is not, so the project with distant cash flows loses the most when the rate rises.",
-      "followups": [
-        "Which Grizzly project was more rate-sensitive?",
-        "Does a lower rate favor the late project?",
-        "Why does payback favor projects with early cash?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

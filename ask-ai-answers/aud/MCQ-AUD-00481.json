@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00481.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A reconciliation is a bridge between two banks of a river. The span can be perfectly built and still lead nowhere if one end rests on mud.\n\n- **Book end:** agreed to the general ledger, so it rests on something solid.\n- **Bank end:** typed in by Bear's staff, so the auditor anchors it to bank evidence it receives directly.\n\nThe trap is the copy of the bank statement. It looks like bank evidence, but it came from Bear's files, which is the same source as the typed-in number it is supposed to check.",
-      "followups": [
-        "Is a bank confirmation better than a bank statement?",
-        "What if the bank balance had come straight from the bank?",
-        "Do the reconciling items still need testing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

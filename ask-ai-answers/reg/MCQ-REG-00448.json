@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00448.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Sort each choice by where it lands on the return today:\n\n| Expense | Where it lands now |\n|---|---|\n| Early withdrawal penalty on savings | Above the line, for everyone |\n| Alimony | Above the line only under a pre-2019 instrument |\n| Moving expenses | Above the line only for active-duty military and certain intelligence-community employees |\n| Unreimbursed employee travel | Nowhere: gone with miscellaneous itemized deductions |\n\nA phrase to hold on to: \"The bank's penalty is the taxpayer's adjustment.\" It is the only choice with no condition attached.\n\nThe trap is that alimony and moving expenses are still on the list of adjustments, so they look right. Each now needs a specific fact, a decree executed before 2019 or a mover in the military or the intelligence community, and this question's facts rule both out.",
-      "followups": [
-        "Is alimony under a 2017 decree taxable to the recipient?",
-        "Are educator expenses above the cap deductible anywhere?",
-        "Are HSA contributions deductible without itemizing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

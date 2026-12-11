@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00573.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Check the envelope before the letter. A reply that agrees with the books proves nothing until the auditor knows who sent it, because a fake would be written to agree.\n\n| Question | Settles reliability? |\n|---|---|\n| Does the reply agree with Panda's balance? | No |\n| Did it come from the customer, straight to the auditor? | Yes, once verified |\n\nThe trap is the agreeing amount. It feels as though the confirmation worked, but the sender is the problem, and the fix is to reach the customer through contact details the auditor verified, not through Panda.",
-      "followups": [
-        "What makes an email address unexpected for a confirmation?",
-        "Could a call arranged by Panda ever resolve the doubt?",
-        "Does a fabricated reply point to a fraud risk?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

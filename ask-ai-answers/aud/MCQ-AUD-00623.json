@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00623.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "A sample cannot speak for months it never saw. Interim testing earns reliance up to its cutoff; the rest of the period has to be earned separately.\n\nTwo rules that are easy to mix up:\n\n- **Items outside the population tested** (October to December orders): get more evidence for them.\n- **Items selected but missing** (a purchase order that cannot be found): count them as deviations.\n\nThe trap is the last choice, which borrows the missing-document rule. The October to December orders exist; they were just never part of the population the sample came from.",
-      "followups": [
-        "What makes a missing document a deviation?",
-        "How is a properly voided purchase order handled?",
-        "Why can't the nine-month results be projected?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

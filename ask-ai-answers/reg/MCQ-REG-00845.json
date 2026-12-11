@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00845.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**Checks prove the math; documents prove the split.**\n\nA return can be internally perfect and still wrong. One-third, one-third, one-third adds to 100% and ties to Schedule K every time, whatever the agreement says. So after the checks pass, the reviewer goes back to the source:\n\n- Partnership: the partnership agreement and its amendments.\n- S corporation: the stock ledger and the dates of every transfer.\n\nThe trap is choosing a document that looks authoritative but does not set the shares: last year's return copies whatever was there before, and capital or liability balances measure something else.",
-      "followups": [
-        "Why can't capital balances prove the profit shares?",
-        "Could equal one-third shares ever be the right allocation?",
-        "Do distributions on the K-1s follow the item J percentages?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

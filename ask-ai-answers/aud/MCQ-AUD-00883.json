@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-AUD-00883.mcq-remember.v2",
-      "preset": "mcq-remember",
-      "text": "Two short rules, kept apart:\n\n- **Status is personal.** Each company's own registered securities decide its standards. A parent does not pass its status down, and a subsidiary does not pass its status up.\n- **Reference accepts GAAS or PCAOB.** The other firm's audit needs standards that permit reference, not the same standards as the group audit.\n\nThen the checklist for reference: independent, competent, unrestricted report, permitted standards, plus two extra conditions only if the framework differs.\n\nThe trap is the mismatch. Panda's audit follows PCAOB standards and Bear's follows GAAS, and three of the choices let that difference spill over: into Panda's status, into Bear's, or into the right to make reference. It reaches none of them.",
-      "followups": [
-        "What does the group report say when it makes reference?",
-        "When may the group report name the other firm?",
-        "What is aggregation risk in a group audit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-REG-00234.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "Ask what both sides would have said at signing: \"Of course that won't happen.\" If the event is one they took for granted would not occur, it can excuse performance. If it is a risk a seller always runs, it cannot.\n\nTwo quick sorting rules:\n\n- **More expensive** is not impracticable. Fixed-price sellers carry the market.\n- **Different route** is not impracticable either. A reasonable substitute must be used.\n\nThe trap is the tripled price, which sounds dramatic enough to excuse anyone. Size does not turn a market risk into a basic-assumption event; losing the one mine the contract names does.",
-      "followups": [
-        "What if Panda could buy the same ore elsewhere?",
-        "What counts as a commercially reasonable substitute?",
-        "Why does a fixed price put the market risk on Panda?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {

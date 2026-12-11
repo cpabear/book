@@ -25,18 +25,6 @@
       ],
       "model": "claude-code",
       "written": "2026-12-11"
-    },
-    {
-      "id": "MCQ-ISC-00272.mcq-remember.v1",
-      "preset": "mcq-remember",
-      "text": "**A limit without a sort is a grab bag.** `LIMIT 10` takes the first ten rows, and only `ORDER BY` decides what \"first\" means.\n\n- `ORDER BY Amount DESC LIMIT 10`: the ten largest.\n- `LIMIT 10` alone: any ten.\n\nThe trap is reading the analyst's intent into the query. Two choices assume the database picks a sort on its own, descending or ascending. It picks nothing. And no error warns anyone, because `LIMIT` is valid on its own.",
-      "followups": [
-        "Is the order of ORDER BY and LIMIT fixed?",
-        "What does DESC change in the sort?",
-        "Would ORDER BY alone still return all 4,800 rows?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-11"
     }
   ],
   "versions": {
