@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00384",
+  "hash": "7446b587fc44",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00384.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the credit manager's release of an order held over the credit limit. Releasing a held order approves the sale on credit, and credit approval is the authorization stage of order to cash.\n\n**A customer emails a purchase order for 120 tents.** The customer's order is the event that starts the transaction, which is initiation. The customer is asking to buy; nothing yet says Bear has agreed to sell on credit.\n\n**The credit manager releases an order held over the credit limit.** This is the answer. Authorization is the entity's approval of the transaction. The ERP held the order because it would take the customer over its credit limit, and the credit manager's release is Bear's decision to accept the sale anyway. An authorization step guards against transactions the entity should not accept, here a sale to a customer who may not pay.\n\n**A clerk enters the order as a sales order in the ERP.** Entering the order in the system is recording the transaction: it creates the sales order that the rest of the process works from.\n\n**The ERP prices the order, posts the invoice, and summarizes sales in the ledger.** Pricing, posting, and summarizing are the system's processing of a transaction that has already been authorized and recorded. The last stage, reporting, follows when the sale reaches the general ledger, the financial statements, and the disclosures.",
+      "followups": [
+        "What could go wrong at the authorization stage?",
+        "Is the credit limit check an information-processing control?",
+        "Who should be allowed to release a held order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00384.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five stages every business process shares.\n\nThe idea is that a process turns an economic event into recorded information, and it does so in the same order every time. Knowing which stage a step belongs to tells the auditor what could go wrong there.\n\n| Stage | What happens | In Bear's order to cash |\n|---|---|---|\n| Initiated | The event that starts the transaction | The customer's purchase order for 120 tents |\n| Authorized | The entity approves it | The credit manager releases the held order |\n| Recorded | The transaction is entered | The clerk enters the sales order and the invoice is created |\n| Processed | The system prices, posts, and summarizes it, and errors are corrected | The ERP prices the order and posts the invoice |\n| Reported | It reaches the general ledger, the statements, and the disclosures | Net sales and the revenue note |\n\nAuthorization is the entity's yes. In order to cash, that is credit approval: the decision to sell to this customer on credit. Bear's ERP holds any order that would exceed the customer's credit limit, so the transaction is not authorized until the credit manager releases it.\n\nThe customer's order comes first, but it is the customer's request, not Bear's approval. So the credit manager's release is the authorization stage. See [What a Business Process Is to the Auditor](/aud/internal-control/business-processes-and-walkthroughs#what-a-business-process-is-to-the-auditor).",
+      "followups": [
+        "What could go wrong at the recording stage?",
+        "Where do transaction-level controls fit in these stages?",
+        "Does every process have the same five stages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00384.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Tell the stages as a short story: the customer asks, the company says yes, the clerk writes it down, the system does the math, and the statements tell everyone.\n\n- **Asks:** initiation\n- **Says yes:** authorization\n- **Writes it down:** recording\n- **Does the math:** processing\n- **Tells everyone:** reporting\n\nThe trap is the customer's purchase order. It is a formal document that looks like approval, and the customer did approve buying 120 tents. But authorization is the entity's yes, not the customer's request, and Bear's yes comes when the credit manager releases the order.",
+      "followups": [
+        "Which stage does the edit check on customer numbers belong to?",
+        "What is authorization in the purchase-to-pay process?",
+        "Why does the stage of a step matter to the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00384.mcq-explain-choices": 1,
+    "MCQ-AUD-00384.mcq-concept": 1,
+    "MCQ-AUD-00384.mcq-remember": 1
+  }
+}
