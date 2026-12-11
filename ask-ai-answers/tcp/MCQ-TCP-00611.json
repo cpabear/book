@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00611",
+  "hash": "ed9ed585cb25",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A limited partner's self-employment income from the partnership is limited to guaranteed payments for services.\n\n**$0.** This treats a limited partner as never having self-employment income. The limited partner exception covers the distributive share, not pay for work. Riley earned the $30,000 by completing a consulting project, and a guaranteed payment for services is self-employment income for every partner.\n\n**$30,000.** This is the answer. Riley is a limited partner who takes no part in management, so only his guaranteed payment for services counts. His $50,000 distributive share is taxable income, but not self-employment income.\n\n**$50,000.** This reverses the rule: it counts the distributive share and leaves out the guaranteed payment. For a limited partner, the payment for services is the part that is included, and the distributive share is the part that is not.\n\n**$80,000.** This adds both items, $30,000 + $50,000, which is the rule for a general partner. A general partner's self-employment income includes the distributive share of ordinary income as well as guaranteed payments for services. Riley is a limited partner.\n\nThe $20,000 cash distribution is there to distract. It reduces Riley's outside basis, and it is neither income nor self-employment income.",
+      "followups": [
+        "What if Riley were a general partner instead?",
+        "Is Riley's $30,000 guaranteed payment qualified business income?",
+        "Would a §707(a) consulting fee be treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how **self-employment income** from a partnership depends on the kind of partner.\n\nThe idea is that self-employment tax falls on earnings from work. A general partner runs the business, so the Code treats both pay for services and the share of the business's profit as earned. A limited partner is usually a passive investor, so the share of profit is treated like a return on investment and left out. But when a limited partner is paid for actual work, that pay is still earned income.\n\n| Item from Sun Bear | General partner | Limited partner (Riley) |\n|---|---|---|\n| Guaranteed payment for services, $30,000 | Self-employment income | Self-employment income |\n| Distributive share of ordinary income, $50,000 | Self-employment income | Not self-employment income |\n| Cash distribution, $20,000 | Neither | Neither |\n\nThe rule, as the chapter's comparison table puts it: the distributive share is subject to self-employment tax for general partners but not for limited partners, whose self-employment income is limited to guaranteed payments for services.\n\nRiley's net earnings from self-employment, before the 92.35% adjustment that comes next in the self-employment tax computation, are therefore $30,000. All $80,000 of his guaranteed payment and distributive share is still taxable income. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
+      "followups": [
+        "Why is a limited partner's distributive share excluded?",
+        "How does the minimum guaranteed amount affect self-employment income?",
+        "Does the cash distribution change Riley's taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00611.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the kind of partner.** Riley is a limited partner and takes no part in management.\n2. **Sort the items.** A $30,000 guaranteed payment for services, a $50,000 distributive share of ordinary income, and a $20,000 cash distribution.\n3. **Apply the limited partner rule.** Only guaranteed payments for services are self-employment income: $30,000 counts.\n4. **Leave out the distributive share.** For a limited partner it is taxable income but not self-employment income.\n5. **Leave out the distribution.** It reduces outside basis and is not income at all.\n6. **Stop before the 92.35% adjustment.** The question asks for the amount before it.\n\nAnswer: $30,000.\n\nRead the partner's status first in any self-employment question. \"General\" or \"limited\" decides whether the distributive share goes in, and the guaranteed payment for services goes in either way.",
+      "followups": [
+        "What if Riley's payment were for the use of capital?",
+        "How much ordinary income does Riley report in all?",
+        "How do these items change Riley's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00611.mcq-explain-choices": 1,
+    "MCQ-TCP-00611.mcq-concept": 1,
+    "MCQ-TCP-00611.mcq-steps": 1
+  }
+}
