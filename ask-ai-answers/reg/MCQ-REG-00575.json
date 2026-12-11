@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00575",
+  "hash": "25329e4ed805",
+  "answers": [
+    {
+      "id": "MCQ-REG-00575.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,377. Ivy's wages use up most of the Social Security wage base, so only part of her self-employment earnings bears the 12.4% tax, while the 2.9% Medicare tax applies to all of them.\n\n**$4,377.** This is the answer. Net earnings from self-employment are $50,000 × 92.35% = $46,175. Her $160,000 of wages leave $184,500 - $160,000 = $24,500 of the wage base, so the Social Security portion is $24,500 × 12.4% = $3,038. The Medicare portion has no cap: $46,175 × 2.9% = $1,339. The total is $3,038 + $1,339 = $4,377.\n\n**$4,433.** This adds 0.9% of Ivy's combined wages and SE earnings above $200,000: ($160,000 + $46,175 - $200,000) × 0.9% = $56. That is the additional Medicare tax, which is figured separately on Form 8959, not as part of SE tax.\n\n**$4,488.** This skips the 92.35% factor: $24,500 × 12.4% + $50,000 × 2.9% = $3,038 + $1,450. SE tax is computed on 92.35% of net earnings from self-employment.\n\n**$7,065.** This ignores Ivy's wages and applies the full 15.3% to $46,175. Wages use up the Social Security wage base first, so only $24,500 of her SE earnings bears the 12.4% portion.\n\nHalf of the SE tax, $2,189, is an adjustment to income on Schedule 1.",
+      "followups": [
+        "What if Ivy's wages were $190,000?",
+        "Does the half-SE-tax deduction lower her SE earnings?",
+        "Is SE tax due if net earnings are under $400?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00575.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how self-employment tax interacts with wages.\n\nSE tax is the self-employed person's version of FICA. With no employer, the self-employed person pays both halves: 12.4% for Social Security and 2.9% for Medicare, 15.3% in all, on 92.35% of net earnings from self-employment. The 92.35% factor stands in for the deduction an employer would get for its half.\n\nThe Social Security portion stops at the wage base, $184,500 for 2026, and that cap covers wages and SE earnings together. Wages fill the wage base first, so a taxpayer with a large salary has less room left for the 12.4% on SE earnings. The 2.9% Medicare portion has no cap.\n\n| Piece | Base | Rate | Tax |\n|---|---:|---:|---:|\n| Social Security: wage base left after $160,000 of wages | $24,500 | 12.4% | $3,038 |\n| Medicare: all SE earnings, $50,000 × 92.35% | 46,175 | 2.9% | 1,339 |\n| SE tax | | | $4,377 |\n\nIvy then deducts half of the SE tax as an adjustment to income. That deduction lowers her AGI but not the earnings subject to SE tax. See [Self-Employment Tax](/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax).",
+      "followups": [
+        "Do tips and overtime count for SE tax?",
+        "What if Ivy also had a second business with a loss?",
+        "How would the 2027 wage base change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00575.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net earnings from self-employment.** $50,000 × 92.35% = $46,175.\n2. **Find the wage base left after wages.** $184,500 - $160,000 = $24,500.\n3. **Social Security portion.** The smaller of $46,175 and $24,500 bears 12.4%: $24,500 × 12.4% = $3,038.\n4. **Medicare portion.** All $46,175 bears 2.9%: $46,175 × 2.9% = $1,339.\n5. **Add.** $3,038 + $1,339 = $4,377.\n6. **Note the deduction.** Half of the SE tax, $2,189, is an adjustment to income on Schedule 1. It lowers AGI but does not reduce the SE tax itself.\n\nOn the exam, when a self-employed taxpayer also has wages, compute the two portions separately: the 12.4% stops at the wage base, and the 2.9% never does.",
+      "followups": [
+        "What if Ivy had no wages at all?",
+        "Where does Ivy deduct half of her SE tax?",
+        "What if her net profit were only $400?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00575.mcq-explain-choices": 1,
+    "MCQ-REG-00575.mcq-concept": 1,
+    "MCQ-REG-00575.mcq-steps": 1
+  }
+}

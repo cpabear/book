@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00566",
+  "hash": "a8d464fd2df1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,550. For a child with special needs, the full $17,670 credit is allowed whatever the expenses. The first $5,120 is refundable; the other $12,550 is nonrefundable, wipes out the $6,000 tax, and leaves $6,550 to carry forward.\n\n**$0.** This limits the credit to the $4,000 of expenses actually paid, all of which would fit inside the $5,120 refundable part, leaving nothing to carry forward. For a special-needs child, the full maximum credit is allowed regardless of actual expenses.\n\n**$6,550.** This is the answer. $17,670 - $5,120 = $12,550 is nonrefundable. It reduces the $6,000 tax to zero, and $12,550 - $6,000 = $6,550 carries forward for up to five years. The $5,120 refundable part is paid out in 2026.\n\n**$11,670.** This applies the whole credit against the tax and carries the rest forward: $17,670 - $6,000. The refundable part comes first and is paid out in 2026 whether or not tax is owed, so it never carries forward.\n\n**$12,550.** This carries forward the entire nonrefundable part without first using it. The nonrefundable part reduces the couple's $6,000 tax to zero, and only the $6,550 left over carries forward.\n\nThe $4,000 of actual expenses is there to distract: the special-needs rule makes it irrelevant to the amount of the credit.",
+      "followups": [
+        "What if the child did not have special needs?",
+        "Does the adoption credit phase out at higher incomes?",
+        "What if their 2026 tax were $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two special features of the adoption credit: the full credit for a child with special needs, and the split between a refundable part and a nonrefundable part that carries forward.\n\n**The amount.** The credit covers qualified adoption expenses up to an indexed maximum per child, $17,670 for 2026. For a child with special needs, the full maximum is allowed whatever the actual expenses.\n\n**The split.** Starting in 2025, up to $5,000 of the credit is refundable, indexed after 2025 ($5,120 for 2026). The refundable part comes first and is paid out whether or not the taxpayer owes tax. The rest is nonrefundable: it reduces the tax to zero, and whatever the tax cannot absorb carries forward up to five years.\n\n| Item | Sam and Kay |\n|---|---:|\n| Adoption credit (special needs) | $17,670 |\n| Refundable part, paid out in 2026 | (5,120) |\n| Nonrefundable part | $12,550 |\n| Used against the 2026 tax | (6,000) |\n| Carryforward to 2027 | $6,550 |\n\nSam and Kay owe no 2026 tax, receive the $5,120 refundable part, and carry $6,550 to 2027. See [Adoption Credit](/reg/taxation-of-individuals/tax-computation-and-credits#adoption-credit).",
+      "followups": [
+        "When are adoption expenses taken into account?",
+        "How much is refundable for a 2027 adoption?",
+        "Is the $17,670 limit per year or per child?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00566.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the credit.** The child has special needs, so the credit is the full $17,670, not the $4,000 paid.\n2. **Split off the refundable part.** $5,120 is refundable and paid out in 2026.\n3. **Find the nonrefundable part.** $17,670 - $5,120 = $12,550.\n4. **Apply it to the tax.** It reduces the $6,000 tax to zero, using $6,000.\n5. **Carry forward the rest.** $12,550 - $6,000 = $6,550, available for up to five years.\n6. **Treat the refundable part as a payment.** With the tax at zero, the $5,120 comes back to Sam and Kay in full for 2026.\n\nOn the exam, carry forward only what the nonrefundable part could not use. The refundable part never carries forward.",
+      "followups": [
+        "What if their 2026 tax were $20,000?",
+        "What happens to a carryforward unused after five years?",
+        "What if they had paid $20,000 of expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00566.mcq-explain-choices": 1,
+    "MCQ-REG-00566.mcq-concept": 1,
+    "MCQ-REG-00566.mcq-steps": 1
+  }
+}
