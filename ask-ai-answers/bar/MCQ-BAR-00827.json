@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00827",
+  "hash": "acf1c3ae1d13",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00827.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,830,000. Additions are contributions, rollovers, and income: $3,000,000 + $1,300,000 + $200,000 + $30,000 + $400,000 + $900,000 = $5,830,000. New loans and transfers between investment options only move money within the plan, and benefits paid are a deduction.\n\n**$5,630,000.** This leaves out the $200,000 of rollovers: $5,830,000 - $200,000. Money that participants roll over from other plans is new money for this plan, an addition to its net assets.\n\n**$5,710,000.** This leaves out the $120,000 withheld from December pay: $5,830,000 - $120,000. On the accrual basis, participant contributions withheld from pay are additions when withheld, even though the plan receives them in January, Year 4.\n\n**$5,800,000.** This leaves out the $30,000 of interest on notes receivable from participants. The loans themselves do not change net assets, but the interest participants pay on them is income to the plan, an addition.\n\n**$5,830,000.** This is the answer: contributions of $3,000,000 + $1,300,000 = $4,300,000, rollovers of $200,000, and $30,000 + $400,000 + $900,000 = $1,330,000 of loan interest, dividends, and net appreciation.\n\nThe $250,000 of new loans, the $600,000 of transfers between investment options, and the $2,000,000 of benefits paid are not additions.",
+      "followups": [
+        "Why don't new participant loans reduce net assets?",
+        "How is the $120,000 shown at December 31, Year 3?",
+        "What are the plan's deductions for Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00827.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as an addition on a defined contribution plan's statement of changes in net assets.\n\nThe idea: an addition is something that increases the plan's net assets: money coming in from outside, or the plan's assets earning income or growing in value. Activity that only moves money from one plan asset to another, or from one investment option to another, is not an addition.\n\n| Item | Addition? | Why |\n|---|---|---|\n| Participant contributions, including $120,000 withheld in December | Yes, $3,000,000 | Accrual basis: owed to the plan once withheld |\n| Employer contributions | Yes, $1,300,000 | New money from Polar |\n| Rollovers from other plans | Yes, $200,000 | New money from other plans |\n| Interest on notes receivable from participants | Yes, $30,000 | Income the plan earns |\n| Dividends | Yes, $400,000 | Investment income |\n| Net appreciation in fair value | Yes, $900,000 | Increase in value |\n| New loans to participants | No | Investments become notes receivable |\n| Transfers between investment options | No | Only changes how accounts are invested |\n| Benefits paid | No | A deduction |\n\nTotal additions: $3,000,000 + $1,300,000 + $200,000 + $30,000 + $400,000 + $900,000 = $5,830,000. See [Defined Contribution Plan Example](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example).",
+      "followups": [
+        "How are participant loans measured on the statement of net assets?",
+        "What if a participant loan went into default?",
+        "Do transfers between investment options ever change net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00827.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the contributions.** Participant contributions $3,000,000 (the $120,000 withheld in December is already in it and stays, on the accrual basis) + employer contributions $1,300,000 = $4,300,000.\n2. **Add the rollovers.** $4,300,000 + $200,000 = $4,500,000.\n3. **Add the income.** Interest on participant loans $30,000 + dividends $400,000 + net appreciation $900,000 = $1,330,000. Running total: $4,500,000 + $1,330,000 = $5,830,000.\n4. **Leave out the internal moves.** New loans ($250,000) move money from investments to notes receivable, and transfers between investment options ($600,000) only change how accounts are invested.\n5. **Leave out the deduction.** Benefits paid ($2,000,000) reduce net assets.\n\nThe answer is $5,830,000.\n\nOn the exam, sort each line into three bins: in (additions), out (deductions), or moved (neither). New loans, repayments, and transfers between options go in the moved bin; only a loan in default moves to out.",
+      "followups": [
+        "By how much do net assets increase for Year 3?",
+        "Would a loan principal repayment be an addition?",
+        "Is a defaulted loan an addition or a deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00827.mcq-explain-choices": 1,
+    "MCQ-BAR-00827.mcq-concept": 1,
+    "MCQ-BAR-00827.mcq-steps": 1
+  }
+}
