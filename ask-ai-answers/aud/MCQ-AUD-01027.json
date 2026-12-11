@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01027",
+  "hash": "2abf5465ec55",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is corrected misstatements, other than clearly trivial ones, found by the audit. For issuers, AS 1301 adds this to the communication of uncorrected misstatements: corrected misstatements that might not have been detected except through the audit procedures.\n\n**Uncorrected misstatements, but only if material.** The cutoff for communicating uncorrected misstatements is clearly trivial, not materiality. Immaterial uncorrected misstatements are communicated too; for an issuer, the auditor gives the audit committee the schedule of uncorrected misstatements that was presented to management.\n\n**Corrected misstatements that Polar's own controls had already caught.** These show Polar's controls working. AS 1301 targets the opposite case, corrected misstatements that might not have been detected except through the audit, because those are the ones that say something about the company's process.\n\n**Corrected misstatements, other than clearly trivial ones, found by the audit.** This is the answer. A corrected misstatement no longer affects the statements, but the fact that only the auditor found it tells the committee something about Polar's own financial reporting process. The auditor communicates these and discusses what they imply.\n\n**Every uncorrected misstatement, including clearly trivial ones.** Clearly trivial misstatements are not accumulated in the first place, so they are not part of what is communicated.",
+      "followups": [
+        "What else goes with the uncorrected misstatements communication?",
+        "Could a corrected misstatement found by the audit signal a weakness?",
+        "Must the auditor ask management to correct the uncorrected ones?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which misstatements the auditor of an issuer communicates to the audit committee.\n\nThe idea: the committee needs to know two things about misstatements. First, what is still wrong in the statements, which is why uncorrected misstatements are communicated. Second, what the company's own process missed, which is why, for issuers, some corrected misstatements are communicated as well.\n\n| Misstatement | Communicated to Polar's audit committee? |\n|---|---|\n| Clearly trivial | No: not accumulated at all |\n| Uncorrected, above clearly trivial (material or not) | Yes, with their effect, individually and in the aggregate, and the schedule presented to management |\n| Corrected, above clearly trivial, that might not have been detected except through the audit | Yes, for issuers under AS 1301 |\n| Corrected, caught by the company's own controls | Not part of this requirement |\n\nThe rules behind the table: the auditor accumulates every misstatement other than clearly trivial ones and asks management to correct them. Those management declines to correct are communicated whether or not they are material, along with their aggregate effect, including prior-period effects, and a request that they be corrected. For issuers, AS 1301 adds the schedule and the corrected misstatements found only by the audit.\n\nPolar corrected some misstatements and declined to correct others. Of the choices, only the corrected misstatements found by the audit, above clearly trivial, are described correctly. The two uncorrected-misstatement choices use the wrong cutoff (materiality) or none at all (clearly trivial included), and misstatements Polar's controls caught are not what AS 1301 targets. See [Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#uncorrected-misstatements).",
+      "followups": [
+        "Why is the cutoff clearly trivial rather than materiality?",
+        "Do prior-period uncorrected misstatements matter this year?",
+        "Can the audit committee direct management to correct them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01027.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Sort each misstatement by asking two questions: is it above clearly trivial, and who found it?\n\n- **Clearly trivial:** never communicated, corrected or not.\n- **Uncorrected, above clearly trivial:** always communicated, material or not.\n- **Corrected, found only by the audit:** communicated for issuers, because it shows what Polar's process missed.\n- **Corrected, caught by Polar's controls:** not part of this communication, because it shows the process working.\n\nThe trap is materiality. The cutoff for this communication is clearly trivial, never materiality.",
+      "followups": [
+        "Do corrected misstatements affect the auditor's opinion?",
+        "What does the schedule of uncorrected misstatements show?",
+        "When must these be communicated for an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01027.mcq-explain-choices": 1,
+    "MCQ-AUD-01027.mcq-concept": 1,
+    "MCQ-AUD-01027.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01025",
+  "hash": "e655126448f9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a draft of the auditor's report, with its critical audit matters. AS 1301 requires the auditor of an issuer to provide the audit committee with a draft of its report, including the critical audit matters, and to discuss it. AU-C 260 has no such requirement, and critical audit matters are a PCAOB requirement.\n\n**Disagreements with management, whether or not resolved.** Both sets of standards require this. Disagreements about accounting, the scope of the audit, or the wording of the report are significant findings for nonissuers and issuers alike, so this is not an issuer-only communication.\n\n**A draft of the auditor's report, with its critical audit matters.** This is the answer. Only Polar's committee must receive and discuss the draft. Critical audit matters are a PCAOB requirement, part of Polar's report, and generally accepted auditing standards have no requirement to share a draft report with Kodiak's committee.\n\n**Significant difficulties encountered in performing the audit.** Long delays in getting information, an unreasonably short deadline, and similar problems are significant findings under AU-C 260 as well as AS 1301.\n\n**Uncorrected misstatements other than clearly trivial ones.** Both sets of standards require the auditor to communicate uncorrected misstatements, and in both the cutoff is clearly trivial, not materiality. For issuers, AS 1301 adds the schedule presented to management and certain corrected misstatements, but the core requirement is shared.",
+      "followups": [
+        "What other communications does AS 1301 add for issuers?",
+        "What makes a matter a critical audit matter?",
+        "Does Kodiak's committee ever see a draft report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which audit committee communications are required only for issuers.\n\nThe idea: AU-C 260 (nonissuers) and AS 1301 (issuers) share a core of significant findings, and AS 1301 builds a longer list on top of it, because public company audit committees have a formal oversight role over the auditor.\n\n| Shared core (AU-C 260 and AS 1301) | AS 1301 adds for issuers, among other items |\n|---|---|\n| Disagreements with management, resolved or not | Critical accounting policies and practices, and critical accounting estimates |\n| Significant difficulties encountered | Difficult or contentious matters consulted on outside the engagement team |\n| Uncorrected misstatements, other than clearly trivial | A draft of the auditor's report, with critical audit matters, provided and discussed |\n\nThe draft report is the cleanest issuer-only item, since critical audit matters themselves come from PCAOB standards. Providing and discussing the draft lets the committee see what the auditor will say publicly, including the matters it found most challenging, before the report is issued.\n\nSo the draft report with its critical audit matters is the communication Polar's committee must receive and Kodiak's need not. The other three choices are part of the shared core. See [Additional Communications for Issuers](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#additional-communications-for-issuers).",
+      "followups": [
+        "What are critical accounting estimates?",
+        "Does AS 1301 require any communications in writing?",
+        "Must issuer communications happen before the report is issued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01025.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Issuers get a preview. Before an issuer's report goes public, its audit committee sees a draft, critical audit matters included, and discusses it with the auditor. AU-C 260 has no preview requirement, and critical audit matters are a PCAOB requirement.\n\nFor the rest, sort by \"core or extra\":\n\n- **Core, both standards:** disagreements, significant difficulties, uncorrected misstatements above clearly trivial.\n- **Extra, issuers only:** the draft report, critical accounting policies and estimates, consultations outside the team.\n\nThe trap is that the core items sound weighty enough to be PCAOB-only. They are required everywhere.",
+      "followups": [
+        "Does the auditor discuss the draft or just send it?",
+        "What does AS 1301 add about corrected misstatements?",
+        "What do issuer auditors say about alternative accounting treatments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01025.mcq-explain-choices": 1,
+    "MCQ-AUD-01025.mcq-concept": 1,
+    "MCQ-AUD-01025.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01012",
+  "hash": "405828b0f936",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01012.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to communicate them in writing to management and inform the audit committee. AS 2201 requires the auditor to communicate all deficiencies, of any severity, to management in writing and to tell the audit committee that it has done so.\n\n**In writing to the audit committee before the report.** This rule belongs to more severe findings. Material weaknesses go in writing to management and the audit committee before the ICFR report is issued, and significant deficiencies go in writing to the audit committee. Panda's five deficiencies are neither, alone or in combination, so they go to management.\n\n**Do nothing, because lesser deficiencies are not reported.** Lesser deficiencies are not reported publicly and do not affect the ICFR opinion, but that is different from not communicating them. AS 2201 requires the auditor to communicate all deficiencies to management, whatever their severity.\n\n**In writing to management, informing the audit committee.** This is the answer. Management owns the controls and can fix them, so it hears about every deficiency, in writing. The audit committee need not receive the details of lesser deficiencies, but it is told that the communication was made.\n\n**Orally to management, documenting the discussion.** This borrows the nonissuer rule. AU-C 265 lets a nonissuer's auditor communicate lesser deficiencies orally, but Panda is an issuer, and AS 2201 requires the communication to management to be in writing.",
+      "followups": [
+        "What would change if one deficiency were significant?",
+        "Why is the audit committee told about the communication?",
+        "Can the auditor say no other deficiencies were found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01012.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what AS 2201 requires the auditor to do with deficiencies that are less severe than a significant deficiency.\n\nThe idea is that every control problem should reach someone who can fix it, and the more severe the problem, the higher it goes. In an audit of ICFR, every one of these communications is in writing.\n\n| Severity | Written communication to |\n|---|---|\n| Material weakness | Management and the audit committee, before the ICFR report is issued |\n| Significant deficiency | The audit committee |\n| Any deficiency | Management, with notice to the audit committee that the communication was made |\n\nPanda's five expenditure-cycle deficiencies are neither significant deficiencies nor material weaknesses, alone or in combination. That leaves the bottom row: the auditor communicates all five to management in writing and informs the audit committee that it has done so. They do not appear in the auditor's report and do not affect the ICFR opinion, which can still be unqualified, but management must still hear about them in writing.\n\nThe rule differs from the one for a nonissuer's audit under AU-C 265, which lets the auditor communicate lesser deficiencies orally. Under AS 2201, oral communication is not enough. See [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#communicating-deficiencies).",
+      "followups": [
+        "How does the auditor decide a combination is a significant deficiency?",
+        "Do significant deficiencies change the ICFR opinion?",
+        "When must material weaknesses be communicated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01012.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Under AS 2201, it is always in writing. Severity decides only who reads it, and each step up adds a reader:\n\n- **Any deficiency:** management (the audit committee is told it was sent).\n- **Significant deficiency:** the audit committee.\n- **Material weakness:** management and the audit committee, before the ICFR report is issued.\n\nThe trap is the oral option. It is the nonissuer rule from AU-C 265, and it sounds reasonable for minor findings. For an issuer, even the smallest deficiency goes to management in writing.",
+      "followups": [
+        "Are lesser deficiencies ever reported publicly?",
+        "Who decides whether a deficiency is significant?",
+        "Does the audit committee see the list of lesser deficiencies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01012.mcq-explain-choices": 1,
+    "MCQ-AUD-01012.mcq-concept": 1,
+    "MCQ-AUD-01012.mcq-remember": 1
+  }
+}
