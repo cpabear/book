@@ -21,6 +21,7 @@ export const MEMORY_AIDS: Record<string, string> = {
   "MCQ-ISC-00452": "STRIDE: the six threat categories are Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, and Elevation of privilege",
   "MCQ-ISC-00916": "The key, the whole key, and nothing but the key: the key (first normal form), the whole key (second normal form), and nothing but the key (third normal form)",
   "MCQ-ISC-00988": "TPO: Treatment, Payment, and health care Operations, the everyday uses and disclosures of PHI that need no authorization",
+  "MCQ-ISC-01059": "CRIME: Control environment, Risk assessment, Information and communication, Monitoring, and Existing control activities",
   "MCQ-REG-00911": "The three Es: education, examination, and experience",
   "MCQ-REG-00961": "MY LEGS: Marriage, Year (cannot be performed within one year), Land, Executor (paying the estate's debts from the executor's own funds), Goods of $500 or more, and Surety (paying another's debt)",
   "MCQ-REG-01111": "CARES: Close relative, Age, Residency, Exempt from the gross income test, and Support",
