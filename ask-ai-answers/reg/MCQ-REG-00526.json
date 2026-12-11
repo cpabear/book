@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00526",
+  "hash": "ab30699e53c9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00526.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Cora, who works 150 hours in a catering business where no one else works over 120 hours. A trade or business is nonpassive when the taxpayer materially participates, and meeting any one of the seven tests is enough. Cora meets the third: more than 100 hours, and no less than any other individual.\n\n**Cora, 150 hours, no one else over 120.** This is the answer. Her 150 hours top 100, and nobody works more than she does, so she materially participates and the catering business is nonpassive for her.\n\n**Ann, 90 hours reviewing a store's reports.** Ann fails every test. She is under 100 hours, which rules out the third and seventh tests, and the full-time manager participates far more than she does, so her participation is not substantially all of it either.\n\n**Ben, a limited partner working 300 hours for the first time.** A limited partner can generally meet only three tests: more than 500 hours, material participation in any 5 of the prior 10 years, or, for a personal service activity, material participation in any 3 prior years. Ben's 300 hours fall short of 500, and with no earlier years he has no history to rely on. His limited partner status is what keeps the 100-hour tests out of reach.\n\n**Dov, an engineer working 600 hours on his apartment building.** The hours would pass the 500-hour test in a business, but a rental activity is passive however many hours the owner puts in, unless the owner is a real estate professional. That takes more than half of his working hours, and more than 750 hours, in real property businesses, which a full-time engineering job rules out. Dov may still use the $25,000 allowance if he actively participates and his modified AGI is low enough, but the activity stays passive.",
+      "followups": [
+        "What would make Dov a real estate professional?",
+        "Could Ben become a material participant in later years?",
+        "How does the $25,000 allowance help Dov?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00526.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests material participation, the line between passive and nonpassive activities.\n\nA passive activity is a trade or business in which the taxpayer does not materially participate, plus, generally, any rental activity. Losses from passive activities can offset only passive income. Material participation means meeting any one of seven tests. The ones this question turns on are:\n\n| Test | What it takes |\n|---|---|\n| 1 | More than 500 hours during the year |\n| 3 | More than 100 hours, and no less than any other individual |\n| 5 | Material participation in any 5 of the prior 10 years |\n\nTwo limits sit on top of the tests. A limited partner can generally meet only tests 1, 5, and 6. And the tests apply to a trade or business: a rental activity is passive regardless of hours, unless the owner is a real estate professional (more than half of working hours, and more than 750 hours, in real property businesses in which he or she materially participates).\n\nApply them:\n\n- **Cora** works 150 hours, more than anyone else, so she meets test 3. Nonpassive.\n- **Ann** works 90 hours while a manager works full time, so she meets no test.\n- **Ben** is a limited partner with 300 hours and no history, so tests 1, 5, and 6 all fail.\n- **Dov** works 600 hours, but on a rental, and his full-time engineering job keeps him from being a real estate professional.\n\nOnly Cora's activity is nonpassive. See [Material Participation](/reg/taxation-of-individuals/loss-limitations#material-participation).",
+      "followups": [
+        "What is a significant participation activity?",
+        "Which of the seven tests rely on prior years?",
+        "Can a passive loss offset Cora's catering income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00526.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Run three gates, in this order:\n\n1. **Is it a rental?** Then it is passive whatever the hours, unless the owner is a real estate professional. Dov stops here.\n2. **Is the owner a limited partner?** Then only 500 hours or a track record from prior years counts. Ben stops here.\n3. **Count the hours.** Over 500 wins outright. Over 100 wins if no one works more. Ann fails both; Cora passes the second.\n\nA short form of the 100-hour test: \"over 100, and no one ahead.\" Cora's 150 hours with the next person at 120 is exactly that.\n\nThe trap is big hour counts. Dov's 600 and Ben's 300 look impressive, but the type of activity and the limited partner status shut them out before hours matter.",
+      "followups": [
+        "How is active participation different from material participation?",
+        "What does the facts-and-circumstances test require?",
+        "Can a limited partner ever use the 100-hour test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00526.mcq-explain-choices": 1,
+    "MCQ-REG-00526.mcq-concept": 1,
+    "MCQ-REG-00526.mcq-remember": 1
+  }
+}
