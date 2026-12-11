@@ -207,11 +207,11 @@ Works of art, historical treasures, and similar assets are capital assets, and a
 
 When a government does not capitalize such a collection, its notes give a **description of the collection and the reasons it is not capitalized**. A donated item added to a noncapitalized collection is still recorded in the government-wide statements, as contribution revenue and an equal program expense, so it never appears among the capital assets. Collections that are capitalized and inexhaustible, such as most works of art, need not be depreciated.
 
-For example, Bear City's history museum holds paintings and artifacts on public display. They are insured and conserved, and city policy requires any sale proceeds to be used to buy other items for the collection. The city may leave the collection out of its capital asset rollforward, but its notes must describe the collection and explain why it is not capitalized.
+For example, Bear City's history museum holds paintings and artifacts on public display. They are insured, conserved, and kept unencumbered, and city policy requires any sale proceeds to be used to buy other items for the collection. The city may leave the collection out of its capital asset rollforward, but its notes must describe the collection and explain why it is not capitalized.
 
 <MultipleChoice id="MCQ-BAR-00945">
 
-Grizzly County's art museum holds a collection of paintings that it exhibits to the public. The collection is insured and conserved, and county policy requires the proceeds of any sale to be used to buy other works for the collection. The county does not capitalize the collection. What must the county disclose about the collection in the notes to its financial statements?
+Grizzly County's art museum holds a collection of paintings that it exhibits to the public. The collection is insured, conserved, and kept unencumbered, and county policy requires the proceeds of any sale to be used to buy other works for the collection. The county does not capitalize the collection. What must the county disclose about the collection in the notes to its financial statements?
 
 - [o] A description of the collection and why it is not capitalized
   > Because the collection meets all three conditions, the county may choose not to capitalize it, and its notes then describe the collection and the reasons it is not capitalized.
@@ -222,7 +222,7 @@ Grizzly County's art museum holds a collection of paintings that it exhibits to 
 - The collection's acquisition value, depreciated over its useful life
   > That describes a capitalized asset. Even capitalized collections that are inexhaustible, such as paintings, need not be depreciated, and this collection is not capitalized at all.
 
-Governments generally capitalize works of art and historical treasures, but they are encouraged, not required, to capitalize a collection that is held for public exhibition, education, or research rather than financial gain; is protected and preserved; and is subject to a policy that sale proceeds buy other collection items. Grizzly County's collection meets all three conditions. Having chosen not to capitalize it, the county discloses a description of the collection and the reasons it is not capitalized.
+Governments generally capitalize works of art and historical treasures, but they are encouraged, not required, to capitalize a collection that is held for public exhibition, education, or research rather than financial gain; is protected, kept unencumbered, cared for, and preserved; and is subject to a policy that sale proceeds buy other collection items. Grizzly County's collection meets all three conditions. Having chosen not to capitalize it, the county discloses a description of the collection and the reasons it is not capitalized.
 
 </MultipleChoice>
 

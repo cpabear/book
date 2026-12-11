@@ -729,7 +729,7 @@ Which `WHERE` clause returns entries 901 through 904 and no others?
 - [o] `WHERE UPPER(Description) LIKE '%REVERS%'`
   > `UPPER` removes the differences in capitals, and `%` on both sides finds the stem anywhere in the text, so entries 901 through 904 match.
 
-`UPPER(Description)` turns each description into capitals, and `'%REVERS%'` matches any text that contains REVERS anywhere, with any characters, or none, before and after it. Entries 901 through 904 all contain the stem. Entry 905's REVENUE shares only its first three letters, and entry 906's NULL description makes the test unknown, so neither is returned. An entry like 906 deserves its own test, because a journal entry with no description is itself worth a look.
+`UPPER(Description)` turns each description into capitals, and `'%REVERS%'` matches any text that contains REVERS anywhere, with any characters, or none, before and after it. Entries 901 through 904 all contain the stem. Entry 905's REVENUE shares only its first four letters, REVE, and entry 906's NULL description makes the test unknown, so neither is returned. An entry like 906 deserves its own test, because a journal entry with no description is itself worth a look.
 
 </MultipleChoice>
 

@@ -129,7 +129,7 @@ Work up the forms. First normal form requires every field to hold one atomic val
 
 ### Second Normal Form {/* #second-normal-form */}
 
-A table is in **second normal form (2NF)** when it is in 1NF and every non-key field depends on the *whole* primary key. A field that depends on only part of a composite key is a **partial dependency**. A table with a single-field key cannot have one, so it is in 2NF as soon as it is in 1NF. To test each field, ask what you need to know to determine it:
+A table is in **second normal form (2NF)** when it is in 1NF and every non-key field depends on the *whole* primary key. A field that depends on only part of a composite key is a **partial dependency**. A table with a single-field key cannot have one, so it is in 2NF as soon as it is in 1NF, unless some other combination of fields also identifies each row: strictly, the test applies to every [candidate key](./relational-databases.md#primary-and-candidate-keys), not only the one declared primary. That is why replacing a composite key with a system-assigned number cures nothing. The old fields still identify each row, and a field that depends on part of them still repeats. To test each field, ask what you need to know to determine it:
 
 | Field | Determined by | Dependency |
 |---|---|---|
@@ -157,7 +157,7 @@ Polar Inc.'s Budget table has the composite primary key (DepartmentID, AccountCo
 - Move BudgetAmount to a Departments table
   > Each budget amount belongs to one department and one account, so it depends on the whole key. In a table keyed by department, the account detail would be lost.
 - Replace the key with a system-assigned number
-  > A surrogate key hides the problem without fixing it. AccountDescription would still repeat on every department's row and still depend on AccountCode alone.
+  > A surrogate key changes the label, not the dependency. DepartmentID and AccountCode would still identify each row, a candidate key, and AccountDescription would still depend on AccountCode alone and repeat on every department's row.
 - Give each department a budget table of its own
   > Forty tables would each still repeat the account descriptions, and every report across departments would have to combine them.
 
@@ -698,7 +698,7 @@ Inner joins keep only rows with a match on both sides, and they repeat a row onc
 ## Common Traps {/* #common-traps */}
 
 - **Repeated values are not always redundancy.** A foreign key repeats by design, and a price copied onto an invoice line records what was charged. Ask whether the field describes the record it sits in.
-- **2NF is only about composite keys.** A 1NF table with a single-field key is already in 2NF; a field that depends on another non-key field is a 3NF problem.
+- **2NF is only about composite keys.** A 1NF table whose only key is a single field is already in 2NF; a field that depends on another non-key field is a 3NF problem.
 - **A declared constraint proves nothing until the data agrees.** An orphan, a duplicate key, or a forbidden value in the data means the rule was not applied, whatever the schema says.
 - **A denormalized warehouse is not a deficiency in itself.** The question is whether the redundancy is deliberate and controlled.
 

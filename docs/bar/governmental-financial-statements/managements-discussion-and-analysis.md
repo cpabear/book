@@ -304,7 +304,7 @@ Panda City is drafting the financial summary section of its MD&A. Which of the f
 - Government-wide net position for each of the last ten years
   > Ten-year trend information belongs in the statistical section of the annual report. The financial summary compares only the current and prior years.
 - Projected government-wide revenues and expenses for next year
-  > MD&A is based on currently known facts, decisions, or conditions. Projections of next year's results are forecasts, which do not belong in MD&A.
+  > The financial summary compares only the current and prior years. MD&A's final section may describe the expected effects of decisions already made, such as next year's adopted budget, but a projection of next year's government-wide results is a forecast, which MD&A does not present.
 
 Under GASB 103, the financial summary presents condensed information derived from the government-wide statements, with the current year beside the prior year, for governmental and business-type activities: assets, deferred outflows, liabilities, deferred inflows, and net position by component from the statement of net position, and revenues, expenses, transfers, and the change in net position from the statement of activities. Fund-level explanations come later, in the detailed analyses, and longer trends belong in the statistical section.
 
@@ -411,6 +411,8 @@ The final section looks ahead, but only on the basis of what management **curren
 
 These items may or may not also be subsequent events. A tax rate increase approved this year but effective next year is not a subsequent event, yet it belongs in this section.
 
+What separates this section from a forecast is what each statement rests on. A currently known fact or decision is one that has already occurred or has been enacted, adopted, agreed upon, or contracted, such as an adopted budget, a new tax rate, or a signed labor contract. MD&A may describe the effect such an item is expected to have, including the change in fund balance or net position that next year's adopted budget plans. It does not project revenues, expenses, or results from assumptions about conditions that are not yet known, such as how fast the local economy will grow.
+
 <MultipleChoice id="MCQ-BAR-00973">
 
 Panda City is preparing its MD&A for Year 2. Which of the following belongs in the section on currently known facts, decisions, or conditions?
@@ -439,9 +441,9 @@ In February, Year 3, before Panda City issued its Year 2 financial statements, t
 - Explain it in the detailed analyses of Year 2 results
   > The detailed analyses explain why this year's financial position and results changed. The closing did not affect Year 2's results.
 - Show the projected revenue loss in the financial summary
-  > The financial summary presents condensed government-wide amounts for the current and prior years. A projection of future revenues is a forecast, which does not belong in MD&A.
+  > The financial summary presents condensed government-wide amounts for the current and prior years only. A known fact's expected effect on future results is described in the final section, not added to the summary as projected amounts.
 
-The final section of MD&A describes facts, decisions, or conditions that management knows when the statements are issued and that are expected to significantly affect financial position or results. A major taxpayer's announced closing is such a fact, even though it was announced after year-end. Management describes it objectively, without forecasting amounts. The same event may also be a subsequent event for the notes, but that does not change where it belongs in MD&A.
+The final section of MD&A describes facts, decisions, or conditions that management knows when the statements are issued and that are expected to significantly affect financial position or results. A major taxpayer's announced closing is such a fact, even though it was announced after year-end. Management describes it objectively, from what is known, such as the share of Year 2 property taxes the plant paid, rather than with a forecast of future revenues. The same event may also be a subsequent event for the notes, but that does not change where it belongs in MD&A.
 
 </MultipleChoice>
 
@@ -474,11 +476,11 @@ Panda City is preparing its MD&A for the current year. Which of the following sh
 - An analysis of significant variances between the final budget and actual results
   > GASB 103 moved the explanation of budget variances out of MD&A. Significant variances are explained in the notes to RSI, next to the budgetary comparison schedule.
 - A projection of property tax revenues for each of the next five years
-  > MD&A is based on currently known facts, decisions, or conditions. A multi-year revenue forecast is speculation, which does not belong in MD&A.
+  > MD&A describes the expected effects of facts and decisions already known, such as an adopted tax rate. A five-year revenue projection rests on assumptions about conditions not yet known, so it is a forecast, which does not belong in MD&A.
 - A list of the city's principal officials and an organization chart
   > These do not relate to any of the five sections of MD&A. They belong in the introductory section of the annual comprehensive financial report.
 
-MD&A is limited to topics in five sections: an overview of the financial statements, a financial summary, detailed analyses, significant capital asset and long-term financing activity, and currently known facts, decisions, or conditions. The detailed analyses cover both the government-wide results and each major fund, so an explanation of the change in the general fund's balance belongs there. Budget variance analysis now goes in the notes to RSI, forecasts are not allowed, and information unrelated to the five sections, such as the list of principal officials, goes elsewhere in the report.
+MD&A is limited to topics in five sections: an overview of the financial statements, a financial summary, detailed analyses, significant capital asset and long-term financing activity, and currently known facts, decisions, or conditions. The detailed analyses cover both the government-wide results and each major fund, so an explanation of the change in the general fund's balance belongs there. Budget variance analysis now goes in the notes to RSI, forecasts built on assumptions about the future are not allowed, and information unrelated to the five sections, such as the list of principal officials, goes elsewhere in the report.
 
 </MultipleChoice>
 
@@ -516,9 +518,9 @@ Which of the following questions is MD&A primarily intended to help readers of a
 - Whether its auditor found significant weaknesses in internal control
   > Findings on internal control appear in the auditor's reports, such as those required by Government Auditing Standards, not in management's analysis.
 - Whether the government will balance next year's budget
-  > MD&A is based on currently known facts, decisions, or conditions. Predicting next year's results would be a forecast, which does not belong in MD&A.
+  > MD&A's final section may describe next year's adopted budget and the change in fund balance it plans, but MD&A does not predict next year's results. Its main purpose is to explain the year just ended.
 
-MD&A is management's objective, easily readable analysis of the government's financial activities. Its central purpose is to help readers, who may know little about governmental accounting, judge whether the government's financial position improved or worsened during the year, and why. Budget compliance is shown in the budgetary comparison schedules, control findings are in auditor's reports, and forecasts are not allowed.
+MD&A is management's objective, easily readable analysis of the government's financial activities. Its central purpose is to help readers, who may know little about governmental accounting, judge whether the government's financial position improved or worsened during the year, and why. Budget compliance is shown in the budgetary comparison schedules, control findings are in auditor's reports, and MD&A looks ahead only to describe the expected effects of facts and decisions already known.
 
 </MultipleChoice>
 

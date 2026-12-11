@@ -1010,7 +1010,7 @@ Under the GDPR, consent must be freely given, specific, informed, and unambiguou
 
 <MultipleChoice id="MCQ-ISC-00378">
 
-On Tuesday at 2:00 p.m., Grizzly Health, a U.S. hospital system that markets telehealth consultations to patients in Ireland, confirms that an attacker read the unencrypted telehealth records of 60 Irish patients, including their diagnoses. The exposure puts the patients at high risk. Grizzly Health has no establishment in the EU, and Ireland's supervisory authority is the Data Protection Commission. Under the GDPR, which notices must Grizzly Health give?
+On Tuesday at 2:00 p.m., Grizzly Health, a U.S. hospital system that bills insurers electronically and markets telehealth consultations to patients in Ireland, confirms that an attacker read the unencrypted telehealth records of 60 Irish patients, including their diagnoses. The exposure puts the patients at high risk. Grizzly Health has no establishment in the EU, and Ireland's supervisory authority is the Data Protection Commission. Under the GDPR, which notices must Grizzly Health give?
 
 - The patients within 60 days of discovery, and the Commission at the same time
   > This is HIPAA's pattern for a large breach, with notice to HHS at the same time as the individuals. The GDPR sets its own deadlines.
@@ -1021,7 +1021,7 @@ On Tuesday at 2:00 p.m., Grizzly Health, a U.S. hospital system that markets tel
 - The Commission within 72 hours, and the patients within 60 days
   > Sixty days is HIPAA's outer limit for notifying individuals. The GDPR requires telling data subjects at high risk without undue delay.
 
-The GDPR reaches Grizzly Health because it offers its telehealth service to people in the EU, and for the Irish patients' data it is the controller. A controller must notify the supervisory authority within 72 hours of becoming aware of a personal data breach, unless the breach is unlikely to result in a risk to individuals: here, by 2:00 p.m. on Friday. When the breach is likely to result in a high risk, as exposed diagnoses are, it must also tell the affected individuals without undue delay. HIPAA's 60-day notices apply to Grizzly Health separately and do not replace either GDPR notice.
+The GDPR reaches Grizzly Health because it offers its telehealth service to people in the EU, and for the Irish patients' data it is the controller. A controller must notify the supervisory authority within 72 hours of becoming aware of a personal data breach, unless the breach is unlikely to result in a risk to individuals: here, by 2:00 p.m. on Friday. When the breach is likely to result in a high risk, as exposed diagnoses are, it must also tell the affected individuals without undue delay. Because Grizzly Health bills insurers electronically, it is also a HIPAA covered entity, so HIPAA's breach notices, to the patients no later than 60 days after discovery, apply separately and do not replace either GDPR notice.
 
 </MultipleChoice>
 

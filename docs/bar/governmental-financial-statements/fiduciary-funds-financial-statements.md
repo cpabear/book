@@ -623,9 +623,9 @@ Grizzly County once reported the sales taxes it collects for the towns within th
   > Fiduciary activities, including custodial funds, are never included in the government-wide statements.
 - It now uses the modified accrual basis of accounting
   > Custodial funds, like all fiduciary funds, use the economic resources measurement focus and the accrual basis.
-- [o] It now has a statement of changes in net position
+- [o] It now has a statement of changes in fiduciary net position
   > Agency funds had no operating statement. Custodial funds report net position and a statement of changes in fiduciary net position, like the trust funds.
-- It now reports only assets and offsetting liabilities
+- It now reports only assets and the liabilities that offset them
   > This describes the old agency fund. GASB 84 replaced that format with net position and a statement of changes.
 
 GASB 84 replaced agency funds with custodial funds and changed their reporting. Agency funds reported only assets and offsetting liabilities, with no net position and no operating statement. Custodial funds report net position, restricted for the towns until an event compels the county to pay, and a statement of changes in fiduciary net position with additions and deductions. Like all fiduciary funds, they use the accrual basis and stay out of the government-wide statements.

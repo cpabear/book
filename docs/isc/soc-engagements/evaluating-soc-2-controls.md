@@ -288,7 +288,7 @@ A **redundant** control independently addresses the same risk; a **compensating*
 
 <MultipleChoice id="MCQ-ISC-00740">
 
-Bear Co. commits to disabling a departing employee's access within 24 hours of termination (CC6.2). The service auditor finds that 4 of 25 sampled departures were disabled 3 to 6 days late, more than its methodology tolerates. Management points out that signing in to any Bear system also requires a hardware token, which HR collects from every departing employee on the last day, and HR's checkout records show every token was collected on time. The token collection does not appear in Bear's description of its system. Which of the following keeps the service auditor from relying on the token collection to conclude that CC6.2 was met?
+Bear Co. commits to disabling a departing employee's access within 24 hours of termination (CC6.2). The service auditor finds that 4 of 25 sampled departures were disabled 3 to 6 days late, more than its methodology tolerates. Management points out that signing in to any Bear system also requires a hardware token, which HR collects from every departing employee on the last day. The service auditor inspects HR's checkout records for all 25 sampled departures and finds every token collected on the last day. The token collection does not appear in Bear's description of its system. Which of the following keeps the service auditor from relying on the token collection to conclude that CC6.2 was met?
 
 - [o] It is not included in Bear's description of its system
   > A redundant or compensating control counts only if it is in the description, was tested and operated effectively, and addresses the risk in time. The token collection is missing from the description, so the opinion cannot rest on it.
@@ -299,7 +299,7 @@ Bear Co. commits to disabling a departing employee's access within 24 hours of t
 - It occurs on the employee's last day, not within 24 hours
   > Collecting the token on the last day is sooner than the 24-hour commitment requires, so the timing is not the problem.
 
-Another control can carry a criterion only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. The token collection might meet the last two conditions, but the service auditor's opinion covers the controls stated in the description, so a control left out of it cannot support the conclusion. If the collection was in place throughout the period, management could add it to the description, and the service auditor would then test it. The 4 late removals are reported in the results either way.
+Another control can carry a criterion only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. The service auditor's inspection of the checkout records suggests that the token collection meets the last two conditions, but the opinion covers the controls stated in the description, so a control left out of it cannot support the conclusion. If the collection was in place throughout the period, management could add it to the description, and the service auditor would then test it. The 4 late removals are reported in the results either way.
 
 </MultipleChoice>
 
@@ -932,7 +932,7 @@ A Type 2 opinion covers the whole period. Testing at an interim date is common, 
 
 <MultipleChoice id="MCQ-ISC-00769">
 
-Panda Industries' control disables a departing employee's access within 24 hours of termination (CC6.2). The service auditor sampled 25 of the period's 200 terminations and found 3 disabled late, all during a two-week system maintenance window. It then inspected all 14 terminations recorded in that window and found each disabled 3 to 9 days late. Its draft results entry states the 3 late items in the sample of 25 and their cause. What else should the entry include?
+Panda Industries' control disables a departing employee's access within 24 hours of termination (CC6.2). The service auditor sampled 25 of the period's 200 terminations and found 3 disabled late, all during a two-week system maintenance window. It then inspected all 14 terminations recorded in that window, the 3 from its sample among them, and found each disabled 3 to 9 days late. Its draft results entry states the 3 late items in the sample of 25 and their cause. What else should the entry include?
 
 - [o] Its inspection of all 14 terminations in the window, with the results
   > The results state the extent of testing that found the deviations. The service auditor's inspection of the whole window is part of that, as are the 14 late removals it found.

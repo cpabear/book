@@ -986,7 +986,7 @@ Kodiak Partners' IT director tells its board that NIST SP 800-53, Revision 5, de
 - Its controls address only privacy risks from processing personal data
   > Revision 5 integrated privacy controls into the catalog, but it remains a catalog of security and privacy controls against a wide range of threats.
 
-SP 800-53 states its purpose broadly: its security and privacy controls protect organizational operations and assets, individuals, other organizations, and the nation from a diverse set of threats and risks, including hostile attacks, human errors, natural disasters, structural failures, foreign intelligence entities, and privacy risks. Kodiak can draw its controls for floods, power failures, and employee mistakes from the same catalog, for example from the Contingency Planning and Awareness and Training families. As a private company, Kodiak uses the catalog voluntarily.
+SP 800-53 states its purpose broadly: its security and privacy controls protect organizational operations and assets, individuals, other organizations, and the nation from a diverse set of threats and risks, including hostile attacks, human errors, natural disasters, structural failures, foreign intelligence entities, and privacy risks. Kodiak can draw its controls for floods, power failures, and employee mistakes from the same catalog: the Physical and Environmental Protection family, whose controls include emergency power and water damage protection, guards the facility itself, Contingency Planning restores operations after a disruption, and Awareness and Training reduces mistakes. As a private company, Kodiak uses the catalog voluntarily.
 
 </MultipleChoice>
 

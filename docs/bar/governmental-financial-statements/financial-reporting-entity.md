@@ -276,18 +276,18 @@ Discretely presented component units appear **only** in the government-wide stat
 
 <MultipleChoice id="MCQ-BAR-01030">
 
-Grizzly County has three discretely presented component units: a hospital authority and an airport authority, both of which are major, and a library foundation, which is nonmajor. Grizzly determines that separate columns for its major component units would not reduce the readability of its government-wide statements. How should Grizzly present the component units in its government-wide statement of net position?
+Grizzly County has four discretely presented component units: a hospital authority and an airport authority, both of which are major, and a library foundation and a parking authority, both of which are nonmajor. Grizzly determines that separate columns for its major component units would not reduce the readability of its government-wide statements. How should Grizzly present the component units in its government-wide statement of net position?
 
-- [o] A column for each major component unit and one column for the nonmajor unit
+- [o] A column for each major component unit and one column for the nonmajor units
   > Each major component unit gets its own column when that does not reduce readability, and nonmajor component units are aggregated in a single column.
-- A column for each of the three component units, whether major or not
-  > Separate presentation is required only for major component units. Nonmajor component units are combined in one column.
-- One column for all three units, with condensed statements of the major units in the notes
+- A column for each of the four component units, whether major or not
+  > Separate presentation is required only for major component units. The library foundation and the parking authority, both nonmajor, are combined in one column.
+- One column for all four units, with condensed statements of the major units in the notes
   > This was an option under GASB 34. GASB 103 removed the notes option for major component unit information.
-- One column for all three units, with combining statements after the fund statements
+- One column for all four units, with combining statements after the fund statements
   > Combining statements are used only when separate columns would reduce the readability of the government-wide statements, and Grizzly has determined that they would not.
 
-Under GASB 103, each major component unit is presented separately in the government-wide statement of net position and statement of activities. If separate columns would make those statements hard to read, combining statements of the major component units follow the fund financial statements instead. Condensed information in the notes is no longer an option. Nonmajor component units are aggregated in one column, and discretely presented component units never appear in the fund financial statements.
+Under GASB 103, each major component unit is presented separately in the government-wide statement of net position and statement of activities. If separate columns would make those statements hard to read, combining statements of the major component units follow the fund financial statements instead. Condensed information in the notes is no longer an option. Nonmajor component units are aggregated in one column, so Grizzly's statement of net position shows three component unit columns: the hospital authority, the airport authority, and the two nonmajor units together. Discretely presented component units never appear in the fund financial statements.
 
 </MultipleChoice>
 
@@ -298,7 +298,7 @@ Grizzly County has several discretely presented component units. One is a small 
 - In the nonmajor column, because it falls below the 10% and 5% thresholds
   > The 10% and 5% tests decide which funds are major. Whether a component unit is major is a judgment about its relationship to the primary government, not a size test.
 - In the primary government's column, because the county guarantees its debt
-  > The guarantee makes the authority a component unit, but it is not a blending criterion. The authority repays its own bonds from water charges, so it is presented apart from the primary government.
+  > A guarantee is a financial burden, which makes an organization a component unit only together with majority appointment or fiscal dependency, and it is not a blending criterion. The authority repays its own bonds from water charges, so it is presented apart from the primary government.
 - In condensed statements in the notes, because it is small
   > GASB 103 removed the option to present major component unit information in the notes, and size does not decide whether a unit is major.
 - [o] In its own column, as a major component unit

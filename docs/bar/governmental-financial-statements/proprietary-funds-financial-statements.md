@@ -856,8 +856,8 @@ On January 1, Year 2, Bear City's water utility fund bought a pump for \$500,000
 
 - [o] \$130,000
   > Depreciation of \$50,000 (\$500,000 ÷ 10) plus interest expense of \$80,000.
-- \$280,000
-  > This treats the bond principal as an expense. In a proprietary fund, the bonds are a liability, and paying principal reduces it.
+- \$330,000
+  > This also treats the \$200,000 of bond principal as an expense. In a proprietary fund, the bonds are a liability, and paying principal reduces it.
 - \$580,000
   > This expenses the pump's full cost. A proprietary fund capitalizes the pump and depreciates it over its useful life.
 - \$780,000
@@ -1071,7 +1071,7 @@ What amount should the fund report as net cash provided by operating activities?
 - [o] \$1,030,000
   > Operating income of \$600,000, plus depreciation of \$500,000, less the \$100,000 increase in receivables, plus the \$30,000 increase in payables.
 - \$1,070,000
-  > This starts from the change in fund net position and removes the gain but keeps the investment income, as FASB's operating classification would. The reconciliation starts from operating income, which leaves out both.
+  > This includes the \$40,000 of investment income, as FASB's operating classification would. In a proprietary fund, investment income is nonoperating and an investing inflow, so the reconciliation starts from operating income, which leaves it out.
 - \$1,230,000
   > This adds the increase in accounts receivable. Revenue billed but not yet collected brought in no cash, so an increase is subtracted.
 
