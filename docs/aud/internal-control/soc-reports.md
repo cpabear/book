@@ -403,7 +403,7 @@ Polar Inc., a nonissuer, uses a service organization to process all of its sales
 - An unmodified opinion with an emphasis-of-matter paragraph
   > An emphasis-of-matter paragraph draws attention to a matter properly presented in the financial statements. It cannot make up for evidence the auditor could not obtain.
 
-If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements, the result is a scope limitation. The opinion depends on how material and pervasive the possible effects are: a qualified opinion when they are material but not pervasive, and a disclaimer of opinion when they are also pervasive. Whatever the opinion, the user auditor does not divide responsibility with a service auditor.
+If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements, the result is a scope limitation. The opinion depends on how material and pervasive the possible effects are: a qualified opinion when they are material but not pervasive, and a disclaimer of opinion when they are also pervasive. Polar's sales, receivables, and cash receipts all run through the service organization, and Polar has no records that would let the auditor test them another way, so the possible effects reach much of the statements.
 
 </MultipleChoice>
 

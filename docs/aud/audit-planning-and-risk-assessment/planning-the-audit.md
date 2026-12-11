@@ -106,7 +106,7 @@ Planning does not end when fieldwork begins. The auditor revises the overall aud
 
 Deciding who works on the audit is only part of the resources question. AU-C 300 also requires the auditor to plan the nature, timing, and extent of the **direction and supervision** of team members and the **review** of their work. In plain terms, direction is telling people what to do and what risks to watch for, supervision is following their progress and dealing with problems as they arise, and review is checking that the finished work supports the conclusions reached.
 
-How much of each the plan calls for depends on:
+This planning is part of the resources side of the overall audit strategy, and it is a requirement of its own. How much direction, supervision, and review the auditor plans depends on:
 
 - The size and complexity of the entity
 - The area of the audit
@@ -119,7 +119,7 @@ Risk is the main driver. A higher assessed risk in an area ordinarily calls for 
 
 <MultipleChoice id="MCQ-AUD-00179">
 
-Honeycomb & Hollow LLP is planning the audit of Kodiak Corp., a nonissuer, and has assigned a senior to each of four areas. For which area should the audit plan call for the most extensive direction and supervision and the most detailed review?
+Honeycomb & Hollow LLP is planning the audit of Kodiak Corp., a nonissuer, and has assigned a senior to each of four areas. For which area should Honeycomb plan the most extensive direction and supervision and the most detailed review?
 
 - Cash, a low-risk area, tested by a senior who has audited Kodiak's cash for four years
   > A low assessed risk and a senior who knows the area well both point to lighter supervision and a routine review.

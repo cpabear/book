@@ -99,7 +99,7 @@ Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Kodiak Partners, a noni
 - Uncorrected misstatements other than those that are clearly trivial
   > Both sets of standards require the auditor to communicate uncorrected misstatements, and in both the cutoff is clearly trivial, not materiality.
 
-AU-C 260 and AS 1301 share a core of significant findings: disagreements with management, whether or not resolved; significant difficulties encountered during the audit; and uncorrected misstatements other than clearly trivial ones. AS 1301 adds communications that only issuer audits call for, among them the company's critical accounting policies and practices and critical accounting estimates, difficult or contentious matters on which the auditor consulted outside the engagement team, and a draft of the auditor's report, including the critical audit matters, which the auditor provides to the audit committee and discusses with it.
+AU-C 260 and AS 1301 share a core of significant findings: disagreements with management, whether or not resolved; significant difficulties encountered during the audit; and uncorrected misstatements other than clearly trivial ones. AS 1301 adds communications that only issuer audits call for, among them the company's critical accounting policies and practices and critical accounting estimates, and a draft of the auditor's report, including the critical audit matters, which the auditor provides to the audit committee and discusses with it.
 
 </MultipleChoice>
 
@@ -140,7 +140,7 @@ The auditor accumulates every misstatement found during the audit other than tho
 
 **Example.** The auditor of Kodiak Partners finds three misstatements totaling \$85,000 that management declines to correct. Each is immaterial, and so is their total. The auditor still communicates all three to the audit committee, with the reasoning for treating them as immaterial. The committee may direct management to correct them anyway.
 
-For issuers, AS 1301 adds two points. The auditor gives the audit committee the schedule of uncorrected misstatements that was presented to management, and also communicates the **corrected** misstatements, other than clearly trivial ones, that might not have been detected except through the audit procedures, because they say something about the company's own financial reporting process.
+Some **corrected** misstatements are communicated too, because they say something about the entity's own financial reporting process. Under AU-C 260, unless everyone charged with governance also manages the entity, the auditor communicates the material corrected misstatements that its audit procedures brought to management's attention. For issuers, AS 1301 goes further on two points. The auditor gives the audit committee the schedule of uncorrected misstatements that was presented to management, and it communicates every corrected misstatement, other than clearly trivial ones, that might not have been detected except through the audit procedures, material or not.
 
 :::tip[Exam Tip]
 
@@ -161,7 +161,7 @@ Honeycomb & Hollow LLP audits Polar Inc., an issuer. Management corrected some o
 - Every uncorrected misstatement, including any the auditor judged clearly trivial
   > Clearly trivial misstatements are not accumulated in the first place, so they are not part of what is communicated.
 
-Under both AICPA standards (AU-C 450 and AU-C 260) and AS 1301, the auditor communicates the uncorrected misstatements, other than clearly trivial ones, whether or not they are material, and for issuers the auditor gives the audit committee the schedule of uncorrected misstatements presented to management. AS 1301 goes further: the auditor also communicates corrected misstatements, other than clearly trivial ones, that might not have been detected except through the auditing procedures performed, and discusses what they imply about the company's financial reporting process. A corrected misstatement no longer affects the statements, but the fact that only the auditor found it tells the committee something about the company's controls.
+Under both AICPA standards (AU-C 450 and AU-C 260) and AS 1301, the auditor communicates the uncorrected misstatements, other than clearly trivial ones, whether or not they are material, and for issuers the auditor gives the audit committee the schedule of uncorrected misstatements presented to management. For corrected misstatements, AU-C 260 asks only for the material ones that the audit brought to management's attention. AS 1301 goes further: the auditor communicates corrected misstatements, other than clearly trivial ones, that might not have been detected except through the auditing procedures performed, and discusses what they imply about the company's financial reporting process. A corrected misstatement no longer affects the statements, but the fact that only the auditor found it tells the committee something about the company's controls.
 
 </MultipleChoice>
 

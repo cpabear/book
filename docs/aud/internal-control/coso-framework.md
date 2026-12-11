@@ -403,7 +403,7 @@ The information and communication component covers the systems that capture and 
 | 16 | The organization selects, develops, and performs **ongoing and/or separate evaluations** |
 | 17 | The organization evaluates and communicates **deficiencies** in a timely manner to those responsible for corrective action, including senior management and the board |
 
-**Example:** At Panda Records, the controller reviews exception reports from the payroll system every pay period, an ongoing evaluation. Once a year, the internal audit department tests key financial controls and reports its findings to the audit committee, a separate evaluation. When internal audit finds that terminated employees kept system access for weeks, it reports the deficiency to the CFO and the audit committee, who assign someone to fix it.
+**Example:** At Panda Records, the controller reviews exception reports from the payroll system every pay period for signs that its controls are not working, an ongoing evaluation. Once a year, the internal audit department tests key financial controls and reports its findings to the audit committee, a separate evaluation. When internal audit finds that terminated employees kept system access for weeks, it reports the deficiency to the CFO and the audit committee, who assign someone to fix it.
 
 <MultipleChoice id="MCQ-AUD-00307">
 
