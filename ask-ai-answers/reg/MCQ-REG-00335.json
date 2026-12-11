@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00335",
+  "hash": "ffae21da5eca",
+  "answers": [
+    {
+      "id": "MCQ-REG-00335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. The 40% test for the mid-quarter convention counts only personal property, so the half-year convention applies to the equipment: $200,000 × 20% = $40,000. The building uses the mid-month convention and gets 1.5 months: $1,560,000 ÷ 39 × 1.5/12 = $5,000. The total is $40,000 + $5,000 = $45,000.\n\n**$45,000.** This is the answer. All of Panda's personal property went into service in May, so none of it was placed in service in the fourth quarter. The building is 39-year property: a full year is $1,560,000 ÷ 39 = $40,000, and half of November plus December is 1.5 months.\n\n**$46,667.** This gives the building all of November and December: $40,000 × 2/12 = $6,667, plus $40,000 for the equipment. Under the mid-month convention, a building placed in service in November is treated as placed in service in mid-November, so it gets only half of that month.\n\n**$55,000.** This applies the mid-quarter convention to the equipment, $200,000 × 25% = $50,000, plus $5,000 for the building. It counts the building in the 40% test because it went into service in the fourth quarter. Buildings are real property and are left out of the test.\n\n**$60,000.** This applies the half-year convention to the building: $40,000 × 6/12 = $20,000, plus $40,000 for the equipment. The half-year convention is for personal property. Real property uses the mid-month convention.",
+      "followups": [
+        "What if the equipment had gone into service in November?",
+        "What is the building's full deduction for 2027?",
+        "Is the building eligible for bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three MACRS conventions and which property each one governs. A convention sets how much depreciation is allowed in the year an asset is placed in service, and each kind of property has its own.\n\n| Convention | Applies to | First year |\n|---|---|---|\n| Half-year | Personal property, by default | Half a year |\n| Mid-quarter | All of the year's personal property, if more than 40% of its basis went into service in the fourth quarter | From the middle of each asset's quarter |\n| Mid-month | Real property (27.5-year and 39-year) | From the middle of the month |\n\nThe point to see is that the 40% test looks only at personal property. Real property runs on its own convention and never enters the test, however large it is or whenever it goes into service.\n\nFor Panda:\n\n- **Equipment.** It is Panda's only personal property for the year, all placed in service in May, so 0% went in during the fourth quarter. Half-year convention: $200,000 × 20% = $40,000.\n- **Building.** 39-year property, straight-line, mid-month: $1,560,000 ÷ 39 = $40,000 a year, and November gets half a month plus December, 1.5 months: $40,000 × 1.5/12 = $5,000.\n\nThe total 2026 depreciation is $45,000. See [Conventions](/reg/property-transactions/cost-recovery-depreciation-and-amortization#conventions).",
+      "followups": [
+        "Does Section 179 property count in the 40% test?",
+        "How many months does fourth-quarter property get under mid-quarter?",
+        "What convention applies when a building is sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00335.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the property.** The equipment is 5-year personal property. The building is 39-year real property.\n2. **Run the 40% test on personal property only.** All $200,000 of equipment went into service in May, so the fourth-quarter share is 0%. The building is left out of the test.\n3. **Depreciate the equipment.** Half-year convention, no bonus (Panda elected out), no Section 179: $200,000 × 20% = $40,000.\n4. **Depreciate the building for a full year.** $1,560,000 ÷ 39 = $40,000.\n5. **Count the building's months.** Mid-month convention: half of November plus December = 1.5 months.\n6. **Compute the building's 2026 amount.** $40,000 × 1.5/12 = $5,000.\n7. **Add.** $40,000 + $5,000 = $45,000.\n\nThe answer is $45,000. On the exam, when a question gives you a mid-quarter rate, check whether the convention applies before using it. Here the 25% rate is bait: the only fourth-quarter asset is a building.",
+      "followups": [
+        "What if the building had gone into service in March?",
+        "What if $150,000 of equipment had gone in during December?",
+        "What would the equipment's 2027 deduction be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00335.mcq-explain-choices": 1,
+    "MCQ-REG-00335.mcq-concept": 1,
+    "MCQ-REG-00335.mcq-steps": 1
+  }
+}

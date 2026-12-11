@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00324",
+  "hash": "180e6d0aa012",
+  "answers": [
+    {
+      "id": "MCQ-REG-00324.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000. The office furniture ($80,000) is tangible personal property used in the business, and the HVAC system ($90,000) is one of the building improvements Section 179 allows: $80,000 + $90,000 = $170,000.\n\n**$80,000.** This expenses only the furniture. Section 179 also covers certain improvements to nonresidential buildings, even though they are part of the building: roofs, HVAC systems, fire protection and alarm systems, and security systems. The HVAC system for Polar's office building is one of them.\n\n**$130,000.** This applies the bonus depreciation rules: it includes the $50,000 parking lot and leaves out the HVAC system, $80,000 + $50,000. Section 179 runs the other way. It covers the HVAC system but not a land improvement such as a parking lot.\n\n**$170,000.** This is the answer. Both assets qualify, and $170,000 is far below the dollar limit and Polar's business income, so neither limit cuts it.\n\n**$220,000.** This adds the parking lot: $170,000 + $50,000. A parking lot is a land improvement, real property rather than tangible personal property, and it is not one of the building improvements Section 179 lists.\n\nThe $1,500,000 warehouse is 39-year real property and does not qualify for either Section 179 or bonus depreciation. Its cost is there to distract.",
+      "followups": [
+        "How should Polar recover the parking lot's cost instead?",
+        "Does Section 179 cover off-the-shelf software?",
+        "Can Polar revoke a Section 179 election later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00324.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which property Section 179 covers, and how that list differs from bonus depreciation's. The two provisions overlap for ordinary equipment but split on real property improvements.\n\nSection 179 property includes:\n\n- Tangible personal property used more than 50% in the active conduct of a trade or business\n- Off-the-shelf computer software\n- Qualified improvement property\n- Roofs, HVAC systems, fire protection and alarm systems, and security systems for nonresidential buildings\n\nLand improvements and buildings are not on the list. Bonus depreciation, by contrast, covers land improvements (15-year property) but not building components other than QIP. Polar's assets show the split:\n\n| Asset | Section 179? | Bonus depreciation? |\n|---|---|---|\n| Office furniture | Yes | Yes |\n| HVAC system | Yes | No |\n| Parking lot | No | Yes |\n| Warehouse | No | No |\n\nSo the most Polar may expense under Section 179 is $80,000 + $90,000 = $170,000. That is why Section 179 stays useful even with 100% bonus depreciation: it reaches building improvements, such as the HVAC system, that bonus depreciation does not. See [The Election](/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-election).",
+      "followups": [
+        "Why does a roof qualify for Section 179 but not bonus?",
+        "Is Section 179 elected asset by asset or by class?",
+        "What limits apply to the Section 179 deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00324.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Office furniture: eligible.** It is tangible personal property used in the business. Count $80,000.\n2. **HVAC system: eligible.** It is an improvement to a nonresidential building, one of the four kinds Section 179 lists. Count $90,000.\n3. **Parking lot: not eligible.** It is a land improvement, real property, and not one of the listed building improvements.\n4. **Warehouse: not eligible.** It is a 39-year building.\n5. **Add the eligible costs.** $80,000 + $90,000 = $170,000.\n6. **Check the limits.** Only $170,000 of Section 179 property went into service, so the dollar limit and its phase-out do not bite, and Polar's business income, well above $1,000,000, does not limit it either.\n\nThe answer is $170,000. On the exam, keep two lists side by side: Section 179 reaches roofs, HVAC, fire protection and alarm, and security systems; bonus depreciation reaches land improvements. Questions mixing the two are testing whether you apply the right list.",
+      "followups": [
+        "What if Polar's business income were only $100,000?",
+        "What if the HVAC system were for an apartment building?",
+        "What if the furniture were used only 40% for business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00324.mcq-explain-choices": 1,
+    "MCQ-REG-00324.mcq-concept": 1,
+    "MCQ-REG-00324.mcq-steps": 1
+  }
+}

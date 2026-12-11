@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00321",
+  "hash": "f5e7e2620537",
+  "answers": [
+    {
+      "id": "MCQ-REG-00321.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,375. Only the building is depreciable: $1,170,000 - $195,000 = $975,000. A full year is $975,000 ÷ 39 = $25,000, and the mid-month convention gives 4.5 months for August: $25,000 × 4.5/12 = $9,375.\n\n**$8,333.** This starts depreciation in September, the first full month: $25,000 × 4/12. The mid-month convention treats the building as placed in service in the middle of August, so the first year also gets half of August.\n\n**$9,375.** This is the answer. An office building is 39-year nonresidential real property, depreciated straight-line under the mid-month convention. Half of August plus September through December is 0.5 + 4 = 4.5 months.\n\n**$11,250.** This depreciates the land too: $1,170,000 ÷ 39 = $30,000, and $30,000 × 4.5/12 = $11,250. Land is never depreciable, so the $195,000 allocated to it comes out first.\n\n**$12,500.** This applies the half-year convention: $25,000 × 6/12. The half-year convention is for personal property. Real property, 27.5-year and 39-year, uses the mid-month convention.\n\nThe $12,000 of office furniture is there to distract. It is 7-year personal property with its own method and convention, and it does not affect the building's deduction. The exact date, August 20, does not matter either: a building placed in service on any day in August is treated as placed in service in mid-August.",
+      "followups": [
+        "How would the furniture be depreciated in 2026?",
+        "What if the building held apartments instead of offices?",
+        "What happens in the year Panda sells the building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00321.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a building is depreciated in its first year. Three rules combine:\n\n- **Class and method.** An office building is nonresidential real property, recovered straight-line over 39 years. Residential rental property uses 27.5 years.\n- **Only the building.** Land is never depreciable, so the purchase price is split and only the building's share is depreciated.\n- **Mid-month convention.** Real property is treated as placed in service, or disposed of, in the middle of the month. Personal property uses the half-year convention instead.\n\nIn plain English, the building earns depreciation from the middle of the month it starts being used, whatever the date, and nothing for the months before.\n\nFor Panda:\n\n| Step | Amount |\n|---|---:|\n| Price | $1,170,000 |\n| Less land | (195,000) |\n| Depreciable basis | $975,000 |\n| Full year: $975,000 ÷ 39 | $25,000 |\n| First year: $25,000 × 4.5/12 | $9,375 |\n\nThe 4.5 months are half of August plus September, October, November, and December. Panda's 2026 deduction for the building is $9,375. See [Mid-Month Convention](/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-month-convention).",
+      "followups": [
+        "Is a commercial building eligible for bonus depreciation?",
+        "What is the full deduction for 2027?",
+        "Does the mid-quarter test count buildings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00321.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the land.** $1,170,000 - $195,000 = $975,000 is the building's depreciable basis.\n2. **Classify the building.** An office building is 39-year nonresidential real property: straight-line, mid-month convention.\n3. **Compute a full year.** $975,000 ÷ 39 = $25,000.\n4. **Count the first year's months.** Mid-month treats August 20 as mid-August: 0.5 for August plus 4 for September through December = 4.5 months.\n5. **Compute 2026.** $25,000 × 4.5/12 = $9,375.\n6. **Leave out the furniture.** It is 7-year personal property and is depreciated separately.\n\nThe answer is $9,375. A quick way to count months under the mid-month convention on the exam: subtract the month's number from 12.5. August is month 8, so 12.5 - 8 = 4.5 months; a building placed in service in March gets 12.5 - 3 = 9.5.",
+      "followups": [
+        "What if the building went into service in December?",
+        "What if the land were allocated $390,000 instead?",
+        "Would a residential building change the 4.5 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00321.mcq-explain-choices": 1,
+    "MCQ-REG-00321.mcq-concept": 1,
+    "MCQ-REG-00321.mcq-steps": 1
+  }
+}
