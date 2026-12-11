@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00015",
+  "hash": "05b51f4cebf5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00015.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Section 6694(a) penalizes a preparer only for an understatement caused by a position the preparer knew or should have known was unreasonable. A position disclosed on Form 8275 needs only a reasonable basis, Taylor's position had one, and it is not a tax shelter or reportable transaction, so it was not unreasonable.\n\n**$0.** This is the answer. The IRS's disallowance of the deduction does not decide the penalty. What matters is whether the position met the standard that applied to it, and a disclosed, ordinary position that has a reasonable basis does.\n\n**$1,000.** This treats the $1,000 minimum as automatic whenever the IRS disallows a position. The minimum is part of how the penalty is measured once it applies; it does not apply unless the position was unreasonable.\n\n**$3,000.** This is 50% × $6,000, the penalty if the position had needed substantial authority. That standard applies only to a position that is not disclosed. Had Taylor not disclosed, the penalty would have been the greater of $1,000 or $3,000, which is $3,000.\n\n**$4,500.** This is 75% × $6,000, the §6694(b) rate for willful or reckless conduct. Nothing suggests Taylor tried to understate the tax, and disclosing the position points the other way. (Even under §6694(b), the $5,000 minimum would make the penalty $5,000, not $4,500.)",
+      "followups": [
+        "What if the deduction were part of a tax shelter?",
+        "What does reasonable cause and good faith do here?",
+        "Must Taylor tell Panda about penalties on this position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00015.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the §6694(a) penalty applies. In plain English, a preparer is not penalized just because the IRS wins. The preparer is penalized for a position the preparer knew or should have known was unreasonable, and what counts as reasonable depends on whether the position was disclosed.\n\n| Position | Standard the preparer needs |\n|---|---|\n| Not disclosed | Substantial authority |\n| Disclosed (Form 8275 or 8275-R, or on the return) | Reasonable basis |\n| Tax shelter or reportable transaction | A reasonable belief that it is more likely than not to be sustained; disclosure does not help |\n\nWhen a position falls short of its standard, the penalty is the greater of $1,000 or 50% of the income the preparer derived (or will derive) from the return. It does not apply if the preparer shows reasonable cause and good faith.\n\nDisclosure trades a higher standard for a lower one. Taylor's position had a reasonable basis but not substantial authority, so undisclosed it would have been unreasonable, and the penalty would have been the greater of $1,000 or 50% × $6,000 = $3,000. Because Taylor disclosed it on Form 8275, and it is not a tax shelter or reportable transaction, the reasonable basis standard applies, Taylor met it, and the penalty is $0. See [Understatements Due to Unreasonable Positions: §6694(a)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a).",
+      "followups": [
+        "Which forms count as disclosure for this penalty?",
+        "What income counts toward the 50% computation?",
+        "How does §6694(b) differ from §6694(a)?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00015.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the penalty.** Nothing suggests a willful attempt or reckless disregard, so §6694(b) is out. The question is about §6694(a), unreasonable positions.\n2. **Classify the position.** It is not a tax shelter or a reportable transaction, so the ordinary standards apply.\n3. **Find the standard.** Taylor disclosed the position on Form 8275, so it needs only a reasonable basis. (Undisclosed, it would have needed substantial authority.)\n4. **Test the position.** Taylor reasonably concluded it had a reasonable basis. It meets its standard, so it was not unreasonable.\n5. **Answer.** With no unreasonable position, there is no §6694(a) penalty: $0. The IRS's disallowance does not change that.\n6. **Check the alternative.** Without the disclosure, the penalty would have been the greater of $1,000 or 50% × $6,000 = $3,000.\n\nOn the exam, decide whether a penalty applies before computing it. The amounts in the stem invite you to calculate, but here the right number is the one you never have to compute.",
+      "followups": [
+        "What if Taylor had not filed Form 8275?",
+        "What if the fee were $1,500 and undisclosed?",
+        "Does disclosure protect a position with no reasonable basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00015.mcq-explain-choices": 1,
+    "MCQ-REG-00015.mcq-concept": 1,
+    "MCQ-REG-00015.mcq-steps": 1
+  }
+}

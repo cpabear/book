@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00013",
+  "hash": "e93974d23a8d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $120,000 deduction on a return showing $500,000 of gross income. A paid adviser who neither prepares nor signs the return is a nonsigning preparer if the advice concerns a substantial portion of it. A portion is not substantial if it involves less than $10,000, or less than $400,000 and also less than 20% of the gross income shown on the return.\n\n**A $9,500 deduction on $30,000 of gross income.** The deduction is about 32% of gross income ($9,500 / $30,000), which looks large. But any portion under $10,000 is never substantial, whatever its percentage, so the first test protects Morgan.\n\n**A $90,000 deduction on $600,000 of gross income and $300,000 of taxable income.** Measured against taxable income, the deduction is 30%, which would look substantial. But the 20% test uses gross income: $90,000 / $600,000 = 15%. It is under $400,000 and under 20%, so the portion is not substantial. The taxable income is there to lure you into the wrong base.\n\n**A $300,000 deduction on $2,000,000 of gross income.** Being over $10,000 does not make an amount substantial on its own. $300,000 is under $400,000, and $300,000 / $2,000,000 = 15%, under 20%, so it falls within the second test.\n\n**A $120,000 deduction on $500,000 of gross income.** This is the answer. It is at least $10,000, so the first test fails. It is under $400,000 but $120,000 / $500,000 = 24% of gross income, so the second test fails too. Outside both tests, it is a substantial portion, and Morgan's paid advice on it makes her a nonsigning preparer, subject to the preparer penalties for that return.",
+      "followups": [
+        "What if the corporate return were an individual's return?",
+        "Is Morgan subject to the §6694 penalties as a nonsigning preparer?",
+        "Would a $400,000 deduction ever fall within these tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who counts as a tax return preparer when someone works on only part of a return.\n\nUnder IRC §7701(a)(36), a tax return preparer is any person who prepares for compensation, or employs others to prepare for compensation, all or a substantial portion of a return or refund claim. Giving advice on an entry counts, so a paid consultant who never touches the return can still be a preparer, a nonsigning one.\n\nFor a nonsigning preparer, the regulations set a safe harbor. A portion is not substantial if it involves:\n\n- Less than $10,000, or\n- Less than $400,000 and also less than 20% of the gross income shown on the return (adjusted gross income for an individual)\n\nMorgan's four cases:\n\n| Deduction | Gross income | Percentage | Inside the safe harbor? |\n|---|---|---|---|\n| $9,500 | $30,000 | About 32% | Yes: under $10,000 |\n| $90,000 | $600,000 | 15% | Yes: under $400,000 and under 20% |\n| $300,000 | $2,000,000 | 15% | Yes: under $400,000 and under 20% |\n| $120,000 | $500,000 | 24% | No |\n\nOnly the $120,000 deduction falls outside both tests, so it is a substantial portion, and Morgan's paid advice on it makes her a nonsigning preparer. Note that the test always uses gross income, never taxable income. See [Who Is a Tax Return Preparer?](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-is-a-tax-return-preparer)",
+      "followups": [
+        "Who is excluded from being a tax return preparer?",
+        "Is someone who prepares a friend's return for free a preparer?",
+        "Does every paid preparer need a PTIN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00013.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Run the amount up a three-step ladder:\n\n| Amount of the portion | Protected by the safe harbor? |\n|---|---|\n| Under $10,000 | Always |\n| $10,000 to under $400,000 | Only if it is under 20% of gross income |\n| $400,000 or more | Never |\n\nA portion the safe harbor does not protect, like the $120,000 deduction, is a substantial portion.\n\nThe 20% test compares the amount with **gross** income on the return (adjusted gross income for an individual). Think \"gross for the test,\" because the trap in this question is the $90,000 case, which also lists taxable income. Divided by taxable income, $90,000 is 30% and looks substantial; divided by gross income, it is 15% and safe.",
+      "followups": [
+        "Does Morgan need to sign anything to be a preparer?",
+        "Is a person who only enters data a preparer?",
+        "Why does the $9,500 deduction stay safe at 32%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00013.mcq-explain-choices": 1,
+    "MCQ-REG-00013.mcq-concept": 1,
+    "MCQ-REG-00013.mcq-remember": 1
+  }
+}

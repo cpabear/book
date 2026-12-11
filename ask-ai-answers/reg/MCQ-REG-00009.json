@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00009",
+  "hash": "2860b95e27a2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Polar may charge no more than $250, because it last published the fee within 30 days. Under Circular 230 §10.30, a practitioner must adhere to published fee information for at least 30 calendar days after the last date it was published.\n\n**$300, because more than 30 days have passed since the advertisement first ran.** This counts from the wrong date. The 30 days run from the last publication, February 10, not the first, January 5. Each time the advertisement runs again, the period starts over.\n\n**$300, because a published fee is only an estimate.** A published fee is a commitment, not an estimate. Once Polar publishes it, Polar must honor it for the full 30 calendar days after it last appears.\n\n**$300, if Polar tells Marcus about the increase before starting work.** Notice to the client does not shorten the period. The duty to adhere to the published fee lasts 30 calendar days after the last publication, whatever Polar says afterward.\n\n**No more than $250, because it last published the fee within 30 days.** This is the answer. The advertisement last ran on February 10, and March 1 is only about three weeks later, inside the 30 calendar days. Polar must charge Marcus no more than the $250 it advertised.\n\nPolar's rising software costs are there to make the increase sound reasonable. They do not change the rule.",
+      "followups": [
+        "When could Polar first charge $300 for this service?",
+        "What fee information may a practitioner publish?",
+        "Does the 30-day rule apply to hourly rates too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rules for publishing fees. Circular 230 lets practitioners advertise, as long as nothing is false, fraudulent, coercive, or misleading, and §10.30 adds concrete rules about fees.\n\nA practitioner may publish:\n\n- Fixed fees for specific routine services\n- Hourly rates\n- A range of fees for particular services\n- The fee for an initial consultation\n\nOnce published, a fee is a commitment: the practitioner must adhere to it for at least 30 calendar days after the last date it was published. Each time an advertisement runs again, the 30 days start over. The idea is that a prospective client who sees an advertised price can rely on it for a while.\n\nApply it to Polar's timeline:\n\n| Date | Event |\n|---|---|\n| January 5 | The $250 advertisement first runs |\n| February 10 | It runs for the last time, and the 30 days start |\n| March 1 | Marcus engages Polar, about three weeks into the 30 days |\n\nBecause the fee was last published within the past 30 days, Polar may charge Marcus no more than $250. The first run date, its rising costs, and any notice to Marcus do not matter. See [Publishing Fees and Soliciting Clients](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#publishing-fees-and-soliciting-clients).",
+      "followups": [
+        "What must a direct mail solicitation include?",
+        "How long must Polar keep copies of its mailers?",
+        "Can an enrolled agent call the credential \"certified\"?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00009.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "The clock restarts every time the ad runs. Count from the **last** publication, never the first.\n\nTwo numbers in this part of Circular 230 are easy to mix up:\n\n| Rule | Period | Counted from |\n|---|---|---|\n| Honor a published fee | 30 calendar days | The last date the fee was published |\n| Keep a copy of a direct mail or electronic solicitation | 36 months | The last date it was sent or used |\n\nBoth run from the last use, so a long campaign keeps pushing the end date out. The trap here is counting from January 5, which makes the 30 days look long gone by March 1.",
+      "followups": [
+        "Can Polar keep soliciting someone who said no?",
+        "What advertising does Circular 230 prohibit?",
+        "Is a range of fees allowed in an advertisement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00009.mcq-explain-choices": 1,
+    "MCQ-REG-00009.mcq-concept": 1,
+    "MCQ-REG-00009.mcq-remember": 1
+  }
+}

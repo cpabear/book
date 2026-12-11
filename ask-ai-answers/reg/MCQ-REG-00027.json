@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00027",
+  "hash": "3762e2609f94",
+  "answers": [
+    {
+      "id": "MCQ-REG-00027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. The consultant is a nonsigning preparer, because her paid advice concerns a substantial portion of the return, and the undisclosed position lacked substantial authority. The §6694(a) penalty is the greater of $1,000 or 50% × $4,000 = $2,000.\n\n**$0.** This treats the consultant as outside the preparer rules, either because she did not sign or because the deduction is under $400,000. But a paid adviser on a substantial portion is a nonsigning preparer, and being under $400,000 protects a portion only if it is also under 20% of gross income. $150,000 / $600,000 = 25%, so the portion is substantial.\n\n**$1,000.** This applies the $1,000 minimum without comparing it with 50% of the fee. The penalty is the greater of the two, and 50% × $4,000 = $2,000 is greater.\n\n**$2,000.** This is the answer. An undisclosed position needs substantial authority, this one lacked it, and the consultant knew or should have known that, so the position was unreasonable. 50% × $4,000 = $2,000, which beats the $1,000 minimum.\n\n**$5,000.** This is the minimum §6694(b) penalty for willful or reckless conduct. The stem describes a position the consultant knew or should have known lacked substantial authority, the §6694(a) standard, not a willful attempt to understate tax.\n\nThe $31,500 of tax the deduction saved is there to distract. The penalty is measured by the preparer's income from the return, not by the client's tax.",
+      "followups": [
+        "What if the deduction had been disclosed on Form 8275?",
+        "What if Polar's gross income were $1,000,000?",
+        "Would §6694(b) apply if she had acted recklessly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: who counts as a tax return preparer, and when §6694(a) applies.\n\n**Is the consultant a preparer?** A paid adviser who neither prepares nor signs a return is a nonsigning preparer if the advice concerns a substantial portion of it. A portion is not substantial if it involves less than $10,000, or less than $400,000 and also less than 20% of the gross income shown on the return. The $150,000 deduction is at least $10,000, and although it is under $400,000, it is $150,000 / $600,000 = 25% of gross income. It falls outside both tests, so it is a substantial portion, and the consultant is a nonsigning preparer subject to the preparer penalties.\n\n**Does §6694(a) apply?** A preparer is penalized for an understatement from a position the preparer knew or should have known was unreasonable. The standard depends on disclosure:\n\n| Position | Standard |\n|---|---|\n| Not disclosed | Substantial authority |\n| Disclosed | Reasonable basis |\n| Tax shelter or reportable transaction | More likely than not; disclosure does not help |\n\nThe deduction was not disclosed and lacked substantial authority, and the consultant knew or should have known that. So the position was unreasonable.\n\n**The amount** is the greater of $1,000 or 50% of the income the preparer derived from the return: 50% × $4,000 = $2,000. See [Understatements Due to Unreasonable Positions: §6694(a)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a).",
+      "followups": [
+        "Would the consultant need a PTIN for this work?",
+        "What if the consultant could show reasonable cause?",
+        "How does a signing preparer differ from a nonsigning one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00027.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the consultant is a preparer.** She was paid $4,000 to advise on one deduction and did not sign, so she is a nonsigning preparer only if the deduction is a substantial portion.\n2. **Apply the safe harbor.** $150,000 is not under $10,000. It is under $400,000, so compare it with gross income: $150,000 / $600,000 = 25%, which is not under 20%. The safe harbor does not apply, so the portion is substantial.\n3. **Choose the penalty.** The position was not disclosed, lacked substantial authority, and the consultant knew or should have known it. That is an unreasonable position under §6694(a); nothing suggests willfulness.\n4. **Compute 50% of the fee.** 50% × $4,000 = $2,000.\n5. **Compare with the minimum.** $2,000 is greater than $1,000, so the penalty is $2,000.\n\nOn the exam, ignore the tax effect of the position. The $31,500 Polar saved never enters a §6694 computation; only the preparer's income from the return does.",
+      "followups": [
+        "What if the deduction had been $450,000 instead?",
+        "What if the consultant's fee had been $1,500?",
+        "What if the consultant had advised for free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00027.mcq-explain-choices": 1,
+    "MCQ-REG-00027.mcq-concept": 1,
+    "MCQ-REG-00027.mcq-steps": 1
+  }
+}
