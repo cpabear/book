@@ -1029,8 +1029,8 @@ Polar University, a nongovernmental, not-for-profit entity, reports the followin
 | Item | Amount |
 |---|---:|
 | Contributions without donor restrictions | \$500,000 |
-| Contributions restricted by donors for scholarships | 150,000 |
-| Scholarships awarded from the restricted gifts, included in program services | 90,000 |
+| Contributions restricted by donors for a public lecture series | 150,000 |
+| Lecture series costs paid from the restricted gifts, included in program services | 90,000 |
 | Investment return on investments without donor restrictions | 30,000 |
 | Unrealized gain on a permanent endowment, not appropriated | 20,000 |
 | Board designation of unrestricted cash for a future building | 100,000 |
@@ -1043,13 +1043,13 @@ What amount should Polar report as the change in net assets without donor restri
 - (\$20,000)
   > This also subtracts the \$100,000 board designation. A designation earmarks net assets within the without donor restrictions class; it is not an expense and does not move them to the other class.
 - (\$10,000)
-  > This leaves out the \$90,000 released from restriction when the scholarships were awarded. The scholarship expense sits in the without donor restrictions column, so the release must be added there to cover it.
+  > This leaves out the \$90,000 released from restriction when Polar spent the gifts on the lecture series. The lecture series costs sit in the without donor restrictions column with every other expense, so the release must be added there to cover them.
 - [o] \$80,000
   > Contributions of \$500,000, investment return of \$30,000, and \$90,000 released from restrictions, less total expenses of \$540,000.
 - \$100,000
   > This adds the \$20,000 endowment gain. Unappropriated return on a donor-restricted endowment stays in net assets with donor restrictions.
 
-All expenses are reported in the without donor restrictions column, so the release of restrictions for the scholarships is added there: \$500,000 + \$30,000 + \$90,000 - \$420,000 - \$80,000 - \$40,000 = \$80,000. Net assets with donor restrictions change by \$150,000 + \$20,000 - \$90,000 = \$80,000, so total net assets increase by \$160,000. The board designation changes neither figure.
+All expenses are reported in the without donor restrictions column, so the release of restrictions for the lecture series is added there: \$500,000 + \$30,000 + \$90,000 - \$420,000 - \$80,000 - \$40,000 = \$80,000. Net assets with donor restrictions change by \$150,000 + \$20,000 - \$90,000 = \$80,000, so total net assets increase by \$160,000. The board designation changes neither figure.
 
 </MultipleChoice>
 

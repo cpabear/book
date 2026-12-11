@@ -619,7 +619,7 @@ Dr. Income tax expense[x] 20,000
 
 A tax position is reassessed at every reporting date. A position that did not meet the more-likely-than-not threshold is recognized in the first period in which any of three things happens: it meets the threshold, because of new information such as a court ruling on a similar case; it is effectively settled through examination, negotiation, or litigation; or the statute of limitations for the tax authority to examine and challenge it expires. In the other direction, a benefit recognized earlier is derecognized in the first period in which the position no longer meets the threshold, and a recognized benefit is remeasured when new information changes the possible outcomes or their probabilities.
 
-Each of these changes is recorded in the period it occurs, through income tax expense, along with any related interest and penalties. Earlier statements are not restated, because they used the information available when they were prepared.
+Each of these changes is recorded in the period it occurs, through income tax expense, along with any related interest and penalties. Earlier statements are not restated, because they measured the position on the information available at their balance sheet date. That holds even when the new information arrives before those statements are issued.
 
 Return to Polar Co., which recognized \$15,000 of a \$21,000 benefit and recorded a \$6,000 liability. If the statute of limitations on that return expires in Year 4 without an examination, the tax authority can no longer challenge the deduction, so Polar removes the liability and recognizes the rest of the benefit:
 
