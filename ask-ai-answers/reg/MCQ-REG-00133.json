@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00133",
+  "hash": "a8f8348de66b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $15,000. A payment to the assignor discharges the obligor only if it is made before the obligor receives notice of the assignment. Kodiak's notice on March 10 splits Grizzly's two payments.\n\n**$0; $40,000.** This treats both payments to Panda as discharging Grizzly. The March 5 payment did, but the March 20 payment came after Kodiak's notice, so it did not. Grizzly still owes Kodiak $25,000.\n\n**$15,000; $25,000.** This reverses the rule. It treats the payment made after notice as discharging Grizzly and the one made before notice as not. The $15,000 paid before notice is the one that counts.\n\n**$25,000; $15,000.** This is the answer. Grizzly's $15,000 payment on March 5 came before notice and discharged that much of the debt, so Kodiak must collect it from Panda, which holds it for Kodiak. Grizzly's $25,000 payment on March 20 came after notice and did not discharge Grizzly, so Grizzly must pay Kodiak $25,000, even though that means paying twice.\n\n**$40,000; $0.** This measures from the March 1 assignment instead of the March 10 notice. The assignment took effect between Panda and Kodiak on March 1, but Grizzly had not heard of it when it paid on March 5, so that payment counts.\n\nThe $36,000 Kodiak paid Panda for the assignment is there to distract. It does not limit what Kodiak may collect, and the two recoveries add up to the full debt: $25,000 + $15,000 = $40,000.",
+      "followups": [
+        "Why doesn't the $36,000 price limit Kodiak's recovery?",
+        "What defenses can Grizzly raise against Kodiak?",
+        "Did Grizzly need to consent to the assignment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what notice does in an assignment.\n\nAn assignment transfers a contract right, here Panda's right to $40,000 from Grizzly, to a third party, Kodiak Bank. It takes effect between the assignor (Panda) and the assignee (Kodiak) as soon as it is made, and the obligor (Grizzly) need not consent. But Grizzly cannot be expected to pay someone it has never heard of, so notice draws the line:\n\n| Grizzly pays Panda | Effect |\n|---|---|\n| Before notice | Discharges Grizzly to the extent of the payment; Kodiak collects from Panda, which holds the payment for Kodiak |\n| After notice | Does not discharge Grizzly; Grizzly must pay Kodiak, even if that means paying twice |\n\nKodiak notified Grizzly on March 10. The $15,000 paid on March 5 came before notice, so Grizzly is discharged by $15,000, and Kodiak recovers that amount from Panda. The $25,000 paid on March 20 came after notice, so Grizzly still owes Kodiak $25,000.\n\nThis is why an assignee usually notifies the obligor at once. Had Grizzly received notice before March 5, neither payment to Panda would have counted, and Kodiak could have collected all $40,000 from Grizzly. See [Notice of an Assignment](/reg/business-law/contracts#notice-of-an-assignment).",
+      "followups": [
+        "Can a contract prohibit assignment of a right?",
+        "What does it mean that Panda holds the payment for Kodiak?",
+        "Which rights are too personal to assign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00133.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the notice date.** The assignment was made March 1, but what matters to Grizzly is notice, which Kodiak gave on March 10.\n2. **Sort each payment to Panda by that date.** March 5, $15,000: before notice. March 20, $25,000: after notice.\n3. **Apply the rule to the payment before notice.** A payment to the assignor before notice discharges the obligor to that extent. Grizzly is discharged by $15,000, and Kodiak must collect that $15,000 from Panda.\n4. **Apply the rule to the payment after notice.** After notice, paying the assignor does not discharge the obligor. Grizzly still owes Kodiak $40,000 - $15,000 = $25,000.\n5. **Set aside the price of the assignment.** The $36,000 Kodiak paid Panda does not limit what it may collect.\n6. **Answer in the order asked.** From Grizzly, then from Panda: $25,000; $15,000. Check: $25,000 + $15,000 = $40,000, the full debt.\n\nOn the exam, draw a short timeline and mark the date the obligor received notice. Every payment to the assignor falls on one side of it or the other.",
+      "followups": [
+        "What if Kodiak had notified Grizzly on March 4?",
+        "What if Grizzly had paid all $40,000 on March 5?",
+        "How does an assignment differ from a delegation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00133.mcq-explain-choices": 1,
+    "MCQ-REG-00133.mcq-concept": 1,
+    "MCQ-REG-00133.mcq-steps": 1
+  }
+}
