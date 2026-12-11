@@ -376,6 +376,7 @@ function SignIn({ state }: { state: AskState }): React.JSX.Element {
 
 function factsOf(question: QuestionAttachment): PresetFacts {
   return {
+    question: question.id,
     calculation: question.calculation ?? false,
   };
 }

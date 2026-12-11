@@ -134,7 +134,7 @@ export function InlinePresets({
   // has the choices once it is running.
   const [calculation, setCalculation] = useState(false);
   useEffect(() => setCalculation(isCalculation(question.id)), [question.id]);
-  const presets = presetsFor({ calculation }).slice(0, FIRST_PRESETS);
+  const presets = presetsFor({ question: question.id, calculation }).slice(0, FIRST_PRESETS);
   const attached = { ...question, calculation };
   return (
     <div

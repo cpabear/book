@@ -7,24 +7,30 @@
 // (saved.ts). Change a prompt's wording freely, but give it a new ID if it
 // starts asking for something else.
 
+import { MEMORY_AIDS } from "./memory-aids";
+
 export type Preset = {
   id: string;
   label: string;
   prompt: string;
   /** Show only for a question worked with numbers, or only for one that
-   *  is not. */
-  when?: "calculation" | "no-calculation";
+   *  is not and tests a rule with a well-known memory aid. */
+  when?: "calculation" | "memory-aid";
 };
 
 /** What decides which presets a question gets. */
 export type PresetFacts = {
+  /** The question's ID, which says whether it has a well-known memory aid
+   *  (memory-aids.ts). */
+  question: string;
   /** Whether most of the question's choices are amounts, so a
    *  step-by-step solution helps. */
   calculation: boolean;
 };
 
-// Each question gets three, in this order: the first two, then "step by
-// step" or "remember" as its choices are amounts or not. None depends on the
+// Each question gets the first two, then "step by step" when its choices
+// are amounts, or "remember" when they are not and the rule it tests has a
+// well-known memory aid; most other questions get two. None depends on the
 // reader's pick, so one saved answer serves every reader (saved.ts).
 export const PRESETS: Preset[] = [
   {
@@ -51,12 +57,17 @@ export const PRESETS: Preset[] = [
     label: "Help me remember this rule",
     prompt:
       "Give me a short way to remember the rule this question tests: a memory aid, or a contrast with the rule it is most often confused with. Keep it brief.",
-    when: "no-calculation",
+    when: "memory-aid",
   },
 ];
 
-/** How many presets a chat starts with. */
+/** The most presets a chat starts with. */
 export const FIRST_PRESETS = 3;
+
+/** Whether the rule a question tests has a well-known memory aid. */
+export function hasMemoryAid(question: string): boolean {
+  return Object.hasOwn(MEMORY_AIDS, question);
+}
 
 /** The presets that apply to a question, in order. */
 export function presetsFor(facts: PresetFacts): Preset[] {
@@ -64,7 +75,7 @@ export function presetsFor(facts: PresetFacts): Preset[] {
     (preset) =>
       !preset.when ||
       (preset.when === "calculation" && facts.calculation) ||
-      (preset.when === "no-calculation" && !facts.calculation),
+      (preset.when === "memory-aid" && !facts.calculation && hasMemoryAid(facts.question)),
   );
 }
 
