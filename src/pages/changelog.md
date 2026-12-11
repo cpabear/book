@@ -11,6 +11,27 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Corrected: rules in the AUD chapters.** Writing Ask AI's answers for every AUD question turned up rules the book had wrong or left out, now fixed:
+  - When management limits the audit and the possible effects are pervasive, a nonissuer's auditor may disclaim an opinion or withdraw (when practicable), at its choice. Sample Audit Reports had said withdrawal comes first, which is the international standard's rule.
+  - A nonissuer's auditor, like an issuer's, tells those charged with governance about material corrected misstatements, its views on management's consultations with other accountants, difficult or contentious matters it consulted on, and significant unusual transactions.
+  - In a review of interim information, significant deficiencies and material weaknesses go to management as well as to those charged with governance.
+  - An unreasonable refusal to allow a confirmation leads to a scope limitation only when alternative procedures fail.
+  - A component that uses a different financial reporting framework does not by itself bar the group auditor from making reference to its auditor.
+  - A successor's report on restated prior-period statements includes an emphasis-of-matter paragraph on the restatement.
+  - An examination report must carry a restricted-use alert when the criteria are available only to specified parties.
+  - The Code of Professional Conduct chapter now says the financial interest rules apply during the period of the professional engagement, and it now teaches that expert witness services for an attest client impair independence.
+
+  About thirty AUD practice questions have clearer facts or explanations. One was rewritten and has a new ID, MCQ-AUD-01253.
+- **Corrected: rules in the REG chapters.** The same review fixed these REG rules:
+  - Traditional IRA contributions count against the annual limit before Roth contributions, so an excess sits in the Roth IRA. A review question that had it the other way round now has a new answer and a new ID, MCQ-REG-00895.
+  - The half-year and mid-quarter conventions, and the 40% test, cover all property except 27.5- and 39-year real property, not just personal property.
+  - A long-term capital loss carryforward first offsets 28% gain.
+  - The full adoption credit for a special-needs child applies only to a U.S. child, in the year the adoption becomes final.
+  - Substantial authority and disclosure never reduce the accuracy-related penalty on a tax shelter item.
+  - A lender's binding commitment to lend is value for attachment of a security interest.
+  - The QSBS cap limits the gain eligible for the exclusion, before the 50%, 75%, or 100% applies.
+
+  Several chapters now teach rules their questions relied on: the net negative adjustment to AAA, closing the books when half an S corporation's stock changes hands, the medical-services exception to the tax on excess exempt organization pay, and when an LLC's 60-month election limit starts. About forty REG practice questions have clearer facts or explanations.
 - **Corrected: fees on loans secured by receivables.** Cash and Receivables now treats a fee a lender charges on a loan secured by receivables as a discount on the note, amortized to interest expense over the loan's term, as current GAAP requires, rather than as interest expense when the loan is made. The chapter's review question on assigned receivables is new, and about twenty other FAR practice questions have clearer facts or explanations.
 - **Ask AI keeps your place.** On a computer, opening or closing Ask AI narrows or widens the chapter, which used to move the text you were reading up or down the screen. Now the line you were reading stays where it was.
 - **Faster answers to suggested questions.** In every FAR, AUD, and REG chapter, Ask AI's suggested questions about a practice question, such as "Explain why each answer choice is right or wrong", are answered ahead of time, so they come back within a few seconds, and they do not count toward your 10 questions a day. BAR, ISC, and TCP will follow.
