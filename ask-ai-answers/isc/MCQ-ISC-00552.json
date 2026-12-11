@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00552",
+  "hash": "9065067b12cb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00552.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is €20 million. At its highest level, the GDPR allows fines of up to €20 million or 4% of worldwide annual turnover for the preceding financial year, whichever is higher. Kingfisher's 4% figure is €300 million × 4% = €12 million, which is less than €20 million, so €20 million is the most it can be fined.\n\n**€4 million.** This takes 4% of Kingfisher's EU turnover: €100 million × 4% = €4 million. The percentage applies to worldwide annual turnover, not to the part earned from customers in the European Union. The €100 million figure is there to lure exactly this mistake.\n\n**€12 million.** This is 4% of worldwide turnover, the right percentage of the right base, but it stops halfway. The maximum is the higher of that figure and €20 million, and €20 million is higher.\n\n**€20 million.** This is the answer. The higher of €20 million and €12 million is €20 million.\n\n**€32 million.** This adds the two figures: €20 million + €12 million = €32 million. The GDPR uses whichever of them is higher, not their sum.\n\nA quick check: 4% of turnover exceeds €20 million only when worldwide turnover is above €20 million ÷ 4% = €500 million. Kingfisher's €300 million is below that, so the fixed €20 million figure sets its maximum.",
+      "followups": [
+        "What would the cap be at €800 million of turnover?",
+        "What other costs fall under regulatory and legal?",
+        "How do the costs add up in the chapter's Kingfisher breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00552.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GDPR's maximum fine, one of the regulatory and legal costs of a breach.\n\nThe idea: a fixed cap alone would mean little to a very large company, and a percentage alone would produce small fines for small ones. The GDPR combines the two. At its highest level, it allows fines of up to €20 million or 4% of the undertaking's worldwide annual turnover for the preceding financial year, whichever is higher.\n\nTwo details of the rule decide most questions:\n\n- **The base is worldwide turnover,** not turnover in the European Union.\n- **The maximum is the higher of the two figures,** not the lower, and not their sum.\n\n| Step | Kingfisher |\n|---|---|\n| Worldwide turnover, preceding financial year | €300 million |\n| 4% of worldwide turnover | €12 million |\n| Fixed figure | €20 million |\n| Maximum fine, the higher of the two | €20 million |\n\nThe two figures cross at €500 million of worldwide turnover, where 4% equals €20 million. Below that, the fixed €20 million sets the maximum; above it, 4% does. Kingfisher's €300 million is below the crossover, so its maximum fine is €20 million. The €100 million of EU turnover plays no part. See [Financial and Operational Implications of a Data Breach](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#financial-and-operational-implications-of-a-data-breach).",
+      "followups": [
+        "What are the five categories of breach cost?",
+        "Does encryption change whether a breach must be reported?",
+        "Does the GDPR also limit how long data is kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00552.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember it as **\"20 or 4, whichever is more.\"** The GDPR's top fine is €20 million or 4% of worldwide annual turnover, whichever is higher.\n\nThen fix the crossover: 4% of €500 million is €20 million. Below €500 million of worldwide turnover, the €20 million figure is the cap; above it, 4% is.\n\nThe traps line up with the three wrong amounts:\n\n| Mistake | Result |\n|---|---|\n| 4% of EU turnover instead of worldwide | €4 million |\n| Stopping at 4% of worldwide turnover | €12 million |\n| Adding the two figures | €32 million |\n\nKingfisher's €300 million is below the crossover, so its maximum is €20 million.",
+      "followups": [
+        "Does the cap use turnover or profit?",
+        "Is the turnover from the current year or the prior one?",
+        "Where do GDPR fines fit among breach costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00552.mcq-explain-choices": 1,
+    "MCQ-ISC-00552.mcq-concept": 1,
+    "MCQ-ISC-00552.mcq-remember": 1
+  }
+}
