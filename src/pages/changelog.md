@@ -11,6 +11,9 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Corrected: going concern in a review report, and donated scholarship funds.** Checking the book against new task-based simulations turned up two rules it had wrong in places:
+  - When substantial doubt about going concern remains and is adequately disclosed, a review report under AR-C 90 adds a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," not an emphasis-of-matter paragraph. The Sample Accountant's Reports chapter and three of its questions now say so, as Accounting and Review Services already did.
+  - Under GASB 84, a gift a government receives is never a fiduciary activity, so a donated scholarship fund goes in a permanent fund or a special revenue fund, not a private-purpose trust fund. FAR's Governmental Accounting chapter and BAR's Governmental Funds Financial Statements chapter now agree with the BAR fiduciary funds chapter, with escheat property held for its owners as the private-purpose trust example.
 - **Ask AI without an account.** You no longer need to sign in to read Ask AI's answers to a practice question's suggested questions, such as "Explain the underlying concept", up to 20 a day. A free account still lets you ask your own questions.
 - **Ask AI from your answer.** Once you answer a multiple-choice question, an Ask AI button sits beside Try again, and the question's suggested questions, such as "Explain why each answer choice is right or wrong", are listed after its explanation, each a click away from its answer. The Ask AI button at the top of the question stays.
 - **Five questions to try on the home page.** The practice question on the home page now has five easy questions for each exam section, numbered 1 to 5.

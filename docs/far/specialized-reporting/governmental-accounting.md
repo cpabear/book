@@ -355,7 +355,7 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 |---|---|
 | **Custodial Fund** | Resources held for other parties that are not held in a qualifying trust (for example, taxes collected on behalf of other governments) |
 | **Investment Trust Fund** | The external portion of investment pools the government manages for other governments |
-| **Private-Purpose Trust Fund** | Trust arrangements whose principal and income benefit individuals, private organizations, or other governments |
+| **Private-Purpose Trust Fund** | Trust arrangements whose principal and income benefit individuals, private organizations, or other governments (for example, escheat property held in trust for its owners) |
 | **Pension Trust Fund** | Resources held in trust for employee pension plans |
 | **Other Employee Benefit Trust Fund** | Resources held in trust for other postemployment benefit (OPEB) plans and similar plans |
 
@@ -393,9 +393,9 @@ A government should use the **General Fund** unless a law, contract, GASB standa
 | A central motor pool that charges other departments for vehicle use | Internal Service Fund |
 | Property taxes the county collects for the school district | Custodial Fund |
 | A trust for city employees' retirement benefits | Pension Trust Fund |
-| A trust whose income pays scholarships to local students | Private-Purpose Trust Fund |
+| Unclaimed (escheat) property the state holds in trust for its owners | Private-Purpose Trust Fund |
 
-Two contrasts trip up candidates. A **permanent fund** benefits the government's own programs, while a **private-purpose trust fund** benefits outsiders. An **internal service fund** sells to other departments, while an **enterprise fund** sells to the public.
+Two contrasts trip up candidates. A **permanent fund** holds the government's own resources, such as a donor's gift, when only the earnings may be spent, while a **private-purpose trust fund** holds resources in trust for others. Older materials often give a scholarship trust as the classic private-purpose trust, but under GASB 84 gifts a government receives come from voluntary nonexchange transactions, which are never fiduciary activities. A donated scholarship fund therefore goes in a governmental fund: a permanent fund when only the earnings may be spent, or a special revenue fund when the gift itself may be. An **internal service fund** sells to other departments, while an **enterprise fund** sells to the public.
 
 <MultipleChoice id="MCQ-FAR-00789">
 
@@ -404,13 +404,13 @@ A resident gives Bear City \$1,500,000 of investments. The gift agreement requir
 - General fund
   > The general fund reports resources that are not required to be reported in another fund. Resources legally restricted so that only their earnings may be spent belong in a permanent fund.
 - Private-purpose trust fund
-  > A private-purpose trust fund holds trust resources that benefit individuals, private organizations, or other governments. The library is the city's own program, so the gift is not held for others.
+  > A private-purpose trust fund holds resources in trust for others. A gift the city receives comes from a voluntary nonexchange transaction, which GASB 84 never treats as a fiduciary activity, and the library is the city's own program.
 - Special revenue fund
   > A special revenue fund holds restricted resources that will be spent for the specified purpose. Here the principal may never be spent; only its earnings may.
 - [o] Permanent fund
   > The principal must be kept intact, and only the earnings may be spent, on a program of the city itself. That is what a permanent fund reports.
 
-Two questions sort out the fund: may the principal be spent, and who benefits? When only the earnings may be spent, the resources go in a permanent fund if they support the government's own programs, such as its library, or in a private-purpose trust fund if they benefit outsiders, such as scholarships for individual students.
+Two questions sort out the fund: whose resources are they, and may the principal be spent? A gift the city receives is its own resource, so it goes in a governmental fund, never a fiduciary fund; GASB 84 excludes voluntary nonexchange transactions such as donations from fiduciary activities. When only the earnings may be spent, as here, that governmental fund is a permanent fund. Had the donor let the city spend the gift itself on library books, it would be a special revenue fund.
 
 </MultipleChoice>
 
