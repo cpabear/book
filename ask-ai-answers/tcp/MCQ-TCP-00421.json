@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00421",
+  "hash": "0338c95deaba",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00421.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,000. The loss passes the basis limit first, so only $600,000 reaches §461(l). On a joint return the spouses' business items are combined and measured against the $512,000 joint threshold.\n\n**$38,000.** This is the answer. Basis allows $600,000 of the $700,000 loss, and that $600,000 is at risk and nonpassive. Net of Alex's $50,000 of consulting income, the net business loss is $600,000 - $50,000 = $550,000, which exceeds the joint threshold by $550,000 - $512,000 = $38,000.\n\n**$88,000.** This leaves out Alex's consulting income: $600,000 - $512,000. On a joint return, the limit compares the spouses' combined business deductions with their combined business income, so Alex's $50,000 counts.\n\n**$138,000.** This applies §461(l) to the whole $700,000 loss: $700,000 - $50,000 - $512,000. The excess business loss limit applies last, to the $600,000 that cleared the basis limit. The other $100,000 waits under §1366(d).\n\n**$294,000.** This uses the single threshold: $550,000 - $256,000. A joint return uses $512,000 for 2026.\n\nAlex's $200,000 of wages is there to distract. Wages are not business income for this limit. Of the loss that cleared basis, $600,000 - $38,000 = $562,000 gets past §461(l) in 2026, and the $38,000 becomes part of the couple's net operating loss carryforward to 2027.",
+      "followups": [
+        "What if Kim had $700,000 of stock and debt basis?",
+        "How is the $100,000 suspended under §1366(d) used later?",
+        "Why don't Alex's wages count as business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00421.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two of the four loss limits: the basis limit, which comes first, and the excess business loss limit of §461(l), which comes last.\n\nA loss passes through the limits in order, and each one sees only what cleared the one before:\n\n| Order | Limit | Kim's loss |\n|---|---|---:|\n| 1 | Basis | $600,000 of $700,000 clears; $100,000 suspended |\n| 2 | At-risk | All $600,000 is at risk |\n| 3 | Passive | Kim materially participates, so none is passive |\n| 4 | Excess business loss | Applies to the $600,000 |\n\nUnder §461(l), the excess business loss is business deductions minus business income above the year's threshold. On a joint return, both spouses' business items are combined, and the threshold is the joint figure, $512,000 for 2026 as the stem gives it. Wages are not business income.\n\n| §461(l) on the joint return | Amount |\n|---|---:|\n| Business deductions (Kim's loss after basis) | $600,000 |\n| Business income (Alex's consulting) | (50,000) |\n| Net business loss | $550,000 |\n| Joint threshold | (512,000) |\n| Excess business loss | $38,000 |\n\nThe $38,000 joins the couple's net operating loss carryforward to 2027. The $100,000 stopped by the basis limit is not part of it; it waits under §1366(d) until Kim has more basis.\n\nSo the excess business loss is $38,000. See [The Four Loss Limits](/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-four-loss-limits).",
+      "followups": [
+        "Why does §461(l) apply after the passive limit?",
+        "What if Kim did not materially participate in Cub?",
+        "What threshold applies to a 2027 joint return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00421.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the basis limit.** Stock and debt basis $600,000: $600,000 of the $700,000 loss clears, and $100,000 is suspended under §1366(d).\n2. **Apply at-risk and passive.** All $600,000 is at risk, and Kim materially participates, so all of it reaches §461(l).\n3. **Combine the spouses' business items.** Deductions $600,000; business income $50,000 from Alex's consulting. The $200,000 of wages is not business income.\n4. **Compute the net business loss.** $600,000 - $50,000 = $550,000.\n5. **Subtract the joint threshold.** $550,000 - $512,000 = $38,000.\n6. **Carry the excess.** The $38,000 joins the net operating loss carryforward to 2027.\n\nAnswer: $38,000.\n\nOn the exam, run the limits in order and carry forward only the amount that cleared each one. Starting §461(l) from the K-1 figure is the most common shortcut that fails.",
+      "followups": [
+        "What if Alex's consulting business had a $50,000 loss?",
+        "What if Kim's K-1 loss were $500,000?",
+        "How much of Kim's loss is deductible in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00421.mcq-explain-choices": 1,
+    "MCQ-TCP-00421.mcq-concept": 1,
+    "MCQ-TCP-00421.mcq-steps": 1
+  }
+}
