@@ -73,7 +73,7 @@ The IRS conducts three types of audits. A correspondence audit is handled entire
 
 ### Math Error Notices {/* #math-error-notices */}
 
-Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. OBBBA expanded this authority: a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, the child tax credit, or the education credits is treated as a math error. A 2025 law, P.L. 119-39, also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
+Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. The Code lists which errors count, and leaving off a correct identification number that a credit requires, such as a child's on a child tax credit claim or a student's on an education credit claim, has long been one. OBBBA added a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, and it carried the rule over to the Social Security numbers it now requires for the child tax credit (the taxpayer's own as well as the child's, from 2025) and the education credits (from 2026). A 2025 law, P.L. 119-39, also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
 
 <MultipleChoice id="MCQ-REG-00049">
 
@@ -309,7 +309,7 @@ Each position on a return can be measured against a ladder of confidence. The pe
 | **Not frivolous** | Above 5%-10% | The floor. A frivolous position cannot be saved by disclosure and can draw a separate penalty |
 | **Reasonable basis** | About 20% | Enough for a **disclosed** position: the taxpayer avoids the substantial understatement penalty and the preparer avoids the §6694(a) penalty |
 | **Substantial authority** | About 40% | Needed for an **undisclosed** position, by both taxpayer and preparer |
-| **More likely than not** | More than 50% | Needed for **tax shelters** and **reportable transactions**, where disclosure does not help |
+| **More likely than not** | More than 50% | Needed by the preparer for **tax shelters** and **reportable transactions**, where disclosure does not help. A taxpayer gets no reduction for a tax shelter item, and needs this belief for the [reasonable cause](#reasonable-cause-and-good-faith) defense on a reportable transaction or a corporation's tax shelter item |
 
 Substantial authority is an **objective** test. It asks whether the weight of the authorities supporting the position is substantial compared with the weight of those against it. Only certain sources count, as described under [authoritative hierarchy](#authoritative-hierarchy) below.
 
@@ -324,7 +324,7 @@ Some disclosure is required whatever the position's strength. A taxpayer who par
 Grizzly Inc. is preparing its current-year return and plans to disclose several positions on Form 8275, hoping to avoid the substantial understatement penalty if the IRS later disallows them. Disclosure can protect which of the following positions?
 
 - A tax shelter item that has substantial authority but is not more likely than not to be sustained
-  > A tax shelter position needs a reasonable belief that it is more likely than not to be sustained. Disclosure does not help a tax shelter item.
+  > Neither substantial authority nor disclosure keeps a tax shelter item out of the understatement. A corporation such as Grizzly can avoid the penalty on one only through the reasonable cause defense, which needs at least a reasonable belief that the position is more likely than not to be sustained.
 - A deduction for travel costs that Grizzly cannot substantiate with records
   > Disclosure does not protect an item the taxpayer failed to substantiate or keep adequate records for.
 - A position that is not frivolous but has no reasonable basis
@@ -332,7 +332,7 @@ Grizzly Inc. is preparing its current-year return and plans to disclose several 
 - [o] A position that has a reasonable basis but lacks substantial authority
   > An undisclosed position needs substantial authority, but an adequately disclosed one needs only a reasonable basis, which this position has.
 
-For the substantial understatement penalty, an item is left out of the understatement if it has substantial authority, or if it is adequately disclosed and has a reasonable basis. Disclosure therefore protects a position that clears the reasonable basis standard but falls short of substantial authority. It does not help a position with no reasonable basis, a tax shelter item (which must meet the more-likely-than-not standard), or an item the taxpayer cannot substantiate.
+For the substantial understatement penalty, an item is left out of the understatement if it has substantial authority, or if it is adequately disclosed and has a reasonable basis. Disclosure therefore protects a position that clears the reasonable basis standard but falls short of substantial authority. It does not help a position with no reasonable basis, a tax shelter item (for which neither substantial authority nor disclosure reduces the understatement), or an item the taxpayer cannot substantiate.
 
 </MultipleChoice>
 
@@ -397,7 +397,7 @@ Under §7491, the burden of proof on a factual issue shifts to the IRS only if t
 
 ### Reasonable Cause and Good Faith {/* #reasonable-cause-and-good-faith */}
 
-A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause** for the underpayment **and** that the taxpayer acted in **good faith**. The defense does **not** save a taxpayer from the fraud penalty in practice, because fraud is the opposite of good faith. The IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on advice from a competent tax professional.
+A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause** for the underpayment **and** that the taxpayer acted in **good faith**. The defense does **not** save a taxpayer from the fraud penalty in practice, because fraud is the opposite of good faith. The IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on advice from a competent tax professional. The defense is the only way out for a tax shelter item, which gets no reduction for substantial authority or disclosure. For a corporation's tax shelter item, or any reportable transaction, it requires at least substantial authority and a reasonable belief that the position is more likely than not to be sustained, and a reportable transaction must also have been adequately disclosed.
 
 <MultipleChoice id="MCQ-REG-00060">
 
@@ -489,7 +489,7 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 | **Substantial valuation misstatement** | The value or adjusted basis claimed for property is **150% or more** of the correct amount. The rate doubles to **40%** for a **gross** valuation misstatement (200% or more) |
 | **Overstated charitable deduction for non-itemizers** | Any overstatement of the deduction for cash gifts by a taxpayer who takes the standard deduction (§170(p), available from 2026). The rate is **50%** |
 
-Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just to the part above the threshold. Items that have substantial authority, or that were adequately disclosed and have a reasonable basis, are left out of the understatement first.
+Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just to the part above the threshold. Items that have substantial authority, or that were adequately disclosed and have a reasonable basis, are left out of the understatement first (never a tax shelter item).
 
 <MultipleChoice id="MCQ-REG-00063">
 
@@ -780,7 +780,7 @@ A taxpayer with a dispute of \$50,000 or less for a year may elect the Tax Court
 
 <MultipleChoice id="MCQ-REG-00074">
 
-Bear Co. filed a fraudulent 2019 income tax return that understated its tax by \$40,000, all of it due to fraud. In 2027, the IRS discovers the fraud and can prove it by clear and convincing evidence. What is the total of the tax and the civil fraud penalty that the IRS may now assess for 2019?
+Bear Co. filed its 2019 income tax return on time in 2020. The return was fraudulent and understated its tax by \$40,000, all of it due to fraud. In 2027, the IRS discovers the fraud and can prove it by clear and convincing evidence. What is the total of the tax and the civil fraud penalty that the IRS may now assess for 2019?
 
 - \$0
   > This applies the 3-year or 6-year assessment period, both of which have run. For a fraudulent return, there is no time limit.
