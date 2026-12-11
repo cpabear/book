@@ -1,47 +1,47 @@
 {
   "question": "MCQ-AUD-00883",
-  "hash": "791040b7a771",
+  "hash": "a66918af143d",
   "answers": [
     {
-      "id": "MCQ-AUD-00883.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00883.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Panda's audit follows PCAOB standards, and Honeycomb may make reference to it. Each company's own status decides the standards for its audit, and an audit under PCAOB standards is one a group auditor may refer to.\n\n**PCAOB standards, and Honeycomb may make reference.** This is the answer. Panda's bonds registered with the SEC make it an issuer, so its audit follows PCAOB standards. The conditions for making reference are met: the other firm is independent and competent, its report is not restricted, its audit followed standards that permit reference, and Panda uses the same financial reporting framework as Bear. Honeycomb's report would state that other auditors audited Panda and that Panda represents 30% of consolidated total assets.\n\n**AICPA standards, because its parent is a nonissuer.** Panda's own status decides the standards for its audit. Its registered bonds make it an issuer, whatever the status of the company that owns it.\n\n**PCAOB standards, so Honeycomb may not make reference.** Making reference does not require an audit under GAAS. An audit performed under PCAOB standards also permits reference.\n\n**PCAOB standards, so Bear's audit must follow them as well.** Bear is a nonissuer, so its group audit follows GAAS. A subsidiary's status does not change its parent's.\n\nBear's 80% ownership of Panda does not affect either conclusion.",
+      "text": "The answer is that Panda's audit follows PCAOB standards, and Honeycomb may make reference to it. Two separate rules decide this: each entity's own status decides the standards for its own audit, and an audit under PCAOB standards is one a group auditor may make reference to.\n\n**PCAOB standards, and Honeycomb may make reference.** This is the answer. Panda has bonds registered with the SEC, so it is an issuer, and its audit follows PCAOB standards. In the group audit of Bear, Honeycomb may make reference to the other firm's report when that firm is independent and competent, its report is not restricted as to use, and its audit followed standards that permit reference, such as GAAS or PCAOB standards. All three are met. Panda also uses Bear's framework, so the two extra conditions for a component on a different framework do not arise. Honeycomb's report states that other auditors audited Panda and indicates the portion of the group it represents, here 30% of consolidated total assets.\n\n**AICPA standards, because its parent is a nonissuer.** This lets the parent's status decide the subsidiary's. Panda's own registered bonds make it an issuer, whoever owns it.\n\n**PCAOB standards, so Honeycomb may not make reference.** This assumes reference requires an audit under GAAS. The standards that permit reference include PCAOB standards, so the difference from the group audit's standards does not prevent it.\n\n**PCAOB standards, so Bear's audit must follow them as well.** This runs the status rule the other way. Bear has no securities registered with the SEC, so it is a nonissuer, and its group audit follows GAAS. A subsidiary's issuer status does not change its parent's.\n\nMaking reference divides responsibility; it is not a modification of the opinion, and the other firm is not named unless it agrees and its report is presented with Honeycomb's.",
       "followups": [
-        "Would the report name the firm that audited Panda?",
-        "What if the other firm's report were restricted as to use?",
-        "Could Honeycomb involve the other firm instead of making reference?"
+        "What extra conditions apply if Panda used a different framework?",
+        "How is involving a component auditor different from making reference?",
+        "Can a company with no registered securities follow PCAOB standards?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00883.mcq-concept.v1",
+      "id": "MCQ-AUD-00883.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: each entity's own status decides its auditing standards, and a group auditor may make reference to another firm's audit when certain conditions are met.\n\n**Standards follow each entity.** An issuer, a company with securities registered with the SEC, is audited under PCAOB standards; a nonissuer is audited under the AICPA's SASs. Registered bonds count. A subsidiary's status does not pass up to its parent, and a parent's status does not pass down to a subsidiary.\n\n**Conditions for making reference.** Before referring to another firm's audit of a component, the group auditor confirms that:\n\n- the other firm is independent and competent;\n- its report is not restricted as to use; and\n- its audit was performed under standards that permit reference, such as GAAS or PCAOB standards.\n\nPanda also uses the same financial reporting framework as Bear, so no difference in frameworks stands in the way.\n\nApplied here, Panda's registered bonds make it an issuer, so its audit follows PCAOB standards, while Bear, a nonissuer, is audited under GAAS. Honeycomb has evaluated the other firm's independence and competence, the report is unrestricted, and an audit under PCAOB standards permits reference. So Honeycomb may make reference, stating in its report that other auditors audited Panda and that Panda represents 30% of consolidated total assets. See [Nonissuers Under SAS 149](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149).",
+      "text": "This question combines two rules from the chapter: which standards apply to an audit, and when a group auditor may make reference to another firm's audit.\n\n**Standards follow the entity's own status.** An issuer, a company with securities registered with the SEC, is audited under PCAOB standards; a nonissuer is audited under the AICPA's SASs (GAAS). Registered bonds count as much as registered stock. Status belongs to each entity, so a parent and its subsidiary can fall on different sides of the line.\n\n**Making reference under SAS 149.** In a nonissuer's group audit, the group auditor may rely on another firm's own audit report on a component and make reference to it, rather than involve that firm in the group audit. Before doing so, the group auditor confirms that:\n\n- the other firm is independent and competent;\n- its report is not restricted as to use; and\n- its audit followed standards that permit reference, such as GAAS or PCAOB standards.\n\nA component on a different financial reporting framework is not ruled out, but two more conditions then apply. The group report states that other auditors audited the component and indicates the portion of the group it represents. Making reference divides responsibility and does not modify the opinion.\n\nApplied here, Panda's registered bonds make it an issuer, so its audit follows PCAOB standards, while Bear stays a nonissuer audited under GAAS. The other firm is independent and competent, its report is unrestricted, PCAOB standards permit reference, and Panda uses Bear's framework. So Honeycomb may make reference, stating that Panda represents 30% of consolidated total assets. See [Nonissuers Under SAS 149](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149).",
       "followups": [
-        "Does making reference modify the opinion on Bear?",
-        "Is the referred-to auditor part of the engagement team?",
-        "How would an issuer's group audit divide responsibility?"
+        "Is a referred-to auditor part of the engagement team?",
+        "Does making reference change the type of opinion?",
+        "Would the answer change if Panda's bonds were not registered?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00883.mcq-remember.v1",
+      "id": "MCQ-AUD-00883.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Each company answers to its own status. Panda's registered bonds make it an issuer, so its own audit follows PCAOB standards; Bear has nothing registered, so its group audit follows GAAS. Status does not flow up or down the ownership chain.\n\nPair that with a second fact: reference works with either set. An audit under GAAS or under PCAOB standards permits the group auditor to make reference.\n\nThe trap is the \"so\" in the wrong choices. PCAOB standards at Panda neither block reference nor pull Bear's audit under the PCAOB's standards.",
+      "text": "Two short rules, kept apart:\n\n- **Status is personal.** Each company's own registered securities decide its standards. A parent does not pass its status down, and a subsidiary does not pass its status up.\n- **Reference accepts GAAS or PCAOB.** The other firm's audit needs standards that permit reference, not the same standards as the group audit.\n\nThen the checklist for reference: independent, competent, unrestricted report, permitted standards, plus two extra conditions only if the framework differs.\n\nThe trap is the mismatch. Panda's audit follows PCAOB standards and Bear's follows GAAS, and three of the choices let that difference spill over: into Panda's status, into Bear's, or into the right to make reference. It reaches none of them.",
       "followups": [
-        "Do registered bonds make a company an issuer?",
-        "What portion measure does the group report usually give?",
-        "What does the group auditor confirm before making reference?"
+        "What does the group report say when it makes reference?",
+        "When may the group report name the other firm?",
+        "What is aggregation risk in a group audit?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-AUD-00883.mcq-explain-choices": 1,
-    "MCQ-AUD-00883.mcq-concept": 1,
-    "MCQ-AUD-00883.mcq-remember": 1
+    "MCQ-AUD-00883.mcq-explain-choices": 2,
+    "MCQ-AUD-00883.mcq-concept": 2,
+    "MCQ-AUD-00883.mcq-remember": 2
   }
 }

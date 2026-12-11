@@ -1,47 +1,47 @@
 {
   "question": "MCQ-AUD-00306",
-  "hash": "dc36caf69686",
+  "hash": "bfaf6e8a8de7",
   "answers": [
     {
-      "id": "MCQ-AUD-00306.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00306.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is managers using a daily ERP sales report to spot unusual activity. Obtaining or generating relevant, quality information and using it to support internal control is Principle 13, in the information and communication component.\n\n**Management assesses how a planned ERP upgrade could affect its controls.** Identifying and assessing changes that could significantly affect internal control is Principle 9, in the risk assessment component. The ERP in this choice is a distraction: the activity is analyzing a change, not producing or using information.\n\n**Internal audit reports the control deficiencies it finds to the audit committee.** This is a communication, but communicating deficiencies in a timely manner to those responsible for corrective action is Principle 17, in the monitoring activities component.\n\n**The audit committee meets privately with the external auditor each quarter.** This is board and audit committee oversight of internal control, Principle 2, in the control environment.\n\n**Managers use a daily ERP sales report to spot unusual activity.** This is the answer. The system captures sales and produces a report, and managers use that information to carry out their control responsibilities. The chapter's Honey Entertainment example, a daily revenue report that managers use to spot unusual activity, is the same idea.\n\nNot every communication belongs to this component. The purpose of the activity decides where it goes.",
+      "text": "The answer is Bear's ERP capturing each sale and reporting daily sales to managers. Producing relevant, quality information and getting it to the people who need it is Principle 13, the first principle of the information and communication component.\n\n**Assessing how a planned ERP upgrade could affect controls.** This involves a system, but the activity is the analysis of a change. Identifying and assessing changes that could significantly affect internal control is Principle 9, in risk assessment.\n\n**Internal audit reporting deficiencies to the audit committee.** This is a communication, which makes it tempting. But evaluating deficiencies and communicating them in a timely manner to those responsible for corrective action, including senior management and the board, is Principle 17, in monitoring activities. The report is how monitoring gets problems fixed.\n\n**The audit committee meeting privately with the external auditor.** This is the board's independence from management and its oversight of internal control, which is Principle 2, in the control environment.\n\n**The ERP capturing each sale and reporting daily sales.** This is the answer. The system captures and processes transactions and delivers accurate, timely information to the managers who use it, which is exactly what this component covers. What places an activity here is that it produces or moves information.\n\nNote where the line falls. If a manager reviewed that daily report to find and correct errors, the review would be a control activity, and a review that used the report to judge whether controls are working would be monitoring. The component covers producing and delivering the report, not the reviews that use it.",
       "followups": [
-        "What does Principle 14 on internal communication cover?",
+        "What are Principles 14 and 15 about?",
         "Is an anonymous hotline part of information and communication?",
-        "How does communicating with regulators fit Principle 15?"
+        "How do ongoing and separate evaluations differ?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00306.mcq-concept.v1",
+      "id": "MCQ-AUD-00306.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the information and communication component covers, and how to tell it apart from activities in other components that also involve information.\n\n**Information** is needed for people to carry out their internal control responsibilities, and **communication** is how it reaches them. The component covers the systems that capture and process transactions and the channels that share expectations and problems, inside and outside the entity. Its three principles:\n\n| # | Principle |\n|---|---|\n| 13 | Obtain or generate and use relevant, quality information to support internal control |\n| 14 | Communicate information internally, including objectives and responsibilities for internal control |\n| 15 | Communicate with external parties about matters affecting internal control |\n\nThe catch is that almost every control involves some information or some communication. What places an activity here is that getting, using, or sharing information is the point of the activity, not a by-product of some other job.\n\nApplied to Bear Co.:\n\n- Assessing how an ERP upgrade could affect controls is analyzing a change: risk assessment (Principle 9).\n- Internal audit's report of deficiencies is the last step of an evaluation: monitoring (Principle 17).\n- The audit committee's private meetings with the auditor are oversight: control environment (Principle 2).\n- A daily ERP sales report that managers use to spot unusual activity is relevant, quality information used to support internal control: Principle 13.\n\nSo the daily sales report belongs to information and communication. See [Information and Communication](/aud/internal-control/coso-framework#information-and-communication).",
+      "text": "This question tests what belongs in COSO's information and communication component, and where its edges are.\n\nIn plain terms, internal control runs on information. People can carry out their control responsibilities only if the right information is produced and reaches them. This component covers the systems that capture and process transactions and the channels that share expectations and problems, inside and outside the entity. It has three principles:\n\n| # | Principle |\n|---|---|\n| 13 | Obtain or generate and use relevant, quality information to support internal control |\n| 14 | Communicate internally, including objectives and responsibilities for internal control |\n| 15 | Communicate with external parties about matters affecting internal control |\n\nThe test is whether the activity **produces or moves information**. What someone then does with the information can put an activity in another component:\n\n- A review that uses information to find and correct errors is a **control activity**.\n- A review that uses it to judge whether controls are working is **monitoring**.\n- Reporting deficiencies to those who must correct them is Principle 17, also **monitoring**, even though it is a communication.\n\nApplied to Bear, the ERP that captures each sale and reports daily sales to managers produces quality information and delivers it, so it is Principle 13. The ERP upgrade assessment is risk assessment (Principle 9), internal audit's report of deficiencies is monitoring (Principle 17), and the audit committee's private meetings with the auditor are control environment oversight (Principle 2). See [Information and Communication](/aud/internal-control/coso-framework#information-and-communication).",
       "followups": [
-        "Why does reporting deficiencies belong to monitoring?",
-        "Is the accounting system itself part of this component?",
-        "Can the information come from outside Bear?"
+        "Which component covers a supervisor's review of reconciliations?",
+        "When is communicating with the auditor Principle 15?",
+        "Why is the control environment called the tone at the top?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00306.mcq-remember.v1",
+      "id": "MCQ-AUD-00306.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Sort by purpose, not by vocabulary. Every choice here involves information or a report, so the words alone will not sort them.\n\n| If the activity is mainly about... | Component |\n|---|---|\n| Getting, using, or sharing information | Information and communication |\n| Judging what could go wrong, or what a change will do | Risk assessment |\n| Checking whether controls work, and reporting what is broken | Monitoring |\n| Governance and oversight | Control environment |\n\nThe trap is internal audit's report of deficiencies. \"Reports to the audit committee\" sounds like communication, but it is the end of an evaluation, so it belongs to monitoring (Principle 17).",
+      "text": "Ask what the activity does with information:\n\n| If it... | Component |\n|---|---|\n| Makes or moves it (captures sales, sends the daily report) | Information and communication |\n| Uses it to catch and fix errors | Control activities |\n| Uses it to judge whether controls work, or reports deficiencies for correction | Monitoring activities |\n\nMake it or move it: information and communication. Act on it: look elsewhere.\n\nThe trap is internal audit's report to the audit committee. It is a communication, so it looks like this component, but reporting deficiencies to those responsible for fixing them is Principle 17, part of monitoring.",
       "followups": [
-        "What are the three information and communication principles?",
-        "Which principle covers communicating with outside parties?",
-        "What does the board's oversight under Principle 2 involve?"
+        "Is a monthly bank reconciliation preventive or detective?",
+        "What does the CRIME mnemonic stand for?",
+        "Which principle covers assessing a planned system change?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-AUD-00306.mcq-explain-choices": 1,
-    "MCQ-AUD-00306.mcq-concept": 1,
-    "MCQ-AUD-00306.mcq-remember": 1
+    "MCQ-AUD-00306.mcq-explain-choices": 2,
+    "MCQ-AUD-00306.mcq-concept": 2,
+    "MCQ-AUD-00306.mcq-remember": 2
   }
 }

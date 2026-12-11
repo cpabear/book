@@ -1,47 +1,47 @@
 {
   "question": "MCQ-AUD-00179",
-  "hash": "3359fdedc2bd",
+  "hash": "a66afc98f56b",
   "answers": [
     {
-      "id": "MCQ-AUD-00179.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00179.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the warranty reserve, a significant risk, tested by a senior new to Kodiak this year. A higher assessed risk ordinarily calls for more extensive and timelier direction and supervision and a more detailed review, and a team member who does not yet know the client adds to the need.\n\n**Cash, tested by a senior who has audited Kodiak's cash for four years.** Both drivers point the other way. The area is low risk, and the senior knows it well, so a lighter touch and a routine review are enough.\n\n**Prepaid expenses, tested by a senior with industry experience.** Again a low-risk area, and the senior's experience in Kodiak's industry lowers the need for direction further. It calls for less supervision than an area with a significant risk.\n\n**The warranty reserve, a significant risk, tested by a senior new to Kodiak.** This is the answer. Risk is the main driver of how much direction, supervision, and review the plan calls for, and a significant risk sits at the top. A warranty reserve is an estimate, and the senior is new to the client, so both the area and the person's capabilities call for more. In practice that means briefing the senior before testing begins, following the work closely while it is under way, and reviewing the working papers in detail.\n\n**Payroll, with effective controls, tested by a senior who designed last year's tests.** Effective controls, a low assessed risk, and a senior who knows the work all call for less supervision, not more.\n\nThe details of each senior's experience in the three low-risk areas are there to make those areas look demanding or reassuring in different ways. None of them changes the fact that the warranty reserve is the only significant risk.",
+      "text": "The answer is the warranty reserve, a significant risk, tested by a senior new to Kodiak this year. AU-C 300 requires the auditor to plan the nature, timing, and extent of the direction and supervision of team members and the review of their work, and the two factors that vary across these choices, assessed risk and the experience of the person doing the work, both point to the warranty reserve.\n\n**Cash, low risk, a senior with four years on Kodiak's cash.** A low assessed risk and a senior who knows the area well both point to lighter supervision and a routine review.\n\n**Prepaid expenses, low risk, a senior with industry experience.** A low-risk area tested by someone with relevant experience calls for less supervision than an area with a significant risk.\n\n**The warranty reserve, a significant risk, a senior new to Kodiak.** This is the answer. Risk is the main driver: a higher assessed risk of material misstatement ordinarily calls for more extensive and timelier direction and supervision and a more detailed review of the work. A senior who does not yet know the client adds to the need, because the capabilities and competence of the people doing the work are also a factor. In practice that could mean briefing the senior before testing begins, checking in regularly while the work is under way, and a detailed review of the working papers by a more experienced member of the team.\n\n**Payroll, low risk with effective controls, a senior who designed last year's tests.** Effective controls, a low assessed risk, and a senior who knows the work all call for less supervision, not more.\n\nEach wrong choice pairs a low-risk area with someone who knows it. Only the warranty reserve pairs a significant risk with a senior who is new to the client.",
       "followups": [
-        "What is the difference between direction and supervision?",
-        "Who reviews the working papers on a significant risk?",
-        "Does PCAOB AS 1201 apply the same factors for issuers?"
+        "Is planning supervision part of the strategy or the plan?",
+        "Does the PCAOB set a similar rule for issuer audits?",
+        "What if the warranty senior had audited Kodiak before?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00179.mcq-concept.v1",
+      "id": "MCQ-AUD-00179.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor plans direction, supervision, and review. Deciding who works on the audit is only part of the resources question. AU-C 300 also requires the auditor to plan the nature, timing, and extent of the direction and supervision of team members and the review of their work.\n\nIn plain terms:\n\n- **Direction** is telling people what to do and what risks to watch for.\n- **Supervision** is following their progress and dealing with problems as they arise.\n- **Review** is checking that the finished work supports the conclusions reached.\n\nHow much of each the plan calls for depends on the size and complexity of the entity, the area of the audit, the assessed risks of material misstatement, and the capabilities and competence of the team members doing the work. Risk is the main driver: a higher assessed risk ordinarily calls for more extensive and timelier direction and supervision and a more detailed review. Less experienced team members call for more as well. PCAOB AS 1201 states the same principle for issuer audits.\n\nAt Kodiak, three areas are low risk and tested by seniors who know the client, the industry, or the work. The warranty reserve is a significant risk, and the senior testing it is new to Kodiak this year. Both drivers point the same way, so the plan should call for the most direction, supervision, and review there. The book's Bear Co. example shows what that looks like: a briefing before testing, weekly meetings while the work is under way, and a detailed review of the working papers. See [Planning Direction, Supervision, and Review](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-direction-supervision-and-review).",
+      "text": "This question tests how the auditor plans direction, supervision, and review.\n\nIn plain terms, direction is telling team members what to do and which risks to watch for, supervision is following their progress and dealing with problems as they come up, and review is checking that the finished work supports the conclusions reached. AU-C 300 requires the auditor to plan the nature, timing, and extent of all three. This planning is part of the resources side of the overall audit strategy, and a requirement of its own.\n\nHow much the auditor plans depends on:\n\n- the size and complexity of the entity;\n- the area of the audit;\n- the assessed risks of material misstatement; and\n- the capabilities and competence of the team members doing the work.\n\nRisk is the main driver. A higher assessed risk ordinarily calls for more extensive and timelier direction and supervision and a more detailed review. Less experienced team members call for more as well. PCAOB AS 1201 states the same principle for issuer audits.\n\nApplied to Kodiak, cash, prepaid expenses, and payroll are low-risk areas staffed by seniors who know the client, the industry, or the tests. The warranty reserve is a significant risk, and the senior assigned to it is new to Kodiak. Both factors point the same way, so that area gets the most extensive direction and supervision and the most detailed review. See [Planning Direction, Supervision, and Review](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-direction-supervision-and-review).",
       "followups": [
-        "What makes a review detailed rather than routine?",
-        "How does entity size affect the planned supervision?",
-        "Can a manager perform the detailed review instead of the partner?"
+        "How does the overall audit strategy differ from the audit plan?",
+        "What did the Bear Co. example plan for revenue?",
+        "Can the strategy change once fieldwork has started?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00179.mcq-remember.v1",
+      "id": "MCQ-AUD-00179.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Picture two dials that set the amount of supervision:\n\n- **Risk of the area:** turn it up, and supervision goes up.\n- **Experience of the person:** turn it down, and supervision goes up.\n\nThe warranty reserve turns both dials the same way: a significant risk, and a senior who has never seen Kodiak. Every other area has low risk and an experienced senior, so both dials point to a routine review.\n\nThe trap is to treat experience as the whole story, or to pick an area that sounds important, such as cash. Risk is the main driver. A seasoned senior on a significant risk still needs close direction and a detailed review, and an inexperienced one needs even more.",
+      "text": "**Riskier area, newer person, closer watch.**\n\nTwo dials set how much direction, supervision, and review an area gets: the assessed risk of material misstatement, and the competence and experience of the person doing the work. When both are turned up, as with a significant risk tested by a senior new to the client, the area gets the most: an early briefing, regular check-ins, and a detailed review.\n\n| Area | Risk | Person | Supervision |\n|---|---|---|---|\n| Warranty reserve | Significant | New to Kodiak | Most |\n| Cash, prepaid expenses, payroll | Low | Knows the client, industry, or tests | Routine |\n\nThe trap is that each wrong choice offers a reassuring detail, such as four years on the account or effective controls, and every one of them points toward less supervision, not more.",
       "followups": [
-        "What other factors besides risk affect supervision?",
-        "Does a new senior on a low-risk area need more review?",
-        "Who usually reviews the work in low-risk areas?"
+        "Do the entity's size and complexity matter too?",
+        "What does direction mean, compared with supervision?",
+        "Who sets the overall audit strategy?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-AUD-00179.mcq-explain-choices": 1,
-    "MCQ-AUD-00179.mcq-concept": 1,
-    "MCQ-AUD-00179.mcq-remember": 1
+    "MCQ-AUD-00179.mcq-explain-choices": 2,
+    "MCQ-AUD-00179.mcq-concept": 2,
+    "MCQ-AUD-00179.mcq-remember": 2
   }
 }
