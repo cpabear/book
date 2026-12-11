@@ -1,47 +1,47 @@
 {
   "question": "MCQ-BAR-00028",
-  "hash": "b75b3266bca1",
+  "hash": "f7b0b8b56942",
   "answers": [
     {
-      "id": "MCQ-BAR-00028.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00028.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Format.\" The chapter describes data by three attributes: structure (how it is organized), format (data types and encoding), and source (where it comes from). Writing day and month in different orders is a difference in how dates are encoded, which is format.\n\n**Format.** This is the answer. Format covers data types and encoding, including how dates are written. The analyst must convert both files to one format, such as YYYY-MM-DD, or March 4 and April 3 will be confused.\n\n**Source.** The two files do come from different systems, but where the data comes from is not the problem. The fix is not to change either source; it is to convert how one of them writes its dates.\n\n**Structure.** Structure is how the data is organized, such as tables, hierarchies, or time series. Both files can have the same layout, with the same columns, and still write their dates differently.\n\n**Timeliness.** Timeliness is whether data is current enough for the analysis, and it is not one of the three attributes. Nothing in the stem suggests either file is out of date; the problem is how the dates are encoded.\n\nIf the files are combined without converting the dates, sales will land in the wrong months, and any monthly trend analysis built on them will be wrong.",
+      "text": "The answer is format. The chapter describes data by three attributes: structure (how it is organized), format (data types and encoding, including how dates are written), and source (where it comes from). Writing day and month in different orders is a difference in encoding, so it is a format problem.\n\n**Format.** This is the answer. One system reads 03/04 as month first, March 4; the other reads it as day first, April 3. Both files hold dates, but they encode them differently. The analyst must convert both to one format, such as YYYY-MM-DD, before combining them, or sales will land in the wrong months and any trend built on them will be wrong.\n\n**Source.** The two files do come from two sources, the subsidiaries' systems, so this choice is tempting. But where data comes from is not the problem; two sources can produce data that combines cleanly. The problem is how each system writes its dates.\n\n**Structure.** Structure is how the data is organized: tables, hierarchies, time series. Both files could have exactly the same columns and layout and still disagree on what 03/04 means.\n\n**Timeliness.** Timeliness asks whether data is current enough for the analysis. It is a quality the data should have, not one of the three attributes that describe it, and nothing in the stem says either file is out of date. The word \"date\" in the stem pulls toward it, but the issue is how the dates are encoded, not how old the data is.",
       "followups": [
         "What would a structure difference between the files look like?",
-        "How does an analyst test an extract for completeness?",
-        "What other format differences should an analyst watch for?"
+        "Would a range check catch these misread dates?",
+        "Why is YYYY-MM-DD a safer date format?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00028.mcq-concept.v1",
+      "id": "MCQ-BAR-00028.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the attributes that describe data, which an analyst must check before combining or analyzing it.\n\nThe idea: before analyzing anything, decide what data you need and check that it fits together. The chapter describes data by three attributes:\n\n| Attribute | Description | Example |\n|---|---|---|\n| Structure | How the data is organized (tables, hierarchies, time series) | Monthly revenue by product line |\n| Format | Data types and encoding (numeric, text, date) | Currency values in USD, dates in YYYY-MM-DD |\n| Source | Where the data comes from (ERP system, general ledger, external feeds) | General ledger trial balance export |\n\nCombining files from two systems means reconciling each attribute that differs. Grizzly's two files may share the same structure, sales by date, and their different sources are not a problem in themselves. What differs is how each system encodes a date: one writes the month first, the other the day. That is a format difference, so \"Format\" is the answer.\n\nThe fix is to convert both files to one date format before combining them. Skipping it has a concrete cost: \"03/04\" would mean March 4 for one subsidiary and April 3 for the other, sales would land in the wrong months, and any monthly trend or budget comparison built on the combined file would be wrong. See [Data Attributes and Sources](/bar/business-analysis-historical/financial-statement-analysis#data-attributes-and-sources).",
+      "text": "This question tests the three attributes the chapter uses to describe data before any analysis starts.\n\nThe idea: before combining or analyzing data, an analyst needs to know what shape it is in, how it is written, and where it came from. Each is a separate question, and a mismatch in any one can spoil the result.\n\n| Attribute | Question it answers | Chapter's example |\n|---|---|---|\n| Structure | How is the data organized? | Tables, hierarchies, time series; monthly revenue by product line |\n| Format | How is each value typed and encoded? | Numeric, text, date; currency in USD, dates in YYYY-MM-DD |\n| Source | Where does the data come from? | ERP system, general ledger, external feeds |\n\nGrizzly's two files may share a structure (say, one row per sale with a date and an amount), and they plainly come from different sources. What differs is how the date field is encoded: month first in one system, day first in the other. That is format.\n\nThe danger is that 03/04 is a valid date either way, so the misread dates look normal. Sales from March would be filed under April and the reverse, and a monthly trend from the combined file would be wrong. Converting both files to one format, such as YYYY-MM-DD, before combining them fixes it. That is why the answer is format. See [Data Attributes and Sources](/bar/business-analysis-historical/financial-statement-analysis#data-attributes-and-sources).",
       "followups": [
-        "Would a currency mismatch also be a format issue?",
-        "What sources of financial data does the chapter list?",
-        "How would a structure difference affect combining the files?"
+        "How does the analyst test the combined file for completeness?",
+        "What is the difference between completeness and accuracy?",
+        "Which analytic outputs would rely on these sales dates?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00028.mcq-remember.v1",
+      "id": "MCQ-BAR-00028.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Give each attribute its own question:\n\n- **Structure: how is it laid out?** Tables, hierarchies, time series.\n- **Format: how is each value written?** Numbers, text, dates, currency.\n- **Source: where did it come from?** ERP system, general ledger, external feeds.\n\n\"03/04\" is a question of how a value is written, so it is format.\n\nThe trap is \"Source.\" The two dates do come from different systems, which makes source feel like the culprit. But the fix is not to change where the data comes from; it is to convert how one system writes its dates. Timeliness is a distractor too: it concerns how current the data is, not how it is encoded.",
+      "text": "Picture a letter in the mail:\n\n- **Structure** is the shape of the envelope: how the contents are laid out.\n- **Format** is the handwriting: how each value is written.\n- **Source** is the return address: who sent it.\n\nTwo subsidiaries writing 03/04 to mean different days is a handwriting problem, so it is format.\n\nThe question sets two traps. \"Two subsidiaries\" points at source, but having two senders is normal; the trouble is how each one writes. And \"timeliness\" sounds right because the problem involves dates, but timeliness asks how current the data is, and it is not one of the three attributes at all.",
       "followups": [
-        "What makes YYYY-MM-DD less ambiguous than 03/04?",
-        "How do I check an extract's completeness before analysis?",
-        "What is an example of a structure difference?"
+        "Can two files share a format but differ in structure?",
+        "When would the data's source be the real problem?",
+        "How would the analyst spot a date format clash?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-BAR-00028.mcq-explain-choices": 1,
-    "MCQ-BAR-00028.mcq-concept": 1,
-    "MCQ-BAR-00028.mcq-remember": 1
+    "MCQ-BAR-00028.mcq-explain-choices": 2,
+    "MCQ-BAR-00028.mcq-concept": 2,
+    "MCQ-BAR-00028.mcq-remember": 2
   }
 }

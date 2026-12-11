@@ -1,47 +1,47 @@
 {
   "question": "MCQ-BAR-00025",
-  "hash": "ec9d538d6f29",
+  "hash": "b5012ebff164",
   "answers": [
     {
-      "id": "MCQ-BAR-00025.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00025.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Increase; increase.\" Treasury stock is a reduction of stockholders' equity, so the repurchase lowers both cash and equity by $200,000 and leaves liabilities and net income unchanged. Both ratios have equity in the denominator.\n\n**Increase; increase.** This is the answer. ROE = net income ÷ average equity: the same net income over less equity is a higher return. Debt-to-equity = total liabilities ÷ equity: the same liabilities over less equity is a higher ratio.\n\n**Increase; no effect.** ROE is right, but this reads \"liabilities did not change\" as \"debt-to-equity did not change.\" Equity is the ratio's denominator, and it fell.\n\n**No effect; increase.** Debt-to-equity is right, but this reads \"net income did not change\" as \"ROE did not change.\" Average equity fell, so the same income is a larger return on the owners' investment.\n\n**Decrease; no effect.** Both halves are wrong. Buying back stock is a transaction with owners, not an expense, so net income does not fall, and the smaller equity raises ROE. Debt-to-equity rises as equity falls.\n\nIn DuPont terms, the repurchase raised the equity multiplier. The higher ROE comes from more leverage, not from better margins or asset use, so an analyst would not call it an improvement in performance.",
+      "text": "The answer is increase; increase. Treasury stock is a reduction of stockholders' equity, so the $200,000 buyback lowers equity, and equity is the denominator of both ratios. Their numerators, net income and total liabilities, did not change.\n\n**Increase; increase.** This is the answer. The repurchase takes $200,000 out of cash and $200,000 out of equity. Return on average equity is net income ÷ average stockholders' equity: the same income over a smaller average equity gives a higher return. Debt-to-equity is total liabilities ÷ total stockholders' equity: the same liabilities over less equity give a higher ratio.\n\n**Increase; no effect.** This gets ROE right but treats debt-to-equity as fixed because liabilities did not change. The ratio has two parts, and the buyback shrank the bottom one, so it rises.\n\n**No effect; increase.** This reasons that ROE cannot move because net income did not move. But ROE is a ratio of income to equity, and average equity fell, so the same income is a larger return on what the owners have invested.\n\n**Decrease; no effect.** This treats the cash paid to shareholders as if it reduced earnings. A buyback is a transaction with owners, not an expense, so net income is untouched and ROE goes up, not down. It also misses the rise in debt-to-equity.\n\nIn DuPont terms, the net profit margin is unchanged, asset turnover rises only because the cash paid out shrank total assets, and the equity multiplier rises because assets and equity fell by the same $200,000 and equity is the smaller of the two. None of that reflects better operations: the higher ROE comes from a smaller, more leveraged balance sheet.",
       "followups": [
-        "How does the repurchase affect Bear's current ratio?",
-        "Is a buyback-driven rise in ROE a real improvement?",
-        "How does the repurchase affect Bear's return on assets?"
+        "How would the buyback affect Bear's current ratio?",
+        "Does return on assets rise after the repurchase too?",
+        "Why isn't the cash paid to shareholders an expense?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00025.mcq-concept.v1",
+      "id": "MCQ-BAR-00025.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a transaction with owners moves ratios that have equity in the denominator, and how DuPont analysis reads the result.\n\nThe idea: when a company buys back its own shares and holds them as treasury stock, it returns cash to owners. Treasury stock is a reduction of stockholders' equity, so the entry lowers cash, an asset, and equity by $200,000. Nothing touches the income statement or liabilities.\n\n```journal\nDr. Treasury Stock[ce] 200,000\nCr. Cash[a] 200,000\n```\n\nThe rule: a ratio with equity in the denominator rises when equity falls and its numerator holds steady.\n\n| Ratio | Numerator | Denominator | Effect |\n|---|---|---|---|\n| Return on equity | Net income, unchanged | Average equity, lower | Increase |\n| Debt-to-equity | Total liabilities, unchanged | Equity, lower | Increase |\n\nSo the answer is \"Increase; increase.\"\n\nDuPont analysis shows where the higher ROE comes from. The net profit margin did not change, since net income and revenue did not. The equity multiplier, assets over equity, rose: both fell by $200,000, and the same cut takes a bigger share of the smaller number. Asset turnover ticks up too, but only because cash left the balance sheet, not because Bear used its assets better. So the higher ROE reflects a smaller equity base and more leverage, which brings more financial risk, not better operations. See [Three-Component DuPont Model](/bar/business-analysis-historical/financial-statement-analysis#three-component-dupont-model).",
+      "text": "This question tests how a transaction that touches only one side of a ratio moves it, and why a rising ROE needs a second look.\n\nThe idea: a ratio changes when its numerator or its denominator changes. Buying back stock sends cash to shareholders and shrinks equity. Nothing about operations changes, so net income stays put, and no one was borrowed from, so liabilities stay put. Equity is all that moves, and it sits at the bottom of both ratios in the question:\n\n- **Return on equity** = Net income ÷ Average stockholders' equity. Same income, less equity: ROE rises.\n- **Debt-to-equity** = Total liabilities ÷ Total stockholders' equity. Same liabilities, less equity: the ratio rises, which the chapter reads as more leverage.\n\nThe DuPont model shows where the higher ROE comes from:\n\n| DuPont term | Effect of the buyback | Why |\n|---|---|---|\n| Net profit margin | No effect | Net income and revenue did not change |\n| Asset turnover | Increase | The cash paid out reduced total assets |\n| Equity multiplier | Increase | Assets and equity both fell by $200,000, and equity is the smaller base |\n\nSo ROE improves only because the balance sheet got smaller and more leveraged, not because Bear earned more on its sales or used its assets better. That is why the chapter tells analysts to decompose ROE before calling a rise an improvement. The answer is increase; increase. See [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
       "followups": [
-        "How would the buyback affect Bear's debt-to-assets ratio?",
-        "How does a cash dividend compare with this repurchase?",
-        "Which DuPont term shows the added financial risk?"
+        "What would issuing new shares do to these two ratios?",
+        "How is the equity multiplier linked to debt-to-equity?",
+        "Why does asset turnover rise after a buyback?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00025.mcq-remember.v1",
+      "id": "MCQ-BAR-00025.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Remember: **shrink the denominator, grow the ratio.** A buyback takes $200,000 out of equity and nothing out of net income or liabilities, and equity is the denominator of both ratios.\n\nThe contrast with issuing shares makes it stick:\n\n| Transaction | Net income | Equity | ROE | Debt-to-equity |\n|---|---|---|---|---|\n| Buy back shares for cash | No change | Down | Up | Up |\n| Issue new shares for cash | No change | Up | Down | Down |\n\nThe trap is the stem's reassurance that net income and liabilities \"did not change.\" It tempts \"no effect\" on one ratio or the other, but the denominator moved.",
+      "text": "\"Buybacks shrink the base and swell the ratios.\" Equity is the divisor in both ratios, and a buyback makes it smaller.\n\n| Ratio | Top (numerator) | Bottom (equity) | Result |\n|---|---|---|---|\n| Return on equity | Net income: unchanged | Falls | Rises |\n| Debt-to-equity | Liabilities: unchanged | Falls | Rises |\n\nA quick rule: when only the denominator falls, the ratio rises. You do not need numbers to get the direction.\n\nThe trap is the sentence telling you that net income, revenue, and liabilities did not change. It invites \"no effect\" for whichever ratio you check first, but it only tells you the numerators held still. The second trap is \"decrease\": paying cash to owners is not an expense, so it never lowers net income.",
       "followups": [
-        "Which DuPont term does a buyback raise?",
-        "Does a buyback change Bear's net profit margin?",
-        "How would issuing new shares affect ROE?"
+        "What happens to the debt-to-assets ratio after the buyback?",
+        "Is a higher ROE from leverage a good sign?",
+        "How does ROE differ from return on assets?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-BAR-00025.mcq-explain-choices": 1,
-    "MCQ-BAR-00025.mcq-concept": 1,
-    "MCQ-BAR-00025.mcq-remember": 1
+    "MCQ-BAR-00025.mcq-explain-choices": 2,
+    "MCQ-BAR-00025.mcq-concept": 2,
+    "MCQ-BAR-00025.mcq-remember": 2
   }
 }

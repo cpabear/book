@@ -1,47 +1,47 @@
 {
   "question": "MCQ-BAR-00493",
-  "hash": "f64b4fdc1f82",
+  "hash": "a90dba4252f1",
   "answers": [
     {
-      "id": "MCQ-BAR-00493.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00493.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $300,000. Year 1 amortization is the greater of $600,000 × ($500,000 ÷ $2,000,000) = $150,000 and $600,000 ÷ 5 = $120,000, so $150,000, leaving $450,000. Net realizable value is $400,000 - $30,000 - $70,000 = $300,000. The $450,000 exceeds it, so Polar writes off $150,000, and the carrying amount is $300,000.\n\n**$300,000.** This is the answer: after amortization, the unamortized cost is written down to net realizable value, which becomes the new cost basis.\n\n**$370,000.** This leaves maintenance and customer support out of net realizable value: $400,000 - $30,000 = $370,000. The test subtracts all estimated future costs of completing and disposing of the product, including maintenance and customer support.\n\n**$400,000.** This compares the unamortized cost with gross future revenue. Net realizable value is future revenue less the future costs of completing and disposing of the product.\n\n**$450,000.** This records Year 1 amortization but skips the net realizable value test, which is required at each balance sheet date.",
+      "text": "The answer is $300,000. After Year 1 amortization of $150,000, the unamortized cost is $450,000. Net realizable value is $400,000 - $30,000 - $70,000 = $300,000, and the excess of cost over NRV is written off, so the software is carried at $300,000.\n\n**$300,000.** This is the answer. Polar recorded Year 1 amortization before it cut its estimate, so amortization uses the estimate made at release: the greater of $600,000 × ($500,000 ÷ $2,000,000) = $150,000 and $600,000 ÷ 5 = $120,000, or $150,000. That leaves $450,000. NRV under the new estimate is $300,000, so Polar writes off $450,000 - $300,000 = $150,000, and $300,000 becomes the new cost basis.\n\n**$370,000.** This subtracts only the $30,000 of selling and distribution costs: $400,000 - $30,000. The NRV test subtracts all estimated future costs of completing and disposing of the product, and the chapter's definition expressly includes maintenance and customer support, so the $70,000 comes off too.\n\n**$400,000.** This compares the unamortized cost with gross future revenue. NRV is a net figure: future revenue less the future costs of completing and disposing of the product. Using gross revenue overstates what the product will recover.\n\n**$450,000.** This records Year 1 amortization but stops there. The NRV test is required at each balance sheet date, not only when amortization is booked, and here the $450,000 exceeds NRV by $150,000.\n\nThe two Year 1 entries:\n\n```journal\nDec 31, Year 1\nDr. Amortization Expense[x] 150,000\nCr. Accumulated Amortization (Software)[ca] 150,000\n```\n\n```journal\nDec 31, Year 1\nDr. Loss on Software Write-Down[lo] 150,000\nCr. Capitalized Software Costs[a] 150,000\n```",
       "followups": [
-        "Can Polar write the cost back up if sales recover?",
-        "How does this test differ from internal-use impairment?",
-        "Why does the test run at every balance sheet date?"
+        "Can Polar write the software back up if sales recover?",
+        "What if net realizable value had been $500,000?",
+        "Where is the write-down reported in the income statement?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00493.mcq-concept.v1",
+      "id": "MCQ-BAR-00493.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the impairment test for software to be sold. The idea is that capitalized software costs should never be carried at more than the product can still bring in, after the costs of getting it to customers and supporting them.\n\nThe rule: at each balance sheet date, compare the unamortized capitalized cost with the product's net realizable value: estimated future gross revenue minus the estimated future costs of completing and disposing of it, including maintenance and customer support. Any excess is written off, and the reduced amount becomes the new cost basis, never written back up.\n\n| | Amount |\n|---|--:|\n| Capitalized cost | $600,000 |\n| Year 1 amortization, the greater of $150,000 revenue-based and $120,000 straight-line | (150,000) |\n| Unamortized cost | $450,000 |\n| Net realizable value, $400,000 - $30,000 - $70,000 | $300,000 |\n| Write-off | $150,000 |\n| Carrying amount, December 31, Year 1 | $300,000 |\n\n```journal\nDec 31, Year 1\nDr. Loss on Software Write-Down[lo] 150,000\nCr. Capitalized Software Costs[a] 150,000\n```\n\nInternal-use software is tested differently: under ASC 360, only when indicators exist, with the loss measured against fair value. Software to be sold is tested against NRV at every balance sheet date. See [Impairment: The Net Realizable Value Test](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test).",
+      "text": "This question tests the net realizable value test for capitalized costs of software to be sold.\n\nThe idea: capitalized software costs are worth keeping on the balance sheet only to the extent the product will earn them back. Once a competitor's better product cuts expected sales, the asset may be carrying more cost than the product can recover, and the excess has to go.\n\nThe rule, at each balance sheet date: compare the unamortized capitalized cost with the product's net realizable value, which is the estimated future gross revenue minus the estimated future costs of completing and disposing of it, including maintenance and customer support. Any excess of cost over NRV is written off. The reduced amount becomes the new cost basis and is not written back up later.\n\nThe test comes after amortization. Amortization each year is the greater of the revenue-based amount and the straight-line amount, both applied to the unamortized cost at the start of the year.\n\n| Step | Polar's Year 1 |\n|---|--:|\n| Capitalized cost | $600,000 |\n| Less amortization, greater of $150,000 (revenue-based) and $120,000 (straight-line) | (150,000) |\n| Unamortized cost | $450,000 |\n| NRV: $400,000 revenue - $30,000 selling and distribution - $70,000 maintenance and support | $300,000 |\n| Write-down, $450,000 - $300,000 | $150,000 |\n| Carrying amount | $300,000 |\n\nThe stem says Polar recorded Year 1 amortization before the estimate changed, so amortization uses the original $2,000,000 estimate, and the new estimate enters through the NRV test. That is why the carrying amount is $300,000. See [Impairment: The Net Realizable Value Test](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test).",
       "followups": [
-        "What happens to the $300,000 in later years?",
-        "Why are maintenance and support costs subtracted?",
-        "Where is the write-down reported on the income statement?"
+        "How does internal-use software impairment differ from this test?",
+        "Does a lower revenue estimate always mean an impairment?",
+        "How is Year 2 amortization figured after the write-down?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00493.mcq-steps.v1",
+      "id": "MCQ-BAR-00493.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Year 1 revenue-based amount.** $600,000 × ($500,000 ÷ $2,000,000) = $600,000 × 25% = $150,000.\n2. **Year 1 straight-line amount.** $600,000 ÷ 5 = $120,000. Amortization is the greater, $150,000.\n3. **Unamortized cost.** $600,000 - $150,000 = $450,000.\n4. **Net realizable value.** Future revenue $400,000 - selling and distribution costs $30,000 - maintenance and support $70,000 = $300,000.\n5. **Compare.** $450,000 exceeds $300,000, so Polar writes off $450,000 - $300,000 = $150,000.\n6. **Carrying amount.** $300,000, the new cost basis.\n\nThe answer is $300,000.\n\nOn the exam, amortize first, then run the NRV test on what is left, and subtract every future cost the stem lists, support included.",
+      "text": "1. **Compute the revenue-based amortization.** $600,000 × ($500,000 ÷ $2,000,000) = $600,000 × 25% = $150,000.\n2. **Compute the straight-line amortization.** $600,000 ÷ 5 years = $120,000.\n3. **Take the greater.** Year 1 amortization is $150,000, leaving unamortized cost of $600,000 - $150,000 = $450,000.\n4. **Compute net realizable value.** $400,000 of future revenue - $30,000 to sell and distribute - $70,000 for maintenance and customer support = $300,000.\n5. **Compare.** $450,000 exceeds $300,000, so Polar writes off $450,000 - $300,000 = $150,000.\n6. **Report the new basis.** The carrying amount is $300,000, and it will not be written back up later.\n\nThe answer is $300,000.\n\nOn the exam, run the NRV test every time a stem gives you future revenue and future costs at a balance sheet date, and subtract every future cost it lists, including maintenance and support. A lower revenue estimate does not by itself mean impairment: only an unamortized cost above NRV does.",
       "followups": [
-        "What entry records the write-down?",
-        "What if support costs were only $20,000?",
-        "Does the write-down change Year 2's straight-line amount?"
+        "What entries record the amortization and the write-down?",
+        "What if the maintenance costs had been $20,000?",
+        "Why does the straight-line amount act as a floor?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
     }
   ],
   "versions": {
-    "MCQ-BAR-00493.mcq-explain-choices": 1,
-    "MCQ-BAR-00493.mcq-concept": 1,
-    "MCQ-BAR-00493.mcq-steps": 1
+    "MCQ-BAR-00493.mcq-explain-choices": 2,
+    "MCQ-BAR-00493.mcq-concept": 2,
+    "MCQ-BAR-00493.mcq-steps": 2
   }
 }
