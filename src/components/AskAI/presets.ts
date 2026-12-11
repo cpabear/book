@@ -68,9 +68,9 @@ export function presetsFor(facts: PresetFacts): Preset[] {
   );
 }
 
-/** A choice that starts with an amount: "$12,000", "($1,200)", "12.5%",
- *  "1,200 shares". */
-const AMOUNT = /^\s*\(?\s*-?\s*\\?\$?\s*-?\d[\d,]*(?:\.\d+)?/;
+/** A choice that starts with an amount: "$12,000", "($1,200)", "€20 million",
+ *  "12.5%", "1,200 shares". */
+const AMOUNT = /^\s*\(?\s*-?\s*(?:\\?\$|€|£|¥)?\s*-?\d[\d,]*(?:\.\d+)?/;
 
 /** Whether most of a question's choices are amounts, so a step-by-step
  *  solution helps. Choices may be the book's Markdown, which escapes
