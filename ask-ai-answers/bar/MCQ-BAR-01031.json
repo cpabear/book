@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01031",
+  "hash": "09d489e1ca1f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in its own column, as a major component unit. Whether a component unit is major is a judgment about its relationship to the primary government, not its size, and a significant financial benefit or burden relationship generally makes it major.\n\n**In the nonmajor column, because it falls below the 10% and 5% thresholds.** The 10% and 5% tests decide which funds are major. They do not apply to component units. The authority's small size, each element under 3% of the component unit totals, is there to invite a size test that does not apply.\n\n**In the primary government's column, because the county guarantees its debt.** The guarantee is a financial burden, but a burden is not a blending criterion. The authority repays its own bonds from water charges, so it is presented apart from the primary government, not combined with it.\n\n**In condensed statements in the notes, because it is small.** GASB 103 removed the option to present major component unit information in the notes, and size does not decide whether a unit is major.\n\n**In its own column, as a major component unit.** This is the answer. A component unit is generally major if its services to citizens are essential for readers to see separately, if it has significant transactions with the primary government, or if there is a significant financial benefit or burden relationship. The county has concluded that its guarantee of all the bonds is a significant burden, so the authority is major. Separate columns would not reduce readability, so under GASB 103 it gets its own column.",
+      "followups": [
+        "What else can make a component unit major?",
+        "What if separate columns would hurt readability?",
+        "Is the guarantee alone enough to make it a component unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to decide whether a discretely presented component unit is **major**, which decides whether it gets its own column.\n\nThe idea: a component unit matters to readers because of what it means to the government, not because of its size. A small authority whose debt the county stands behind can tell a reader more about the county's risks than a large one with no ties.\n\nThe rule: whether a component unit is major is a judgment about the nature and significance of its relationship to the primary government, not a size test like the 10% and 5% tests for major funds. A component unit is generally major if:\n\n- its services to citizens are essential for readers to see separately,\n- it has significant transactions with the primary government, or\n- there is a significant financial benefit or burden relationship.\n\nUnder GASB 103, each major component unit gets its own column in the government-wide statement of net position and statement of activities, unless that would reduce readability, in which case combining statements follow the fund statements. Nonmajor units share one column.\n\nApplied here: the county guarantees all of the authority's bonds and has concluded that this burden is significant. That relationship makes the authority major despite its size, and because readability is not a concern, it gets its own column. See [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "followups": [
+        "What counts as significant transactions with the county?",
+        "Where do the 10% and 5% tests apply?",
+        "Does a major component unit appear in the fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01031.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Funds are measured; component units are judged.\n\n| Deciding | Test |\n|---|---|\n| Major fund | 10% and 5% size thresholds |\n| Major component unit | Judgment about the relationship: essential services, significant transactions, or a significant benefit or burden |\n\nThe trap here is the \"less than 3%\" fact, which invites the fund test. A small authority whose bonds the county guarantees is major, because the burden is significant. Whenever a question gives a component unit's size, ask instead what ties it to the primary government.",
+      "followups": [
+        "Can a large component unit be nonmajor?",
+        "Is a debt guarantee a blending criterion?",
+        "Where does a nonmajor component unit go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01031.mcq-explain-choices": 1,
+    "MCQ-BAR-01031.mcq-concept": 1,
+    "MCQ-BAR-01031.mcq-remember": 1
+  }
+}

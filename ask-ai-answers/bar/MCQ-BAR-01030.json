@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01030",
+  "hash": "6a365531de5c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a column for each major component unit and one column for the nonmajor unit. Under GASB 103, each major component unit is presented separately in the government-wide statements unless that would reduce readability, and nonmajor component units are aggregated in one column.\n\n**A column for each major component unit and one column for the nonmajor unit.** This is the answer. The hospital and airport authorities each get a column. The library foundation, the only nonmajor unit, goes in the single nonmajor column.\n\n**A column for each of the three component units, whether major or not.** Separate presentation is required only for major component units. Nonmajor component units are aggregated in one column, however many there are. Here that column holds only the library foundation, but it is there as the nonmajor column, not because every unit gets its own.\n\n**One column for all three units, with condensed statements of the major units in the notes.** This was an option under GASB 34. GASB 103 removed the notes option for major component unit information.\n\n**One column for all three units, with combining statements after the fund statements.** Combining statements of the major component units are the fallback when separate columns would reduce the readability of the government-wide statements. Grizzly has determined that they would not, so separate columns are required.\n\nNone of the three units appears in the fund financial statements, since all are discretely presented.",
+      "followups": [
+        "How does a county decide which component units are major?",
+        "When would combining statements replace the separate columns?",
+        "Where do component units appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GASB 103 change to how major component units are presented.\n\nThe idea: readers want to see the component units that matter most on their own, not buried in a total. GASB 103, effective for fiscal years beginning after June 15, 2025, makes that the rule and removes the option of putting major component unit information in the notes.\n\n| | GASB 34 | GASB 103 |\n|---|---|---|\n| Major component units | Government-wide statements, combining statements, or condensed in the notes | Own column in the government-wide statements; combining statements after the fund statements if columns would reduce readability |\n| Nonmajor component units | Aggregated | Aggregated in one column |\n| Notes option | Allowed | Removed |\n\nWhether a unit is major is a judgment about its relationship to the primary government, not a size test.\n\nApplied here: the hospital and airport authorities are major, and Grizzly has decided that separate columns would not hurt readability, so each gets its own column in the statement of net position (and in the statement of activities). The library foundation is nonmajor, so it goes in the single nonmajor column. All three stay out of the fund statements. See [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "followups": [
+        "What makes a component unit major?",
+        "What goes in the combining statements, exactly?",
+        "Why can't the county use the 10% and 5% tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01030.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "**Major stands alone; nonmajor stands together.**\n\nThen one fallback and one dead end:\n\n- **Fallback:** if separate columns would make the statements hard to read, the major units move to combining statements after the fund statements.\n- **Dead end:** condensed statements in the notes. That was GASB 34, and GASB 103 removed it.\n\nThe first trap in this question is the older notes option, which many older study materials still describe. The second is giving every unit a column: the column-per-unit rule covers major units only, and nonmajor units are always aggregated.",
+      "followups": [
+        "What's the readability test for separate columns?",
+        "Can a small component unit still be major?",
+        "Do discretely presented units ever appear in fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01030.mcq-explain-choices": 1,
+    "MCQ-BAR-01030.mcq-concept": 1,
+    "MCQ-BAR-01030.mcq-remember": 1
+  }
+}

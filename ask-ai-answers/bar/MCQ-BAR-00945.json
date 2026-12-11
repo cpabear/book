@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00945",
+  "hash": "8c04ce7b1f08",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00945.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of the collection and why it is not capitalized. The collection meets all three conditions of the collections exception, so the county may choose not to capitalize it, and its notes then describe the collection and the reasons.\n\n**A description of the collection and why it is not capitalized.** This is the answer. The paintings are exhibited to the public, they are protected and preserved (insured and conserved), and county policy requires sale proceeds to buy other works for the collection. A government is encouraged, but not required, to capitalize such a collection, and when it does not, the notes describe the collection and explain why.\n\n**Nothing, because a collection that is not capitalized is not a capital asset.** Works of art and historical treasures are capital assets; the collections exception only lets the county skip capitalizing them. GASB still requires the description and the reasons, so readers know the collection exists.\n\n**The collection's estimated fair value at the end of the year.** GASB does not require a government to value a collection it does not capitalize. The disclosure describes the collection; it does not measure it.\n\n**The collection's acquisition value, depreciated over its useful life.** That describes a capitalized asset, and even capitalized collections that are inexhaustible, such as most works of art, need not be depreciated. This collection is not capitalized at all.",
+      "followups": [
+        "What if the county sold paintings to pay operating costs?",
+        "How is a donated painting recorded if the collection isn't capitalized?",
+        "Are capitalized paintings ever depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00945.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **collections exception** for works of art and historical treasures, and the note that takes the place of capitalization.\n\nThe idea: works of art, historical treasures, and similar assets are capital assets, and a government generally capitalizes them at historical cost, or at acquisition value if donated. But a collection held for the public, carefully preserved, and never sold to raise money for other purposes is kept for its value to the public, not as a financial resource. GASB lets the government leave such a collection out of its capital assets, as long as the notes tell readers about it.\n\nThe rule: a government is encouraged, but not required, to capitalize a collection, including all additions to it, that meets all three conditions:\n\n1. It is held for public exhibition, education, or research in furtherance of public service, rather than for financial gain.\n2. It is protected, kept unencumbered, cared for, and preserved.\n3. It is subject to a policy that requires the proceeds from sales of collection items to be used to acquire other items for collections.\n\nWhen it does not capitalize the collection, its notes give a description of the collection and the reasons it is not capitalized.\n\nApplied here: the paintings are exhibited to the public, insured and conserved, and covered by a policy that sale proceeds buy other works. All three conditions are met, so the county may leave the collection out of its capital asset rollforward, and its notes describe the collection and explain why it is not capitalized. No value, fair or otherwise, is required. See [Collections Not Capitalized](/bar/governmental-financial-statements/notes-to-financial-statements#collections-not-capitalized).",
+      "followups": [
+        "Must every condition be met to skip capitalizing?",
+        "Does a noncapitalized collection appear in the rollforward?",
+        "Could the county choose to capitalize the collection anyway?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00945.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Three conditions, three words: **show, save, swap**.\n\n- **Show:** held for exhibition, education, or research, not for financial gain\n- **Save:** protected, unencumbered, cared for, and preserved\n- **Swap:** proceeds from any sale buy other collection items\n\nMeet all three, and capitalizing is optional. Skip it, and the notes must **say what it is and why** it is not capitalized.\n\nThe trap is reading \"not capitalized\" as \"not reported.\" The collection leaves the rollforward, not the notes. And the note describes the collection; it does not put a value on it.",
+      "followups": [
+        "What would the note say about this collection?",
+        "What if the paintings were held as an investment?",
+        "Are historical artifacts treated the same way as paintings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00945.mcq-explain-choices": 1,
+    "MCQ-BAR-00945.mcq-concept": 1,
+    "MCQ-BAR-00945.mcq-remember": 1
+  }
+}
