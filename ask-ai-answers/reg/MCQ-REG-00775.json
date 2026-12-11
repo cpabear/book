@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00775",
+  "hash": "4c0556db9e14",
+  "answers": [
+    {
+      "id": "MCQ-REG-00775.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a trust that pays all of its income to one U.S. citizen. That trust meets every requirement of a qualified subchapter S trust (QSST), and its beneficiary has made the QSST election.\n\n**A trust that accumulates its income for two grandchildren.** This trust fails the QSST rules twice: a QSST may have only one income beneficiary, and it must distribute all of its income currently. A trust with several beneficiaries, or one that accumulates income, can hold S stock only as an electing small business trust (ESBT), and the stem says no trust has made an ESBT election.\n\n**A trust that pays all of its income to a nonresident alien.** This trust has one beneficiary and distributes all of its income, so it looks like a QSST, but a QSST's income beneficiary must be a U.S. citizen or resident. It cannot qualify as a QSST, and it has made no ESBT election, so it cannot hold Bear's stock.\n\n**A traditional IRA that holds the stock for its owner.** This assumes that because the owner could hold the shares directly, his IRA can too. An IRA is not one of the trusts allowed to hold S stock, so a purchase by the IRA would end Bear's election.\n\n**A trust that pays all of its income to one U.S. citizen.** This is the answer. It has one income beneficiary, who is a U.S. citizen and receives all of the income currently, and the beneficiary has elected QSST treatment. The beneficiary is treated as the shareholder and reports Bear's items as if he or she owned the stock.",
+      "followups": [
+        "Who makes the election for a QSST versus an ESBT?",
+        "How is an ESBT's share of S income taxed?",
+        "Can a revocable living trust hold S stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00775.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which trusts may own S corporation stock. A trust is a separate taxpayer, so if any trust could hold the stock, shareholders could get around the limits on who owns it and how many owners there are. The Code allows only a few kinds of trust, and for each it names who is treated as the shareholder:\n\n| Trust | Treated as the shareholder |\n|---|---|\n| Grantor trust, such as a revocable living trust | The grantor |\n| Trust that receives the stock under a will | The estate, for 2 years after the transfer |\n| Qualified subchapter S trust (QSST) | The one income beneficiary |\n| Electing small business trust (ESBT) | The trust, with each potential current beneficiary counted toward the 100-shareholder limit |\n\nA QSST must have only one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently; the beneficiary makes the election. An ESBT fits a trust with several beneficiaries or one that accumulates income, and its trustee makes the election. An IRA is not an eligible shareholder at all.\n\nHere, the accumulation trust for two grandchildren could qualify only as an ESBT, and no ESBT election was made. The trust for a nonresident alien fails the QSST beneficiary rule. The IRA is not on the list. The trust for one U.S. citizen meets every QSST condition, so it can hold Bear's stock. See [Trusts as shareholders](/reg/taxation-of-entities/s-corporation#trusts-as-shareholders).",
+      "followups": [
+        "Can a QSST have two income beneficiaries?",
+        "Who counts as an ESBT's potential current beneficiary?",
+        "What happens when a trust gets S stock under a will?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00775.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "For a QSST, think \"one, all, now, U.S.\":\n\n- **One** income beneficiary,\n- who gets **all** of the income,\n- distributed **now** (currently, not accumulated),\n- and who is a **U.S.** citizen or resident.\n\nMiss any one and the trust is not a QSST. Its only other route is an ESBT election by the trustee, which is the home for trusts with several beneficiaries or accumulated income.\n\nThe question sets two traps. The trust for a nonresident alien passes \"one, all, now\" and fails only \"U.S.\" The IRA seems safe because its owner could hold the shares directly, but an IRA is not an eligible shareholder at all.",
+      "followups": [
+        "Does a grantor trust need to make any election?",
+        "Could the grandchildren's trust qualify if it elected ESBT status?",
+        "Who pays tax on a QSST's share of S income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00775.mcq-explain-choices": 1,
+    "MCQ-REG-00775.mcq-concept": 1,
+    "MCQ-REG-00775.mcq-remember": 1
+  }
+}

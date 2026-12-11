@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00800",
+  "hash": "17e9f4a16ba7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00800.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the election ends on January 1, 2027. Polar has accumulated E&P from its C corporation years, and its passive investment income exceeded 25% of gross receipts in 2024, 2025, and 2026, three consecutive years, so the election ends at the start of the fourth year.\n\n**The election ends on January 1, 2027.** This is the answer. Both conditions of the passive income test are met: C corporation E&P, and more than 25% passive investment income for three consecutive tax years. The third such year is 2026, so the election ends as 2027 begins, and Polar is a C corporation for 2027.\n\n**The election ends on December 31, 2026.** This ends the election on the last day of the third year, which would make 2026 partly a C corporation year. The rule lets the third year finish as an S year; termination comes at the start of the following year.\n\n**The election ends on January 1, 2028.** This waits for a fourth year of excess passive income. Three consecutive years are enough. Polar's expectation for 2027 does not matter, because the election is already over before 2027 starts.\n\n**The election continues, with a tax due.** This confuses the annual tax with the termination. A former C corporation with accumulated E&P can owe the tax on excess net passive income in a year its passive investment income is too high, but that tax does not replace termination. After the third consecutive year, the election ends.\n\nThe fact that the shareholders have not revoked the election is a distractor: this termination happens by operation of law, with no vote or filing.",
+      "followups": [
+        "What counts as passive investment income here?",
+        "Is Polar's 2026 still an S corporation year?",
+        "Can Polar elect S status again in 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00800.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the third way an S election can end: excess passive investment income.\n\nIn plain English: a former C corporation that still holds earnings from its C corporation years and earns mostly investment income cannot keep its S status indefinitely. If the pattern lasts three years in a row, the Code ends the election.\n\nThe rule has three conditions, all required:\n\n| Condition | Polar |\n|---|---|\n| Accumulated E&P from C corporation years | Yes, still has it |\n| Passive investment income (interest, dividends, rents, royalties, and similar) over 25% of gross receipts | Yes |\n| Three consecutive tax years | 2024, 2025, 2026 |\n\nWhen all three are met, the election ends at the start of the **fourth** year, here January 1, 2027. No revocation is needed.\n\nA corporation that has always been an S corporation has no C corporation E&P, so it cannot lose its election this way, however much passive income it earns. Separately, a former C corporation with E&P can also owe a corporate-level tax on excess net passive income in a year it fails the test, but that tax does not stop the termination. See [3. Excess passive investment income (former C corporations only)](/reg/taxation-of-entities/s-corporation#3-excess-passive-investment-income-former-c-corporations-only).",
+      "followups": [
+        "What other corporate-level tax can a former C corporation owe?",
+        "How do the three termination methods differ in timing?",
+        "What if 2025 had been below 25%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00800.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "\"E&P, plus 25%, times three: out on day one of year four.\"\n\n| Piece | Meaning |\n|---|---|\n| E&P | Accumulated E&P from C corporation years, or the test never applies |\n| 25% | Passive investment income over 25% of gross receipts |\n| Times three | Three consecutive tax years |\n| Day one of year four | The election ends on the first day of the following tax year |\n\nContrast this with the other two ways an election ends: a revocation takes effect at the start of a year or on a named date, and a disqualifying event ends it on the date of the event. Only this test waits for a pattern over years.\n\nThe traps are ending the election on the last day of the third year, waiting for a fourth bad year, or thinking the annual passive income tax substitutes for termination.",
+      "followups": [
+        "Why can an always-S corporation never fail this test?",
+        "What if Polar's passive income were exactly 25%?",
+        "Does the election end mid-year under this test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00800.mcq-explain-choices": 1,
+    "MCQ-REG-00800.mcq-concept": 1,
+    "MCQ-REG-00800.mcq-remember": 1
+  }
+}
