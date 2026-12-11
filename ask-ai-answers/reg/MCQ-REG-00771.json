@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00771",
+  "hash": "79d2ff5f4bb9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00771.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $53,500. Polar's research credit under the alternative simplified method is 14% × ($600,000 - $200,000) = $56,000, but the research credit is part of the general business credit, which cannot exceed $63,000 - 25% × ($63,000 - $25,000) = $53,500.\n\n**$28,000.** This uses the full three-year average as the base: 14% × ($600,000 - $400,000) = $28,000. The base is 50% of the average, $200,000.\n\n**$36,000.** This uses the 6% rate: 6% × $600,000 = $36,000. That rate applies only when the corporation had no qualified research expenses in one of the three preceding years. The stem gives Polar's average spending for 2023 through 2025 and describes no year without any, so the 14% method applies.\n\n**$53,500.** This is the answer. The general business credit limit is $63,000 - $9,500 = $53,500, which is less than the $56,000 credit. Polar uses $53,500, leaves $63,000 - $53,500 = $9,500 of tax to pay, and carries the other $2,500 back 1 year and then forward up to 20 years.\n\n**$56,000.** This is the full credit, before the annual limit. The question asks what Polar may use against its 2026 tax, and the general business credit limit holds that to $53,500.\n\nThe $300,000 of taxable income is the source of the $63,000 tax (21% × $300,000). It plays no other part, because the credit limit is figured from the tax.",
+      "followups": [
+        "What happens to the $2,500 of unused credit?",
+        "What if Polar's tax were $105,000?",
+        "What if Polar had no QREs in 2024?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00771.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how the research credit is computed under the alternative simplified method, and the annual limit on the general business credit, which the research credit is part of.\n\n**The research credit.** Under the alternative simplified credit, the credit is 14% of the current year's qualified research expenses above a base equal to 50% of the average for the three preceding years (6% of the current year's QREs if any of those years had none).\n\n**The limit.** The general business credit for a year cannot exceed net income tax minus 25% of the net regular tax liability above $25,000. Unused credits carry back 1 year and forward 20.\n\n| Step | Amount |\n|---|---:|\n| Base: 50% × $400,000 average | $200,000 |\n| Credit: 14% × ($600,000 - $200,000) | 56,000 |\n| Limit: $63,000 - 25% × ($63,000 - $25,000) | 53,500 |\n| Credit used in 2026: the lesser | $53,500 |\n| Carried back 1 year, then forward 20 | 2,500 |\n\nSo the computation runs in two stages: compute the credit, then cap it at the general business credit limit. Polar may use $53,500 against its 2026 tax. See [The alternative simplified credit](/reg/taxation-of-entities/c-corporation#the-alternative-simplified-credit).",
+      "followups": [
+        "What counts as a qualified research expense?",
+        "What if the three-year average were $300,000?",
+        "Can the research credit ever reduce tax to zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00771.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the base.** 50% × $400,000 average QREs = $200,000.\n2. **Compute the research credit.** 14% × ($600,000 - $200,000) = 14% × $400,000 = $56,000.\n3. **Find the tax above $25,000.** $63,000 - $25,000 = $38,000.\n4. **Compute the reduction.** 25% × $38,000 = $9,500.\n5. **Compute the limit.** $63,000 - $9,500 = $53,500.\n6. **Take the lesser.** $53,500 is less than $56,000, so Polar uses $53,500.\n7. **Track the excess.** $56,000 - $53,500 = $2,500 carries back 1 year and forward 20.\n\nOn the exam, a question that asks what a corporation \"may use\" against its tax is asking for the credit after the general business credit limit, not before.",
+      "followups": [
+        "What if Polar's 2026 QREs were $500,000?",
+        "What if Polar's taxable income were $500,000?",
+        "What would the limit be with a $25,000 tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00771.mcq-explain-choices": 1,
+    "MCQ-REG-00771.mcq-concept": 1,
+    "MCQ-REG-00771.mcq-steps": 1
+  }
+}

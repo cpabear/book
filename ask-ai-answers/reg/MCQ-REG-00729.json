@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00729",
+  "hash": "ff4cc99646b5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00729.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is on Bear's own Form 1120. Cub has one member and has made no election, so it is a disregarded entity and its income is reported on its owner's return. Its owner is a C corporation, so that return is Form 1120.\n\n**On Bear's own Form 1120.** This is the answer. Default classification turns on the number of members, not on who they are. With one member and no Form 8832 or Form 2553, Cub is ignored for federal income tax and treated as a division of Bear. The $200,000 is part of Bear's own taxable income, and Cub files no income tax return of its own.\n\n**On Schedule C of a Form 1040.** This is where a disregarded LLC's business income goes when its single owner is an individual. Cub's owner is Bear, a corporation, and a corporation files Form 1120, not Form 1040.\n\n**On a Form 1065 filed by Cub.** Partnership treatment is the default for a domestic LLC with two or more members. Cub has only one, so it cannot be a partnership.\n\n**On a separate Form 1120 filed by Cub.** This assumes that a corporate owner makes the LLC a corporation. It does not. Cub would file its own Form 1120 only if it elected corporate classification on Form 8832. Without an election, the owner's identity changes only which return the income lands on, not the LLC's classification.\n\nThe $200,000 and the trucking business set the scene but do not affect the answer. Only two facts matter: Cub has one member, and it made no election.",
+      "followups": [
+        "What if Bear and Polar each owned half of Cub?",
+        "Is Cub still a separate entity for payroll taxes?",
+        "How would Cub elect to be taxed as a corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00729.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a domestic LLC is classified when it makes no election, and where its income goes as a result.\n\nAn LLC is created under state law, but for federal income tax it borrows another entity's tax system. The check-the-box regulations pick that system by default from one fact, the number of members:\n\n| Members | Default classification | Federal reporting |\n|---|---|---|\n| One | Disregarded entity | On the owner's return |\n| Two or more | Partnership | Form 1065, with a K-1 for each member |\n\nA disregarded entity is ignored for federal income tax. Its income and deductions go straight onto the owner's return, as if the LLC were a division of the owner. Which return that is depends on the owner: Schedule C, E, or F of Form 1040 for an individual, or the corporation's own Form 1120 for a C corporation. The disregard is for income tax only. The LLC still exists under state law, keeps its liability protection, and is a separate entity for some employment and excise taxes.\n\nCub has one member, Bear, and never filed Form 8832 or Form 2553, so it is disregarded. Who the member is does not change the classification; it only decides the return. Bear is a C corporation, so the $200,000 is reported on Bear's own Form 1120, and Cub files no income tax return. See [Default classification rules](/reg/taxation-of-entities/limited-liability-company#default-classification-rules).",
+      "followups": [
+        "Does Cub keep its liability protection while disregarded?",
+        "What happens if Cub admits a second member?",
+        "Does a disregarded LLC ever file its own return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00729.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Ask two questions, in order:\n\n1. **How many members?** One means disregarded; two or more means partnership. An election overrides either.\n2. **If disregarded, who owns it?** The income lands on the owner's own return: Schedule C for an individual running a business, Form 1120 for a C corporation.\n\nPicture Cub as Bear's trucking department. A department files no return; its profit is simply part of the company's.\n\nThe trap is letting the corporate owner make the LLC a corporation. The number of members sets the classification. The owner's identity only picks the return.",
+      "followups": [
+        "Which form elects corporate classification for an LLC?",
+        "What return would Cub file after electing corporate status?",
+        "Why is an LLC a legal form, not a tax regime?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00729.mcq-explain-choices": 1,
+    "MCQ-REG-00729.mcq-concept": 1,
+    "MCQ-REG-00729.mcq-remember": 1
+  }
+}
