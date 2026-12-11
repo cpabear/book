@@ -149,7 +149,7 @@ Adjusted basis must come from the tax ledger: \$120,000 - \$96,000 = \$24,000. T
 
 An asset sold during the year still gets depreciation for the part of the year the client held it, and that depreciation reduces its basis before the gain is computed. Software figures the amount from the disposal date, so the errors come from the inputs: an asset retired without a date keeps a full year's depreciation, and a sale entered in the wrong year skips or adds a partial year. Leaving the deduction out does not help the client, because basis falls by the depreciation allowable whether or not it is claimed.
 
-The convention that applied when the asset was placed in service also sets the amount for the year of sale. Under the half-year convention, personal property gets half of a full year's depreciation in the year of disposition, whatever the month. Under the mid-quarter convention, it gets depreciation to the middle of the quarter of disposition: 12.5%, 37.5%, 62.5%, or 87.5% of a full year for a sale in the first, second, third, or fourth quarter. Buildings use the mid-month convention: the months before the month of sale, plus half of that month. These rules apply to property placed in service in an earlier year; property placed in service and disposed of in the same year gets no depreciation at all.
+The convention that applied when the asset was placed in service also sets the amount for the year of sale. Under the half-year convention, an asset gets half of a full year's depreciation in the year of disposition, whatever the month. Under the mid-quarter convention, it gets depreciation to the middle of the quarter of disposition: 12.5%, 37.5%, 62.5%, or 87.5% of a full year for a sale in the first, second, third, or fourth quarter. Buildings use the mid-month convention: the months before the month of sale, plus half of that month. These rules apply to property placed in service in an earlier year; property placed in service and disposed of in the same year gets no depreciation at all.
 
 For example, a machine under the half-year convention whose full-year depreciation for 2026 would be \$8,000 gets \$4,000 for 2026, whether it is sold in February or November. A building with \$12,000 of annual depreciation sold in May gets 4.5 months, or \$4,500, and Logan's building in [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md#exercise-1-logan), sold in July at \$15,000 a year, gets 6.5 months, or \$8,125.
 
@@ -160,7 +160,7 @@ Kodiak Corp. placed a warehouse in service in 2016. The building cost \$936,000 
 - \$0
   > This applies the rule for property placed in service and disposed of in the same year. The warehouse was placed in service in 2016, so it gets depreciation for the part of 2026 that Kodiak held it.
 - \$12,000
-  > This applies the half-year convention, which is for personal property. Buildings use the mid-month convention in the year of sale.
+  > This applies the half-year convention, which buildings do not use. Residential rental and nonresidential real property use the mid-month convention in the year of sale.
 - [o] \$17,000
   > Under the mid-month convention, a building sold in September gets eight full months plus half of September: 8.5 months of the \$24,000 annual amount.
 - \$24,000
