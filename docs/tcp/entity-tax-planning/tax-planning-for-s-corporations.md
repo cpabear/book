@@ -203,7 +203,7 @@ An **inadvertent termination**, such as stock passing to an ineligible trust wit
 
 <MultipleChoice id="MCQ-TCP-00578">
 
-Grizzly Inc., a calendar-year S corporation, loses its election on May 1, 2027, when a shareholder sells 5% of its stock to a nonresident alien; no other Grizzly stock changes hands in 2027. Grizzly's ordinary income for all of 2027 is \$730,000, of which \$400,000 was earned before May 1. The S short year (January 1 through April 30) has 120 days, and the C short year (May 1 through December 31) has 245 days. Grizzly's shareholders do not elect to close the books on the termination date. What is Grizzly's federal income tax for its C short year?
+Grizzly Inc., a calendar-year S corporation, loses its election on May 1, 2027, when a shareholder sells 5% of Grizzly's outstanding stock to a nonresident alien, the only sale of Grizzly stock in 2027. Grizzly's ordinary income for all of 2027 is \$730,000, of which \$400,000 was earned before May 1. The S short year (January 1 through April 30) has 120 days, and the C short year (May 1 through December 31) has 245 days. Grizzly's shareholders do not elect to close the books on the termination date. What is Grizzly's federal income tax for its C short year?
 
 - \$50,400
   > This taxes the income allocated to the 120-day S short year. That income passes through to the shareholders; the corporation pays tax only on the C short year's share.

@@ -310,7 +310,7 @@ Fay was 67 on her annuity starting date, so the table gives 210 expected payment
 
 #### Loans From an Employer Plan {/* #loans-from-an-employer-plan */}
 
-Many 401(k) plans let participants borrow from their own accounts. A loan within the limits of §72(p), generally no more than the lesser of \$50,000 or half of the vested balance and repaid in level installments within five years, is not a distribution when it is made. It can become one in two ways, and Form 1099-R reports each with its own code in box 7, even though the participant receives no cash.
+Many 401(k) plans let participants borrow from their own accounts. A loan within the limits of §72(p), generally no more than the lesser of \$50,000 or the greater of half the vested balance or \$10,000, and repaid in level installments within five years, is not a distribution when it is made. It can become one in two ways, and Form 1099-R reports each with its own code in box 7, even though the participant receives no cash.
 
 If the participant stops paying and does not catch up by the end of the plan's cure period, the unpaid balance is a **deemed distribution**, reported with code L. It is taxable, it bears the 10% additional tax if the participant is under 59½ and no exception applies, and it cannot be rolled over.
 

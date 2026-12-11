@@ -106,7 +106,7 @@ A taxpayer covered by a **high-deductible health plan (HDHP)**, and by no other 
 
 Distributions used for qualified medical expenses are tax free. A distribution used for anything else is included in gross income and, before age 65, also carries a 20% additional tax.
 
-OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer (its fees, up to a monthly cap, are qualified medical expenses). The rule letting an HDHP cover telehealth before the deductible is now permanent.
+OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer as long as its fees stay within a monthly cap (its fees are qualified medical expenses). The rule letting an HDHP cover telehealth before the deductible is now permanent.
 
 > **Example:** Jamie (age 42, self-only HDHP coverage) contributes \$4,400 to an HSA in 2026 and deducts the full amount. A \$1,200 withdrawal to pay for a dental procedure is tax free. If Jamie instead withdrew \$800 for a vacation, the \$800 would be taxable income plus a \$160 additional tax (20%).
 

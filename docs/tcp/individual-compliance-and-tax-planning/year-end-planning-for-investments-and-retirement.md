@@ -213,7 +213,7 @@ Missing an RMD is expensive. The excise tax is 25% of the amount that should hav
 
 > **Example:** Lou was born in 1953, reached 73 in 2026, and has a \$20,000 RMD for 2026. Taking it by December 31, 2026, puts \$20,000 in 2026 and leaves a 2027 RMD of \$21,000. If Lou waits until March 2027, the \$20,000 is still in the IRA on December 31, 2026, and adds about \$784 (\$20,000 ÷ 25.5, the life expectancy factor at age 74) to the 2027 RMD, so about \$41,784 lands in 2027.
 
-<MultipleChoice id="MCQ-TCP-00090">
+<MultipleChoice id="MCQ-TCP-00819">
 
 Rory, who files as single, was born in 1953 and has taken no IRA distributions. Rory's first RMD, for 2026, is \$20,000. If Rory takes it in 2026, the 2027 RMD will be \$21,000; if Rory waits until March 2027, the \$20,000 will still be in the IRA on December 31, 2026, and the 2027 RMD will be \$21,800. Rory's MAGI exceeds \$175,000 in both years without any IRA distribution, so the senior deduction is fully phased out, and Rory has no investment income. In each year, the first \$25,000 of additional ordinary income would be taxed at 24% and any more at 32%. Rory will take exactly the RMDs. How much federal income tax would Rory save over the two years by taking the 2026 RMD in December 2026 rather than in March 2027?
 
