@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00776",
+  "hash": "9fdcdb823698",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00776.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is A1.1; operating deviation. Capacity monitoring falls under A1.1, the design gives enough warning, and the 2 alerts that sat for 4 days are instances in which that design was not followed.\n\n**A1.1; design deficiency.** The criterion is right, but the design passes its test. The alert gives 5 days of warning and adding storage takes 3, so a control performed as described would add storage before it runs out. The problem is that two alerts were not acted on, which is a failure to operate.\n\n**A1.2; operating deviation.** The classification is right, but A1.2 covers environmental protections, data backup processes, and recovery infrastructure. Monitoring and managing processing capacity is A1.1.\n\n**A1.1; operating deviation.** This is the answer. A1.1 asks the entity to monitor its capacity and add more when needed. With a suitable design, the remaining question is operation: the control requires the on-call engineer to begin adding storage within 1 business day, and 2 of the 25 alerts tested waited 4 days until a second engineer happened to notice them. Each is a deviation, reported in the results with the 25 alerts tested.\n\n**A1.3; design deficiency.** Both parts are wrong. A1.3 covers testing of recovery plan procedures, such as restore tests, and the design here is suitable.\n\nThat storage never reached 100% is good fortune, not a control. At peak growth, a 4-day delay plus 3 days to add storage comes to 7 days, 2 more than the 5 days of warning. The service auditor weighs the 2 deviations against the tolerable rate and qualitative factors in concluding on A1.1.",
+      "followups": [
+        "Would 2 deviations in 25 leave A1.1 unmet?",
+        "Does the second engineer count as a compensating control?",
+        "How should the results entry describe these alerts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00776.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two steps the chapter applies to every control: map it to the right criterion, then classify any problem as design or operation.\n\n**The criterion.** The three availability criteria divide the work:\n\n| Criterion | What it covers | Example control |\n|---|---|---|\n| A1.1 | Monitoring and managing processing capacity | An alert at 80% of storage |\n| A1.2 | Environmental protections, backups, and recovery infrastructure | Nightly backups to a second site |\n| A1.3 | Testing recovery plan procedures | A quarterly restore test |\n\nA storage alert that prompts the team to add capacity is A1.1.\n\n**Design first.** A capacity alert is suitably designed if its warning period, the headroom above the threshold divided by the growth rate at peak, is longer than the time needed to add capacity. Polar's alert gives 5 days of warning and storage takes 3 days to add, so the design is suitable.\n\n**Then operation.** With the design settled, the service auditor tests a sample of alerts for a timely response. An alert that sat unanswered is a deviation. Two of the 25 alerts tested waited 4 days, against a requirement to begin within 1 business day.\n\nSo the matter is an operating deviation under A1.1. That storage never filled is not evidence for the control; whether harm occurred is not the test. See [Testing Capacity Monitoring](/isc/soc-engagements/soc-2-control-cases#testing-capacity-monitoring).",
+      "followups": [
+        "When would a capacity alert be a design deficiency?",
+        "How is the 5-day warning period computed?",
+        "Would a design deficiency affect the opinion differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00776.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Tag the availability criteria with three R's: **room, reserves, rehearsal.**\n\n- A1.1, room: is there enough capacity, and is more added in time?\n- A1.2, reserves: are backups and recovery infrastructure in place?\n- A1.3, rehearsal: is recovery actually tested?\n\nThen sort the problem with one comparison. Warning period against lead time decides design: 5 days against 3, so the design is suitable. Whether each alert got its response decides operation: 2 did not.\n\nThe trap is \"Storage never reached 100%.\" A lucky outcome is not a working control.",
+      "followups": [
+        "Would one unanswered alert still be reported?",
+        "Which criterion covers a skipped restore test?",
+        "What would make this alert's design deficient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00776.mcq-explain-choices": 1,
+    "MCQ-ISC-00776.mcq-concept": 1,
+    "MCQ-ISC-00776.mcq-remember": 1
+  }
+}
