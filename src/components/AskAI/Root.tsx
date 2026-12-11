@@ -1,6 +1,6 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { useLocation } from "@docusaurus/router";
-import { useActiveDocContext } from "@docusaurus/plugin-content-docs/client";
+import { useActiveDoc } from "@site/src/components/activeDoc";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
@@ -31,7 +31,7 @@ function isAuthPage(pathname: string): boolean {
 export default function AskAIRoot(): React.JSX.Element | null {
   const { open } = useAskAI();
   const { pathname } = useLocation();
-  const { activeDoc } = useActiveDocContext(undefined);
+  const activeDoc = useActiveDoc();
   const [mounted, setMounted] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const lastPath = useRef(pathname);

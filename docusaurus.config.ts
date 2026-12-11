@@ -1,5 +1,6 @@
 import { themes as prismThemes } from "prism-react-renderer";
-import type { Config } from "@docusaurus/types";
+import { existsSync } from "node:fs";
+import type { Config, PluginConfig } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
@@ -20,6 +21,31 @@ import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 // in refs.json.
 const bookVersion = getBookVersion();
 const repository = "https://github.com/cpabear/cpabear";
+
+// The practice sets: multiple-choice questions kept apart from the book,
+// one set for each chapter, in practice/ with the same paths as the
+// chapters in docs/, served at /practice/<section>/... (see "Practice
+// Sets" in AGENTS.md). They are docs pages like the chapters, so Ask AI
+// and the reader settings work on them, with sidebars made from the
+// book's (sidebars-practice.ts). Each question is labeled "Question 1",
+// "Question 2", ... through its set. Left out until practice/ exists.
+const practiceSets: PluginConfig = [
+  "@docusaurus/plugin-content-docs",
+  {
+    id: "practice",
+    path: "practice",
+    routeBasePath: "practice",
+    sidebarPath: "./sidebars-practice.ts",
+    sidebarCollapsible: false,
+    showLastUpdateTime: hasFullGitHistory(),
+    remarkPlugins: [
+      remarkMath,
+      [remarkMultipleChoice, { label: "Question" }],
+      remarkQuestionIds,
+    ],
+    rehypePlugins: [rehypeKatex],
+  },
+];
 
 const config: Config = {
   title: "CPA Bear",
@@ -164,9 +190,11 @@ const config: Config = {
     "./src/clientModules/sidebarScroll.ts",
   ],
 
-  // Checks page uids and heading IDs, and writes refs.json and the /ref/
-  // redirects for the test bank
   plugins: [
+    // The practice sets (above)
+    ...(existsSync("practice") ? [practiceSets] : []),
+    // Checks page uids and heading IDs, and writes refs.json and the /ref/
+    // redirects for the test bank
     bookRefs,
     // Real questions and counts from the chapters, for the home page.
     homeContent,

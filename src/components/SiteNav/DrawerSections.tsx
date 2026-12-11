@@ -59,7 +59,8 @@ export function useDrawerVariant(): DrawerVariant {
 function useCurrent(): { section?: string; kind?: "textbook" | "practice" } {
   const path = useLocation().pathname.replace(/\/+$/, "");
   for (const s of EXAM_SECTIONS) {
-    if (path === s.practice) return { section: s.id, kind: "practice" };
+    // A practice page, or one of its chapters' practice sets.
+    if (path === s.practice || path.startsWith(`${s.practice}/`)) return { section: s.id, kind: "practice" };
     if (path === s.textbook || path.startsWith(`${s.textbook}/`)) return { section: s.id, kind: "textbook" };
   }
   return {};

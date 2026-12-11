@@ -25,8 +25,12 @@ function list(items: string[]): string {
 /** What questions a section or a chapter has, leaving out the kinds it has
  *  none of: "32 multiple-choice questions (8 in the review set) and 2
  *  open-ended questions". A section's review questions are in its
- *  chapters' review sets. */
-export function totalsLine(totals: Omit<PracticeTotals, "chapters">, section = false): string {
+ *  chapters' review sets, and its practice set questions in its chapters'
+ *  practice sets. */
+export function totalsLine(
+  totals: Omit<PracticeTotals, "chapters" | "sets"> & { sets?: number },
+  section = false,
+): string {
   const parts: string[] = [];
   const mcq = totals.multipleChoice + totals.review;
   if (mcq > 0) {
@@ -38,6 +42,7 @@ export function totalsLine(totals: Omit<PracticeTotals, "chapters">, section = f
   }
   if (totals.problems > 0) parts.push(plural(totals.problems, "open-ended question"));
   if (totals.exercises > 0) parts.push(plural(totals.exercises, "review exercise"));
+  if (totals.sets) parts.push(`${plural(totals.sets, "question")} in practice sets`);
   return list(parts);
 }
 

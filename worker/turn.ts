@@ -138,8 +138,15 @@ function readerViewBlock(
   reading: { title: string } | undefined,
   questions: Map<string, AskAiQuestion>,
   about: { id: string; preset: boolean } | null,
+  practiceSet: boolean,
 ): string {
-  const lines = [`The reader is in the chapter "${page.title}" (${page.exam}).`];
+  // A practice set (practice/) is a page of questions only, grouped under
+  // its chapter's headings, so its sections are the chapter's.
+  const lines = [
+    practiceSet
+      ? `The reader is on the practice set for the chapter "${page.title}" (${page.exam}): a page of practice questions kept apart from the chapter, grouped under the chapter's section titles. The <section> text comes from the chapter itself.`
+      : `The reader is in the chapter "${page.title}" (${page.exam}).`,
+  ];
   // The question attached to the message, which a preset is about.
   const aboutLine = about
     ? (() => {
@@ -153,7 +160,11 @@ function readerViewBlock(
       })()
     : null;
   if (!view || (view.sections.length === 0 && view.questions.length === 0)) {
-    if (reading) lines[0] = lines[0].replace(/\.$/, `, in the section "${reading.title}".`);
+    if (reading && !practiceSet) {
+      lines[0] = lines[0].replace(/\.$/, `, in the section "${reading.title}".`);
+    } else if (reading) {
+      lines.push(`They are in its group "${reading.title}".`);
+    }
     if (aboutLine) lines.push(aboutLine);
     return `<reader_view>\n${lines.join("\n")}\n</reader_view>`;
   }
@@ -335,7 +346,10 @@ export async function buildTurn(
     question && request.question
       ? { id: request.question.id, preset: Boolean(request.preset) }
       : null;
-  if (page) blocks.push(readerViewBlock(page, view, reading, screenQuestions, about));
+  const practiceSet = Boolean(request.path?.startsWith("/practice/"));
+  if (page) {
+    blocks.push(readerViewBlock(page, view, reading, screenQuestions, about, practiceSet));
+  }
 
   const content: Anthropic.TextBlockParam[] = [];
   if (blocks.length) content.push({ type: "text", text: blocks.join("\n\n") });

@@ -144,6 +144,15 @@
   color: var(--ifm-link-color);
 }
 
+/* A chapter's review set and practice set links, stacked at the right. */
+.chapterLinks {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-end;
+  gap: 0.3rem;
+}
+
 .chapterMeta {
   color: var(--ifm-color-emphasis-700);
   font-size: 0.8125rem;
