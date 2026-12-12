@@ -14,11 +14,10 @@ import styles from "./styles.module.css";
 
 // Sample illustration styles, for choosing one for the book
 // (/dev/illustration-styles). plugins/illustration-styles.ts reads their
-// manifest and adds this page to the dev server and preview builds only. It
-// looks like the bear gallery (src/components/BearGallery), whose
-// stylesheet it shares: each style is a row of its four pictures (two
-// subjects, each in one color and in three), and a click opens a picture on
-// the light and the dark page, with its prompt.
+// manifest and adds this page. It looks like the bear gallery
+// (src/components/BearGallery), whose stylesheet it shares: each style is a
+// row of its four pictures (two subjects, each in one color and in three),
+// and a click opens a picture on the light and the dark page, with its prompt.
 
 /** Where the pictures are served from (static/img/illustration-styles). */
 const IMAGE_DIR = "img/illustration-styles";
@@ -31,7 +30,12 @@ const BACKDROPS: { value: Backdrop; label: string }[] = [
   { value: "dark", label: "Dark" },
 ];
 
-const SUBJECT_LABELS: Record<string, string> = { bear: "Bear", scale: "Scale" };
+const SUBJECT_LABELS: Record<string, string> = {
+  "brown-bear": "Brown bear",
+  "polar-bear": "Polar bear",
+  bear: "Bear",
+  scale: "Scale",
+};
 
 type Shown = { style: IllustrationStyle; image: StyleImage; number: number };
 
@@ -62,7 +66,9 @@ function Detail({
   const { style, image, number } = shown;
   const palette = data.palettes[image.palette];
   const filePath = `static/${IMAGE_DIR}/${image.file}`;
-  const prompt = `${style.prompt} Subject: ${data.subjects[image.subject]} ${palette.prompt} ${data.common}`;
+  const prompt =
+    image.prompt ??
+    `${style.prompt} Subject: ${data.subjects[image.subject]} ${palette.prompt} ${data.common}`;
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -178,7 +184,7 @@ export default function IllustrationStyles({ data }: { data: Data }): React.JSX.
     () => data.styles.map((style, index) => ({ style, number: index + 1 })),
     [data],
   );
-  const rows = useMemo(() => {
+  const matching = useMemo(() => {
     const words = query.toLowerCase().split(/\s+/).filter(Boolean);
     return numbered
       .filter(({ style, number }) => {
@@ -192,12 +198,36 @@ export default function IllustrationStyles({ data }: { data: Data }): React.JSX.
             (palette === "all" || image.palette === palette) &&
             (subject === "all" || image.subject === subject),
         ),
-      }));
+      }))
+      .filter((row) => row.images.length > 0);
   }, [numbered, query, palette, subject]);
 
-  // Every picture on the page, in order, for stepping through the dialog
-  const all: Shown[] = rows.flatMap(({ style, number, images }) =>
-    images.map((image) => ({ style, image, number })),
+  const fullColorRows = useMemo(
+    () =>
+      matching
+        .map((row) => ({
+          ...row,
+          images: row.images.filter((image) => image.palette === "glacier"),
+        }))
+        .filter((row) => row.images.length > 0)
+        .sort((a, b) => a.style.label.localeCompare(b.style.label)),
+    [matching],
+  );
+  const limitedRows = useMemo(
+    () =>
+      matching
+        .map((row) => ({
+          ...row,
+          images: row.images.filter((image) => image.palette !== "glacier"),
+        }))
+        .filter((row) => row.images.length > 0),
+    [matching],
+  );
+
+  // Every picture on the page, in display order, for stepping through the dialog
+  const all: Shown[] = [...fullColorRows, ...limitedRows].flatMap(
+    ({ style, number, images }) =>
+      images.map((image) => ({ style, image, number })),
   );
   const openIndex = all.findIndex((item) => item.image.file === open);
   const step = (by: number) => {
@@ -206,13 +236,56 @@ export default function IllustrationStyles({ data }: { data: Data }): React.JSX.
   };
 
   const paletteOptions = [
-    { value: "all", label: "Both" },
+    { value: "all", label: "All" },
     ...Object.entries(data.palettes).map(([value, p]) => ({ value, label: p.label })),
   ];
   const subjectOptions = [
-    { value: "all", label: "Both" },
+    { value: "all", label: "All" },
     ...Object.keys(data.subjects).map((value) => ({ value, label: SUBJECT_LABELS[value] ?? value })),
   ];
+
+  const renderRows = (rows: typeof matching) => (
+    <ol className={styles.list}>
+      {rows.map(({ style, number, images }) => (
+        <li key={style.slug} className={styles.style}>
+          <div className={styles.styleHead}>
+            <h3 className={styles.styleName}>
+              <span className={shared.number}>{number}</span> {style.label}
+            </h3>
+            <p className={styles.stylePrompt}>{style.prompt}</p>
+          </div>
+          <ul className={styles.images}>
+            {images.map((image) => {
+              const p = data.palettes[image.palette];
+              return (
+                <li key={image.file}>
+                  <button
+                    type="button"
+                    className={`${shared.tile} ${styles.tile}`}
+                    data-backdrop={backdrop}
+                    onClick={() => setOpen(image.file)}
+                  >
+                    <img
+                      className={styles.thumb}
+                      src={withBaseUrl(`/${IMAGE_DIR}/${image.file}`)}
+                      width={image.width}
+                      height={image.height}
+                      loading="lazy"
+                      alt={`${style.label}: ${SUBJECT_LABELS[image.subject]}, ${p.label.toLowerCase()}`}
+                    />
+                    <span className={`${shared.caption} ${styles.caption}`}>
+                      <Swatches colors={p.colors} />
+                      {SUBJECT_LABELS[image.subject]}, {p.label.toLowerCase()}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </li>
+      ))}
+    </ol>
+  );
 
   return (
     <Layout title="Illustration styles">
@@ -223,14 +296,13 @@ export default function IllustrationStyles({ data }: { data: Data }): React.JSX.
         <header className={shared.header}>
           <h1 className={shared.title}>Illustration styles</h1>
           <p className={shared.lede}>
-            {data.styles.length} styles for the book's pictures, each drawing the
-            same two subjects, a bear studying and a balance scale, in one green
-            or in three of the book's colors. They come from{" "}
-            <code>{data.model}</code> through OpenAI's Batch API, at low quality
-            on a transparent background. None uses black, white, or gray, so
-            each should read on the light page and the dark one: switch the
-            background to check. A development page: production builds leave it
-            out. Click a picture to see it larger on both, with its prompt.
+            Sample styles for the book's pictures on a transparent background:
+            full-color Glacier palette trials (a brown bear and a polar bear in
+            natural bear colors with the site's colors for props) above the{" "}
+            {data.styles.length} limited-color styles (one green or three
+            colors, from <code>{data.model}</code>). Switch the background to
+            check how each reads on light and dark pages, or click a picture to
+            see it larger on both with its prompt.
           </p>
           <p className={styles.palettes}>
             {Object.values(data.palettes).map((p) => (
@@ -255,53 +327,31 @@ export default function IllustrationStyles({ data }: { data: Data }): React.JSX.
           <Segmented label="Palette" options={paletteOptions} value={palette} onChange={setPalette} />
           <Segmented label="Subject" options={subjectOptions} value={subject} onChange={setSubject} />
           <span className={shared.count}>
-            {rows.length === data.styles.length
+            {matching.length === data.styles.length
               ? `${data.styles.length} styles`
-              : `${rows.length} of ${data.styles.length}`}
+              : `${matching.length} of ${data.styles.length}`}
           </span>
         </div>
 
-        <ol className={styles.list}>
-          {rows.map(({ style, number, images }) => (
-            <li key={style.slug} className={styles.style}>
-              <div className={styles.styleHead}>
-                <h2 className={styles.styleName}>
-                  <span className={shared.number}>{number}</span> {style.label}
-                </h2>
-                <p className={styles.stylePrompt}>{style.prompt}</p>
-              </div>
-              <ul className={styles.images}>
-                {images.map((image) => {
-                  const p = data.palettes[image.palette];
-                  return (
-                    <li key={image.file}>
-                      <button
-                        type="button"
-                        className={`${shared.tile} ${styles.tile}`}
-                        data-backdrop={backdrop}
-                        onClick={() => setOpen(image.file)}
-                      >
-                        <img
-                          className={styles.thumb}
-                          src={withBaseUrl(`/${IMAGE_DIR}/${image.file}`)}
-                          width={image.width}
-                          height={image.height}
-                          loading="lazy"
-                          alt={`${style.label}: ${SUBJECT_LABELS[image.subject]}, ${p.label.toLowerCase()}`}
-                        />
-                        <span className={`${shared.caption} ${styles.caption}`}>
-                          <Swatches colors={p.colors} />
-                          {SUBJECT_LABELS[image.subject]}, {p.label.toLowerCase()}
-                        </span>
-                      </button>
-                    </li>
-                  );
-                })}
-              </ul>
-            </li>
-          ))}
-        </ol>
-        {!rows.length && <p className={shared.empty}>No styles match.</p>}
+        {fullColorRows.length > 0 && (
+          <section aria-labelledby="full-color-heading">
+            <h2 id="full-color-heading" className={styles.sectionHeading}>
+              Full-color samples (Glacier palette)
+            </h2>
+            {renderRows(fullColorRows)}
+          </section>
+        )}
+
+        {limitedRows.length > 0 && (
+          <section aria-labelledby="limited-color-heading">
+            <h2 id="limited-color-heading" className={styles.sectionHeading}>
+              Limited-color styles
+            </h2>
+            {renderRows(limitedRows)}
+          </section>
+        )}
+
+        {!matching.length && <p className={shared.empty}>No styles match.</p>}
 
         {openIndex >= 0 && (
           <Detail data={data} shown={all[openIndex]} onClose={() => setOpen(null)} onStep={step} />

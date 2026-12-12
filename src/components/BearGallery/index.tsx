@@ -7,7 +7,7 @@ import styles from "./styles.module.css";
 
 // The bear illustrations in brand/bears, for browsing while working on the
 // book (/dev/bears). plugins/bear-gallery.ts reads the files and adds this
-// page to the dev server and preview builds only.
+// page.
 
 // The illustration the logo is drawn from (the site shows its 3D version)
 const SITE_LOGO = "213";
@@ -227,8 +227,8 @@ export default function BearGallery({
           <h1 className={styles.title}>Bear illustrations</h1>
           <p className={styles.lede}>
             The {bears.length} illustrations in <code>brand/bears</code>, each
-            one shape in a single color. A development page: production builds
-            leave it out. Click one to see it larger and at favicon sizes.
+            one shape in a single color. Click one to see it larger and at
+            favicon sizes.
           </p>
         </header>
 

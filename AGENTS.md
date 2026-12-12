@@ -65,9 +65,10 @@ CPA Bear Book is an open-source, Docusaurus-based textbook for CPA exam candidat
 
 ## Development Status
 
-The book is in development and has not launched. No one outside this repository depends on its URLs, anchors, or IDs yet, so change whatever makes the book better, and do not spend effort keeping old links working:
+The site and book are in development and have not launched. No one outside this repository depends on its URLs, anchors, IDs, or existing behavior yet, so change whatever makes the site better, and do not spend effort preserving old links or old functionality:
 
-- **Change anything.** Move, rename, merge, split, or delete pages, sections, and questions as the work needs, and edit any chapter, including to add links between chapters. A change that touches many chapters is fine, even though it moves their "Last updated" dates.
+- **Change anything.** Move, rename, merge, split, or delete pages, sections, questions, and site features as the work needs, and edit any chapter, including to add links between chapters. Do not keep backward-compatibility shims, deprecated fallbacks, or legacy functionality around just to preserve old behavior. A change that touches many chapters is fine, even though it moves their "Last updated" dates.
+- **Do not hide dev pages.** There is no need to gate development or internal reference pages (such as `/dev/bears` and `/dev/illustration-styles`) behind branch or environment checks, or omit them and their links from production builds. Keep them marked `noindex, nofollow` and ignored by Pagefind, and include them in all builds so they are easy to reach on the live site.
 - **No redirects.** When a page moves or is renamed, do not add a rule to `static/_redirects`.
 - **No retired IDs.** When a page, section, or question goes away, do not add its ID to `retired-refs.json`. When a page, section, or question changes enough that its old ID no longer fits, give it a new one. `retired-refs.json` is an empty object (`{}`) and `static/_redirects` has only comments; keep both files, which the build and the scripts read, for use after launch.
 - **Fix links inside the book.** The build still fails on a broken internal link or anchor, so when you move or rename something, update the links that point to it.
@@ -113,10 +114,10 @@ cpabear/
 │   ├── components/
 │   │   ├── AskAI/            # Ask AI: the panel and phone sheet, its buttons, the store, the suggested questions, and their saved answers
 │   │   ├── AuditReport/      # Sample reports and letters styled as signed documents on letterhead
-│   │   ├── BearGallery/      # The /dev/bears page for browsing brand/bears (dev and preview builds only)
+│   │   ├── BearGallery/      # The /dev/bears page for browsing brand/bears
 │   │   ├── Auth/             # The sign-in pages, shared by /sign-in, /sign-up, /forgot-password, /reset-password, and their globe of bears
 │   │   ├── FinancialStatement/ # Financial statements from `statement` fences, set as they are printed
-│   │   ├── IllustrationStyles/ # The /dev/illustration-styles page for comparing illustration styles (dev and preview builds only)
+│   │   ├── IllustrationStyles/ # The /dev/illustration-styles page for comparing illustration styles
 │   │   ├── Home/             # The home page's sections, after Dataslope's home page, and their stylesheet
 │   │   ├── JournalEntry/     # Journal entries from `journal` fences, with account type labels
 │   │   ├── magicui/          # Magic UI components (bento grid, beams, ripple, and so on) in plain CSS, for the home page
@@ -162,11 +163,11 @@ cpabear/
 ├── migrations/               # D1 migrations for Ask AI: sign-in tables, chat records, feedback, usage
 ├── plugins/
 │   ├── ask-ai-context.ts     # Writes each chapter's text, each question's parts, and the saved answers for Ask AI (build/ask-ai-context/)
-│   ├── bear-gallery.ts       # Adds /dev/bears, with the files in brand/bears, to every build but production's
+│   ├── bear-gallery.ts       # Adds /dev/bears, with the files in brand/bears
 │   ├── book-refs.ts          # Checks page uids, heading IDs, and question IDs; writes refs.json and /ref/ redirects
 │   ├── book-version.ts       # The book version: the date of the commit being built
 │   ├── home-content.ts       # Gives the home page its figures and sample questions, read from the chapters
-│   ├── illustration-styles.ts # Adds /dev/illustration-styles, with the sample styles' manifest, to every build but production's
+│   ├── illustration-styles.ts # Adds /dev/illustration-styles, with the sample styles' manifest
 │   ├── practice-pages.ts     # Adds /practice and /practice/<section>, with each chapter's question counts and practice set
 │   ├── question-ids.ts       # Where questions are in a chapter's source, and the question ID format
 │   ├── remark-multiple-choice.ts # Splits and checks <MultipleChoice> questions at build time
@@ -182,7 +183,7 @@ cpabear/
 │   └── img/
 │       ├── auth/             # The 3D bears on the sign-in pages' globe (WebP, transparent)
 │       ├── home/             # Home page bears, 3D renders (WebP, transparent)
-│       ├── illustration-styles/ # Sample illustration styles for /dev/illustration-styles (WebP, transparent; left out of production)
+│       ├── illustration-styles/ # Sample illustration styles for /dev/illustration-styles (WebP, transparent)
 │       └── illustrations/    # Blueprint page illustrations (WebP, transparent)
 ├── DESIGN.md                 # Design reference: the Glacier palette, logo and wordmark, typefaces
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
