@@ -324,7 +324,7 @@ function TestletStrip({ section }: { section: Section }) {
 function SectionPanel({ section }: { section: Section }) {
   const skills = SKILLS.filter((s) => section.skills[s.key]);
   return (
-    <div style={secStyle(section.id)}>
+    <div style={secStyle(section.id)} data-section={section.id}>
       <div className={styles.panelHeader}>
         <div>
           <p className={styles.panelEyebrow}>{section.kind} section</p>

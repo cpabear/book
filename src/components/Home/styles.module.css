@@ -319,7 +319,7 @@
 
 /* The numbered question buttons beside the section picker, as one
    segmented row the trigger's height, after Dataslope's. The current
-   number is filled in the link accent with near-black text. */
+   number is set in the link color. */
 .questionPicker {
   display: inline-flex;
   /* As tall as the section picker beside it, or 2.5rem on a row of its own */
@@ -356,9 +356,10 @@
   color: var(--ifm-font-color-base);
 }
 
-.questionPickerItem[aria-current="true"] {
-  background: var(--cpab-link-accent);
-  color: var(--cpab-on-accent);
+.questionPickerItem[aria-current="true"],
+.questionPickerItem[aria-current="true"]:hover {
+  background: transparent;
+  color: var(--ifm-color-primary);
   font-weight: 600;
 }
 
@@ -378,13 +379,18 @@
   max-width: 100%;
 }
 
-/* The section's code before its name, at 600 in the name's color, in a
-   column wide enough for the widest code, so the names line up in the
-   popup. */
+/* The section's code before its name, at 600, in a column wide enough for
+   the widest code, so the names line up in the popup. */
 .pickerCode {
   flex-shrink: 0;
   min-width: 2.25rem;
   font-weight: 600;
+}
+
+@media (min-width: 997px) {
+  .pickerCode {
+    min-width: 1.9rem;
+  }
 }
 
 .selectTrigger {
@@ -418,9 +424,26 @@
   flex: 1;
   min-width: 0;
   overflow: hidden;
+  color: var(--ifm-color-emphasis-500);
+  font-weight: 400;
   text-align: left;
   text-overflow: ellipsis;
   white-space: nowrap;
+  transition: color 0.15s;
+}
+
+[data-theme="dark"] .selectValue {
+  color: var(--ifm-color-emphasis-300);
+}
+
+.selectTrigger:hover .selectValue,
+.selectTrigger:focus-visible .selectValue {
+  color: var(--ifm-color-emphasis-700);
+}
+
+[data-theme="dark"] .selectTrigger:hover .selectValue,
+[data-theme="dark"] .selectTrigger:focus-visible .selectValue {
+  color: var(--ifm-color-emphasis-400);
 }
 
 .selectIcon {
@@ -465,6 +488,16 @@
   transform: scale(0.95);
 }
 
+.pickerName {
+  color: var(--ifm-color-emphasis-500);
+  font-weight: 400;
+  transition: color 0.15s;
+}
+
+[data-theme="dark"] .pickerName {
+  color: var(--ifm-color-emphasis-300);
+}
+
 .selectItem {
   display: flex;
   align-items: center;
@@ -476,17 +509,28 @@
   font-size: 0.875rem;
   outline: none;
   cursor: pointer;
-  transition: background 0.1s;
+  transition: color 0.15s;
 }
 
 .selectItem[data-highlighted] {
-  background: var(--ifm-color-emphasis-100);
   color: var(--land-ink);
+}
+
+.selectItem[data-highlighted]:not([data-selected]) .pickerName {
+  color: var(--ifm-color-emphasis-700);
+}
+
+[data-theme="dark"] .selectItem[data-highlighted]:not([data-selected]) .pickerName {
+  color: var(--ifm-color-emphasis-400);
 }
 
 .selectItem[data-selected] {
   color: var(--ifm-color-primary);
-  font-weight: 500;
+}
+
+.selectItem[data-selected] .pickerName,
+[data-theme="dark"] .selectItem[data-selected] .pickerName {
+  color: var(--ifm-color-primary);
 }
 
 /* A soft ripple behind the question, sized from its shorter edge. */
@@ -1094,7 +1138,7 @@
 
 .railBadge[data-all] {
   background: var(--cpab-right-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-green);
 }
 
 .railRow {
@@ -1134,6 +1178,7 @@
 
 .railNode[data-state="right"] {
   background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
 }
 
 .railNode[data-state="wrong"] {
@@ -1773,6 +1818,7 @@
 
 .tbsMark[data-state="right"] {
   background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
 }
 
 .tbsMark[data-state="wrong"] {
@@ -2062,7 +2108,7 @@
   padding: 0.125rem 0.625rem;
   border-radius: 9999px;
   background: var(--cpab-right-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-green);
   font-size: 0.75rem;
   font-weight: 600;
 }
@@ -2173,6 +2219,7 @@
 
 .featureMark[data-included="true"] {
   background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
 }
 
 .assurance .featureMark {
@@ -2295,6 +2342,9 @@
     translate: none;
   }
 
+  .selectValue,
+  .pickerName,
+  .selectItem,
   .faqPanel,
   .faqChevron,
   .connectorLine,

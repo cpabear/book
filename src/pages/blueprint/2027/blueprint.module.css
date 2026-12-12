@@ -556,6 +556,10 @@
   color: var(--land-surface);
 }
 
+[data-theme="dark"] [data-section="far"] .testletMcq {
+  color: var(--cpab-on-green);
+}
+
 .testletTbs {
   background: color-mix(in srgb, var(--sec) 16%, transparent);
   color: var(--land-ink);

@@ -3,8 +3,7 @@
    in button or account menu. All in Inter. */
 
 /* Section links in the menus: code and full name, like the home page's
-   section pickers. Rows are rounded and take a soft gray when pointed at,
-   as Dataslope's picker rows do. */
+   section pickers. Rows shift color subtly on hover with no background fill. */
 .sectionLink {
   display: flex;
   align-items: center;
@@ -20,15 +19,42 @@
   font-weight: 600;
 }
 
+@media (min-width: 997px) {
+  .sectionCode {
+    min-width: 1.9rem;
+  }
+}
+
 .sectionName {
+  color: var(--ifm-color-emphasis-500);
   font-weight: 400;
+  transition: color 0.15s;
+}
+
+[data-theme="dark"] .sectionName {
+  color: var(--ifm-color-emphasis-300);
+}
+
+.sectionLink:not(.sectionLinkActive):hover .sectionName {
+  color: var(--ifm-color-emphasis-700);
+}
+
+[data-theme="dark"] .sectionLink:not(.sectionLinkActive):hover .sectionName {
+  color: var(--ifm-color-emphasis-400);
 }
 
 /* The section the reader is in, in the link color. The element and both
    classes outrank the menu's own row color (.center .dropdown__link in
    src/theme/Navbar/Content). */
 a.sectionLink.sectionLinkActive,
-a.sectionLink.sectionLinkActive:hover {
+a.sectionLink.sectionLinkActive:hover,
+[data-theme="dark"] a.sectionLink.sectionLinkActive,
+[data-theme="dark"] a.sectionLink.sectionLinkActive:hover {
+  color: var(--ifm-link-color);
+}
+
+a.sectionLink.sectionLinkActive .sectionName,
+[data-theme="dark"] a.sectionLink.sectionLinkActive .sectionName {
   color: var(--ifm-link-color);
 }
 
@@ -233,7 +259,7 @@ a.sectionLink.sectionLinkActive:hover {
   align-items: center;
   justify-content: center;
   background: var(--cpab-link-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-green);
   font-family: var(--ifm-font-family-base);
   font-size: 0.75rem;
   font-weight: 600;
@@ -414,6 +440,7 @@ a.sectionLink.sectionLinkActive:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .sectionName,
   .pill,
   .pillKnob,
   .menuPopup {

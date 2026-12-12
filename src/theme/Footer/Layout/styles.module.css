@@ -79,7 +79,7 @@
 
 .logo {
   display: block;
-  height: 3rem;
+  height: 5.5rem;
   width: auto;
 }
 
@@ -96,5 +96,9 @@
   .grid {
     grid-template-columns: minmax(0, 1fr);
     padding: 0;
+  }
+
+  .logo {
+    height: 3rem;
   }
 }

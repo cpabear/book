@@ -14,8 +14,8 @@ import styles from "./drawer.module.css";
  * - "menus": the two menus, each folding open to the six codes, three to a
  *   row, as before the trial.
  * - "icons": the two menus, with each section's icon over its code.
- * - "sections": one row per section, its icon and code, with a Textbook and
- *   a Practice button (the default).
+ * - "sections": one row per section, its code with borderless Textbook and
+ *   Practice links (the default).
  * - "switch": a Textbook and Practice switch over the six sections as tiles.
  * - "books": the textbook as six book covers in the sections' colors, and
  *   practice as six index cards.
@@ -96,25 +96,21 @@ function SectionTo({ section, kind, current, onClick, className, children }: Lin
 function Sections({ current, onClick }: { current: ReturnType<typeof useCurrent>; onClick?: () => void }) {
   return (
     <ul className={styles.rows}>
-      {EXAM_SECTIONS.map((s) => {
-        const Icon = s.icon;
-        return (
-          <li key={s.id} className={styles.row} data-current={current.section === s.id || undefined}>
-            <span className={styles.rowName} title={s.name}>
-              <Icon className={styles.rowIcon} aria-hidden />
-              <span className={styles.code}>{s.code}</span>
-            </span>
-            <SectionTo section={s} kind="textbook" current={current} onClick={onClick} className={styles.rowLink}>
-              <BookOpen aria-hidden />
-              Textbook
-            </SectionTo>
-            <SectionTo section={s} kind="practice" current={current} onClick={onClick} className={styles.rowLink}>
-              <PencilLine aria-hidden />
-              Practice
-            </SectionTo>
-          </li>
-        );
-      })}
+      {EXAM_SECTIONS.map((s) => (
+        <li key={s.id} className={styles.row} data-current={current.section === s.id || undefined}>
+          <span className={styles.rowName} title={s.name}>
+            <span className={styles.code}>{s.code}</span>
+          </span>
+          <SectionTo section={s} kind="textbook" current={current} onClick={onClick} className={styles.rowLink}>
+            <BookOpen aria-hidden />
+            Textbook
+          </SectionTo>
+          <SectionTo section={s} kind="practice" current={current} onClick={onClick} className={styles.rowLink}>
+            <PencilLine aria-hidden />
+            Practice
+          </SectionTo>
+        </li>
+      ))}
     </ul>
   );
 }
