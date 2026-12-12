@@ -15,8 +15,8 @@
      (--cpab-right and --cpab-wrong) for the verdict line. Shapes take the
      brighter accents: the label and end lines and a hovered ring
      (--cpab-link-accent), and the picked choice's mark and the bars beside
-     the explanations (--cpab-right-accent and --cpab-wrong-accent, with
-     the mark's glyph in --cpab-on-accent). The rows' fills are
+     the explanations (--cpab-right-accent with --cpab-on-green, and
+     --cpab-wrong-accent with --cpab-on-accent). The rows' fills are
      --cpab-right-fill and --cpab-wrong-fill.
      Dataslope's grays and its lighter and darker tints of green and red
      are written in place, from its app/brand.css.
@@ -444,11 +444,11 @@
   }
 }
 
-/* The picked choice's circle takes the bright accent, with its glyph in the
-   near black that goes on accents, in both modes. */
+/* The picked choice's circle takes the bright accent, with white on green
+   and near black on red, in both modes. */
 .choice[data-verdict="correct-selected"] .choiceMark {
   background: var(--cpab-right-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-green);
 }
 
 .choice[data-verdict="wrong-selected"] .choiceMark {
@@ -608,7 +608,7 @@
   border: none;
   border-radius: 999px;
   background: var(--cpab-link-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-green);
   font-family: var(--ifm-font-family-base);
   font-size: 1em;
   font-weight: 500;

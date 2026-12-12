@@ -216,7 +216,7 @@ export default function Pricing() {
         {/* A band of tiles behind the table, from under its top edge to past
             its bottom, the full width of the window. */}
         <div className={styles.pricingBackdrop} aria-hidden="true">
-          <PatternBand pattern="bauhaus" palette="meadow" cell={54} rows={20} />
+          <PatternBand pattern="bauhaus" palette="neutral" cell={54} rows={20} />
         </div>
         <div className={styles.stripedShell}>
           <div

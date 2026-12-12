@@ -679,7 +679,7 @@
   border: none;
   border-radius: 999px;
   background: var(--cpab-link-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-green);
   font: inherit;
   font-size: 0.8125rem;
   font-weight: 500;
@@ -835,7 +835,7 @@
   border: none;
   border-radius: 50%;
   background: var(--cpab-link-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-green);
   cursor: pointer;
   transition: background-color var(--ifm-transition-fast);
 }

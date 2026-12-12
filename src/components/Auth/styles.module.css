@@ -202,12 +202,12 @@
   height: 1rem;
 }
 
-/* The main button: filled in the link accent with near-black text, like the
+/* The main button: filled in the link accent with white text, like the
    Ask AI send button. */
 .submit {
   border: 0;
   background: var(--cpab-link-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-green);
 }
 
 .submit:hover:not(:disabled) {

@@ -63,8 +63,8 @@
 }
 
 /* The menus' panels, after Dataslope's picker popups: the page color with a
-   hairline, rounded corners, and a soft shadow, and rows that take a soft
-   gray when pointed at. */
+   hairline, rounded corners, and a soft shadow, and rows that shift color
+   subtly on hover with no background fill. */
 .center :global(.dropdown__menu) {
   min-width: 18rem;
   padding: 0.375rem;
@@ -86,15 +86,21 @@
   padding: 0.5rem 0.625rem;
   border-radius: 0.5rem;
   color: var(--ifm-color-emphasis-800);
+  transition: color 0.15s;
+}
+
+[data-theme="dark"] .center :global(.dropdown__link) {
+  color: var(--ifm-color-emphasis-700);
 }
 
 .center :global(.dropdown__link:hover) {
-  background: var(--ifm-color-emphasis-100);
+  background: transparent;
   color: var(--ifm-font-color-base);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .center :global(.dropdown > .navbar__link::after) {
+  .center :global(.dropdown > .navbar__link::after),
+  .center :global(.dropdown__link) {
     transition: none;
   }
 }

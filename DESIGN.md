@@ -86,7 +86,7 @@ In a multiple-choice question, the fills tint the right and wrong choice rows; t
 
 #### Accents
 
-Text in the link, right, and wrong hues has to be deep in light mode to keep 4.5:1, so it looks duller there than in dark mode. Shapes that carry those hues (underlines, beams, check marks, badges, rails, borders on hover) need only 3:1, so they take brighter accents, close to their dark-mode look. Text and marks drawn on an accent fill take `--cpab-on-accent`, a near black in both modes. In dark mode the accents are the text colors.
+Text in the link, right, and wrong hues has to be deep in light mode to keep 4.5:1, so it looks duller there than in dark mode. Shapes that carry those hues (underlines, beams, check marks, badges, rails, borders on hover) need only 3:1, so they take brighter accents, close to their dark-mode look. Text and icons on green backgrounds take `--cpab-on-green`, white in both modes; marks on the wrong accent take `--cpab-on-accent`, a near black in both modes. In dark mode the accents are the text colors.
 
 The home page and the book's components use them: the underline under a chapter link (in light mode; dark mode keeps half the link color, since the full accent there is as bright as the text), the active tab's underline, a practice question's label and end lines, its hovered ring, its picked mark, and its explanation bars, the reader settings slider and switches, Ask AI's send button, title icon, and spotlight beams, and the borders of the Mermaid and code block buttons on hover. Text in these hues and focus rings keep the deeper text colors.
 
@@ -95,7 +95,8 @@ The home page and the book's components use them: the underline under a chapter 
 | Link accent (green) | `#00ab4f` | `#30c162` | `--cpab-link-accent` |
 | Right accent (green) | `#00ab4f` | `#30c162` | `--cpab-right-accent` |
 | Wrong accent (red) | `#ff5e55` | `#ff7f73` | `--cpab-wrong-accent` |
-| Text and marks on an accent | `#1c1e21` | `#1b1b1d` | `--cpab-on-accent` |
+| Text and icons on green | `#ffffff` | `#ffffff` | `--cpab-on-green` |
+| Marks on the wrong accent | `#1c1e21` | `#1b1b1d` | `--cpab-on-accent` |
 
 Links and right answers share the green hue, so the link accent and the right accent are the same value. They keep separate variables, because they stand for different things.
 
@@ -114,7 +115,7 @@ Set on the root, so any page can use them: the home page, the blueprint guide, a
 | ISC (teal) | `#007268` | `#00beaf` | `--sec-isc` |
 | TCP (orange) | `#9a5200` | `#fd8a00` | `--sec-tcp` |
 
-In dark mode these are the admonition title colors (and Glacier's own purple for BAR). In light mode they are a little deeper than the titles, so a section label keeps 4.5:1 on the page background and on its own 10% tint. Solid section blocks carry white text in light mode and the dark surface color in dark mode.
+In dark mode these are the admonition title colors (and Glacier's own purple for BAR). In light mode they are a little deeper than the titles, so a section label keeps 4.5:1 on the page background and on its own 10% tint. Solid section blocks carry white text in light mode and the dark surface color in dark mode, except FAR (green), which keeps white text in both modes.
 
 #### Diagram fills
 
@@ -151,7 +152,7 @@ The home page and the 2027 blueprint guide read every color from `--land-*` toke
 
 #### Pattern bands
 
-The bands of geometric tiles behind the home page's pricing table and above the footer (`src/components/PatternBand`) take one of four palettes of four colors each. `neutral`, the footer's, is four grays with transparency, shown at 45% (40% in dark mode). The other three are pale tints of the palette's hues, set in OKLCH at a lightness of 0.92 to 0.965 in light mode and 0.26 to 0.335 in dark mode with little chroma, so they sit only 1.1 to 1.5:1 from the page. They are decoration and carry no meaning, so they have no contrast minimum.
+The bands of geometric tiles behind the home page's pricing table and above the footer (`src/components/PatternBand`) take one of four palettes of four colors each. `neutral`, used for the footer and behind the pricing table, is four grays with transparency, shown at 45% (40% in dark mode). The other three are pale tints of the palette's hues, set in OKLCH at a lightness of 0.92 to 0.965 in light mode and 0.26 to 0.335 in dark mode with little chroma, so they sit only 1.1 to 1.5:1 from the page. They are decoration and carry no meaning, so they have no contrast minimum.
 
 | Palette | Hues | Light | Dark |
 |---|---|---|---|

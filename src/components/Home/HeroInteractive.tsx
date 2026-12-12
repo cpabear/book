@@ -81,7 +81,7 @@ export function SectionPicker({
                 return (
                   <Select.Item key={id} value={id} className={styles.selectItem}>
                     <SectionCode id={id} />
-                    <Select.ItemText>{section.name}</Select.ItemText>
+                    <Select.ItemText className={styles.pickerName}>{section.name}</Select.ItemText>
                   </Select.Item>
                 );
               })}
@@ -134,7 +134,7 @@ export function RippleFrame({ children }: { children: React.ReactNode }) {
 }
 
 /** Numbered buttons, one per question, as on Dataslope's preview. The
- *  current one is filled in the link accent. */
+ *  current one is set in the link color. */
 function QuestionPicker({
   count,
   value,
