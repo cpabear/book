@@ -3,9 +3,7 @@ import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
 
 // A page for browsing the bear illustrations in brand/bears while working on
-// the book, at /dev/bears (src/components/BearGallery). The dev server and
-// preview builds include it. Production, which Workers Builds builds from
-// main, leaves it out.
+// the book, at /dev/bears (src/components/BearGallery).
 //
 // Each file is named bear-<number>-<name>.svg. The number is the one the
 // illustration was made under, so it stays the same if the name changes.
@@ -23,18 +21,12 @@ export type Bear = {
 
 const FILE_NAME = /^bear-(\d{3})-([a-z0-9-]+)\.svg$/;
 
-/** Whether this build has the page: every build but production's. The
- *  footer links to it only then, since a link to a missing page fails the
- *  build. */
-export const bearGalleryEnabled = process.env.WORKERS_CI_BRANCH !== "main";
-
 export default function bearGallery(context: LoadContext): Plugin {
   const dir = path.join(context.siteDir, "brand", "bears");
   return {
     name: "bear-gallery",
     getPathsToWatch: () => [path.join(dir, "*.svg")],
     async loadContent(): Promise<Bear[]> {
-      if (!bearGalleryEnabled) return [];
       const files = (await readdir(dir)).filter((f) => f.endsWith(".svg"));
       return Promise.all(
         files.sort().map(async (file) => {
@@ -50,7 +42,6 @@ export default function bearGallery(context: LoadContext): Plugin {
       );
     },
     async contentLoaded({ content, actions }) {
-      if (!bearGalleryEnabled) return;
       const bears = await actions.createData(
         "bears.json",
         JSON.stringify(content),

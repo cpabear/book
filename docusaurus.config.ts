@@ -7,7 +7,7 @@ import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
 import practicePages from "./plugins/practice-pages";
-import bearGallery, { bearGalleryEnabled } from "./plugins/bear-gallery";
+import bearGallery from "./plugins/bear-gallery";
 import illustrationStyles from "./plugins/illustration-styles";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
@@ -201,10 +201,10 @@ const config: Config = {
     // /practice and /practice/<section>, which the Practice menu opens.
     practicePages,
     // /dev/bears: the illustrations in brand/bears, for browsing while working
-    // on the book. Left out of production builds.
+    // on the book.
     bearGallery,
     // /dev/illustration-styles: sample illustration styles, for choosing one
-    // for the book's pictures. Left out of production builds too.
+    // for the book's pictures.
     illustrationStyles,
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
     // running under `npx wrangler dev` on port 8787, and /ask-ai-context
@@ -365,13 +365,8 @@ const config: Config = {
             { label: "About", to: "/about" },
             { label: "License", to: "/license" },
             { label: "GitHub", href: repository },
-            // Development pages, so only in builds that have them
-            ...(bearGalleryEnabled
-              ? [
-                  { label: "Bear illustrations", to: "/dev/bears" },
-                  { label: "Illustration styles", to: "/dev/illustration-styles" },
-                ]
-              : []),
+            { label: "Bear illustrations", to: "/dev/bears" },
+            { label: "Illustration styles", to: "/dev/illustration-styles" },
           ],
         },
       ],
